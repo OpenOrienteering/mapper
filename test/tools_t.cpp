@@ -1,7 +1,7 @@
 /*
  *    Copyright 2012, 2013 Thomas Schöps
  *    Copyright 2015-2020, 2025 Kai Pastor
- *    Copyright 2025 Matthias Kühlewein
+ *    Copyright 2025, 2026 Matthias Kühlewein
  *
  *    This file is part of OpenOrienteering.
  *
@@ -22,11 +22,15 @@
 
 #include "tools_t.h"
 
+#include <set>
+#include <vector>
+
 #include <Qt>
 #include <QtGlobal>
 #include <QtTest>
 #include <QApplication>
 #include <QEvent>
+#include <QLatin1String>
 #include <QMouseEvent>
 #include <QPoint>
 #include <QPointF>
@@ -41,12 +45,14 @@
 #include "core/symbols/point_symbol.h"
 #include "global.h"
 #include "gui/main_window.h"
+#include "gui/tag_remove_dialog.h"
 #include "gui/map/map_editor.h"
 #include "gui/map/map_find_feature.h"
 #include "gui/map/map_widget.h"
 #include "templates/paint_on_template_feature.h"
 #include "tools/edit_point_tool.h"
 #include "tools/edit_tool.h"
+#include "undo/undo_manager.h"
 
 using namespace OpenOrienteering;
 
@@ -284,6 +290,73 @@ void ToolsTest::testFindObjects()
 	MapFindFeature::findNextMatchingObject(*editor.editor, query);
 	QCOMPARE(map->getNumSelectedObjects(), 1);
 	QVERIFY(map->getFirstSelectedObject() == first_match);
+}
+
+
+void ToolsTest::testDeleteObjectTags()
+{
+	auto* map = new Map;
+	
+	auto* point_symbol = new PointSymbol();
+	map->addSymbol(point_symbol, 0);
+	
+	auto add_object = [map, point_symbol](bool add_to_selection, std::vector<QString> tags) {
+		auto* object = new PointObject(point_symbol);
+		for (const auto& key : tags)
+			object->setTag(key, QLatin1String("1"));
+		map->addObject(object);
+		if (add_to_selection)
+			map->addObjectToSelection(object, false);
+		return object;
+	};
+	auto object1 = add_object(false, {QLatin1String("abc")});												// don't add to selection initially
+	add_object(true, {QLatin1String("abc"), QLatin1String("bcd"), QLatin1String("cde")});					// add to selection
+	add_object(true, {QLatin1String("abc")});																// add to selection
+	auto object4 = add_object(true, {QLatin1String("cde"), QLatin1String("def"), QLatin1String("fgh")});	// add to selection
+	
+	TestMapEditor editor(map);  // taking ownership
+	
+	std::set<QString> matching_keys;
+	
+	auto objects_count = TagRemoveDialog::findMatchingTags(map, QLatin1String("b"), TagRemoveDialog::CompareOp::Contains, matching_keys);
+	QCOMPARE(map->getNumSelectedObjects(), 3);
+	QCOMPARE(objects_count, 2);			// object 2, object 3
+	QCOMPARE(matching_keys.size(), 2);	// abc, bcd
+	
+	TagRemoveDialog::removeMatchingTags(map, QLatin1String("b"), TagRemoveDialog::CompareOp::Contains, true);	// add removal as undo step
+	objects_count = TagRemoveDialog::findMatchingTags(map, QLatin1String("b"), TagRemoveDialog::CompareOp::Contains, matching_keys);
+	QCOMPARE(objects_count, 0);
+	QCOMPARE(matching_keys.size(), 0);
+	QVERIFY(map->undoManager().canUndo());
+	
+	map->undoManager().undo(editor.window);
+	QVERIFY(!map->undoManager().canUndo());
+	QVERIFY(map->undoManager().canRedo());
+	objects_count = TagRemoveDialog::findMatchingTags(map, QLatin1String("b"), TagRemoveDialog::CompareOp::Contains, matching_keys);
+	QCOMPARE(map->getNumSelectedObjects(), 2);	// tags for object 2, object 3 were restored => number of selected objects is now 2
+	QCOMPARE(objects_count, 2);			// object 2, object 3
+	QCOMPARE(matching_keys.size(), 2);	// abc, bcd
+	
+	objects_count = TagRemoveDialog::findMatchingTags(map, QLatin1String("e"), TagRemoveDialog::CompareOp::ContainsNot, matching_keys);
+	QCOMPARE(objects_count, 2);			// object 2, object 3
+	QCOMPARE(matching_keys.size(), 2);	// abc, bcd
+
+	map->addObjectToSelection(object4, false);
+	objects_count = TagRemoveDialog::findMatchingTags(map, QLatin1String("cde"), TagRemoveDialog::CompareOp::Is, matching_keys);
+	QCOMPARE(objects_count, 2);			// object 2, object 4
+	QCOMPARE(matching_keys.size(), 1);	// cde
+	
+	objects_count = TagRemoveDialog::findMatchingTags(map, QLatin1String("c"), TagRemoveDialog::CompareOp::IsNot, matching_keys);
+	QCOMPARE(objects_count, 3);			// object 2, object 3, object 4
+	QCOMPARE(matching_keys.size(), 5);	// abc, bcd, cde, def, fgh
+	
+	map->addObjectToSelection(object1, false);
+	objects_count = TagRemoveDialog::findMatchingTags(map, QString(), TagRemoveDialog::CompareOp::IsNot, matching_keys);	// test for matching everything
+	QCOMPARE(objects_count, 4);			// all objects
+	QCOMPARE(matching_keys.size(), 5);	// abc, bcd, cde, def, fgh
+	
+	TagRemoveDialog::removeMatchingTags(map, QLatin1String("cde"), TagRemoveDialog::CompareOp::Is, false);	// don't add removal as undo step
+	QVERIFY(!map->undoManager().canUndo());
 }
 
 
