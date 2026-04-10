@@ -28,11 +28,9 @@
 #include <QtGlobal>
 #include <QDialog>
 #include <QObject>
-#include <QString>
 
 class QCheckBox;
 class QDoubleSpinBox;
-class QPushButton;
 class QRadioButton;
 class QWidget;
 
@@ -71,7 +69,6 @@ private:
 	
 	QCheckBox* adjust_georeferencing_check;
 	QCheckBox* adjust_templates_check;
-	QPushButton* ok_button;
 	
 	const double stretch_factor;
 };
@@ -79,4 +76,4 @@ private:
 
 }  // namespace OpenOrienteering
 
-#endif
+#endif // OPENORIENTEERING_STRETCH_MAP_DIALOG_H

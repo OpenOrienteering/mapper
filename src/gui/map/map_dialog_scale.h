@@ -27,7 +27,6 @@
 
 class QSpinBox;
 class QCheckBox;
-class QPushButton;
 class QRadioButton;
 class QDoubleSpinBox;
 class QWidget;
@@ -63,7 +62,6 @@ private:
 	QCheckBox* adjust_objects_check;
 	QCheckBox* adjust_georeferencing_check;
 	QCheckBox* adjust_templates_check;
-	QPushButton* ok_button;
 	
 	Map* map;
 };
@@ -71,4 +69,4 @@ private:
 
 }  // namespace OpenOrienteering
 
-#endif
+#endif // OPENORIENTEERING_MAP_DIALOG_SCALE_H
