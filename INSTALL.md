@@ -10,7 +10,7 @@ The general build process prerequisites are:
    - Windows: MSYS2 (MinGW subsystem).
  - CMake >= 3.7.
    CMake is available from https://cmake.org/.
- - A supported C++ compiler toolchain. C++14 is mandatory.
+ - A supported C++ compiler toolchain. C++17 is mandatory.
 
 Mapper has a number of direct and indirect dependencies on third-party
 components. Direct dependencies are:
