@@ -20,7 +20,7 @@
         <location filename="../src/gui/about_dialog.cpp" line="105"/>
         <location filename="../src/gui/about_dialog.cpp" line="175"/>
         <source>About %1</source>
-        <translation type="unfinished">Informacije o %1</translation>
+        <translation type="unfinished">O programu %1</translation>
     </message>
     <message>
         <location filename="../src/gui/about_dialog.cpp" line="190"/>
@@ -1276,7 +1276,7 @@
     <message>
         <location filename="../src/tools/edit_point_tool.cpp" line="761"/>
         <source>&lt;b&gt;%1+Click&lt;/b&gt; on point to switch between dash and normal point. </source>
-        <translation type="unfinished">&lt;b&gt;%1+klik&lt;/b&gt; na točku za prebacivanje između točke crtica i normalne točke. </translation>
+        <translation type="unfinished">&lt;b&gt;%1+klik&lt;/b&gt; na točku za prebacivanje između točke crtice i normalne točke. </translation>
     </message>
 </context>
 <context>
@@ -1383,7 +1383,7 @@
     <message>
         <location filename="../src/gui/widgets/editor_settings_page.cpp" line="81"/>
         <source>Drawing tools: set last point on finishing with right click</source>
-        <translation type="unfinished">Alati za crtanje: postavite posljednju točku na završetku desnim klikom</translation>
+        <translation type="unfinished">Alati za crtanje: postavi posljednju točku pri završetku desnim klikom</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/editor_settings_page.cpp" line="84"/>
@@ -1437,7 +1437,7 @@
     <message>
         <location filename="../src/gui/widgets/editor_settings_page.cpp" line="112"/>
         <source>Preview the width of lines with helper cross</source>
-        <translation type="unfinished">Pregledajte širinu linija pomoćnim križem</translation>
+        <translation type="unfinished">Prikaži širinu linija pomoćnim križem</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/editor_settings_page.cpp" line="128"/>
@@ -1508,7 +1508,7 @@
     <message>
         <location filename="../src/sensors/gps_display.cpp" line="172"/>
         <source>GPS is disabled in the device settings. Open settings now?</source>
-        <translation type="unfinished">GPS je onemogućen u postavkama uređaja. Sada otvorite postavke?</translation>
+        <translation type="unfinished">GPS je onemogućen u postavkama uređaja. Želite li sada otvoriti postavke?</translation>
     </message>
     <message>
         <location filename="../src/sensors/gps_display.cpp" line="173"/>
@@ -1527,7 +1527,7 @@
         <location filename="../src/gdal/gdal_image_reader.cpp" line="71"/>
         <location filename="../src/gdal/gdal_image_reader.cpp" line="158"/>
         <source>Failed to read image data: %1</source>
-        <translation type="unfinished">Neuspješno čitanje slikovnih podataka: %1</translation>
+        <translation type="unfinished">Čitanje slikovnih podataka nije uspjelo: %1</translation>
     </message>
     <message>
         <location filename="../src/gdal/gdal_image_reader.cpp" line="127"/>
@@ -4044,7 +4044,7 @@ jer spremanje u formatu %2 (.%3) nije podržano.</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1078"/>
         <source>Clip area</source>
-        <translation type="unfinished">Odreži područje</translation>
+        <translation type="unfinished">Obreži područje</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1079"/>
@@ -4497,7 +4497,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3391"/>
         <source>XOr failed.</source>
-        <translation type="unfinished">XOr nije uspio.</translation>
+        <translation type="unfinished">Isključivo ILI nije uspjelo.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3850"/>
@@ -4622,7 +4622,7 @@ Skalirati uvezene podatke?</translation>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="772"/>
         <location filename="../src/tools/draw_freehand_tool.cpp" line="290"/>
         <source>&lt;b&gt;%1&lt;/b&gt;: Abort. </source>
-        <translation type="unfinished">&lt;b&gt;%1&lt;/b&gt;: Prekid. </translation>
+        <translation type="unfinished">&lt;b&gt;%1&lt;/b&gt;: Prekinite. </translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1214"/>
@@ -5829,7 +5829,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="1030"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Add a coordinate. &lt;b&gt;%1+Click&lt;/b&gt;: Change the selected coordinate. </source>
-        <translation type="unfinished">&lt;b&gt;Klik&lt;/b&gt;: Dodajte koordinatu. &lt;b&gt;%1+Klik&lt;/b&gt;: Promijenite odabranu koordinatu. </translation>
+        <translation type="unfinished">&lt;b&gt;Klik&lt;/b&gt;: Dodajte koordinatu. &lt;b&gt;%1+klik&lt;/b&gt;: Promijenite odabranu koordinatu. </translation>
     </message>
 </context>
 <context>
@@ -6952,7 +6952,7 @@ boja</translation>
     <message>
         <location filename="../src/gui/widgets/symbol_dropdown.cpp" line="177"/>
         <source>- None -</source>
-        <translation type="unfinished">- Nema -</translation>
+        <translation type="unfinished">- Nijedan -</translation>
     </message>
 </context>
 <context>
@@ -7373,7 +7373,7 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement_dialog.cpp" line="429"/>
         <source>- None -</source>
-        <translation type="unfinished">- Nema -</translation>
+        <translation type="unfinished">- Nijedan -</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement.cpp" line="227"/>
