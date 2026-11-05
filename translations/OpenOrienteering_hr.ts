@@ -2870,67 +2870,67 @@
         <location filename="../src/gui/main_window.cpp" line="916"/>
         <location filename="../src/gui/map/map_editor.cpp" line="663"/>
         <source>Invalid file type.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nevažeća vrsta datoteke.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="378"/>
         <source>&amp;New</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;Novo</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="247"/>
         <source>Information</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Informacija</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="248"/>
         <source>When you select the &quot;OK&quot; button, the editor will ignore touch input.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada odaberete gumb &quot;U redu&quot;, uređivač će zanemarivati dodirni unos.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="253"/>
         <source>Continue with touch input</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nastavi s dodirnim unosom</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="381"/>
         <source>Create a new map</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stvori novu kartu</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="385"/>
         <source>&amp;Open...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;Otvori...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="388"/>
         <source>Open an existing file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvori postojeću datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="392"/>
         <source>Open &amp;recent</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvori ne&amp;davno</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="404"/>
         <source>&amp;Save</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;Spremi</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="410"/>
         <source>Save &amp;as...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Spremi &amp;kao...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="413"/>
         <source>Ctrl+Shift+S</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ctrl+Shift+S</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="419"/>
         <source>Settings...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Postavke...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="424"/>
@@ -2941,22 +2941,22 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="427"/>
         <source>Close this file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zatvori ovu datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="431"/>
         <source>E&amp;xit</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Iz&amp;laz</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="434"/>
         <source>Exit the application</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izađi iz aplikacije</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="440"/>
         <source>&amp;File</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;Datoteka</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="459"/>
@@ -2966,59 +2966,60 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="474"/>
         <source>Open &amp;Manual</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvori &amp;priručnik</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="476"/>
         <source>Show the help file for this application</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prikaži datoteku pomoći za ovu aplikaciju</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="480"/>
         <source>&amp;About %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;O programu %1</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="482"/>
         <source>Show information about this application</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prikaži informacije o ovoj aplikaciji</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="485"/>
         <source>About &amp;Qt</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">O &amp;Qt-u</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="487"/>
         <source>Show information about Qt</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prikaži informacije o Qt-u</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="492"/>
         <source>&amp;Help</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Po&amp;moć</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="704"/>
         <source>Do you want to remove the autosaved version?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Želite li ukloniti automatski spremljenu verziju?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="710"/>
         <source>The file has been modified.
 Do you want to save your changes?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Datoteka je izmijenjena.
+Želite li spremiti promjene?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1392"/>
         <source>When you want to have touch input disabled, you must use another pointing device to select the &quot;OK&quot; button.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako želite onemogućiti dodirni unos, morate koristiti drugi pokazivački uređaj za odabir gumba &quot;U redu&quot;.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="519"/>
         <location filename="../src/gui/main_window.cpp" line="869"/>
         <source>Unsaved file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nespremljena datoteka</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="831"/>
@@ -3031,61 +3032,63 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/gui/main_window.cpp" line="831"/>
         <source>The symbol set import generated warnings.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pri uvozu skupa simbola pojavila su se upozorenja.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="835"/>
         <source>The selected map scale is 1:%1, but the chosen symbol set has a nominal scale of 1:%2.
 
 Do you want to scale the symbols to the selected scale?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Odabrano mjerilo karte je 1:%1, ali odabrani skup simbola ima nazivno mjerilo 1:%2.
+
+Želite li skalirati simbole na odabrano mjerilo?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="925"/>
         <source>Crash warning</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Upozorenje o rušenju</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="926"/>
         <source>It seems that %1 crashed the last time this file was opened:&lt;br /&gt;&lt;tt&gt;%2&lt;/tt&gt;&lt;br /&gt;&lt;br /&gt;Really retry to open it?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Čini se da se %1 srušio pri zadnjem otvaranju ove datoteke:&lt;br /&gt;&lt;tt&gt;%2&lt;/tt&gt;&lt;br /&gt;&lt;br /&gt;Želite li je zaista ponovno pokušati otvoriti?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1128"/>
         <source>Autosaving...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Automatsko spremanje...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1138"/>
         <source>Autosaving failed!</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Automatsko spremanje nije uspjelo!</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1227"/>
         <source>All maps</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sve karte</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1231"/>
         <source>All files</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sve datoteke</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="880"/>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvori datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="178"/>
         <source>You must close the current file before you can open another one.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Morate zatvoriti trenutačnu datoteku prije nego što možete otvoriti drugu.</translation>
     </message>
     <message>
         <location filename="../src/core/map.cpp" line="2024"/>
         <location filename="../src/gui/main_window.cpp" line="901"/>
         <location filename="../src/gui/map/map_widget.cpp" line="307"/>
         <source>Opening %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvaranje %1</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="824"/>
@@ -3102,18 +3105,22 @@ Do you want to scale the symbols to the selected scale?</source>
 %1
 
 File format not recognized.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nije moguće otvoriti datoteku:
+%1
+
+Format datoteke nije prepoznat.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1025"/>
         <source>The file has been modified.
 Do you want to discard your changes?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Datoteka je izmijenjena.
+Želite li odbaciti promjene?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1080"/>
         <source>&amp;%1 %2</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">&amp;%1 %2</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1169"/>
@@ -3121,31 +3128,34 @@ Do you want to discard your changes?</source>
 
 Press Yes to save in this format.
 Press No to choose a different format.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ova se karta sprema kao datoteka &quot;%1&quot;. Podaci se mogu izgubiti.
+
+Pritisnite Da za spremanje u ovom formatu.
+Pritisnite Ne za odabir drugog formata.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1299"/>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="115"/>
         <location filename="../src/gui/symbols/symbol_report_feature.cpp" line="98"/>
         <source>Save file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Spremi datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1320"/>
         <location filename="../src/gui/map/map_editor.cpp" line="1793"/>
         <source>File could not be saved:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Datoteku nije moguće spremiti:</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1321"/>
         <source>There was a problem in determining the file format.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Došlo je do problema pri određivanju formata datoteke.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1322"/>
         <location filename="../src/gui/map/map_editor.cpp" line="1796"/>
         <source>Please report this as a bug.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijavite ovo kao pogrešku.</translation>
     </message>
 </context>
 <context>
@@ -6018,7 +6028,7 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="283"/>
         <source>Show templates</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prikaži predloške</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="294"/>
@@ -6028,42 +6038,42 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="187"/>
         <source>Page orientation:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Orijentacija stranice:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="147"/>
         <source>Printer:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pisač:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="180"/>
         <source>Portrait</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uspravno</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="182"/>
         <source>Landscape</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Položeno</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="161"/>
         <source>Page format:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Format stranice:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="190"/>
         <source>Copies:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Broj kopija:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="203"/>
         <source>Left:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Lijevo:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="206"/>
         <source>Top:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Gore:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="209"/>
@@ -6078,27 +6088,27 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="324"/>
         <source>Preview...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pregled...</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="195"/>
         <source>Single page</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jedna stranica</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="196"/>
         <source>Custom area</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prilagođeno područje</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="197"/>
         <source>Map area:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje karte:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="199"/>
         <source>Center print area</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Centriraj područje ispisa</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="167"/>
@@ -6114,42 +6124,42 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="152"/>
         <source>Properties</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Svojstva</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="215"/>
         <source>Page overlap:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Preklapanje stranica:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="219"/>
         <source>Options</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mogućnosti</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="253"/>
         <source>Resolution:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rezolucija:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="269"/>
         <source>Print in different scale:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ispiši u drugom mjerilu:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="290"/>
         <source>Template appearance may differ.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izgled predloška može se razlikovati.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="297"/>
         <source>Simulate overprinting</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Simuliraj pretisak</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="300"/>
         <source>Save world file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Spremi world datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="245"/>
@@ -6159,90 +6169,90 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="246"/>
         <source>Device CMYK</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">CMYK uređaja</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="247"/>
         <source>Color mode:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Način boja:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="326"/>
         <location filename="../src/gui/print_widget.cpp" line="435"/>
         <source>Print</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ispis</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="330"/>
         <source>Export...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvoz...</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="442"/>
         <source>PDF export</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvoz u PDF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="455"/>
         <source>Image export</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvoz slike</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="574"/>
         <source>Save to PDF</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Spremi u PDF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="251"/>
         <location filename="../src/gui/print_widget.cpp" line="989"/>
         <location filename="../src/gui/print_widget.cpp" line="1039"/>
         <source>dpi</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">dpi</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="257"/>
         <source>No tiles</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Bez pločica</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="258"/>
         <source>256x256 pixel</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">256x256 piksela</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="259"/>
         <source>512x512 pixel</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">512x512 piksela</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="260"/>
         <source>Tiles:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pločice:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="468"/>
         <source>KMZ export</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvoz u KMZ</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1006"/>
         <source>The map contains transparent elements which require the raster mode.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Karta sadrži prozirne elemente koji zahtijevaju rasterski način.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1170"/>
         <source>Not supported on Android.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nije podržano na Androidu.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1178"/>
         <source>Failed to prepare the preview.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Priprema pregleda nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1189"/>
         <source>Print Preview Progress</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Napredak pregleda ispisa</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1206"/>
@@ -6252,12 +6262,12 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1207"/>
         <source>A non-standard view mode is activated. Are you sure to print / export the map like this?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uključen je nestandardni način prikaza. Jeste li sigurni da želite ispisati / izvesti kartu ovako?</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1233"/>
         <source>KMZ</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">KMZ</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1234"/>
@@ -6279,32 +6289,32 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1276"/>
         <source>BMP</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">BMP</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1277"/>
         <source>TIFF</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">TIFF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1278"/>
         <source>JPEG</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">JPEG</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1350"/>
         <source>Failed to prepare the PDF export.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Priprema izvoza u PDF nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1360"/>
         <source>PDF</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">PDF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1413"/>
         <source>An error occurred during printing.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Došlo je do pogreške tijekom ispisa.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1237"/>
@@ -6314,7 +6324,7 @@ zoom using the mouse wheel, if available.</source>
         <location filename="../src/gui/print_widget.cpp" line="1362"/>
         <location filename="../src/gui/print_widget.cpp" line="1374"/>
         <source>Export map ...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvezi kartu ...</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1235"/>
@@ -6326,12 +6336,12 @@ zoom using the mouse wheel, if available.</source>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1399"/>
         <source>Failed to prepare the printing.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Priprema ispisa nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1408"/>
         <source>Printing Progress</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Napredak ispisa</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1005"/>
@@ -6353,68 +6363,71 @@ zoom using the mouse wheel, if available.</source>
         <location filename="../src/gui/print_widget.cpp" line="226"/>
         <source>Vector
 graphics</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vektorska
+grafika</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="227"/>
         <source>Raster
 graphics</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rasterska
+grafika</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="228"/>
         <source>Color
 separations</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Separacije
+boja</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="241"/>
         <source>Mode:</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Način:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1298"/>
         <source>Failed to prepare the image. Not enough memory.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Priprema slike nije uspjela. Nema dovoljno memorije.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1319"/>
         <source>Failed to save the image. Does the path exist? Do you have sufficient rights?</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Spremanje slike nije uspjelo. Postoji li putanja? Imate li dovoljna prava?</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1266"/>
         <location filename="../src/gui/print_widget.cpp" line="1323"/>
         <location filename="../src/gui/print_widget.cpp" line="1384"/>
         <source>Exported successfully to %1</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uspješno izvezeno u %1</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1380"/>
         <source>Failed to finish the PDF export.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dovršavanje izvoza u PDF nije uspjelo.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1262"/>
         <location filename="../src/gui/print_widget.cpp" line="1390"/>
         <location filename="../src/gui/print_widget.cpp" line="1422"/>
         <source>Canceled.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otkazano.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1426"/>
         <source>The print job could not be stopped.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zadatak ispisa nije moguće zaustaviti.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1417"/>
         <source>Successfully created print job</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zadatak ispisa uspješno je stvoren</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1474"/>
         <source>The map area is empty. Output canceled.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje karte je prazno. Izlaz je otkazan.</translation>
     </message>
 </context>
 <context>
