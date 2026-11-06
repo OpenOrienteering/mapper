@@ -184,7 +184,7 @@
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="229"/>
         <source>Element drawing at boundary</source>
-        <translation type="unfinished">Crtanje elemenata na obrubu</translation>
+        <translation>Crtanje elemenata na obrubu</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="231"/>
@@ -662,7 +662,7 @@
     <message>
         <location filename="../src/gui/configure_grid_dialog.cpp" line="70"/>
         <source>Snap to grid</source>
-        <translation>Poravnaj s mrežom</translation>
+        <translation>Privlači na mrežu</translation>
     </message>
     <message>
         <location filename="../src/gui/configure_grid_dialog.cpp" line="71"/>
@@ -970,7 +970,7 @@
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1149"/>
         <source>&lt;b&gt;%1+Click&lt;/b&gt;: Snap or append to existing objects. </source>
-        <translation>&lt;b&gt;%1+klik&lt;/b&gt;: Poravnajte ili dodajte na postojeće objekte. </translation>
+        <translation>&lt;b&gt;%1+klik&lt;/b&gt;: Privlačenje ili dodavanje na postojeće objekte. </translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1157"/>
@@ -989,7 +989,7 @@
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="741"/>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="765"/>
         <source>&lt;b&gt;%1+Click&lt;/b&gt;: Snap to existing objects. </source>
-        <translation>&lt;b&gt;%1+klik&lt;/b&gt;: Poravnajte s postojećim objektima. </translation>
+        <translation>&lt;b&gt;%1+klik&lt;/b&gt;: Privlačenje na postojeće objekte. </translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1184"/>
@@ -1020,7 +1020,7 @@
         <location filename="../src/tools/draw_path_tool.cpp" line="104"/>
         <source>Snap</source>
         <comment>Snap to existing objects</comment>
-        <translation>Poravnaj</translation>
+        <translation>Privlači</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="105"/>
@@ -1090,7 +1090,7 @@
         <location filename="../src/tools/draw_point_tool.cpp" line="83"/>
         <source>Snap</source>
         <comment>Snap to existing objects</comment>
-        <translation>Poravnaj</translation>
+        <translation>Privlači</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_point_tool.cpp" line="84"/>
@@ -1143,13 +1143,13 @@
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="91"/>
         <source>Snap</source>
         <comment>Snap to existing objects</comment>
-        <translation>Poravnaj</translation>
+        <translation>Privlači</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="92"/>
         <source>Line snap</source>
         <comment>Snap to previous lines</comment>
-        <translation>Poravnaj s linijom</translation>
+        <translation>Privlači na liniju</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="93"/>
@@ -1175,7 +1175,7 @@
     <message>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="759"/>
         <source>&lt;b&gt;%1&lt;/b&gt;: Snap to previous lines. </source>
-        <translation>&lt;b&gt;%1&lt;/b&gt;: Poravnajte s prethodnim linijama. </translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt;: Privlačenje na prethodne linije. </translation>
     </message>
     <message>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="770"/>
@@ -1189,7 +1189,7 @@
         <location filename="../src/tools/draw_text_tool.cpp" line="113"/>
         <source>Snap</source>
         <extracomment>Snap to existing objects</extracomment>
-        <translation>Poravnaj</translation>
+        <translation>Privlači</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_text_tool.cpp" line="476"/>
@@ -1213,7 +1213,7 @@
         <location filename="../src/tools/edit_line_tool.cpp" line="406"/>
         <source>Snap</source>
         <comment>Snap to existing objects</comment>
-        <translation>Poravnaj</translation>
+        <translation>Privlači</translation>
     </message>
     <message>
         <location filename="../src/tools/edit_line_tool.cpp" line="407"/>
@@ -1238,7 +1238,7 @@
         <location filename="../src/tools/edit_point_tool.cpp" line="527"/>
         <source>Snap</source>
         <comment>Snap to existing objects</comment>
-        <translation>Poravnaj</translation>
+        <translation>Privlači</translation>
     </message>
     <message>
         <location filename="../src/tools/edit_point_tool.cpp" line="528"/>
@@ -1297,7 +1297,7 @@
         <location filename="../src/tools/edit_point_tool.cpp" line="737"/>
         <location filename="../src/tools/edit_line_tool.cpp" line="526"/>
         <source>&lt;b&gt;%1&lt;/b&gt;: Snap to existing objects. </source>
-        <translation>&lt;b&gt;%1&lt;/b&gt;: Poravnajte s postojećim objektima. </translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt;: Privlačenje na postojeće objekte. </translation>
     </message>
     <message>
         <location filename="../src/tools/edit_point_tool.cpp" line="743"/>
@@ -1353,7 +1353,7 @@
     <message>
         <location filename="../src/gui/widgets/editor_settings_page.cpp" line="68"/>
         <source>Snap distance (%1):</source>
-        <translation>Udaljenost poravnanja (%1):</translation>
+        <translation>Udaljenost privlačenja (%1):</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/editor_settings_page.cpp" line="73"/>
@@ -1731,7 +1731,7 @@
     <message>
         <location filename="../src/gui/widgets/general_settings_page.cpp" line="386"/>
         <source>Primary screen resolution in pixels:</source>
-        <translation>Razlučivost primarnog zaslona u pikselima:</translation>
+        <translation type="unfinished">Razlučivost primarnog zaslona u pikselima:</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/general_settings_page.cpp" line="390"/>
@@ -2007,7 +2007,7 @@
         <location filename="../src/gui/georeferencing_dialog.cpp" line="245"/>
         <location filename="../src/gui/select_crs_dialog.cpp" line="91"/>
         <source>&amp;Coordinate reference system:</source>
-        <translation type="unfinished">&amp;Koordinatni referentni sustav (KRS):</translation>
+        <translation>&amp;Koordinatni referentni sustav (KRS):</translation>
     </message>
     <message>
         <location filename="../src/gui/georeferencing_dialog.cpp" line="251"/>
@@ -2084,7 +2084,7 @@
     <message>
         <location filename="../src/gui/georeferencing_dialog.cpp" line="809"/>
         <source>Could not parse data.</source>
-        <translation type="unfinished">Nije moguće raščlaniti podatke.</translation>
+        <translation>Nije moguće raščlaniti podatke.</translation>
     </message>
     <message>
         <location filename="../src/gui/georeferencing_dialog.cpp" line="830"/>
@@ -2323,7 +2323,7 @@
     <message>
         <location filename="../src/core/symbols/symbol.cpp" line="298"/>
         <source>Error while loading a symbol of type %1 at line %2 column %3.</source>
-        <translation>Pogreška pri učitavanju simbola tipa %1 u retku %2, stupcu %3.</translation>
+        <translation>Greška pri učitavanju simbola tipa %1 u retku %2, stupcu %3.</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/symbol.cpp" line="313"/>
@@ -2333,12 +2333,12 @@
     <message>
         <location filename="../src/core/symbols/symbol.cpp" line="393"/>
         <source>Error while loading a symbol of type %1 at line %2 column %3: %4</source>
-        <translation>Pogreška pri učitavanju simbola tipa %1 u retku %2, stupcu %3: %4</translation>
+        <translation>Greška pri učitavanju simbola tipa %1 u retku %2, stupcu %3: %4</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object.cpp" line="316"/>
         <source>Error while loading an object of type %1.</source>
-        <translation>Pogreška pri učitavanju objekta tipa %1.</translation>
+        <translation>Greška pri učitavanju objekta tipa %1.</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object.cpp" line="330"/>
@@ -2350,7 +2350,7 @@
     <message>
         <location filename="../src/core/objects/object.cpp" line="393"/>
         <source>Error while loading an object of type %1 at %2:%3: %4</source>
-        <translation>Pogreška pri učitavanju objekta tipa %1 na %2:%3: %4</translation>
+        <translation>Greška pri učitavanju objekta tipa %1 na %2:%3: %4</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object.cpp" line="357"/>
@@ -2378,7 +2378,7 @@
         <location filename="../src/util/xml_stream_util.cpp" line="301"/>
         <location filename="../src/util/xml_stream_util.cpp" line="323"/>
         <source>Could not parse the coordinates.</source>
-        <translation type="unfinished">Koordinate se ne mogu raščlaniti.</translation>
+        <translation>Koordinate se ne mogu raščlaniti.</translation>
     </message>
     <message>
         <location filename="../src/util/xml_stream_util.cpp" line="278"/>
@@ -2389,13 +2389,13 @@
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="1074"/>
         <source>Error while loading the printing configuration at %1:%2: %3</source>
-        <translation>Pogreška pri učitavanju konfiguracije ispisa na %1:%2: %3</translation>
+        <translation>Greška pri učitavanju konfiguracije ispisa na %1:%2: %3</translation>
     </message>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="1093"/>
         <location filename="../src/fileformats/xml_file_format.cpp" line="1113"/>
         <source>Error while loading the undo/redo steps at %1:%2: %3</source>
-        <translation>Pogreška pri učitavanju koraka poništavanja/ponavljanja na %1:%2: %3</translation>
+        <translation>Greška pri učitavanju koraka poništavanja/ponavljanja na %1:%2: %3</translation>
     </message>
     <message>
         <location filename="../src/fileformats/file_import_export.cpp" line="76"/>
@@ -2456,7 +2456,7 @@
     <message>
         <location filename="../src/fileformats/file_import_export.cpp" line="208"/>
         <source>Error during symbol post-processing.</source>
-        <translation type="unfinished">Pogreška tijekom naknadne obrade simbola.</translation>
+        <translation>Greška tijekom naknadne obrade simbola.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/file_import_export.cpp" line="226"/>
@@ -2527,7 +2527,7 @@
     <message>
         <location filename="../src/gdal/kmz_groundoverlay_export.cpp" line="202"/>
         <source>Unknown error</source>
-        <translation>Nepoznata pogreška</translation>
+        <translation>Nepoznata greška</translation>
     </message>
     <message>
         <location filename="../src/gdal/kmz_groundoverlay_export.cpp" line="220"/>
@@ -2619,7 +2619,7 @@
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="120"/>
         <source>Line is dashed</source>
-        <translation type="unfinished">Isprekidana linija</translation>
+        <translation>Isprekidana linija</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="222"/>
@@ -2659,7 +2659,7 @@
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="164"/>
         <source>none</source>
-        <translation type="unfinished">nema</translation>
+        <translation>nema</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="165"/>
@@ -2714,7 +2714,7 @@
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="210"/>
         <source>Mid symbols per spot:</source>
-        <translation type="unfinished">Broj srednjih simbola po mjestu:</translation>
+        <translation>Broj srednjih simbola po mjestu:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="213"/>
@@ -2754,12 +2754,12 @@
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="684"/>
         <source>Offset at start:</source>
-        <translation type="unfinished">Pomak na početku:</translation>
+        <translation>Pomak na početku:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="685"/>
         <source>Offset at end:</source>
-        <translation type="unfinished">Pomak na kraju:</translation>
+        <translation>Pomak na kraju:</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/line_symbol.cpp" line="1783"/>
@@ -2767,7 +2767,7 @@
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="327"/>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="818"/>
         <source>Start symbol</source>
-        <translation type="unfinished">Početni simbol</translation>
+        <translation>Početni simbol</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/line_symbol.cpp" line="1787"/>
@@ -2782,7 +2782,7 @@
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="327"/>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="818"/>
         <source>End symbol</source>
-        <translation type="unfinished">Završni simbol</translation>
+        <translation>Završni simbol</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/line_symbol.cpp" line="1795"/>
@@ -2791,12 +2791,12 @@
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="327"/>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="818"/>
         <source>Dash symbol</source>
-        <translation type="unfinished">Simbol crtice</translation>
+        <translation>Simbol crtice</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="122"/>
         <source>Enable border lines</source>
-        <translation type="unfinished">Omogući rubne linije</translation>
+        <translation>Omogući rubne linije</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="216"/>
@@ -2806,47 +2806,47 @@
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="219"/>
         <source>Distance from line end:</source>
-        <translation type="unfinished">Udaljenost od kraja linije:</translation>
+        <translation>Udaljenost od kraja linije:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="304"/>
         <source>Suppress the dash symbol at line start and line end</source>
-        <translation type="unfinished">Ne prikazuj simbol crtice na početku i kraju linije</translation>
+        <translation>Ne prikazuj simbol crtice na početku i kraju linije</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="308"/>
         <source>Scale the dash symbol at corners</source>
-        <translation type="unfinished">Skaliraj simbol crtice na kutovima</translation>
+        <translation>Skaliraj simbol crtice na kutovima</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="567"/>
         <source>Border width:</source>
-        <translation type="unfinished">Debljina ruba:</translation>
+        <translation>Debljina ruba:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="570"/>
         <source>Border color:</source>
-        <translation type="unfinished">Boja ruba:</translation>
+        <translation>Boja ruba:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="573"/>
         <source>Border shift:</source>
-        <translation type="unfinished">Pomak ruba:</translation>
+        <translation>Pomak ruba:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="576"/>
         <source>Border is dashed</source>
-        <translation type="unfinished">Isprekidani rub</translation>
+        <translation>Isprekidani rub</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="598"/>
         <source>Border dash length:</source>
-        <translation type="unfinished">Duljina crtice ruba:</translation>
+        <translation>Duljina crtice ruba:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/line_symbol_settings.cpp" line="601"/>
         <source>Border break length:</source>
-        <translation type="unfinished">Duljina prekida ruba:</translation>
+        <translation>Duljina prekida ruba:</translation>
     </message>
 </context>
 <context>
@@ -2870,42 +2870,42 @@
         <location filename="../src/gui/main_window.cpp" line="916"/>
         <location filename="../src/gui/map/map_editor.cpp" line="663"/>
         <source>Invalid file type.</source>
-        <translation type="unfinished">Nevažeća vrsta datoteke.</translation>
+        <translation>Nevažeća vrsta datoteke.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="378"/>
         <source>&amp;New</source>
-        <translation type="unfinished">&amp;Novo</translation>
+        <translation>&amp;Novo</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="247"/>
         <source>Information</source>
-        <translation type="unfinished">Informacija</translation>
+        <translation>Informacija</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="248"/>
         <source>When you select the &quot;OK&quot; button, the editor will ignore touch input.</source>
-        <translation type="unfinished">Kada odaberete gumb &quot;U redu&quot;, uređivač će zanemarivati dodirni unos.</translation>
+        <translation>Kada odaberete gumb &quot;U redu&quot;, uređivač će zanemarivati dodirni unos.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="253"/>
         <source>Continue with touch input</source>
-        <translation type="unfinished">Nastavi s dodirnim unosom</translation>
+        <translation>Nastavi s dodirnim unosom</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="381"/>
         <source>Create a new map</source>
-        <translation type="unfinished">Stvori novu kartu</translation>
+        <translation>Stvori novu kartu</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="385"/>
         <source>&amp;Open...</source>
-        <translation type="unfinished">&amp;Otvori...</translation>
+        <translation>&amp;Otvori...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="388"/>
         <source>Open an existing file</source>
-        <translation type="unfinished">Otvori postojeću datoteku</translation>
+        <translation>Otvori postojeću datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="392"/>
@@ -2915,22 +2915,22 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="404"/>
         <source>&amp;Save</source>
-        <translation type="unfinished">&amp;Spremi</translation>
+        <translation>&amp;Spremi</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="410"/>
         <source>Save &amp;as...</source>
-        <translation type="unfinished">Spremi &amp;kao...</translation>
+        <translation>Spremi &amp;kao...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="413"/>
         <source>Ctrl+Shift+S</source>
-        <translation type="unfinished">Ctrl+Shift+S</translation>
+        <translation>Ctrl+Shift+S</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="419"/>
         <source>Settings...</source>
-        <translation type="unfinished">Postavke...</translation>
+        <translation>Postavke...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="424"/>
@@ -2941,7 +2941,7 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="427"/>
         <source>Close this file</source>
-        <translation type="unfinished">Zatvori ovu datoteku</translation>
+        <translation>Zatvori ovu datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="431"/>
@@ -2951,12 +2951,12 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="434"/>
         <source>Exit the application</source>
-        <translation type="unfinished">Izađi iz aplikacije</translation>
+        <translation>Izađi iz aplikacije</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="440"/>
         <source>&amp;File</source>
-        <translation type="unfinished">&amp;Datoteka</translation>
+        <translation>&amp;Datoteka</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="459"/>
@@ -2966,54 +2966,54 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="474"/>
         <source>Open &amp;Manual</source>
-        <translation type="unfinished">Otvori &amp;priručnik</translation>
+        <translation>Otvori &amp;priručnik</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="476"/>
         <source>Show the help file for this application</source>
-        <translation type="unfinished">Prikaži datoteku pomoći za ovu aplikaciju</translation>
+        <translation>Prikaži datoteku pomoći za ovu aplikaciju</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="480"/>
         <source>&amp;About %1</source>
-        <translation type="unfinished">&amp;O programu %1</translation>
+        <translation>&amp;O programu %1</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="482"/>
         <source>Show information about this application</source>
-        <translation type="unfinished">Prikaži informacije o ovoj aplikaciji</translation>
+        <translation>Prikaži informacije o ovoj aplikaciji</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="485"/>
         <source>About &amp;Qt</source>
-        <translation type="unfinished">O &amp;Qt-u</translation>
+        <translation>O &amp;Qt-u</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="487"/>
         <source>Show information about Qt</source>
-        <translation type="unfinished">Prikaži informacije o Qt-u</translation>
+        <translation>Prikaži informacije o Qt-u</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="492"/>
         <source>&amp;Help</source>
-        <translation type="unfinished">Po&amp;moć</translation>
+        <translation>Po&amp;moć</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="704"/>
         <source>Do you want to remove the autosaved version?</source>
-        <translation type="unfinished">Želite li ukloniti automatski spremljenu verziju?</translation>
+        <translation>Želite li ukloniti automatski spremljenu verziju?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="710"/>
         <source>The file has been modified.
 Do you want to save your changes?</source>
-        <translation type="unfinished">Datoteka je izmijenjena.
+        <translation>Datoteka je izmijenjena.
 Želite li spremiti promjene?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1392"/>
         <source>When you want to have touch input disabled, you must use another pointing device to select the &quot;OK&quot; button.</source>
-        <translation type="unfinished">Ako želite onemogućiti dodirni unos, morate koristiti drugi pokazivački uređaj za odabir gumba &quot;U redu&quot;.</translation>
+        <translation>Ako želite onemogućiti dodirni unos, morate koristiti drugi pokazivački uređaj za odabir gumba &quot;U redu&quot;.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="519"/>
@@ -3032,63 +3032,63 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/gui/main_window.cpp" line="831"/>
         <source>The symbol set import generated warnings.</source>
-        <translation type="unfinished">Pri uvozu skupa simbola pojavila su se upozorenja.</translation>
+        <translation>Pri uvozu skupa simbola pojavila su se upozorenja.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="835"/>
         <source>The selected map scale is 1:%1, but the chosen symbol set has a nominal scale of 1:%2.
 
 Do you want to scale the symbols to the selected scale?</source>
-        <translation type="unfinished">Odabrano mjerilo karte je 1:%1, ali odabrani skup simbola ima nazivno mjerilo 1:%2.
+        <translation>Odabrano mjerilo karte je 1:%1, ali odabrani skup simbola ima nazivno mjerilo 1:%2.
 
 Želite li skalirati simbole na odabrano mjerilo?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="925"/>
         <source>Crash warning</source>
-        <translation type="unfinished">Upozorenje o rušenju</translation>
+        <translation>Upozorenje o rušenju</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="926"/>
         <source>It seems that %1 crashed the last time this file was opened:&lt;br /&gt;&lt;tt&gt;%2&lt;/tt&gt;&lt;br /&gt;&lt;br /&gt;Really retry to open it?</source>
-        <translation type="unfinished">Čini se da se %1 srušio pri zadnjem otvaranju ove datoteke:&lt;br /&gt;&lt;tt&gt;%2&lt;/tt&gt;&lt;br /&gt;&lt;br /&gt;Želite li je zaista ponovno pokušati otvoriti?</translation>
+        <translation>Čini se da se %1 srušio pri zadnjem otvaranju ove datoteke:&lt;br /&gt;&lt;tt&gt;%2&lt;/tt&gt;&lt;br /&gt;&lt;br /&gt;Želite li je zaista ponovno pokušati otvoriti?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1128"/>
         <source>Autosaving...</source>
-        <translation type="unfinished">Automatsko spremanje...</translation>
+        <translation>Automatsko spremanje...</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1138"/>
         <source>Autosaving failed!</source>
-        <translation type="unfinished">Automatsko spremanje nije uspjelo!</translation>
+        <translation>Automatsko spremanje nije uspjelo!</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1227"/>
         <source>All maps</source>
-        <translation type="unfinished">Sve karte</translation>
+        <translation>Sve karte</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1231"/>
         <source>All files</source>
-        <translation type="unfinished">Sve datoteke</translation>
+        <translation>Sve datoteke</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="880"/>
         <source>Open file</source>
-        <translation type="unfinished">Otvori datoteku</translation>
+        <translation>Otvori datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="178"/>
         <source>You must close the current file before you can open another one.</source>
-        <translation type="unfinished">Morate zatvoriti trenutačnu datoteku prije nego što možete otvoriti drugu.</translation>
+        <translation>Morate zatvoriti trenutačnu datoteku prije nego što možete otvoriti drugu.</translation>
     </message>
     <message>
         <location filename="../src/core/map.cpp" line="2024"/>
         <location filename="../src/gui/main_window.cpp" line="901"/>
         <location filename="../src/gui/map/map_widget.cpp" line="307"/>
         <source>Opening %1</source>
-        <translation type="unfinished">Otvaranje %1</translation>
+        <translation>Otvaranje %1</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="824"/>
@@ -3105,7 +3105,7 @@ Do you want to scale the symbols to the selected scale?</source>
 %1
 
 File format not recognized.</source>
-        <translation type="unfinished">Nije moguće otvoriti datoteku:
+        <translation>Nije moguće otvoriti datoteku:
 %1
 
 Format datoteke nije prepoznat.</translation>
@@ -3114,13 +3114,13 @@ Format datoteke nije prepoznat.</translation>
         <location filename="../src/gui/main_window.cpp" line="1025"/>
         <source>The file has been modified.
 Do you want to discard your changes?</source>
-        <translation type="unfinished">Datoteka je izmijenjena.
+        <translation>Datoteka je izmijenjena.
 Želite li odbaciti promjene?</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1080"/>
         <source>&amp;%1 %2</source>
-        <translation type="unfinished">&amp;%1 %2</translation>
+        <translation>&amp;%1 %2</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1169"/>
@@ -3128,7 +3128,7 @@ Do you want to discard your changes?</source>
 
 Press Yes to save in this format.
 Press No to choose a different format.</source>
-        <translation type="unfinished">Ova se karta sprema kao datoteka &quot;%1&quot;. Podaci se mogu izgubiti.
+        <translation type="unfinished">Ova se karta sprema kao &quot;%1&quot; datoteka. Podaci se mogu izgubiti.
 
 Pritisnite Da za spremanje u ovom formatu.
 Pritisnite Ne za odabir drugog formata.</translation>
@@ -3138,13 +3138,13 @@ Pritisnite Ne za odabir drugog formata.</translation>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="115"/>
         <location filename="../src/gui/symbols/symbol_report_feature.cpp" line="98"/>
         <source>Save file</source>
-        <translation type="unfinished">Spremi datoteku</translation>
+        <translation>Spremi datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1320"/>
         <location filename="../src/gui/map/map_editor.cpp" line="1793"/>
         <source>File could not be saved:</source>
-        <translation type="unfinished">Datoteku nije moguće spremiti:</translation>
+        <translation>Datoteku nije moguće spremiti:</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="1321"/>
@@ -3155,7 +3155,7 @@ Pritisnite Ne za odabir drugog formata.</translation>
         <location filename="../src/gui/main_window.cpp" line="1322"/>
         <location filename="../src/gui/map/map_editor.cpp" line="1796"/>
         <source>Please report this as a bug.</source>
-        <translation type="unfinished">Prijavite ovo kao pogrešku.</translation>
+        <translation type="unfinished">Prijavite ovo kao grešku (bug).</translation>
     </message>
 </context>
 <context>
@@ -3210,24 +3210,24 @@ Rescale the imported data?</source>
     <message>
         <location filename="../src/core/map.cpp" line="478"/>
         <source>default part</source>
-        <translation type="unfinished">zadani dio</translation>
+        <translation>zadani dio</translation>
     </message>
     <message>
         <location filename="../src/core/map_color.cpp" line="36"/>
         <location filename="../src/core/map_color.cpp" line="50"/>
         <source>New color</source>
-        <translation type="unfinished">Nova boja</translation>
+        <translation>Nova boja</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="4241"/>
         <source>Import...</source>
-        <translation type="unfinished">Uvezi...</translation>
+        <translation>Uvezi...</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="4242"/>
         <source>Symbol replacement was canceled.
 Import the data anyway?</source>
-        <translation type="unfinished">Zamjena simbola je otkazana.
+        <translation>Zamjena simbola je otkazana.
 Želite li ipak uvesti podatke?</translation>
     </message>
 </context>
@@ -3236,7 +3236,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/core/map_color.cpp" line="79"/>
         <source>Registration black (all printed colors)</source>
-        <translation type="unfinished">Registracijska crna (sve tiskane boje)</translation>
+        <translation>Registracijska crna (sve tiskane boje)</translation>
     </message>
 </context>
 <context>
@@ -3244,7 +3244,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/core/map_coord.cpp" line="183"/>
         <source>Coordinates are out-of-bounds.</source>
-        <translation type="unfinished">Koordinate su izvan granica.</translation>
+        <translation>Koordinate su izvan granica.</translation>
     </message>
 </context>
 <context>
@@ -3274,17 +3274,17 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="986"/>
         <source>Cu&amp;t</source>
-        <translation type="unfinished">Izre&amp;ži</translation>
+        <translation>Izre&amp;ži</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="988"/>
         <source>C&amp;opy</source>
-        <translation type="unfinished">&amp;Kopiraj</translation>
+        <translation>&amp;Kopiraj</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="990"/>
         <source>&amp;Paste</source>
-        <translation type="unfinished">&amp;Zalijepi</translation>
+        <translation>&amp;Zalijepi</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1007"/>
@@ -3354,7 +3354,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1030"/>
         <source>Map notes...</source>
-        <translation type="unfinished">Bilješke uz kartu...</translation>
+        <translation>Bilješke uz kartu...</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1033"/>
@@ -3445,7 +3445,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1075"/>
         <source>Merge area holes</source>
-        <translation type="unfinished">Spoji rupe u površini</translation>
+        <translation>Spoji rupe u površini</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1084"/>
@@ -3527,32 +3527,32 @@ Import the data anyway?</source>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="152"/>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="294"/>
         <source>&amp;Edit</source>
-        <translation type="unfinished">&amp;Uredi</translation>
+        <translation>&amp;Uredi</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1184"/>
         <source>&amp;View</source>
-        <translation type="unfinished">&amp;Prikaz</translation>
+        <translation>&amp;Prikaz</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1215"/>
         <source>&amp;Tools</source>
-        <translation type="unfinished">&amp;Alati</translation>
+        <translation>&amp;Alati</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1269"/>
         <source>Sy&amp;mbols</source>
-        <translation type="unfinished">&amp;Simboli</translation>
+        <translation>&amp;Simboli</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1250"/>
         <source>M&amp;ap</source>
-        <translation type="unfinished">&amp;Karta</translation>
+        <translation>&amp;Karta</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1283"/>
         <source>&amp;Templates</source>
-        <translation type="unfinished">P&amp;redlošci</translation>
+        <translation>P&amp;redlošci</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1340"/>
@@ -3694,7 +3694,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1074"/>
         <source>Area XOr</source>
-        <translation type="unfinished">Isključivo ILI površina</translation>
+        <translation>Isključivo ILI površina</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1080"/>
@@ -3859,7 +3859,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="967"/>
         <source>Simple &amp;course</source>
-        <translation type="unfinished">Jednostavna &amp;staza</translation>
+        <translation>Jednostavna &amp;staza</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="993"/>
@@ -3899,7 +3899,7 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1022"/>
         <source>Assign new symbols by cross-reference table</source>
-        <translation type="unfinished">Dodijeli nove simbole prema tablici unakrsnih referenci</translation>
+        <translation>Dodijeli nove simbole prema tablici unakrsnih referenci</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1031"/>
@@ -3957,12 +3957,12 @@ Import the data anyway?</source>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1519"/>
         <source>1x zoom</source>
-        <translation type="unfinished">Povećanje 1x</translation>
+        <translation>Povećanje 1x</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1523"/>
         <source>2x zoom</source>
-        <translation type="unfinished">Povećanje 2x</translation>
+        <translation>Povećanje 2x</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="618"/>
@@ -4044,7 +4044,7 @@ jer spremanje u formatu %2 (.%3) nije podržano.</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1078"/>
         <source>Clip area</source>
-        <translation type="unfinished">Obreži područje</translation>
+        <translation>Obreži područje</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1079"/>
@@ -4075,7 +4075,7 @@ jer spremanje u formatu %2 (.%3) nije podržano.</translation>
         <location filename="../src/gui/map/map_editor.cpp" line="1942"/>
         <location filename="../src/gui/map/map_editor.cpp" line="1975"/>
         <source>An internal error occurred, sorry!</source>
-        <translation>Došlo je do interne pogreške, žao nam je!</translation>
+        <translation>Došlo je do interne greške, žao nam je!</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1962"/>
@@ -4229,7 +4229,7 @@ simbola</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2646"/>
         <source>Merge area holes together, or merge holes with the object boundary to cut out this part.</source>
-        <translation type="unfinished">Spojite rupe u površini međusobno ili spojite rupe s granicom objekta kako biste izrezali taj dio.</translation>
+        <translation>Spojite rupe u površini međusobno ili spojite rupe s granicom objekta kako biste izrezali taj dio.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2646"/>
@@ -4239,7 +4239,7 @@ simbola</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2651"/>
         <source>Create a cutout of some objects or the whole map.</source>
-        <translation type="unfinished">Stvorite izrez nekih objekata ili cijele karte.</translation>
+        <translation>Stvorite izrez nekih objekata ili cijele karte.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2651"/>
@@ -4445,7 +4445,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2615"/>
         <source>Turn paths made of straight segments into smooth bezier splines.</source>
-        <translation type="unfinished">Pretvorite putanje od ravnih segmenata u glatke Bézierove krivulje.</translation>
+        <translation>Pretvorite putanje od ravnih segmenata u glatke Bézierove krivulje.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2615"/>
@@ -4461,7 +4461,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2633"/>
         <source>Resulting symbol: %1.</source>
-        <translation type="unfinished">Rezultirajući simbol: %1.</translation>
+        <translation>Rezultirajući simbol: %1.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2667"/>
@@ -4497,7 +4497,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3391"/>
         <source>XOr failed.</source>
-        <translation type="unfinished">Isključivo ILI nije uspjelo.</translation>
+        <translation>Isključivo ILI nije uspjelo.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3850"/>
@@ -4565,7 +4565,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2594"/>
         <source>Duplicate the selected objects.</source>
-        <translation type="unfinished">Duplicirajte odabrane objekte.</translation>
+        <translation>Duplicirajte odabrane objekte.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2596"/>
@@ -4575,7 +4575,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2598"/>
         <source>Scale the selected objects.</source>
-        <translation type="unfinished">Skalirajte odabrane objekte.</translation>
+        <translation>Skalirajte odabrane objekte.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2613"/>
@@ -4590,7 +4590,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2669"/>
         <source>Fill the selected lines or create a border for the selected areas.</source>
-        <translation type="unfinished">Ispunite odabrane linije ili stvorite rub za odabrane površine.</translation>
+        <translation>Ispunite odabrane linije ili stvorite rub za odabrane površine.</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/gui/map/map_editor.cpp" line="2788"/>
@@ -4609,7 +4609,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="237"/>
         <source>Background drawing</source>
-        <translation type="unfinished">Crtanje na pozadini</translation>
+        <translation>Crtanje na pozadini</translation>
     </message>
 </context>
 <context>
@@ -4622,7 +4622,7 @@ Skalirati uvezene podatke?</translation>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="772"/>
         <location filename="../src/tools/draw_freehand_tool.cpp" line="290"/>
         <source>&lt;b&gt;%1&lt;/b&gt;: Abort. </source>
-        <translation type="unfinished">&lt;b&gt;%1&lt;/b&gt;: Prekinite. </translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt;: Prekinite. </translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1214"/>
@@ -4630,19 +4630,19 @@ Skalirati uvezene podatke?</translation>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="726"/>
         <location filename="../src/tools/edit_point_tool.cpp" line="763"/>
         <source>More: %1, %2</source>
-        <translation type="unfinished">Više: %1, %2</translation>
+        <translation>Više: %1, %2</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1211"/>
         <location filename="../src/tools/edit_line_tool.cpp" line="542"/>
         <source>More: %1</source>
-        <translation type="unfinished">Više: %1</translation>
+        <translation>Više: %1</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_path_tool.cpp" line="1217"/>
         <location filename="../src/tools/draw_rectangle_tool.cpp" line="724"/>
         <source>More: %1, %2, %3</source>
-        <translation type="unfinished">Više: %1, %2, %3</translation>
+        <translation>Više: %1, %2, %3</translation>
     </message>
 </context>
 <context>
@@ -4650,32 +4650,32 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_find_feature.cpp" line="65"/>
         <source>&amp;Find...</source>
-        <translation type="unfinished">&amp;Traži...</translation>
+        <translation>&amp;Traži...</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_find_feature.cpp" line="73"/>
         <source>Find &amp;next</source>
-        <translation type="unfinished">Traži &amp;sljedeće</translation>
+        <translation>Traži &amp;sljedeće</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_find_feature.cpp" line="111"/>
         <source>Find objects</source>
-        <translation type="unfinished">Traži objekte</translation>
+        <translation>Traži objekte</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_find_feature.cpp" line="118"/>
         <source>&amp;Find next</source>
-        <translation type="unfinished">&amp;Traži sljedeće</translation>
+        <translation>&amp;Traži sljedeće</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_find_feature.cpp" line="121"/>
         <source>Find &amp;all</source>
-        <translation type="unfinished">Traži &amp;sve</translation>
+        <translation>Traži &amp;sve</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_find_feature.cpp" line="124"/>
         <source>Query editor</source>
-        <translation type="unfinished">Uređivač upita</translation>
+        <translation>Uređivač upita</translation>
     </message>
 </context>
 <context>
@@ -4693,43 +4693,43 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="166"/>
         <source>Point symbols</source>
-        <translation type="unfinished">Točkasti simboli</translation>
+        <translation>Točkasti simboli</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="167"/>
         <source>Line symbols</source>
-        <translation type="unfinished">Linijski simboli</translation>
+        <translation>Linijski simboli</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="168"/>
         <source>Area symbols</source>
-        <translation type="unfinished">Površinski simboli</translation>
+        <translation>Površinski simboli</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="169"/>
         <source>Combined symbols</source>
-        <translation type="unfinished">Kombinirani simboli</translation>
+        <translation>Kombinirani simboli</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="170"/>
         <source>Text symbols</source>
-        <translation type="unfinished">Tekstualni simboli</translation>
+        <translation>Tekstualni simboli</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="171"/>
         <location filename="../src/core/map_information.cpp" line="253"/>
         <source>Undefined symbols</source>
-        <translation type="unfinished">Nedefinirani simboli</translation>
+        <translation>Nedefinirani simboli</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="218"/>
         <source>&lt;undefined&gt;</source>
-        <translation type="unfinished">&lt;nedefinirano&gt;</translation>
+        <translation>&lt;nedefinirano&gt;</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="232"/>
         <source>Map</source>
-        <translation type="unfinished">Karta</translation>
+        <translation>Karta</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="232"/>
@@ -4737,7 +4737,7 @@ Skalirati uvezene podatke?</translation>
         <location filename="../src/core/map_information.cpp" line="255"/>
         <location filename="../src/core/map_information.cpp" line="258"/>
         <source>%n object(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n objekt</numerusform>
             <numerusform>%n objekta</numerusform>
             <numerusform>%n objekata</numerusform>
@@ -4746,23 +4746,23 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="234"/>
         <source>Scale</source>
-        <translation type="unfinished">Mjerilo</translation>
+        <translation>Mjerilo</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="235"/>
         <source>Coordinate reference system</source>
-        <translation type="unfinished">Koordinatni referentni sustav</translation>
+        <translation>Koordinatni referentni sustav</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="237"/>
         <source>Undo steps</source>
-        <translation type="unfinished">Koraci poništavanja</translation>
+        <translation>Koraci poništavanja</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="237"/>
         <location filename="../src/core/map_information.cpp" line="239"/>
         <source>%n step(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n korak</numerusform>
             <numerusform>%n koraka</numerusform>
             <numerusform>%n koraka</numerusform>
@@ -4771,7 +4771,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="239"/>
         <source>Redo steps</source>
-        <translation type="unfinished">Koraci ponavljanja</translation>
+        <translation>Koraci ponavljanja</translation>
     </message>
     <message>
         <location filename="../src/core/map_information.cpp" line="242"/>
@@ -4781,7 +4781,7 @@ Skalirati uvezene podatke?</translation>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="242"/>
         <source>%n template(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n predložak</numerusform>
             <numerusform>%n predloška</numerusform>
             <numerusform>%n predložaka</numerusform>
@@ -4790,12 +4790,12 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="244"/>
         <source>Map parts</source>
-        <translation type="unfinished">Dijelovi karte</translation>
+        <translation>Dijelovi karte</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="244"/>
         <source>%n part(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n dio</numerusform>
             <numerusform>%n dijela</numerusform>
             <numerusform>%n dijelova</numerusform>
@@ -4804,13 +4804,13 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="250"/>
         <source>Symbols</source>
-        <translation type="unfinished">Simboli</translation>
+        <translation>Simboli</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="250"/>
         <location filename="../src/core/map_information.cpp" line="280"/>
         <source>%n symbol(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n simbol</numerusform>
             <numerusform>%n simbola</numerusform>
             <numerusform>%n simbola</numerusform>
@@ -4819,12 +4819,12 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="266"/>
         <source>Colors</source>
-        <translation type="unfinished">Boje</translation>
+        <translation>Boje</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="266"/>
         <source>%n color(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n boja</numerusform>
             <numerusform>%n boje</numerusform>
             <numerusform>%n boja</numerusform>
@@ -4833,12 +4833,12 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="274"/>
         <source>Fonts</source>
-        <translation type="unfinished">Fontovi</translation>
+        <translation>Fontovi</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="274"/>
         <source>%n font(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n font</numerusform>
             <numerusform>%n fonta</numerusform>
             <numerusform>%n fontova</numerusform>
@@ -4847,22 +4847,22 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="279"/>
         <source>%1 (substituted by %2)</source>
-        <translation type="unfinished">%1 (zamijenjen s %2)</translation>
+        <translation>%1 (zamijenjen s %2)</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="78"/>
         <source>Map information</source>
-        <translation type="unfinished">Informacije o karti</translation>
+        <translation>Informacije o karti</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="80"/>
         <source>Save as...</source>
-        <translation type="unfinished">Spremi kao...</translation>
+        <translation>Spremi kao...</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="117"/>
         <source>Plain text</source>
-        <translation type="unfinished">Običan tekst</translation>
+        <translation>Običan tekst</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="131"/>
@@ -4875,7 +4875,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/gui/map/map_notes.cpp" line="45"/>
         <source>Map notes</source>
-        <translation type="unfinished">Bilješke uz kartu</translation>
+        <translation>Bilješke uz kartu</translation>
     </message>
 </context>
 <context>
@@ -4883,7 +4883,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_printer.cpp" line="529"/>
         <source>- Map -</source>
-        <translation type="unfinished">- Karta -</translation>
+        <translation>- Karta -</translation>
     </message>
     <message>
         <location filename="../src/core/map_printer.cpp" line="1353"/>
@@ -4893,12 +4893,12 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_printer.cpp" line="1354"/>
         <source>Processing page %1...</source>
-        <translation type="unfinished">Obrada stranice %1...</translation>
+        <translation>Obrada stranice %1...</translation>
     </message>
     <message>
         <location filename="../src/core/map_printer.cpp" line="1404"/>
         <source>Canceled</source>
-        <translation type="unfinished">Otkazano</translation>
+        <translation>Otkazano</translation>
     </message>
     <message>
         <location filename="../src/core/map_printer.cpp" line="1408"/>
@@ -4908,7 +4908,7 @@ Skalirati uvezene podatke?</translation>
     <message>
         <location filename="../src/core/map_printer.cpp" line="1413"/>
         <source>Finished</source>
-        <translation type="unfinished">Završeno</translation>
+        <translation>Završeno</translation>
     </message>
 </context>
 <context>
@@ -4917,13 +4917,13 @@ Skalirati uvezene podatke?</translation>
         <location filename="../src/gui/color_dialog.cpp" line="317"/>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="73"/>
         <source>Text source:</source>
-        <translation type="unfinished">Izvor teksta:</translation>
+        <translation>Izvor teksta:</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="569"/>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="321"/>
         <source>Map (%1)</source>
-        <translation type="unfinished">Karta (%1)</translation>
+        <translation>Karta (%1)</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="570"/>
@@ -4931,25 +4931,25 @@ Skalirati uvezene podatke?</translation>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="322"/>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="335"/>
         <source>undefined language</source>
-        <translation type="unfinished">nedefinirani jezik</translation>
+        <translation>nedefinirani jezik</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="588"/>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="338"/>
         <source>Translation (%1)</source>
-        <translation type="unfinished">Prijevod (%1)</translation>
+        <translation>Prijevod (%1)</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="640"/>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="212"/>
         <source>Before editing, the stored text will be replaced with the current translation. Do you want to continue?</source>
-        <translation type="unfinished">Prije uređivanja pohranjeni će se tekst zamijeniti trenutačnim prijevodom. Želite li nastaviti?</translation>
+        <translation>Prije uređivanja pohranjeni će se tekst zamijeniti trenutačnim prijevodom. Želite li nastaviti?</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="647"/>
         <location filename="../src/gui/symbols/symbol_properties_widget.cpp" line="219"/>
         <source>After modifying the stored text, the translation may no longer be found. Do you want to continue?</source>
-        <translation type="unfinished">Nakon izmjene pohranjenog teksta prijevod se možda više neće moći pronaći. Želite li nastaviti?</translation>
+        <translation>Nakon izmjene pohranjenog teksta, prijevod se možda više neće moći pronaći. Želite li nastaviti?</translation>
     </message>
 </context>
 <context>
@@ -4985,12 +4985,12 @@ Start by defining some colors:
 Select Symbols -&gt; Color window to
 open the color dialog and
 define the colors there.</source>
-        <translation type="unfinished">Prazna karta!
+        <translation>Prazna karta!
 
 Za početak definirajte boje:
-Odaberite Simboli -&gt; Prozor boja da biste
-otvorili dijaloški okvir boja
-i ondje definirali boje.</translation>
+Odaberite Simboli -&gt; Prozor boja
+da biste otvorili dijaloški okvir
+boja i ondje definirali boje.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_widget.cpp" line="908"/>
@@ -5000,11 +5000,11 @@ Now define some symbols:
 Right-click in the symbol bar
 and select &quot;New symbol&quot;
 to create one.</source>
-        <translation type="unfinished">Nema simbola!
+        <translation>Nema simbola!
 
 Sada definirajte simbole:
-Desnom tipkom kliknite na traku simbola
-i odaberite &quot;Novi simbol&quot;
+Desnom tipkom kliknite na traku
+simbola i odaberite &quot;Novi simbol&quot;
 da biste ga stvorili.</translation>
     </message>
     <message>
@@ -5014,7 +5014,7 @@ da biste ga stvorili.</translation>
 Start drawing or load a base map.
 To load a base map, click
 Templates -&gt; Open template...</source>
-        <translation type="unfinished">Spremno za crtanje!
+        <translation>Spremno za crtanje!
 
 Počnite crtati ili učitajte osnovnu kartu.
 Da biste učitali osnovnu kartu, kliknite
@@ -5024,7 +5024,7 @@ Predlošci -&gt; Otvori predložak...</translation>
         <location filename="../src/gui/map/map_widget.cpp" line="910"/>
         <source>Hint: Hold the middle mouse button to drag the map,
 zoom using the mouse wheel, if available.</source>
-        <translation type="unfinished">Savjet: držite srednju tipku miša za povlačenje karte,
+        <translation>Savjet: držite srednju tipku miša za povlačenje karte,
 povećavajte kotačićem miša, ako je dostupan.</translation>
     </message>
 </context>
@@ -5038,27 +5038,27 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="146"/>
         <source>Length:</source>
-        <translation type="unfinished">Duljina:</translation>
+        <translation>Duljina:</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="128"/>
         <source>Area:</source>
-        <translation type="unfinished">Površina:</translation>
+        <translation>Površina:</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="85"/>
         <source>No object selected.</source>
-        <translation type="unfinished">Nijedan objekt nije odabran.</translation>
+        <translation>Nijedan objekt nije odabran.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="89"/>
         <source>%1 objects selected.</source>
-        <translation type="unfinished">Odabrano objekata: %1.</translation>
+        <translation>Odabrano objekata: %1.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="99"/>
         <source>The selected object is not a path.</source>
-        <translation type="unfinished">Odabrani objekt nije putanja.</translation>
+        <translation>Odabrani objekt nije putanja.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="119"/>
@@ -5084,17 +5084,17 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="130"/>
         <source>m²</source>
         <comment>square meters</comment>
-        <translation type="unfinished">m²</translation>
+        <translation>m²</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="137"/>
         <source>This object is too small.</source>
-        <translation type="unfinished">Ovaj je objekt premalen.</translation>
+        <translation>Ovaj je objekt premalen.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="138"/>
         <source>The minimum area is %1 %2.</source>
-        <translation type="unfinished">Najmanja površina je %1 %2.</translation>
+        <translation>Najmanja površina je %1 %2.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="138"/>
@@ -5109,12 +5109,12 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="155"/>
         <source>This line is too short.</source>
-        <translation type="unfinished">Ova je linija prekratka.</translation>
+        <translation>Ova je linija prekratka.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="156"/>
         <source>The minimum length is %1 %2.</source>
-        <translation type="unfinished">Najmanja duljina je %1 %2.</translation>
+        <translation>Najmanja duljina je %1 %2.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="156"/>
@@ -5127,53 +5127,53 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="66"/>
         <source>Create new map</source>
-        <translation type="unfinished">Stvori novu kartu</translation>
+        <translation>Stvori novu kartu</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="70"/>
         <source>Choose the scale and symbol set for the new map.</source>
-        <translation type="unfinished">Odaberite mjerilo i skup simbola za novu kartu.</translation>
+        <translation>Odaberite mjerilo i skup simbola za novu kartu.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="77"/>
         <source>Scale:  1 : </source>
-        <translation type="unfinished">Mjerilo:  1 : </translation>
+        <translation>Mjerilo:  1 : </translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="82"/>
         <source>Symbol sets:</source>
-        <translation type="unfinished">Skupovi simbola:</translation>
+        <translation>Skupovi simbola:</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="87"/>
         <source>Only show symbol sets matching the selected scale</source>
-        <translation type="unfinished">Prikaži samo skupove simbola koji odgovaraju odabranom mjerilu</translation>
+        <translation>Prikaži samo skupove simbola koji odgovaraju odabranom mjerilu</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="95"/>
         <source>Create</source>
-        <translation type="unfinished">Stvori</translation>
+        <translation>Stvori</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="171"/>
         <source>Empty symbol set</source>
-        <translation type="unfinished">Prazan skup simbola</translation>
+        <translation>Prazan skup simbola</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="209"/>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="264"/>
         <source>Load symbol set from a file...</source>
-        <translation type="unfinished">Učitaj skup simbola iz datoteke...</translation>
+        <translation>Učitaj skup simbola iz datoteke...</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="260"/>
         <source>All symbol set files</source>
-        <translation type="unfinished">Sve datoteke skupova simbola</translation>
+        <translation>Sve datoteke skupova simbola</translation>
     </message>
     <message>
         <location filename="../src/gui/map/new_map_dialog.cpp" line="262"/>
         <source>All files</source>
-        <translation type="unfinished">Sve datoteke</translation>
+        <translation>Sve datoteke</translation>
     </message>
 </context>
 <context>
@@ -5182,61 +5182,61 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/core/objects/object_query.cpp" line="360"/>
         <source>is</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">je</translation>
+        <translation>je</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="363"/>
         <source>is not</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">nije</translation>
+        <translation>nije</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="366"/>
         <source>contains</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">sadrži</translation>
+        <translation>sadrži</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="369"/>
         <source>Search</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">Pretraži</translation>
+        <translation>Pretraži</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="372"/>
         <source>Text</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">Tekst</translation>
+        <translation>Tekst</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="376"/>
         <source>and</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">i</translation>
+        <translation>i</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="379"/>
         <source>or</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">ili</translation>
+        <translation>ili</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="382"/>
         <source>not</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">ne</translation>
+        <translation>ne</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="386"/>
         <source>Symbol</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">Simbol</translation>
+        <translation>Simbol</translation>
     </message>
     <message>
         <location filename="../src/core/objects/object_query.cpp" line="390"/>
         <source>invalid</source>
         <extracomment>Very short label</extracomment>
-        <translation type="unfinished">nevažeće</translation>
+        <translation>nevažeće</translation>
     </message>
 </context>
 <context>
@@ -5244,44 +5244,44 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="627"/>
         <source>Encoding &apos;%1&apos; is not available. Check the settings.</source>
-        <translation type="unfinished">Kodiranje &apos;%1&apos; nije dostupno. Provjerite postavke.</translation>
+        <translation>Kodiranje &apos;%1&apos; nije dostupno. Provjerite postavke.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="656"/>
         <source>OCD files of version %1 are not supported!</source>
-        <translation type="unfinished">OCD datoteke verzije %1 nisu podržane!</translation>
+        <translation>OCD datoteke verzije %1 nisu podržane!</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="740"/>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="751"/>
         <source>Coordinates are adjusted to fit into the OCAD 8 drawing area (-2 m ... 2 m).</source>
-        <translation type="unfinished">Koordinate su prilagođene kako bi stale u područje crtanja OCAD-a 8 (-2 m ... 2 m).</translation>
+        <translation>Koordinate su prilagođene kako bi stale u područje crtanja OCAD-a 8 (-2 m ... 2 m).</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="761"/>
         <source>Some coordinates remain outside of the OCAD 8 drawing area. They might be unreachable in OCAD.</source>
-        <translation type="unfinished">Neke koordinate ostaju izvan područja crtanja OCAD-a 8. U OCAD-u možda neće biti dostupne.</translation>
+        <translation>Neke koordinate ostaju izvan područja crtanja OCAD-a 8. U OCAD-u možda neće biti dostupne.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="795"/>
         <source>The georeferencing cannot be saved in OCD version 8.</source>
-        <translation type="unfinished">Georeferenciranje se ne može spremiti u OCD verziji 8.</translation>
+        <translation>Georeferenciranje se ne može spremiti u OCD verziji 8.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="845"/>
         <source>The map contains more than 24 spot colors which is not supported by OCD version 8.</source>
-        <translation type="unfinished">Karta sadrži više od 24 spot boje, što OCD verzija 8 ne podržava.</translation>
+        <translation>Karta sadrži više od 24 spot boje, što OCD verzija 8 ne podržava.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="851"/>
         <source>The map contains more than 256 colors which is not supported by OCD version 8.</source>
-        <translation type="unfinished">Karta sadrži više od 256 boja, što OCD verzija 8 ne podržava.</translation>
+        <translation>Karta sadrži više od 256 boja, što OCD verzija 8 ne podržava.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="895"/>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="907"/>
         <source>Invalid spot color.</source>
-        <translation type="unfinished">Nevažeća spot boja.</translation>
+        <translation>Nevažeća spot boja.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1433"/>
@@ -5293,82 +5293,82 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1604"/>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2416"/>
         <source>In line symbol &quot;%1&quot;, cannot represent cap/join combination.</source>
-        <translation type="unfinished">U linijskom simbolu &quot;%1&quot; nije moguće prikazati kombinaciju završetka i spoja.</translation>
+        <translation>U linijskom simbolu &quot;%1&quot; nije moguće prikazati kombinaciju završetka i spoja.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1626"/>
         <source>In line symbol &quot;%1&quot;, neglecting the dash grouping.</source>
-        <translation type="unfinished">U linijskom simbolu &quot;%1&quot; zanemaruje se grupiranje crtica.</translation>
+        <translation>U linijskom simbolu &quot;%1&quot; zanemaruje se grupiranje crtica.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1638"/>
         <source>In line symbol &quot;%1&quot;, the number of dashes in a group has been reduced to 2.</source>
-        <translation type="unfinished">U linijskom simbolu &quot;%1&quot; broj crtica u grupi smanjen je na 2.</translation>
+        <translation>U linijskom simbolu &quot;%1&quot; broj crtica u grupi smanjen je na 2.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1733"/>
         <source>In line symbol &quot;%1&quot;, cannot export the borders correctly.</source>
-        <translation type="unfinished">U linijskom simbolu &quot;%1&quot; nije moguće ispravno izvesti rubove.</translation>
+        <translation>U linijskom simbolu &quot;%1&quot; nije moguće ispravno izvesti rubove.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1920"/>
         <source>In text symbol %1: custom character spacing is set,its implementation does not match OCAD&apos;s behavior yet</source>
-        <translation type="unfinished">U tekstualnom simbolu %1: postavljen je prilagođeni razmak između znakova, njegova implementacija još ne odgovara ponašanju OCAD-a</translation>
+        <translation>U tekstualnom simbolu %1: postavljen je prilagođeni razmak između znakova, njegova implementacija još ne odgovara ponašanju OCAD-a</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1936"/>
         <source>In text symbol %1: ignoring underlining</source>
-        <translation type="unfinished">U tekstualnom simbolu %1: zanemaruje se podcrtavanje</translation>
+        <translation>U tekstualnom simbolu %1: zanemaruje se podcrtavanje</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1939"/>
         <source>In text symbol %1: ignoring kerning</source>
-        <translation type="unfinished">U tekstualnom simbolu %1: zanemaruje se kerning</translation>
+        <translation>U tekstualnom simbolu %1: zanemaruje se kerning</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1956"/>
         <source>In text symbol %1: exporting only %2 custom tabulator positions</source>
-        <translation type="unfinished">U tekstualnom simbolu %1: broj izvezenih prilagođenih položaja tabulatora ograničen je na %2</translation>
+        <translation>U tekstualnom simbolu %1: broj izvezenih prilagođenih položaja tabulatora ograničen je na %2</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2334"/>
         <source>In combined symbol %1: Unsupported subsymbol at index %2.</source>
-        <translation type="unfinished">U kombiniranom simbolu %1: nepodržani podsimbol na indeksu %2.</translation>
+        <translation>U kombiniranom simbolu %1: nepodržani podsimbol na indeksu %2.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2542"/>
         <source>Unable to export fill pattern shift for an area object</source>
-        <translation type="unfinished">Nije moguće izvesti pomak uzorka ispune za površinski objekt</translation>
+        <translation>Nije moguće izvesti pomak uzorka ispune za površinski objekt</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2717"/>
         <source>The map contains an object with more than 32767 coordinates which is not supported by OCD version 8.</source>
-        <translation type="unfinished">Karta sadrži objekt s više od 32767 koordinata, što OCD verzija 8 ne podržava.</translation>
+        <translation>Karta sadrži objekt s više od 32767 koordinata, što OCD verzija 8 ne podržava.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2761"/>
         <source>Unable to save correct position of missing template: &quot;%1&quot;</source>
-        <translation type="unfinished">Nije moguće spremiti točan položaj predloška koji nedostaje: &quot;%1&quot;</translation>
+        <translation>Nije moguće spremiti točan položaj predloška koji nedostaje: &quot;%1&quot;</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2746"/>
         <source>Unable to export template: file type of &quot;%1&quot; is not supported yet</source>
-        <translation type="unfinished">Nije moguće izvesti predložak: vrsta datoteke &quot;%1&quot; još nije podržana</translation>
+        <translation>Nije moguće izvesti predložak: vrsta datoteke &quot;%1&quot; još nije podržana</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2806"/>
         <source>Cannot save custom positioning of template &apos;%1&apos;.</source>
-        <translation type="unfinished">Nije moguće spremiti prilagođeno pozicioniranje predloška &apos;%1&apos;.</translation>
+        <translation>Nije moguće spremiti prilagođeno pozicioniranje predloška &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="3141"/>
         <source>Text truncated at &apos;|&apos;): %1</source>
-        <translation type="unfinished">Tekst je skraćen kod znaka &apos;|&apos;: %1</translation>
+        <translation>Tekst je skraćen kod znaka &apos;|&apos;: %1</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_georef_fields.cpp" line="882"/>
         <source>Could not translate coordinate reference system &apos;%1:%2&apos;.</source>
-        <translation type="unfinished">Nije moguće prevesti koordinatni referentni sustav &apos;%1:%2&apos;.</translation>
+        <translation>Nije moguće prevesti koordinatni referentni sustav &apos;%1:%2&apos;.</translation>
     </message>
 </context>
 <context>
@@ -5376,22 +5376,22 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="252"/>
         <source>In line symbol %1 &apos;%2&apos;: %3</source>
-        <translation type="unfinished">U linijskom simbolu %1 &apos;%2&apos;: %3</translation>
+        <translation>U linijskom simbolu %1 &apos;%2&apos;: %3</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="258"/>
         <source>In text symbol %1 &apos;%2&apos;: %3</source>
-        <translation type="unfinished">U tekstualnom simbolu %1 &apos;%2&apos;: %3</translation>
+        <translation>U tekstualnom simbolu %1 &apos;%2&apos;: %3</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_georef_fields.cpp" line="730"/>
         <source>Could not load the coordinate reference system &apos;%1&apos;.</source>
-        <translation type="unfinished">Nije moguće učitati koordinatni referentni sustav &apos;%1&apos;.</translation>
+        <translation>Nije moguće učitati koordinatni referentni sustav &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="787"/>
         <source>Unable to import symbol %1.%2 &quot;%3&quot;: %4</source>
-        <translation type="unfinished">Nije moguće uvesti simbol %1.%2 &quot;%3&quot;: %4</translation>
+        <translation>Nije moguće uvesti simbol %1.%2 &quot;%3&quot;: %4</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="791"/>
@@ -5402,155 +5402,155 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1198"/>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1225"/>
         <source>Unsupported line style &apos;%1&apos;.</source>
-        <translation type="unfinished">Nepodržani stil linije &apos;%1&apos;.</translation>
+        <translation>Nepodržani stil linije &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1271"/>
         <source>The dash pattern cannot be imported correctly.</source>
-        <translation type="unfinished">Uzorak crtica nije moguće ispravno uvesti.</translation>
+        <translation>Uzorak crtica nije moguće ispravno uvesti.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1286"/>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1318"/>
         <source>The dash pattern&apos;s end length (%1 mm) cannot be imported correctly. Using %2 mm.</source>
-        <translation type="unfinished">Završnu duljinu uzorka crtica (%1 mm) nije moguće ispravno uvesti. Koristi se %2 mm.</translation>
+        <translation>Završnu duljinu uzorka crtica (%1 mm) nije moguće ispravno uvesti. Koristi se %2 mm.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1293"/>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1333"/>
         <source>The dash pattern&apos;s end gap (%1 mm) cannot be imported correctly. Using %2 mm.</source>
-        <translation type="unfinished">Završni razmak uzorka crtica (%1 mm) nije moguće ispravno uvesti. Koristi se %2 mm.</translation>
+        <translation>Završni razmak uzorka crtica (%1 mm) nije moguće ispravno uvesti. Koristi se %2 mm.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1372"/>
         <source>Unsupported framing line style &apos;%1&apos;.</source>
-        <translation type="unfinished">Nepodržani stil linije obruba &apos;%1&apos;.</translation>
+        <translation>Nepodržani stil linije obruba &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1443"/>
         <source>Skipped secondary point symbol.</source>
-        <translation type="unfinished">Sekundarni točkasti simbol je preskočen.</translation>
+        <translation>Sekundarni točkasti simbol je preskočen.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1488"/>
         <source>Suppressing dash symbol at line ends.</source>
-        <translation type="unfinished">Simbol crtice ne prikazuje se na krajevima linije.</translation>
+        <translation>Simbol crtice ne prikazuje se na krajevima linije.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2286"/>
         <source>Justified alignment is not supported.</source>
-        <translation type="unfinished">Obostrano poravnanje nije podržano.</translation>
+        <translation>Obostrano poravnanje nije podržano.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2301"/>
         <source>Vertical alignment &apos;%1&apos; is not supported.</source>
-        <translation type="unfinished">Okomito poravnanje &apos;%1&apos; nije podržano.</translation>
+        <translation>Okomito poravnanje &apos;%1&apos; nije podržano.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2273"/>
         <source>Ignoring custom weight (%1).</source>
-        <translation type="unfinished">Zanemaruje se prilagođena debljina fonta (%1).</translation>
+        <translation>Zanemaruje se prilagođena debljina fonta (%1).</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2310"/>
         <source>Custom character spacing may be incorrect.</source>
-        <translation type="unfinished">Prilagođeni razmak između znakova možda nije točan.</translation>
+        <translation>Prilagođeni razmak između znakova možda nije točan.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2315"/>
         <source>Ignoring custom word spacing (%1 %).</source>
-        <translation type="unfinished">Zanemaruje se prilagođeni razmak između riječi (%1 %).</translation>
+        <translation>Zanemaruje se prilagođeni razmak između riječi (%1 %).</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2339"/>
         <source>Ignoring custom indents (%1/%2).</source>
-        <translation type="unfinished">Zanemaruju se prilagođene uvlake (%1/%2).</translation>
+        <translation>Zanemaruju se prilagođene uvlake (%1/%2).</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2361"/>
         <source>Ignoring text framing (mode %1).</source>
-        <translation type="unfinished">Zanemaruje se obrub teksta (način %1).</translation>
+        <translation>Zanemaruje se obrub teksta (način %1).</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1682"/>
         <source>Line text symbols are not yet supported. Marking the symbol as hidden.</source>
-        <translation type="unfinished">Linijski tekstualni simboli još nisu podržani. Simbol se označava kao skriven.</translation>
+        <translation>Linijski tekstualni simboli još nisu podržani. Simbol se označava kao skriven.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="113"/>
         <source>Encoding &apos;%1&apos; is not available. Check the settings.</source>
-        <translation type="unfinished">Kodiranje &apos;%1&apos; nije dostupno. Provjerite postavke.</translation>
+        <translation>Kodiranje &apos;%1&apos; nije dostupno. Provjerite postavke.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="246"/>
         <source>In area symbol %1 &apos;%2&apos;: %3</source>
-        <translation type="unfinished">U površinskom simbolu %1 &apos;%2&apos;: %3</translation>
+        <translation>U površinskom simbolu %1 &apos;%2&apos;: %3</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="513"/>
         <source>Color &quot;%1&quot; is imported as special color &quot;Registration black&quot;.</source>
-        <translation type="unfinished">Boja &quot;%1&quot; uvozi se kao posebna boja &quot;Registracijska crna&quot;.</translation>
+        <translation>Boja &quot;%1&quot; uvozi se kao posebna boja &quot;Registracijska crna&quot;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1501"/>
         <source> - main line</source>
-        <translation type="unfinished"> - glavna linija</translation>
+        <translation> - glavna linija</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1508"/>
         <source> - double line</source>
-        <translation type="unfinished"> - dvostruka linija</translation>
+        <translation> - dvostruka linija</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1515"/>
         <source> - framing</source>
-        <translation type="unfinished"> - obrub</translation>
+        <translation> - obrub</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1555"/>
         <source>The border of this symbol could not be loaded.</source>
-        <translation type="unfinished">Rub ovog simbola nije moguće učitati.</translation>
+        <translation>Rub ovog simbola nije moguće učitati.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1666"/>
         <source>Skipping unsupported reference to point symbol &apos;%1.%2&apos;.</source>
-        <translation type="unfinished">Preskače se nepodržana referenca na točkasti simbol &apos;%1.%2&apos;.</translation>
+        <translation>Preskače se nepodržana referenca na točkasti simbol &apos;%1.%2&apos;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1880"/>
         <source>Unable to load object</source>
-        <translation type="unfinished">Nije moguće učitati objekt</translation>
+        <translation>Nije moguće učitati objekt</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1890"/>
         <source>Unable to import rectangle object</source>
-        <translation type="unfinished">Nije moguće uvesti pravokutni objekt</translation>
+        <translation>Nije moguće uvesti pravokutni objekt</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="1931"/>
         <source>Not importing text symbol, couldn&apos;t figure out path&apos; (npts=%1): %2</source>
-        <translation type="unfinished">Tekstualni simbol se ne uvozi, nije moguće odrediti putanju (npts=%1): %2</translation>
+        <translation>Tekstualni simbol se ne uvozi, nije moguće odrediti putanju (npts=%1): %2</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2248"/>
         <source>Trying to import a text object with unknown coordinate format</source>
-        <translation type="unfinished">Pokušaj uvoza tekstualnog objekta s nepoznatim formatom koordinata</translation>
+        <translation>Pokušaj uvoza tekstualnog objekta s nepoznatim formatom koordinata</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2375"/>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2379"/>
         <source>Invalid data.</source>
-        <translation type="unfinished">Nevažeći podaci.</translation>
+        <translation>Nevažeći podaci.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2406"/>
         <source>Support for OCD version %1 files is experimental.</source>
-        <translation type="unfinished">Podrška za OCD datoteke verzije %1 je eksperimentalna.</translation>
+        <translation>Podrška za OCD datoteke verzije %1 je eksperimentalna.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="2412"/>
         <source>OCD files of version %1 are not supported!</source>
-        <translation type="unfinished">OCD datoteke verzije %1 nisu podržane!</translation>
+        <translation>OCD datoteke verzije %1 nisu podržane!</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="236"/>
@@ -5563,12 +5563,12 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="1956"/>
         <source>Failed to create dataset: %1</source>
-        <translation type="unfinished">Stvaranje skupa podataka nije uspjelo: %1</translation>
+        <translation>Stvaranje skupa podataka nije uspjelo: %1</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2001"/>
         <source>Failed to create layer: %2</source>
-        <translation type="unfinished">Stvaranje sloja nije uspjelo: %2</translation>
+        <translation>Stvaranje sloja nije uspjelo: %2</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2139"/>
@@ -5583,7 +5583,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2162"/>
         <source>The %1 driver requires valid georefencing info.</source>
-        <translation type="unfinished">Upravljački program %1 zahtijeva valjane podatke o georeferenciranju.</translation>
+        <translation>Upravljački program %1 zahtijeva valjane podatke o georeferenciranju.</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2237"/>
@@ -5591,17 +5591,17 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2326"/>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2372"/>
         <source>Failed to create feature in layer: %1</source>
-        <translation type="unfinished">Stvaranje elementa u sloju nije uspjelo: %1</translation>
+        <translation>Stvaranje elementa u sloju nije uspjelo: %1</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2382"/>
         <source>Failed to create layer %1: %2</source>
-        <translation type="unfinished">Stvaranje sloja %1 nije uspjelo: %2</translation>
+        <translation>Stvaranje sloja %1 nije uspjelo: %2</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="2389"/>
         <source>Failed to create name field: %1</source>
-        <translation type="unfinished">Stvaranje polja naziva nije uspjelo: %1</translation>
+        <translation>Stvaranje polja naziva nije uspjelo: %1</translation>
     </message>
 </context>
 <context>
@@ -5609,32 +5609,32 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="791"/>
         <source>Unable to setup &quot;%1&quot; SRS for GDAL: %2</source>
-        <translation type="unfinished">Nije moguće postaviti SRS &quot;%1&quot; za GDAL: %2</translation>
+        <translation>Nije moguće postaviti SRS &quot;%1&quot; za GDAL: %2</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="727"/>
         <source>Point</source>
-        <translation type="unfinished">Točka</translation>
+        <translation>Točka</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="734"/>
         <source>Line</source>
-        <translation type="unfinished">Linija</translation>
+        <translation>Linija</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="743"/>
         <source>Area</source>
-        <translation type="unfinished">Površina</translation>
+        <translation>Površina</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="749"/>
         <source>Text</source>
-        <translation type="unfinished">Tekst</translation>
+        <translation>Tekst</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="851"/>
         <source>Unable to load layer %1.</source>
-        <translation type="unfinished">Nije moguće učitati sloj %1.</translation>
+        <translation>Nije moguće učitati sloj %1.</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/gdal/ogr_file_format.cpp" line="901"/>
@@ -5643,7 +5643,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gdal/ogr_file_format.cpp" line="916"/>
         <location filename="../src/gdal/ogr_file_format.cpp" line="921"/>
         <source>Unable to load %n objects, reason: %1</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>Nije moguće učitati %n objekt, razlog: %1</numerusform>
             <numerusform>Nije moguće učitati %n objekta, razlog: %1</numerusform>
             <numerusform>Nije moguće učitati %n objekata, razlog: %1</numerusform>
@@ -5652,39 +5652,39 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="902"/>
         <source>Empty geometry.</source>
-        <translation type="unfinished">Prazna geometrija.</translation>
+        <translation>Prazna geometrija.</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="907"/>
         <source>Can&apos;t determine the coordinate transformation: %1</source>
-        <translation type="unfinished">Nije moguće odrediti transformaciju koordinata: %1</translation>
+        <translation>Nije moguće odrediti transformaciju koordinata: %1</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="912"/>
         <source>Failed to transform the coordinates.</source>
-        <translation type="unfinished">Transformacija koordinata nije uspjela.</translation>
+        <translation>Transformacija koordinata nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="917"/>
         <source>Unknown or unsupported geometry type.</source>
-        <translation type="unfinished">Nepoznata ili nepodržana vrsta geometrije.</translation>
+        <translation>Nepoznata ili nepodržana vrsta geometrije.</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="922"/>
         <source>Not enough coordinates.</source>
-        <translation type="unfinished">Nema dovoljno koordinata.</translation>
+        <translation>Nema dovoljno koordinata.</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="967"/>
         <source>Cannot use this spatial reference:
 %1</source>
-        <translation type="unfinished">Nije moguće koristiti ovaj prostorni referentni sustav:
+        <translation>Nije moguće koristiti ovaj prostorni referentni sustav:
 %1</translation>
     </message>
     <message>
         <location filename="../src/gdal/ogr_file_format.cpp" line="1030"/>
         <source>The geospatial data has no suitable spatial reference.</source>
-        <translation type="unfinished">Geoprostorni podaci nemaju prikladan prostorni referentni sustav.</translation>
+        <translation>Geoprostorni podaci nemaju prikladan prostorni referentni sustav.</translation>
     </message>
 </context>
 <context>
@@ -5692,7 +5692,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gdal/ogr_template.cpp" line="354"/>
         <source>Invalid template configuration.</source>
-        <translation type="unfinished">Nevažeća konfiguracija predloška.</translation>
+        <translation>Nevažeća konfiguracija predloška.</translation>
     </message>
 </context>
 <context>
@@ -5700,7 +5700,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/templates/paint_on_template_feature.cpp" line="306"/>
         <source>Template file exists: &apos;%1&apos;</source>
-        <translation type="unfinished">Datoteka predloška postoji: &apos;%1&apos;</translation>
+        <translation>Datoteka predloška postoji: &apos;%1&apos;</translation>
     </message>
 </context>
 <context>
@@ -5726,7 +5726,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="132"/>
         <source>Add color...</source>
-        <translation type="unfinished">Dodaj boju...</translation>
+        <translation>Dodaj boju...</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="133"/>
@@ -5746,12 +5746,12 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="175"/>
         <source>Available palette presets</source>
-        <translation type="unfinished">Dostupne unaprijed zadane palete</translation>
+        <translation>Dostupne unaprijed zadane palete</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="187"/>
         <source>Custom string</source>
-        <translation type="unfinished">Prilagođeni niz</translation>
+        <translation>Prilagođeni niz</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="193"/>
@@ -5761,17 +5761,17 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="197"/>
         <source>Copy</source>
-        <translation type="unfinished">Kopiraj</translation>
+        <translation>Kopiraj</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="199"/>
         <source>Paste</source>
-        <translation type="unfinished">Zalijepi</translation>
+        <translation>Zalijepi</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/paint_on_template_settings_page.cpp" line="233"/>
         <source>Paint on template</source>
-        <translation type="unfinished">Crtaj na predlošku</translation>
+        <translation>Crtaj na predlošku</translation>
     </message>
 </context>
 <context>
@@ -5779,22 +5779,22 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="178"/>
         <source>&lt;b&gt;Click and drag&lt;/b&gt;: Paint. &lt;b&gt;Right click and drag&lt;/b&gt;: Erase. </source>
-        <translation type="unfinished">&lt;b&gt;Klik i povlačenje&lt;/b&gt;: Crtajte. &lt;b&gt;Desni klik i povlačenje&lt;/b&gt;: Brišite. </translation>
+        <translation>&lt;b&gt;Klik i povlačenje&lt;/b&gt;: Crtajte. &lt;b&gt;Desni klik i povlačenje&lt;/b&gt;: Brišite. </translation>
     </message>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="181"/>
         <source>Color selection</source>
-        <translation type="unfinished">Odabir boje</translation>
+        <translation>Odabir boje</translation>
     </message>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="226"/>
         <source>Erase</source>
-        <translation type="unfinished">Briši</translation>
+        <translation>Briši</translation>
     </message>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="247"/>
         <source>Filled area</source>
-        <translation type="unfinished">Ispunjena površina</translation>
+        <translation>Ispunjena površina</translation>
     </message>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="269"/>
@@ -5804,7 +5804,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="270"/>
         <source>Pattern</source>
-        <translation type="unfinished">Uzorak</translation>
+        <translation>Uzorak</translation>
     </message>
 </context>
 <context>
@@ -5812,7 +5812,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/tools/pan_tool.cpp" line="80"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move the map. </source>
-        <translation type="unfinished">&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite kartu. </translation>
+        <translation>&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite kartu. </translation>
     </message>
 </context>
 <context>
@@ -5829,7 +5829,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="1030"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Add a coordinate. &lt;b&gt;%1+Click&lt;/b&gt;: Change the selected coordinate. </source>
-        <translation type="unfinished">&lt;b&gt;Klik&lt;/b&gt;: Dodajte koordinatu. &lt;b&gt;%1+klik&lt;/b&gt;: Promijenite odabranu koordinatu. </translation>
+        <translation>&lt;b&gt;Klik&lt;/b&gt;: Dodajte koordinatu. &lt;b&gt;%1+klik&lt;/b&gt;: Promijenite odabranu koordinatu. </translation>
     </message>
 </context>
 <context>
@@ -5838,7 +5838,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="97"/>
         <location filename="../src/gui/symbols/text_symbol_settings.cpp" line="101"/>
         <source>Always oriented to north (not rotatable)</source>
-        <translation type="unfinished">Uvijek usmjeren prema sjeveru (ne može se zakretati)</translation>
+        <translation>Uvijek usmjeren prema sjeveru (ne može se zakretati)</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="101"/>
@@ -5849,34 +5849,34 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="113"/>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="989"/>
         <source>Point</source>
-        <translation type="unfinished">Točka</translation>
+        <translation>Točka</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="114"/>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="991"/>
         <source>Line</source>
-        <translation type="unfinished">Linija</translation>
+        <translation>Linija</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="115"/>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="993"/>
         <source>Area</source>
-        <translation type="unfinished">Površina</translation>
+        <translation>Površina</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="118"/>
         <source>Center all elements</source>
-        <translation type="unfinished">Centriraj sve elemente</translation>
+        <translation>Centriraj sve elemente</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="120"/>
         <source>Current element</source>
-        <translation type="unfinished">Trenutačni element</translation>
+        <translation>Trenutačni element</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="126"/>
         <source>Diameter &lt;b&gt;a&lt;/b&gt;:</source>
-        <translation type="unfinished">Promjer &lt;b&gt;a&lt;/b&gt;:</translation>
+        <translation>Promjer &lt;b&gt;a&lt;/b&gt;:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="127"/>
@@ -5888,17 +5888,17 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="129"/>
         <source>Inner color:</source>
-        <translation type="unfinished">Unutarnja boja:</translation>
+        <translation>Unutarnja boja:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="132"/>
         <source>Outer width &lt;b&gt;b&lt;/b&gt;:</source>
-        <translation type="unfinished">Vanjska debljina &lt;b&gt;b&lt;/b&gt;:</translation>
+        <translation>Vanjska debljina &lt;b&gt;b&lt;/b&gt;:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="135"/>
         <source>Outer color:</source>
-        <translation type="unfinished">Vanjska boja:</translation>
+        <translation>Vanjska boja:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="160"/>
@@ -5949,7 +5949,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="179"/>
         <source>Line closed</source>
-        <translation type="unfinished">Zatvorena linija</translation>
+        <translation>Zatvorena linija</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="199"/>
@@ -5959,7 +5959,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="212"/>
         <source>Coordinates:</source>
-        <translation type="unfinished">Koordinate:</translation>
+        <translation>Koordinate:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="217"/>
@@ -5974,12 +5974,12 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="217"/>
         <source>Curve start</source>
-        <translation type="unfinished">Početak krivulje</translation>
+        <translation>Početak krivulje</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="228"/>
         <source>Center by coordinate average</source>
-        <translation type="unfinished">Centriraj prema prosjeku koordinata</translation>
+        <translation>Centriraj prema prosjeku koordinata</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="412"/>
@@ -5989,7 +5989,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_editor_widget.cpp" line="996"/>
         <source>Unknown</source>
-        <translation type="unfinished">Nepoznato</translation>
+        <translation>Nepoznato</translation>
     </message>
 </context>
 <context>
@@ -5997,7 +5997,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/symbols/point_symbol_settings.cpp" line="60"/>
         <source>Point symbol</source>
-        <translation type="unfinished">Točkasti simbol</translation>
+        <translation>Točkasti simbol</translation>
     </message>
 </context>
 <context>
@@ -6006,13 +6006,13 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/print_progress_dialog.cpp" line="58"/>
         <source>Printing</source>
         <comment>PrintWidget</comment>
-        <translation type="unfinished">Ispis</translation>
+        <translation>Ispis</translation>
     </message>
     <message>
         <location filename="../src/gui/print_progress_dialog.cpp" line="59"/>
         <source>An error occurred during processing.</source>
         <comment>PrintWidget</comment>
-        <translation type="unfinished">Došlo je do pogreške tijekom obrade.</translation>
+        <translation>Došlo je do greške tijekom obrade.</translation>
     </message>
 </context>
 <context>
@@ -6021,29 +6021,29 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/print_tool.cpp" line="60"/>
         <location filename="../src/gui/print_tool.cpp" line="372"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move the map, the print area or the area&apos;s borders. </source>
-        <translation type="unfinished">&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite kartu, područje ispisa ili rubove područja. </translation>
+        <translation>&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite kartu, područje ispisa ili rubove područja. </translation>
     </message>
     <message>
         <location filename="../src/gui/print_tool.cpp" line="344"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move the print area. </source>
-        <translation type="unfinished">&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite područje ispisa. </translation>
+        <translation>&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite područje ispisa. </translation>
     </message>
     <message>
         <location filename="../src/gui/print_tool.cpp" line="348"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move the map. </source>
-        <translation type="unfinished">&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite kartu. </translation>
+        <translation>&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite kartu. </translation>
     </message>
     <message>
         <location filename="../src/gui/print_tool.cpp" line="353"/>
         <location filename="../src/gui/print_tool.cpp" line="358"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move the print area&apos;s border. </source>
-        <translation type="unfinished">&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite rub područja ispisa. </translation>
+        <translation>&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite rub područja ispisa. </translation>
     </message>
     <message>
         <location filename="../src/gui/print_tool.cpp" line="363"/>
         <location filename="../src/gui/print_tool.cpp" line="368"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move the print area&apos;s borders. </source>
-        <translation type="unfinished">&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite rubove područja ispisa. </translation>
+        <translation>&lt;b&gt;Povlačenje&lt;/b&gt;: Pomaknite rubove područja ispisa. </translation>
     </message>
 </context>
 <context>
@@ -6051,7 +6051,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="283"/>
         <source>Show templates</source>
-        <translation type="unfinished">Prikaži predloške</translation>
+        <translation>Prikaži predloške</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="294"/>
@@ -6061,17 +6061,17 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="187"/>
         <source>Page orientation:</source>
-        <translation type="unfinished">Orijentacija stranice:</translation>
+        <translation>Orijentacija stranice:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="147"/>
         <source>Printer:</source>
-        <translation type="unfinished">Pisač:</translation>
+        <translation>Pisač:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="180"/>
         <source>Portrait</source>
-        <translation type="unfinished">Uspravno</translation>
+        <translation>Uspravno</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="182"/>
@@ -6081,22 +6081,22 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="161"/>
         <source>Page format:</source>
-        <translation type="unfinished">Format stranice:</translation>
+        <translation>Format stranice:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="190"/>
         <source>Copies:</source>
-        <translation type="unfinished">Broj kopija:</translation>
+        <translation>Broj kopija:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="203"/>
         <source>Left:</source>
-        <translation type="unfinished">Lijevo:</translation>
+        <translation>Lijevo:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="206"/>
         <source>Top:</source>
-        <translation type="unfinished">Gore:</translation>
+        <translation>Gore:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="209"/>
@@ -6111,27 +6111,27 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="324"/>
         <source>Preview...</source>
-        <translation type="unfinished">Pregled...</translation>
+        <translation>Pregled...</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="195"/>
         <source>Single page</source>
-        <translation type="unfinished">Jedna stranica</translation>
+        <translation>Jedna stranica</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="196"/>
         <source>Custom area</source>
-        <translation type="unfinished">Prilagođeno područje</translation>
+        <translation>Prilagođeno područje</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="197"/>
         <source>Map area:</source>
-        <translation type="unfinished">Područje karte:</translation>
+        <translation>Područje karte:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="199"/>
         <source>Center print area</source>
-        <translation type="unfinished">Centriraj područje ispisa</translation>
+        <translation>Centriraj područje ispisa</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="167"/>
@@ -6147,42 +6147,42 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="152"/>
         <source>Properties</source>
-        <translation type="unfinished">Svojstva</translation>
+        <translation>Svojstva</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="215"/>
         <source>Page overlap:</source>
-        <translation type="unfinished">Preklapanje stranica:</translation>
+        <translation>Preklapanje stranica:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="219"/>
         <source>Options</source>
-        <translation type="unfinished">Mogućnosti</translation>
+        <translation>Mogućnosti</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="253"/>
         <source>Resolution:</source>
-        <translation type="unfinished">Rezolucija:</translation>
+        <translation>Razlučivost:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="269"/>
         <source>Print in different scale:</source>
-        <translation type="unfinished">Ispiši u drugom mjerilu:</translation>
+        <translation>Ispiši u drugom mjerilu:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="290"/>
         <source>Template appearance may differ.</source>
-        <translation type="unfinished">Izgled predloška može se razlikovati.</translation>
+        <translation>Izgled predloška može se razlikovati.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="297"/>
         <source>Simulate overprinting</source>
-        <translation type="unfinished">Simuliraj pretisak</translation>
+        <translation>Simuliraj pretisak</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="300"/>
         <source>Save world file</source>
-        <translation type="unfinished">Spremi world datoteku</translation>
+        <translation>Spremi world datoteku</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="245"/>
@@ -6192,90 +6192,90 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="246"/>
         <source>Device CMYK</source>
-        <translation type="unfinished">CMYK uređaja</translation>
+        <translation>CMYK uređaja</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="247"/>
         <source>Color mode:</source>
-        <translation type="unfinished">Način boja:</translation>
+        <translation>Način boja:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="326"/>
         <location filename="../src/gui/print_widget.cpp" line="435"/>
         <source>Print</source>
-        <translation type="unfinished">Ispis</translation>
+        <translation>Ispis</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="330"/>
         <source>Export...</source>
-        <translation type="unfinished">Izvoz...</translation>
+        <translation>Izvoz...</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="442"/>
         <source>PDF export</source>
-        <translation type="unfinished">Izvoz u PDF</translation>
+        <translation>Izvoz u PDF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="455"/>
         <source>Image export</source>
-        <translation type="unfinished">Izvoz slike</translation>
+        <translation>Izvoz slike</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="574"/>
         <source>Save to PDF</source>
-        <translation type="unfinished">Spremi u PDF</translation>
+        <translation>Spremi u PDF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="251"/>
         <location filename="../src/gui/print_widget.cpp" line="989"/>
         <location filename="../src/gui/print_widget.cpp" line="1039"/>
         <source>dpi</source>
-        <translation type="unfinished">dpi</translation>
+        <translation>dpi</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="257"/>
         <source>No tiles</source>
-        <translation type="unfinished">Bez pločica</translation>
+        <translation>Bez pločica</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="258"/>
         <source>256x256 pixel</source>
-        <translation type="unfinished">256x256 piksela</translation>
+        <translation>256x256 piksela</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="259"/>
         <source>512x512 pixel</source>
-        <translation type="unfinished">512x512 piksela</translation>
+        <translation>512x512 piksela</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="260"/>
         <source>Tiles:</source>
-        <translation type="unfinished">Pločice:</translation>
+        <translation>Pločice:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="468"/>
         <source>KMZ export</source>
-        <translation type="unfinished">Izvoz u KMZ</translation>
+        <translation>Izvoz u KMZ</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1006"/>
         <source>The map contains transparent elements which require the raster mode.</source>
-        <translation type="unfinished">Karta sadrži prozirne elemente koji zahtijevaju rasterski način.</translation>
+        <translation>Karta sadrži prozirne elemente koji zahtijevaju rasterski način.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1170"/>
         <source>Not supported on Android.</source>
-        <translation type="unfinished">Nije podržano na Androidu.</translation>
+        <translation>Nije podržano na Androidu.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1178"/>
         <source>Failed to prepare the preview.</source>
-        <translation type="unfinished">Priprema pregleda nije uspjela.</translation>
+        <translation>Priprema pregleda nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1189"/>
         <source>Print Preview Progress</source>
-        <translation type="unfinished">Napredak pregleda ispisa</translation>
+        <translation>Napredak pregleda ispisa</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1206"/>
@@ -6285,12 +6285,12 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1207"/>
         <source>A non-standard view mode is activated. Are you sure to print / export the map like this?</source>
-        <translation type="unfinished">Uključen je nestandardni način prikaza. Jeste li sigurni da želite ispisati / izvesti kartu ovako?</translation>
+        <translation>Uključen je nestandardni način prikaza. Jeste li sigurni da želite ispisati / izvesti kartu ovako?</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1233"/>
         <source>KMZ</source>
-        <translation type="unfinished">KMZ</translation>
+        <translation>KMZ</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1234"/>
@@ -6312,32 +6312,32 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1276"/>
         <source>BMP</source>
-        <translation type="unfinished">BMP</translation>
+        <translation>BMP</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1277"/>
         <source>TIFF</source>
-        <translation type="unfinished">TIFF</translation>
+        <translation>TIFF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1278"/>
         <source>JPEG</source>
-        <translation type="unfinished">JPEG</translation>
+        <translation>JPEG</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1350"/>
         <source>Failed to prepare the PDF export.</source>
-        <translation type="unfinished">Priprema izvoza u PDF nije uspjela.</translation>
+        <translation>Priprema izvoza u PDF nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1360"/>
         <source>PDF</source>
-        <translation type="unfinished">PDF</translation>
+        <translation>PDF</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1413"/>
         <source>An error occurred during printing.</source>
-        <translation type="unfinished">Došlo je do pogreške tijekom ispisa.</translation>
+        <translation>Došlo je do greške tijekom ispisa.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1237"/>
@@ -6347,7 +6347,7 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/print_widget.cpp" line="1362"/>
         <location filename="../src/gui/print_widget.cpp" line="1374"/>
         <source>Export map ...</source>
-        <translation type="unfinished">Izvezi kartu ...</translation>
+        <translation>Izvezi kartu ...</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1235"/>
@@ -6359,12 +6359,12 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1399"/>
         <source>Failed to prepare the printing.</source>
-        <translation type="unfinished">Priprema ispisa nije uspjela.</translation>
+        <translation>Priprema ispisa nije uspjela.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1408"/>
         <source>Printing Progress</source>
-        <translation type="unfinished">Napredak ispisa</translation>
+        <translation>Napredak ispisa</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1005"/>
@@ -6386,71 +6386,71 @@ povećavajte kotačićem miša, ako je dostupan.</translation>
         <location filename="../src/gui/print_widget.cpp" line="226"/>
         <source>Vector
 graphics</source>
-        <translation type="unfinished">Vektorska
+        <translation>Vektorska
 grafika</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="227"/>
         <source>Raster
 graphics</source>
-        <translation type="unfinished">Rasterska
+        <translation>Rasterska
 grafika</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="228"/>
         <source>Color
 separations</source>
-        <translation type="unfinished">Separacije
+        <translation>Separacije
 boja</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="241"/>
         <source>Mode:</source>
-        <translation type="unfinished">Način:</translation>
+        <translation>Način:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1298"/>
         <source>Failed to prepare the image. Not enough memory.</source>
-        <translation type="unfinished">Priprema slike nije uspjela. Nema dovoljno memorije.</translation>
+        <translation>Priprema slike nije uspjela. Nema dovoljno memorije.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1319"/>
         <source>Failed to save the image. Does the path exist? Do you have sufficient rights?</source>
-        <translation type="unfinished">Spremanje slike nije uspjelo. Postoji li putanja? Imate li dovoljna prava?</translation>
+        <translation>Spremanje slike nije uspjelo. Postoji li putanja? Imate li dovoljna prava?</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1266"/>
         <location filename="../src/gui/print_widget.cpp" line="1323"/>
         <location filename="../src/gui/print_widget.cpp" line="1384"/>
         <source>Exported successfully to %1</source>
-        <translation type="unfinished">Uspješno izvezeno u %1</translation>
+        <translation>Uspješno izvezeno u %1</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1380"/>
         <source>Failed to finish the PDF export.</source>
-        <translation type="unfinished">Dovršavanje izvoza u PDF nije uspjelo.</translation>
+        <translation>Dovršavanje izvoza u PDF nije uspjelo.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1262"/>
         <location filename="../src/gui/print_widget.cpp" line="1390"/>
         <location filename="../src/gui/print_widget.cpp" line="1422"/>
         <source>Canceled.</source>
-        <translation type="unfinished">Otkazano.</translation>
+        <translation>Otkazano.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1426"/>
         <source>The print job could not be stopped.</source>
-        <translation type="unfinished">Zadatak ispisa nije moguće zaustaviti.</translation>
+        <translation>Zadatak ispisa nije moguće zaustaviti.</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1417"/>
         <source>Successfully created print job</source>
-        <translation type="unfinished">Zadatak ispisa uspješno je stvoren</translation>
+        <translation>Zadatak ispisa uspješno je stvoren</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="1474"/>
         <source>The map area is empty. Output canceled.</source>
-        <translation type="unfinished">Područje karte je prazno. Izlaz je otkazan.</translation>
+        <translation>Područje karte je prazno. Izlaz je otkazan.</translation>
     </message>
 </context>
 <context>
@@ -6458,7 +6458,7 @@ boja</translation>
     <message>
         <location filename="../src/templates/template_dialog_reopen.cpp" line="41"/>
         <source>Reopen template</source>
-        <translation type="unfinished">Ponovno otvori predložak</translation>
+        <translation>Ponovno otvori predložak</translation>
     </message>
     <message>
         <location filename="../src/templates/template_dialog_reopen.cpp" line="43"/>
@@ -7101,7 +7101,7 @@ boja</translation>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="902"/>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="928"/>
         <source>An internal error occurred, sorry!</source>
-        <translation type="unfinished">Došlo je do interne pogreške, žao nam je!</translation>
+        <translation>Došlo je do interne greške, žao nam je!</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="916"/>
@@ -8423,7 +8423,7 @@ nađe točku te hrabro žuri u finiš
     <message>
         <location filename="../src/gui/symbols/text_symbol_settings.cpp" line="149"/>
         <source>Line spacing:</source>
-        <translation>Razmak između redaka:</translation>
+        <translation>Prored:</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/text_symbol_settings.cpp" line="152"/>
@@ -8637,7 +8637,7 @@ nađe točku te hrabro žuri u finiš
         <source>Internal error detected! Please report this issue.
 Version: %1
 Location: %2</source>
-        <translation type="unfinished">Otkrivena je interna pogreška! Prijavite ovaj problem.
+        <translation>Otkrivena je interna greška! Prijavite ovaj problem.
 Verzija: %1
 Mjesto: %2</translation>
     </message>
@@ -8647,7 +8647,7 @@ Mjesto: %2</translation>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="244"/>
         <source>Older versions of Mapper do not support multiple map parts. To save the map in compatibility mode, you must first merge all map parts.</source>
-        <translation type="unfinished">Starije verzije Mappera ne podržavaju više dijelova karte. Da biste kartu spremili u načinu kompatibilnosti, najprije morate spojiti sve dijelove karte.</translation>
+        <translation>Starije verzije Mappera ne podržavaju više dijelova karte. Da biste kartu spremili u načinu kompatibilnosti, najprije morate spojiti sve dijelove karte.</translation>
     </message>
 </context>
 <context>
@@ -8675,7 +8675,7 @@ Mjesto: %2</translation>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="648"/>
         <source>Error at line %1 column %2: %3</source>
-        <translation type="unfinished">Pogreška u retku %1, stupac %2: %3</translation>
+        <translation>Greška u retku %1, stupac %2: %3</translation>
     </message>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="684"/>
@@ -8686,7 +8686,7 @@ Mjesto: %2</translation>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="702"/>
         <source>Unknown error</source>
-        <translation>Nepoznata pogreška</translation>
+        <translation>Nepoznata greška</translation>
     </message>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="703"/>
