@@ -435,7 +435,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="300"/>
         <source>Desktop</source>
-        <translation>Stolni ispis</translation>
+        <translation>Zaslon</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="301"/>
@@ -707,7 +707,7 @@
     <message>
         <location filename="../src/gui/configure_grid_dialog.cpp" line="82"/>
         <source>Additional rotation (counter-clockwise):</source>
-        <translation>Dodatno zakretanje (suprotno od kazaljke na satu):</translation>
+        <translation>Dodatno zakretanje (suprotno smjeru kazaljke na satu):</translation>
     </message>
     <message>
         <source>°</source>
@@ -914,7 +914,7 @@
     <message>
         <location filename="../src/tools/distribute_points_tool.cpp" line="153"/>
         <source>Additional rotation angle (counter-clockwise):</source>
-        <translation>Dodatni kut zakretanja (suprotno od kazaljke na satu):</translation>
+        <translation>Dodatni kut zakretanja (suprotno smjeru kazaljke na satu):</translation>
     </message>
 </context>
 <context>
@@ -6496,7 +6496,7 @@ boja</translation>
     <message>
         <location filename="../src/gui/map/rotate_map_dialog.cpp" line="54"/>
         <source>Angle (counter-clockwise):</source>
-        <translation>Kut (suprotno od kazaljke na satu):</translation>
+        <translation>Kut (suprotno smjeru kazaljke na satu):</translation>
     </message>
     <message>
         <source>°</source>
@@ -7837,7 +7837,7 @@ nađe točku te hrabro žuri u finiš
         <location filename="../src/templates/template_image.cpp" line="306"/>
         <location filename="../src/templates/template_image.cpp" line="426"/>
         <source>Select the coordinate reference system of the coordinates in the world file</source>
-        <translation>Odaberite koordinatni referentni sustav koordinata u world datoteci</translation>
+        <translation>Odaberite koordinatni referentni sustav georeferencirane slike.</translation>
     </message>
 </context>
 <context>
