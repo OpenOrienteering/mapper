@@ -9176,22 +9176,22 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
     <message>
         <source>Black for control descriptions</source>
         <comment>Color 1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna za opise kontrolnih točaka</translation>
     </message>
     <message>
         <source>White above framing</source>
         <comment>Color 2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Bijela iznad okvira</translation>
     </message>
     <message>
         <source>Black for framing</source>
         <comment>Color 3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna za okvir</translation>
     </message>
     <message>
         <source>White below framing</source>
         <comment>Color 4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Bijela ispod okvira</translation>
     </message>
     <message>
         <source>Black</source>
@@ -9201,7 +9201,7 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
     <message>
         <source>Simple Orienteering Course</source>
         <comment>Name of symbol 799</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jednostavna orijentacijska staza</translation>
     </message>
     <message>
         <source>This symbol provides a simple and quick way to make training courses.
@@ -9213,7 +9213,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Start</source>
         <comment>Name of symbol 701</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Start</translation>
     </message>
     <message>
         <source>The start or map issue point (if not at the start) is shown by an equilateral triangle which points in the direction of the first control. The centre of the triangle shows the precise position of the start point.</source>
@@ -9223,7 +9223,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Control point</source>
         <comment>Name of symbol 702</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolna točka</translation>
     </message>
     <message>
         <source>The control points are shown with circles. The centre of the circle shows the precise position of the feature. Sections of circles should be omitted to leave important detail showing.</source>
@@ -9233,7 +9233,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Control number</source>
         <comment>Name of symbol 703</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Broj kontrolne točke</translation>
     </message>
     <message>
         <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
@@ -9243,7 +9243,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Line</source>
         <comment>Name of symbol 704</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija staze</translation>
     </message>
     <message>
         <source>Where controls are to be visited in order, the start, control points and finish are joined together by straight lines. Sections of lines should be omitted to leave important detail showing.</source>
@@ -9253,7 +9253,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Marked route</source>
         <comment>Name of symbol 705</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put</translation>
     </message>
     <message>
         <source>A marked route is shown on the map with a dashed line.</source>
@@ -9263,7 +9263,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Finish</source>
         <comment>Name of symbol 706</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cilj</translation>
     </message>
     <message>
         <source>The finish is shown by two concentric circles.</source>
@@ -9273,7 +9273,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Uncrossable boundary</source>
         <comment>Name of symbol 707</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna granica</translation>
     </message>
     <message>
         <source>A boundary which it is not permitted to cross.</source>
@@ -9283,7 +9283,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Crossing point</source>
         <comment>Name of symbol 708</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijelaz</translation>
     </message>
     <message>
         <source>A crossing point through or over a wall or fence, or across a road or railway or through a tunnel or an out-of-bounds area is drawn on the map with two lines curving outwards.</source>
@@ -9293,7 +9293,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Out-of-bounds area</source>
         <comment>Name of symbol 709</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje</translation>
     </message>
     <message>
         <source>An out-of-bounds area, see also symbol 528, is shown with vertical stripes.
@@ -9307,7 +9307,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Out-of-bounds area, solid boundary</source>
         <comment>Name of symbol 709.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje, puna granica</translation>
     </message>
     <message>
         <source>A solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground.</source>
@@ -9317,7 +9317,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Out-of-bounds area, dashed boundary</source>
         <comment>Name of symbol 709.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje, isprekidana granica</translation>
     </message>
     <message>
         <source>A dashed line indicates intermittent marking on the ground.</source>
@@ -9327,7 +9327,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Dangerous area</source>
         <comment>Name of symbol 710</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Opasno područje</translation>
     </message>
     <message>
         <source>An area presenting danger to the competitor is shown with cross-hatched diagonal lines.</source>
@@ -9337,7 +9337,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Forbidden route</source>
         <comment>Name of symbol 711</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeni put</translation>
     </message>
     <message>
         <source>A route which is out-of-bounds is shown with crosses.</source>
@@ -9347,7 +9347,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>First aid post</source>
         <comment>Name of symbol 712</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prva pomoć</translation>
     </message>
     <message>
         <source>The location of a first aid post.</source>
@@ -9357,7 +9357,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Refreshment point</source>
         <comment>Name of symbol 713</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Osvježenje</translation>
     </message>
     <message>
         <source>The location of a refreshment point which is not at a control.</source>
@@ -9367,7 +9367,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Heading: Single line for event title or classes</source>
         <comment>Name of symbol 99.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zaglavlje: jedan redak za naziv natjecanja ili kategorije</translation>
     </message>
     <message>
         <source>Optionally this block can be used as [ Classes line ] between [ Event title ] and [ Course nature ].</source>
@@ -9377,17 +9377,17 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Heading: Event title, two lines</source>
         <comment>Name of symbol 99.0.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zaglavlje: naziv natjecanja, dva retka</translation>
     </message>
     <message>
         <source>Heading: Event title, three lines</source>
         <comment>Name of symbol 99.0.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zaglavlje: naziv natjecanja, tri retka</translation>
     </message>
     <message>
         <source>Course nature</source>
         <comment>Name of symbol 99.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Podaci o stazi</translation>
     </message>
     <message>
         <source>This block describes the main parameters of a course. Its purpose is to help understand the degree of difficulty.
@@ -9400,7 +9400,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Description of individual control</source>
         <comment>Name of symbol 99.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Opis pojedine kontrolne točke</translation>
     </message>
     <message>
         <source>Scheme of columns: |A|B|C|D|E|F|G|H|
@@ -9419,7 +9419,7 @@ H: Other information</source>
     <message>
         <source>Textual description of individual control</source>
         <comment>Name of symbol 99.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Tekstualni opis pojedine kontrolne točke</translation>
     </message>
     <message>
         <source>Scheme of columns: |A|B|Text|
@@ -9432,7 +9432,7 @@ B: Control code</source>
     <message>
         <source>Thicker horizontal line</source>
         <comment>Name of symbol 99.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Deblja horizontalna linija</translation>
     </message>
     <message>
         <source>A thicker horizontal line should be used after every third description and on either side of any special instruction.
@@ -9444,7 +9444,7 @@ In this symbol set, you need to add this symbol manually after the start locatio
     <message>
         <source>|A| Start location</source>
         <comment>Name of symbol 99.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|A| Startno mjesto</translation>
     </message>
     <message>
         <source>Shown in first line of descriptions, using the description as if it were a control feature.
@@ -9456,7 +9456,7 @@ Map symbol: ISOM 701</source>
     <message>
         <source>|A| Control number</source>
         <comment>Name of symbol 99.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|A| Redni broj kontrolne točke</translation>
     </message>
     <message>
         <source>Numbering of controls is in the sequence they are to be visited, unless the description is for a Score competition.
@@ -9468,7 +9468,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|B| Control code</source>
         <comment>Name of symbol 99.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|B| Kodni broj</translation>
     </message>
     <message>
         <source>The control code should be a number greater than 30.</source>
@@ -9478,7 +9478,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Northern</source>
         <comment>Name of symbol 0.1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Sjeverni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9488,7 +9488,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| North Eastern</source>
         <comment>Name of symbol 0.2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Sjeveroistočni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9498,7 +9498,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Eastern</source>
         <comment>Name of symbol 0.1.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Istočni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9508,7 +9508,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| South Eastern</source>
         <comment>Name of symbol 0.2.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Jugoistočni</translation>
     </message>
     <message>
         <source>The more south eastern of two similar features, or the south-eastern-most of several similar features.</source>
@@ -9518,7 +9518,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Southern</source>
         <comment>Name of symbol 0.1.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Južni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9528,7 +9528,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| South western</source>
         <comment>Name of symbol 0.2.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Jugozapadni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9538,7 +9538,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Western</source>
         <comment>Name of symbol 0.1.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Zapadni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9548,7 +9548,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| North Western</source>
         <comment>Name of symbol 0.2.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Sjeverozapadni</translation>
     </message>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
@@ -9558,7 +9558,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Upper</source>
         <comment>Name of symbol 0.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Gornji</translation>
     </message>
     <message>
         <source>Where the control feature is the middle one of a number of similar features.</source>
@@ -9568,7 +9568,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Lower</source>
         <comment>Name of symbol 0.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Donji</translation>
     </message>
     <message>
         <source>Where the control feature is the middle one of a number of similar features.</source>
@@ -9578,7 +9578,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|C| Middle</source>
         <comment>Name of symbol 0.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|C| Srednji</translation>
     </message>
     <message>
         <source>Where the control feature is the middle one of a number of similar features.</source>
@@ -9588,7 +9588,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|D| Terrace</source>
         <comment>Name of symbol 1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Terasa</translation>
     </message>
     <message>
         <source>A level area on a slope.</source>
@@ -9598,7 +9598,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|D| Spur</source>
         <comment>Name of symbol 1.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Nos</translation>
     </message>
     <message>
         <source>A contour projection or “nose” rising from the surrounding ground.</source>
@@ -9608,7 +9608,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|D| Re-entrant</source>
         <comment>Name of symbol 1.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Uvala</translation>
     </message>
     <message>
         <source>A contour indentation; a valley; the opposite of a spur.</source>
@@ -9618,7 +9618,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>|D| Earth bank</source>
         <comment>Name of symbol 1.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Zemljani pokos</translation>
     </message>
     <message>
         <source>An abrupt change in ground level which can clearly be distinguished from its surroundings.
@@ -9630,7 +9630,7 @@ Map symbol: ISOM 106</source>
     <message>
         <source>|D| Quarry</source>
         <comment>Name of symbol 1.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Iskop</translation>
     </message>
     <message>
         <source>Gravel, sand or stone working in flat or inclined ground.
@@ -9642,7 +9642,7 @@ Map symbol: ISOM 106</source>
     <message>
         <source>|D| Earth wall</source>
         <comment>Name of symbol 1.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Zemljani nasip</translation>
     </message>
     <message>
         <source>A narrow wall of earth projecting above the surrounding terrain; may be partially stone faced, usually man-made. Used with symbol 8.11 to indicate a ruined earth wall.
@@ -9654,7 +9654,7 @@ Map symbols: ISOM 107, 108</source>
     <message>
         <source>|D| Erosion gully</source>
         <comment>Name of symbol 1.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Vododerina</translation>
     </message>
     <message>
         <source>An erosion gully or trench, normally dry.
@@ -9666,7 +9666,7 @@ Map symbol: ISOM 109</source>
     <message>
         <source>|D| Small erosion gully</source>
         <comment>Name of symbol 1.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Suhi jarak</translation>
     </message>
     <message>
         <source>A small erosion gully or trench, normally dry.
@@ -9678,7 +9678,7 @@ Map symbol: ISOM 110</source>
     <message>
         <source>|D| Hill</source>
         <comment>Name of symbol 1.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Vrh</translation>
     </message>
     <message>
         <source>A high point. Shown on the map with contour lines.
@@ -9690,7 +9690,7 @@ Map symbols: ISOM 101, 111</source>
     <message>
         <source>|D| Knol</source>
         <comment>Name of symbol 1.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Glavica</translation>
     </message>
     <message>
         <source>A small obvious mound. Used with symbol 8.6 to indicate a rocky knoll.
@@ -9702,7 +9702,7 @@ Map symbols: ISOM 112, 113</source>
     <message>
         <source>|D| Saddle</source>
         <comment>Name of symbol 1.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Sedlo</translation>
     </message>
     <message>
         <source>The low point between two higher points.</source>
@@ -9712,7 +9712,7 @@ Map symbols: ISOM 112, 113</source>
     <message>
         <source>|D| Depression</source>
         <comment>Name of symbol 1.12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Vrtača, ponikva</translation>
     </message>
     <message>
         <source>A depression or hollow from which the ground rises on all sides. Shown on the map with contour lines.
@@ -9724,7 +9724,7 @@ Map symbol: ISOM 114</source>
     <message>
         <source>|D| Small depression</source>
         <comment>Name of symbol 1.13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Jama</translation>
     </message>
     <message>
         <source>A small, shallow, natural depression or hollow from which the ground rises on all sides.
@@ -9736,7 +9736,7 @@ Map symbol: ISOM 115</source>
     <message>
         <source>|D| Pit</source>
         <comment>Name of symbol 1.14</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Rupa</translation>
     </message>
     <message>
         <source>A pit or hole with distinct steep-sides. Usually man made. Used with symbol 8.6 to indicate a rocky pit.
@@ -9748,7 +9748,7 @@ Map symbols: ISOM 116, 204</source>
     <message>
         <source>|D| Broken ground </source>
         <comment>Name of symbol 1.15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Izlomljeno zemljište </translation>
     </message>
     <message>
         <source>Clearly disturbed ground with features too small or too numerous to be mapped individually; including animal earths.
@@ -9760,7 +9760,7 @@ Map symbol: ISOM 107</source>
     <message>
         <source>|D| Ant hill (termite mound)</source>
         <comment>Name of symbol 1.16</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Mravinjak (termitnjak)</translation>
     </message>
     <message>
         <source>The mound made by ants or termites.</source>
@@ -9770,7 +9770,7 @@ Map symbol: ISOM 107</source>
     <message>
         <source>|D| Cliff, Rock face</source>
         <comment>Name of symbol 2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Stjenoviti odron</translation>
     </message>
     <message>
         <source>A cliff or rock face. May be passable or impassable.
@@ -9782,7 +9782,7 @@ Map symbols: ISOM 201, 203</source>
     <message>
         <source>|D| Rock pillar</source>
         <comment>Name of symbol 2.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Kameni stup</translation>
     </message>
     <message>
         <source>A high, natural rock projection.
@@ -9794,7 +9794,7 @@ Map symbol: ISOM 202</source>
     <message>
         <source>|D| Cave</source>
         <comment>Name of symbol 2.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Špilja</translation>
     </message>
     <message>
         <source>A hole in a rock face or hill side, often leading to underground workings.
@@ -9806,7 +9806,7 @@ Map symbol: ISOM 205</source>
     <message>
         <source>|D| Boulder</source>
         <comment>Name of symbol 2.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Kameni blok</translation>
     </message>
     <message>
         <source>A prominent free-standing block of rock or stone.
@@ -9818,7 +9818,7 @@ Map symbols: ISOM 206, 207</source>
     <message>
         <source>|D| Boulder field</source>
         <comment>Name of symbol 2.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Područje kamenih blokova</translation>
     </message>
     <message>
         <source>An area covered by so many boulders that they cannot be individually mapped.
@@ -9830,7 +9830,7 @@ Map symbol: ISOM 208</source>
     <message>
         <source>|D| Boulder cluster</source>
         <comment>Name of symbol 2.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Grupa kamenih blokova</translation>
     </message>
     <message>
         <source>A small distinct group of boulders so closely clustered together that they cannot be individually mapped.
@@ -9842,7 +9842,7 @@ Map symbol: ISOM 209</source>
     <message>
         <source>|D| Stony ground</source>
         <comment>Name of symbol 2.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Kamenito područje</translation>
     </message>
     <message>
         <source>An area covered with many small stones or rocks.
@@ -9854,7 +9854,7 @@ Map symbol: ISOM 210</source>
     <message>
         <source>|D| Bare rock</source>
         <comment>Name of symbol 2.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Kamena ploča</translation>
     </message>
     <message>
         <source>A runnable area of rock with no earth or vegetation cover.
@@ -9866,7 +9866,7 @@ Map symbol: ISOM 212</source>
     <message>
         <source>|D| Narrow passage</source>
         <comment>Name of symbol 2.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Tijesan prolaz</translation>
     </message>
     <message>
         <source>A gap between two cliffs or rock faces that face each other.</source>
@@ -9876,7 +9876,7 @@ Map symbol: ISOM 212</source>
     <message>
         <source>|D| Lake</source>
         <comment>Name of symbol 3.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Jezero</translation>
     </message>
     <message>
         <source>A high point. Shown on the map with contour lines.
@@ -9888,7 +9888,7 @@ Map symbol: ISOM 301</source>
     <message>
         <source>|D| Pond</source>
         <comment>Name of symbol 3.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Bara</translation>
     </message>
     <message>
         <source>A small area of water.
@@ -9900,7 +9900,7 @@ Map symbol: ISOM 302</source>
     <message>
         <source>|D| Waterhole</source>
         <comment>Name of symbol 3.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Vodena rupa</translation>
     </message>
     <message>
         <source>A waterholed pit or depression.
@@ -9912,7 +9912,7 @@ Map symbol: ISOM 303</source>
     <message>
         <source>|D| River, Stream, Watercourse</source>
         <comment>Name of symbol 3.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Rijeka, potok, vodeni tok</translation>
     </message>
     <message>
         <source>A natural or artificial watercourse with either moving or standing water.
@@ -9924,7 +9924,7 @@ Map symbols: ISOM 304, 305, 306</source>
     <message>
         <source>|D| Minor water channel, Ditch</source>
         <comment>Name of symbol 3.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Vodeni jarak</translation>
     </message>
     <message>
         <source>A natural or man made minor water channel which may contain water only intermittently.
@@ -9936,7 +9936,7 @@ Map symbol: ISOM 307</source>
     <message>
         <source>|D| Narrow marsh</source>
         <comment>Name of symbol 3.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Močvarni trag</translation>
     </message>
     <message>
         <source>A narrow marsh or trickle of water, too narrow to be shown on the map with the marsh symbol.
@@ -9948,7 +9948,7 @@ Map symbol: ISOM 308</source>
     <message>
         <source>|D| Marsh</source>
         <comment>Name of symbol 3.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Močvara</translation>
     </message>
     <message>
         <source>A permanently wet area with marsh vegetation.
@@ -9960,7 +9960,7 @@ Map symbols: ISOM 309, 310, 311</source>
     <message>
         <source>|D| Firm ground in marsh</source>
         <comment>Name of symbol 3.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Čvrsto tlo u močvari</translation>
     </message>
     <message>
         <source>A non-marshy area within a marsh, or between two marshes.
@@ -9972,7 +9972,7 @@ Map symbols: ISOM 309, 310, 311</source>
     <message>
         <source>|D| Well</source>
         <comment>Name of symbol 3.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Bunar</translation>
     </message>
     <message>
         <source>A shaft containing water or a captive spring, clearly visible on the ground. Often with some form of man-made surround.
@@ -9984,7 +9984,7 @@ Map symbol: ISOM 312</source>
     <message>
         <source>|D| Spring</source>
         <comment>Name of symbol 3.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Izvor</translation>
     </message>
     <message>
         <source>The source of a watercourse with a distinct outflow.
@@ -9996,7 +9996,7 @@ Map symbol: ISOM 313</source>
     <message>
         <source>|D| Water tank, Water trough</source>
         <comment>Name of symbol 3.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Rezervoar</translation>
     </message>
     <message>
         <source>A man made water container.</source>
@@ -10006,7 +10006,7 @@ Map symbol: ISOM 313</source>
     <message>
         <source>|D| Open land</source>
         <comment>Name of symbol 4.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Otvoreno zemljište</translation>
     </message>
     <message>
         <source>An area with no trees. Grassland, a meadow or a field. Also heath or moorland.
@@ -10018,7 +10018,7 @@ Map symbols: ISOM 401, 403</source>
     <message>
         <source>|D| Semi-open land</source>
         <comment>Name of symbol 4.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Poluotvoreno zemljište</translation>
     </message>
     <message>
         <source>An area of open land with scattered trees or bushes.
@@ -10030,7 +10030,7 @@ Map symbols: ISOM 402, 404</source>
     <message>
         <source>|D| Forest corner</source>
         <comment>Name of symbol 4.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Rub šume</translation>
     </message>
     <message>
         <source>The corner or tip of a forested area projecting into open land.</source>
@@ -10040,7 +10040,7 @@ Map symbols: ISOM 402, 404</source>
     <message>
         <source>|D| Clearing</source>
         <comment>Name of symbol 4.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Čistina</translation>
     </message>
     <message>
         <source>A small area of land free from trees within the forest.
@@ -10052,7 +10052,7 @@ Map symbols: ISOM 401, 403</source>
     <message>
         <source>|D| Thicket</source>
         <comment>Name of symbol 4.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Gustiš</translation>
     </message>
     <message>
         <source>A small area of forest where the tree cover or undergrowth is so dense that it is difficult to pass.
@@ -10064,7 +10064,7 @@ Map symbols: ISOM 408, 410</source>
     <message>
         <source>|D| Linear thicket</source>
         <comment>Name of symbol 4.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Linijski gustiš</translation>
     </message>
     <message>
         <source>A man-made line of trees or bushes that is difficult to cross.
@@ -10076,7 +10076,7 @@ Map symbol: ISOM 410</source>
     <message>
         <source>|D| Vegetation boundary</source>
         <comment>Name of symbol 4.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Granica vegetacije</translation>
     </message>
     <message>
         <source>A distinct boundary between different types of trees or vegetation.
@@ -10088,7 +10088,7 @@ Map symbol: ISOM 416</source>
     <message>
         <source>|D| Copse</source>
         <comment>Name of symbol 4.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Skupina drveća</translation>
     </message>
     <message>
         <source>A small area of trees in open ground.
@@ -10100,7 +10100,7 @@ Map symbols: ISOM 405, 406</source>
     <message>
         <source>|D| Distinctive tree</source>
         <comment>Name of symbol 4.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Karakteristično drvo</translation>
     </message>
     <message>
         <source>An unusual or distinctive tree in either open land or forest; frequently information is also given as to its type.</source>
@@ -10110,7 +10110,7 @@ Map symbols: ISOM 405, 406</source>
     <message>
         <source>|D| Tree stump, Root stock</source>
         <comment>Name of symbol 4.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Panj</translation>
     </message>
     <message>
         <source>The stump of a tree. The upturned root of a fallen tree, with or without the trunk.</source>
@@ -10120,7 +10120,7 @@ Map symbols: ISOM 405, 406</source>
     <message>
         <source>|D| Road</source>
         <comment>Name of symbol 5.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Cesta</translation>
     </message>
     <message>
         <source>A metalled/asphalt surfaced or dirt road, suitable for vehicles in normal weather conditions.
@@ -10132,7 +10132,7 @@ Map symbols: ISOM 501, 502, 503, 504</source>
     <message>
         <source>|D| Track / Path</source>
         <comment>Name of symbol 5.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Put</translation>
     </message>
     <message>
         <source>A visible route made by people or animals. Tracks may be driven by rugged vehicles.
@@ -10144,7 +10144,7 @@ Map symbols: ISOM 505, 506, 507, 508</source>
     <message>
         <source>|D| Ride</source>
         <comment>Name of symbol 5.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Prosjeka</translation>
     </message>
     <message>
         <source>A clearly visible linear break in the forest which does not have a distinct path along it.
@@ -10156,7 +10156,7 @@ Map symbol: ISOM 509</source>
     <message>
         <source>|D| Bridge</source>
         <comment>Name of symbol 5.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Most</translation>
     </message>
     <message>
         <source>A crossing point over a watercourse, or other linear feature.
@@ -10168,7 +10168,7 @@ Map symbols: ISOM 512, 513</source>
     <message>
         <source>|D| Power line</source>
         <comment>Name of symbol 5.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Dalekovod</translation>
     </message>
     <message>
         <source>A power or telephone line, cableway or ski lift.
@@ -10180,7 +10180,7 @@ Map symbols: ISOM 516, 517</source>
     <message>
         <source>|D| Power line pylon</source>
         <comment>Name of symbol 5.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Stup dalekovoda</translation>
     </message>
     <message>
         <source>A support for power or telephone line, cableway or ski lift.
@@ -10192,7 +10192,7 @@ Map symbols: ISOM 516, 517</source>
     <message>
         <source>|D| Tunnel</source>
         <comment>Name of symbol 5.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Tunel</translation>
     </message>
     <message>
         <source>A way under roads, railways, etc.
@@ -10204,7 +10204,7 @@ Map symbol: ISOM 518</source>
     <message>
         <source>|D| Stone wall</source>
         <comment>Name of symbol 5.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Kameni zid</translation>
     </message>
     <message>
         <source>A stone boundary wall or stone faced bank. Used with symbol 8.11 to indicate a ruined stone wall.
@@ -10216,7 +10216,7 @@ Map symbols: ISOM 519, 520, 521</source>
     <message>
         <source>|D| Fence</source>
         <comment>Name of symbol 5.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Ograda</translation>
     </message>
     <message>
         <source>A wire or wooden boundary. Used with symbol 8.11 to indicate a ruined fence.
@@ -10228,7 +10228,7 @@ Map symbols: ISOM 522, 523, 524</source>
     <message>
         <source>|D| Crossing point</source>
         <comment>Name of symbol 5.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Prijelaz</translation>
     </message>
     <message>
         <source>A way through or over a wall, fence, or pipeline, including a gate or stile.
@@ -10240,7 +10240,7 @@ Map symbol: ISOM 525</source>
     <message>
         <source>|D| Building</source>
         <comment>Name of symbol 5.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Građevina</translation>
     </message>
     <message>
         <source>A standing brick, wood or stone structure.
@@ -10252,7 +10252,7 @@ Map symbol: ISOM 526</source>
     <message>
         <source>|D| Paved area</source>
         <comment>Name of symbol 5.12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Popločena površina</translation>
     </message>
     <message>
         <source>An area of hard standing used for parking or other purposes.
@@ -10264,7 +10264,7 @@ Map symbol: ISOM 529</source>
     <message>
         <source>|D| Ruin</source>
         <comment>Name of symbol 5.13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Ruševina</translation>
     </message>
     <message>
         <source>The remains of a building that has fallen down.
@@ -10276,7 +10276,7 @@ Map symbol: ISOM 530</source>
     <message>
         <source>|D| Pipeline</source>
         <comment>Name of symbol 5.14</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Cjevovod</translation>
     </message>
     <message>
         <source>A pipeline (gas, water, oil, etc.) above ground level.
@@ -10288,7 +10288,7 @@ Map symbols: ISOM 533, 534</source>
     <message>
         <source>|D| Tower</source>
         <comment>Name of symbol 5.15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Toranj</translation>
     </message>
     <message>
         <source>A tall metal, wooden or brick structure, usually built for forest observation.
@@ -10300,7 +10300,7 @@ Map symbols: ISOM 535, 536</source>
     <message>
         <source>|D| Shooting platform</source>
         <comment>Name of symbol 5.16</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Čeka</translation>
     </message>
     <message>
         <source>A structure attached to a tree where a marksman or observer can sit.
@@ -10312,7 +10312,7 @@ Map symbol: ISOM 536</source>
     <message>
         <source>|D| Boundary stone, Cairn</source>
         <comment>Name of symbol 5.17</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Granični kamen, obilježje</translation>
     </message>
     <message>
         <source>A man made stone or pile of stones. A cairn, memorial stone, boundary stone or trigonometric point.
@@ -10324,7 +10324,7 @@ Map symbol: ISOM 537</source>
     <message>
         <source>|D| Fodder rack</source>
         <comment>Name of symbol 5.18</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Hranilica</translation>
     </message>
     <message>
         <source>A construction for holding feed for animals.
@@ -10336,7 +10336,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Charcoal burning ground</source>
         <comment>Name of symbol 5.19</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Ugljenište</translation>
     </message>
     <message>
         <source>The clear remains of an area where charcoal was burned. A small level man made area on a slope. (A platform).</source>
@@ -10346,7 +10346,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Monument or Statue</source>
         <comment>Name of symbol 5.20</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Spomenik</translation>
     </message>
     <message>
         <source>A monument, memorial or statue.</source>
@@ -10356,7 +10356,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Building pass through</source>
         <comment>Name of symbol 5.23</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Prolaz kroz građevinu</translation>
     </message>
     <message>
         <source>An arcade, indoor passage or route through a building.</source>
@@ -10366,7 +10366,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Stairway</source>
         <comment>Name of symbol 5.24</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Stepenice</translation>
     </message>
     <message>
         <source>A stairway of at least two steps.</source>
@@ -10376,7 +10376,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Special item</source>
         <comment>Name of symbol 6.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Poseban objekt</translation>
     </message>
     <message>
         <source>If used, an explanation of its meaning must be supplied to competitors in the pre-race information.</source>
@@ -10386,7 +10386,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Special item</source>
         <comment>Name of symbol 6.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Poseban objekt</translation>
     </message>
     <message>
         <source>If used, an explanation of its meaning must be supplied to competitors in the pre-race information.</source>
@@ -10396,7 +10396,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>|D| Country Specific features (template)</source>
         <comment>Name of symbol 7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|D| Posebni detalji u pojedinim državama (predložak)</translation>
     </message>
     <message>
         <source>It is not generally recommended to introduce local symbols. If local symbols are used then at events likely to attract an international entry information about them should be supplied to competitors in the pre-race details.
@@ -10408,7 +10408,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Low</source>
         <comment>Name of symbol 8.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Nisko</translation>
     </message>
     <message>
         <source>Where the control feature is particularly low or flat at but this is not indicated on the map; e.g. Hill, low.</source>
@@ -10418,7 +10418,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Shallow</source>
         <comment>Name of symbol 8.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Plitko</translation>
     </message>
     <message>
         <source>Where the control feature is particularly shallow but this is not indicated on the map; e.g. Re-entrant, shallow.</source>
@@ -10428,7 +10428,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Deep</source>
         <comment>Name of symbol 8.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Duboko</translation>
     </message>
     <message>
         <source>Where the control feature is particularly deep but this is not indicated on the map; e.g. Pit, deep.</source>
@@ -10438,7 +10438,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Overgrown</source>
         <comment>Name of symbol 8.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Zarašteno</translation>
     </message>
     <message>
         <source>Where the feature is partially covered in undergrowth or bushes that are not indicated on the map; e.g. Ruin, overgrown.</source>
@@ -10448,7 +10448,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Open</source>
         <comment>Name of symbol 8.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Otvoreno</translation>
     </message>
     <message>
         <source>Where the feature is in an area where the tree cover is less than the surroundings but this is not indicated on the map; e.g. Marsh, open.</source>
@@ -10458,7 +10458,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Rocky, Stony </source>
         <comment>Name of symbol 8.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Kameno </translation>
     </message>
     <message>
         <source>Where the feature is in an area of rocky or stony ground not indicated on the map; e.g. Pit, rocky.</source>
@@ -10468,7 +10468,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Marshy</source>
         <comment>Name of symbol 8.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Močvarno</translation>
     </message>
     <message>
         <source>Where the feature is in an area of marshy ground not indicated on the map; e.g. Re-entrant, marshy.</source>
@@ -10478,7 +10478,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Sandy</source>
         <comment>Name of symbol 8.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Pjeskovito</translation>
     </message>
     <message>
         <source>Where the feature is in an area of sandy ground not indicated on the map; e.g. Spur, sandy.</source>
@@ -10488,7 +10488,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Needle leaved</source>
         <comment>Name of symbol 8.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Crnogorično</translation>
     </message>
     <message>
         <source>Where the tree or trees associated with the control feature have needle shaped leaves; e.g. Distinctive tree, needle leaved.</source>
@@ -10498,7 +10498,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Broad leaved</source>
         <comment>Name of symbol 8.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Bjelogorično</translation>
     </message>
     <message>
         <source>Where the tree or trees associated with the control feature are broad-leaved; e.g. Copse, broad leaved.</source>
@@ -10508,7 +10508,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|E| Ruined</source>
         <comment>Name of symbol 8.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|E| Porušeno</translation>
     </message>
     <message>
         <source>Where the feature has fallen to ground level; e.g. Fence, ruined.</source>
@@ -10518,7 +10518,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|F| Height or Depth</source>
         <comment>Name of symbol 9.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|F| Visina ili dubina</translation>
     </message>
     <message>
         <source>Height or Depth of the feature in metres; e.g. 2.6</source>
@@ -10528,7 +10528,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|F| Size</source>
         <comment>Name of symbol 9.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|F| Dimenzija</translation>
     </message>
     <message>
         <source>Horizontal dimensions of the feature in metres; e.g. 8 x 4</source>
@@ -10538,7 +10538,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|F| Slash for height on slope</source>
         <comment>Name of symbol 9.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|F| Visina na padini</translation>
     </message>
     <message>
         <source>Use with text symbol 9.4</source>
@@ -10548,7 +10548,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>|F| Heights of two features, or on slope</source>
         <comment>Name of symbol 9.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|F| Visina dva detalja ili visina na padini</translation>
     </message>
     <message>
         <source>Use this text symbol to give two numbers in different lines.
@@ -10569,7 +10569,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|F| Crossing</source>
         <comment>Name of symbol 10.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|F| Križanje</translation>
     </message>
     <message>
         <source>The point at which two linear features cross. The two features which either cross or meet must be shown in columns |D| and |E|.</source>
@@ -10579,7 +10579,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|F| Junction</source>
         <comment>Name of symbol 10.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|F| Račvanje</translation>
     </message>
     <message>
         <source>The point at which two linear features meet. The two features which either cross or meet must be shown in columns |D| and |E|.</source>
@@ -10589,7 +10589,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| North Side</source>
         <comment>Name of symbol 11.1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10599,7 +10599,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| North east Side</source>
         <comment>Name of symbol 11.1.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10609,7 +10609,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| East Side</source>
         <comment>Name of symbol 11.1.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10619,7 +10619,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| South east Side</source>
         <comment>Name of symbol 11.1.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10629,7 +10629,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| South Side</source>
         <comment>Name of symbol 11.1.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10639,7 +10639,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| South west Side</source>
         <comment>Name of symbol 11.1.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10649,7 +10649,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| West Side</source>
         <comment>Name of symbol 11.1.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10659,7 +10659,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| North west Side</source>
         <comment>Name of symbol 11.1.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadna strana</translation>
     </message>
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
@@ -10669,7 +10669,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>|G| North Edge</source>
         <comment>Name of symbol 11.2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10681,7 +10681,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| North east Edge</source>
         <comment>Name of symbol 11.2.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10693,7 +10693,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| East Edge</source>
         <comment>Name of symbol 11.2.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10705,7 +10705,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| South east Edge</source>
         <comment>Name of symbol 11.2.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10717,7 +10717,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| South Edge</source>
         <comment>Name of symbol 11.2.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10729,7 +10729,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| South west Edge</source>
         <comment>Name of symbol 11.2.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10741,7 +10741,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| West Edge</source>
         <comment>Name of symbol 11.2.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10753,7 +10753,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| North west Edge</source>
         <comment>Name of symbol 11.2.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadni rub</translation>
     </message>
     <message>
         <source>Used where:
@@ -10765,7 +10765,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| North Part</source>
         <comment>Name of symbol 11.3.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10775,7 +10775,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| North east Part</source>
         <comment>Name of symbol 11.3.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10785,7 +10785,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| East Part</source>
         <comment>Name of symbol 11.3.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10795,7 +10795,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| South east Part</source>
         <comment>Name of symbol 11.3.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10805,7 +10805,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| South Part</source>
         <comment>Name of symbol 11.3.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10815,7 +10815,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| South west part</source>
         <comment>Name of symbol 11.3.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10825,7 +10825,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| West Part</source>
         <comment>Name of symbol 11.3.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10835,7 +10835,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| North west Part</source>
         <comment>Name of symbol 11.3.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadni dio</translation>
     </message>
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
@@ -10845,7 +10845,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>|G| North Corner (inside)</source>
         <comment>Name of symbol 11.4.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10858,7 +10858,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North east Corner (inside)</source>
         <comment>Name of symbol 11.4.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10871,7 +10871,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| East Corner (inside)</source>
         <comment>Name of symbol 11.4.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10884,7 +10884,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South east Corner (inside)</source>
         <comment>Name of symbol 11.4.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10897,7 +10897,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South Corner (inside)</source>
         <comment>Name of symbol 11.4.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10910,7 +10910,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South west Corner (inside)</source>
         <comment>Name of symbol 11.4.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10923,7 +10923,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| West Corner (inside)</source>
         <comment>Name of symbol 11.4.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10936,7 +10936,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North west Corner (inside)</source>
         <comment>Name of symbol 11.4.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadni kut (unutarnji)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10949,7 +10949,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North Corner (outside)</source>
         <comment>Name of symbol 11.5.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10962,7 +10962,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North east Corner (outside)</source>
         <comment>Name of symbol 11.5.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10975,7 +10975,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| East Corner (outside)</source>
         <comment>Name of symbol 11.5.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -10988,7 +10988,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South east Corner (outside)</source>
         <comment>Name of symbol 11.5.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -11001,7 +11001,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South Corner (outside)</source>
         <comment>Name of symbol 11.5.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -11014,7 +11014,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South west Corner (outside)</source>
         <comment>Name of symbol 11.5.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -11027,7 +11027,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| West Corner (outside)</source>
         <comment>Name of symbol 11.5.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -11040,7 +11040,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North west Corner (outside)</source>
         <comment>Name of symbol 11.5.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadni kut (vanjski)</translation>
     </message>
     <message>
         <source>Used where:
@@ -11053,7 +11053,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North Tip</source>
         <comment>Name of symbol 11.6.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11063,7 +11063,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North east Tip</source>
         <comment>Name of symbol 11.6.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11073,7 +11073,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| East Tip</source>
         <comment>Name of symbol 11.6.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11083,7 +11083,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South east Tip</source>
         <comment>Name of symbol 11.6.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11093,7 +11093,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South Tip</source>
         <comment>Name of symbol 11.6.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11103,7 +11103,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South west Tip</source>
         <comment>Name of symbol 11.6.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11113,7 +11113,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| West Tip</source>
         <comment>Name of symbol 11.6.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11123,7 +11123,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North west Tip</source>
         <comment>Name of symbol 11.6.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadni vrh</translation>
     </message>
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
@@ -11133,7 +11133,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Bend</source>
         <comment>Name of symbol 11.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zavoj</translation>
     </message>
     <message>
         <source>Used where a linear feature makes a smooth change of direction; e.g. Path bend; River bend.</source>
@@ -11143,7 +11143,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North End</source>
         <comment>Name of symbol 11.8.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11153,7 +11153,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North east End</source>
         <comment>Name of symbol 11.8.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11163,7 +11163,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| East End</source>
         <comment>Name of symbol 11.8.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11173,7 +11173,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South east End</source>
         <comment>Name of symbol 11.8.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11183,7 +11183,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South End</source>
         <comment>Name of symbol 11.8.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11193,7 +11193,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South west End</source>
         <comment>Name of symbol 11.8.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11203,7 +11203,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| West End</source>
         <comment>Name of symbol 11.8.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11213,7 +11213,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North west End</source>
         <comment>Name of symbol 11.8.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadni kraj</translation>
     </message>
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
@@ -11223,7 +11223,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Upper Part</source>
         <comment>Name of symbol 11.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Gornji dio</translation>
     </message>
     <message>
         <source>Where the feature extends over two or more contours and the control is located near the top; e.g. Erosion Gully, upper part.</source>
@@ -11233,7 +11233,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Lower Part</source>
         <comment>Name of symbol 11.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Donji dio</translation>
     </message>
     <message>
         <source>Where the feature extends over two or more contours and the control is located near the bottom; e.g. Re-entrant, lower part.</source>
@@ -11243,7 +11243,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Top</source>
         <comment>Name of symbol 11.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Na vrhu</translation>
     </message>
     <message>
         <source>Where the control is located at the highest point of the feature and this is not the usual location; e.g. Cliff, top.</source>
@@ -11253,7 +11253,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Beneath</source>
         <comment>Name of symbol 11.12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Ispod</translation>
     </message>
     <message>
         <source>Where the control is located underneath the feature; e.g. Pipeline, beneath.</source>
@@ -11263,7 +11263,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Foot (no direction)</source>
         <comment>Name of symbol 11.13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Podnožje (bez smjera)</translation>
     </message>
     <message>
         <source>Where the control is located at the lower junction of the slope of the feature and the surface of the surrounding area; e.g. Earth bank, foot.</source>
@@ -11273,7 +11273,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North Foot</source>
         <comment>Name of symbol 11.14.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11283,7 +11283,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North east Foot</source>
         <comment>Name of symbol 11.14.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeveroistočno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11293,7 +11293,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| East Foot</source>
         <comment>Name of symbol 11.14.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Istočno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11303,7 +11303,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South east Foot</source>
         <comment>Name of symbol 11.14.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugoistočno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11313,7 +11313,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South Foot</source>
         <comment>Name of symbol 11.14.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Južno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11323,7 +11323,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| South west Foot</source>
         <comment>Name of symbol 11.14.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Jugozapadno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11333,7 +11333,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| West Foot</source>
         <comment>Name of symbol 11.14.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Zapadno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11343,7 +11343,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| North west Foot</source>
         <comment>Name of symbol 11.14.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Sjeverozapadno podnožje</translation>
     </message>
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
@@ -11353,7 +11353,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Between</source>
         <comment>Name of symbol 11.15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Između</translation>
     </message>
     <message>
         <source>Where the control is located between two features; e.g. Between thickets; Between boulder and knoll. The two features which the control is between must be shown separately in columns |D| and |E|.</source>
@@ -11363,7 +11363,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| First aid post</source>
         <comment>Name of symbol 12.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Prva pomoć</translation>
     </message>
     <message>
         <source>Control site where First aid is available.</source>
@@ -11373,7 +11373,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Refreshment point</source>
         <comment>Name of symbol 12.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Osvježenje</translation>
     </message>
     <message>
         <source>Control site where Refreshments are available.</source>
@@ -11383,7 +11383,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Radio or TV control</source>
         <comment>Name of symbol 12.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Radio ili TV kontrola</translation>
     </message>
     <message>
         <source>Location of a Radio or TV control.</source>
@@ -11393,7 +11393,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>|G| Control check</source>
         <comment>Name of symbol 12.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">|G| Živa kontrola</translation>
     </message>
     <message>
         <source>Manned control site where the control card is checked.</source>
@@ -11403,7 +11403,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Taped Route, away from control</source>
         <comment>Name of symbol 13.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put od kontrolne točke</translation>
     </message>
     <message>
         <source>A marked route is to be followed away from a particular control. Re-emphasises what is shown on the map.</source>
@@ -11413,7 +11413,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Taped Route, between controls</source>
         <comment>Name of symbol 13.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put između kontrolnih točaka</translation>
     </message>
     <message>
         <source>A marked route is to be followed between controls. Re-emphasises what is shown on the map.</source>
@@ -11423,7 +11423,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Mandatory crossing point</source>
         <comment>Name of symbol 13.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obavezan prijelaz</translation>
     </message>
     <message>
         <source>Mandatory crossing points (or points) between two controls. Re-emphasises what is shown on the map.</source>
@@ -11433,7 +11433,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Mandatory passage through out of bounds area</source>
         <comment>Name of symbol 13.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obavezan prolaz kroz zabranjeno područje</translation>
     </message>
     <message>
         <source>Mandatory route between two controls. Re-emphasises what is shown on the map.</source>
@@ -11443,7 +11443,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Taped Route from Control to Map Exchange</source>
         <comment>Name of symbol 13.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put od kontrolne točke do izmjene karte</translation>
     </message>
     <message>
         <source>At a map exchange, or if a marked route is to be followed from a control to a map exchange, this instruction follows the last control description of the first part of the course.</source>
@@ -11453,7 +11453,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Taped Route from last control to Finish</source>
         <comment>Name of symbol 14.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put od zadnje kontrolne točke do cilja</translation>
     </message>
     <message>
         <source>Mandatory route from the last control to the Finish. Re-emphasises what is shown on the map. Gives the distance from the last control to Finish.</source>
@@ -11463,7 +11463,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Taped Route from finish funnel to Finish</source>
         <comment>Name of symbol 14.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put od ciljnog koridora do cilja</translation>
     </message>
     <message>
         <source>The competitor has to navigate from the last control to finish funnel, and then follow tapes. Gives the distance from the last control to Finish.</source>
@@ -11473,7 +11473,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Navigation from last control to Finish (no Taped Route)</source>
         <comment>Name of symbol 14.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Orijentiranje od zadnje kontrolne točke do cilja (bez označenog puta)</translation>
     </message>
     <message>
         <source>The competitor has to navigate from the last control to finish. No tapes. Gives the distance from the last control to Finish.</source>
