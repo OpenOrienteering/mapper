@@ -6390,7 +6390,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
         <comment>Description of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 metara. Najmanji zavoj izohipse iznosi 0,25 mm od sredine do sredine linija.</translation>
     </message>
     <message>
         <source>Index contour</source>
@@ -6400,7 +6400,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface. Where an index contour coincides with an area of much detail, it may be shown with a normal contour line.</source>
         <comment>Description of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Svaka peta izohipsa crta se debljom linijom. To pomaže pri brzoj procjeni visinske razlike i ukupnog oblika površine terena. Ako glavna izohipsa prolazi područjem s mnogo pojedinosti, može se prikazati običnom izohipsom.</translation>
     </message>
     <message>
         <source>Slope line</source>
@@ -6410,7 +6410,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line, e.g. along the line of a re-entrant or in a depression. They are used only where it is necessary to clarify the direction of slope.</source>
         <comment>Description of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Padnice se mogu crtati na nižoj strani izohipse, npr. duž uvale ili u udubini. Koriste se samo ondje gdje je potrebno pojasniti smjer nagiba.</translation>
     </message>
     <message>
         <source>Contour value</source>
@@ -6430,7 +6430,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
         <comment>Description of symbol 106</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Strmi zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga. Zupci trebaju prikazivati puni opseg kosine, ali se mogu izostaviti ako su dva pokosa blizu jedan drugome. Neprelazne pokose treba crtati simbolom 201 (neprelazni stjenoviti odron). Debljina linije vrlo visokih zemljanih pokosa može biti 0,25 mm.</translation>
     </message>
     <message>
         <source>Earth bank, minimum size</source>
@@ -6440,7 +6440,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
         <comment>Description of symbol 106.0.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Strmi zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga. Zupci trebaju prikazivati puni opseg kosine, ali se mogu izostaviti ako su dva pokosa blizu jedan drugome. Neprelazne pokose treba crtati simbolom 201 (neprelazni stjenoviti odron). Debljina linije vrlo visokih zemljanih pokosa može biti 0,25 mm.</translation>
     </message>
     <message>
         <source>Earth bank, very high</source>
@@ -6450,7 +6450,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>The line width of very high earth banks may be 0.25 mm.</source>
         <comment>Description of symbol 106.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Debljina linije vrlo visokih zemljanih pokosa može biti 0,25 mm.</translation>
     </message>
     <message>
         <source>Earth bank, very high, minimum size</source>
@@ -6460,7 +6460,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>The line width of very high earth banks may be 0.25 mm.</source>
         <comment>Description of symbol 106.1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Debljina linije vrlo visokih zemljanih pokosa može biti 0,25 mm.</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
@@ -6470,7 +6470,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 106.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim simbolom prikazuje se puni opseg širokih zemljanih pokosa.</translation>
     </message>
     <message>
         <source>Earth wall</source>
@@ -6480,7 +6480,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Distinct earth wall. Minimum height is 1 m.</source>
         <comment>Description of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv zemljani nasip. Najmanja visina je 1 m.</translation>
     </message>
     <message>
         <source>Erosion gully</source>
@@ -6490,7 +6490,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>An erosion gully or trench which is too small to be shown by symbol 106 is shown by a single line. The line width reflects the size of the gully. Minimum depth 1 m. The end of the line is pointed.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vododerina ili rov premali da bi se prikazali simbolom 106 prikazuju se jednom linijom. Debljina linije odgovara veličini vododerine. Najmanja dubina 1 m. Kraj linije je šiljast.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
@@ -6500,7 +6500,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
         <comment>Description of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, kamenolom ili zemljani pokos (vidi 106) prikazuje se linijom debljine 0,35 mm i zupcima prema dolje koji prikazuju puni opseg od gornje linije do podnožja. Kod okomitih stijena zupci se mogu izostaviti ako nema dovoljno mjesta, npr. kod uskih prolaza između stjenovitih odrona (prolaz treba nacrtati širok najmanje 0,3 mm). Zupci mogu prelaziti preko površinskog simbola koji prikazuje pojedinosti neposredno ispod stijene. Kada se stijena spušta izravno u vodu, pa je uz rub vode nije moguće zaobići, obalna linija se izostavlja ili zupci trebaju jasno prelaziti preko obalne linije.</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size</source>
@@ -6510,7 +6510,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
         <comment>Description of symbol 201.0.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, kamenolom ili zemljani pokos (vidi 106) prikazuje se linijom debljine 0,35 mm i zupcima prema dolje koji prikazuju puni opseg od gornje linije do podnožja. Kod okomitih stijena zupci se mogu izostaviti ako nema dovoljno mjesta, npr. kod uskih prolaza između stjenovitih odrona (prolaz treba nacrtati širok najmanje 0,3 mm). Zupci mogu prelaziti preko površinskog simbola koji prikazuje pojedinosti neposredno ispod stijene. Kada se stijena spušta izravno u vodu, pa je uz rub vode nije moguće zaobići, obalna linija se izostavlja ili zupci trebaju jasno prelaziti preko obalne linije.</translation>
     </message>
     <message>
         <source>Impassable cliff, no tags</source>
@@ -6520,7 +6520,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm).</source>
         <comment>Description of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kod okomitih stijena zupci se mogu izostaviti ako nema dovoljno mjesta, npr. kod uskih prolaza između stjenovitih odrona (prolaz treba nacrtati širok najmanje 0,3 mm).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
@@ -6530,7 +6530,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Use this symbol to display the full extent of a wide cliff.</source>
         <comment>Description of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim simbolom prikazuje se puni opseg širokog stjenovitog odrona.</translation>
     </message>
     <message>
         <source>Rock pillars/cliffs</source>
@@ -6540,7 +6540,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>In the case of unusual features such as rock pillars or massive cliffs or gigantic boulders, the rocks shall be shown in plan shape without tags.</source>
         <comment>Description of symbol 202</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kod neobičnih objekata kao što su kameni stupovi, masivni stjenoviti odroni ili golemi kameni blokovi, stijene se prikazuju tlocrtnim oblikom bez zubaca.</translation>
     </message>
     <message>
         <source>Boulder</source>
@@ -6550,7 +6550,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A small distinct boulder (minimum height 1 m). Every boulder marked on the map should be immediately identifiable on the ground. To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
         <comment>Description of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali jasno vidljiv kameni blok (najmanje visine 1 m). Svaki kameni blok označen na karti treba se na terenu odmah prepoznati. Kako bi se prikazala razlika između kamenih blokova znatno različite veličine, dopušteno je ovaj simbol povećati za 20 % (promjer 0,5 mm).</translation>
     </message>
     <message>
         <source>Boulder, enlarged</source>
@@ -6560,7 +6560,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
         <comment>Description of symbol 206.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kako bi se prikazala razlika između kamenih blokova znatno različite veličine, dopušteno je ovaj simbol povećati za 20 % (promjer 0,5 mm).</translation>
     </message>
     <message>
         <source>Boulder fields / Stony ground, small</source>
@@ -6570,7 +6570,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Stony or rocky ground which affects going should be shown on the map. The dots should be randomly distributed with density according to the amount of rock. A minimum of three dots should be used.</source>
         <comment>Description of symbol 210</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamenito ili stjenovito tlo koje utječe na prohodnost treba prikazati na karti. Točke treba rasporediti nasumično, gustoćom koja odgovara količini kamenja. Treba koristiti najmanje tri točke.</translation>
     </message>
     <message>
         <source>Boulder fields / Stony ground</source>
@@ -6580,7 +6580,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Stony or rocky ground which affects going should be shown on the map. The dots should be randomly distributed with density according to the amount of rock. A minimum of three dots should be used.</source>
         <comment>Description of symbol 210.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamenito ili stjenovito tlo koje utječe na prohodnost treba prikazati na karti. Točke treba rasporediti nasumično, gustoćom koja odgovara količini kamenja. Treba koristiti najmanje tri točke.</translation>
     </message>
     <message>
         <source>Open sandy ground</source>
@@ -6590,7 +6590,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>An area of soft sandy ground or gravel with no vegetation and where running is slow. Where an area of sandy ground is open but running is good, it is shown as open land (401/402).</source>
         <comment>Description of symbol 211</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje mekanog pjeskovitog tla ili šljunka bez vegetacije na kojem je kretanje sporo. Ako je pjeskovito područje otvoreno, ali dobro prohodno, prikazuje se kao otvoreno zemljište (401/402).</translation>
     </message>
     <message>
         <source>Bare rock</source>
@@ -6600,7 +6600,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A runnable area of rock without earth or vegetation is shown as bare rock. An area of rock covered with grass, moss or other low vegetation is shown as open land (401/402).</source>
         <comment>Description of symbol 212</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prohodno stjenovito područje bez zemlje i vegetacije prikazuje se kao kamena ploča. Stjenovito područje prekriveno travom, mahovinom ili drugom niskom vegetacijom prikazuje se kao otvoreno zemljište (401/402).</translation>
     </message>
     <message>
         <source>Lake</source>
@@ -6612,7 +6612,9 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
 
 Small areas of water should be shown with full colour. Use symbol 302 (&quot;Pond&quot; in ISOM).</source>
         <comment>Description of symbol 301</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Velike vodene površine prikazuju se ovim simbolom (plava 50 %). Boja obalne linije je plava 100 %.
+
+Male vodene površine treba prikazati punom bojom. Koristite simbol 302 (&quot;Bara&quot; u ISOM-u).</translation>
     </message>
     <message>
         <source>Lake, bank line</source>
@@ -6622,7 +6624,7 @@ Small areas of water should be shown with full colour. Use symbol 302 (&quot;Pon
     <message>
         <source>A black bank line indicates that the feature cannot be crossed.</source>
         <comment>Description of symbol 301.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna obalna linija označava da se objekt ne može prijeći.</translation>
     </message>
     <message>
         <source>Lake, with bank line</source>
@@ -6639,7 +6641,9 @@ Small areas of water should be shown with full colour. Use symbol 302 (&quot;Pon
 
 This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lake&quot; in ISMTBOM.</source>
         <comment>Description of symbol 302</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Male vodene površine treba prikazati punom bojom.
+
+U ISOM-u je to simbol &quot;302 Bara&quot;, a u ISMTBOM-u je inačica simbola &quot;301 Jezero&quot;.</translation>
     </message>
     <message>
         <source>Crossable watercourse</source>
@@ -6649,7 +6653,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A crossable watercourse, minimum 2 m wide. The width of watercourses over 5 m wide should be shown to scale.</source>
         <comment>Description of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni vodeni tok, širok najmanje 2 m. Širinu vodenih tokova širih od 5 m treba prikazati u mjerilu.</translation>
     </message>
     <message>
         <source>Crossable small watercourse</source>
@@ -6659,7 +6663,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A crossable watercourse (including a major drainage ditch) less than 2 m wide. For better legibility a ditch in a marsh should be drawn as a crossable watercourse (305).</source>
         <comment>Description of symbol 306</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni vodeni tok (uključujući veći odvodni kanal) uži od 2 m. Radi bolje čitljivosti jarak u močvari treba crtati kao prelazni vodeni tok (305).</translation>
     </message>
     <message>
         <source>Minor water channel</source>
@@ -6669,7 +6673,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A natural or man-made minor water channel which may contain water only intermittently.</source>
         <comment>Description of symbol 307</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prirodni ili umjetni manji vodeni jarak u kojem voda može teći samo povremeno.</translation>
     </message>
     <message>
         <source>Uncrossable marsh</source>
@@ -6679,7 +6683,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A marsh which is uncrossable or dangerous for the runner. A blue line surrounds the symbol.</source>
         <comment>Description of symbol 309</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Močvara koja je neprelazna ili opasna za natjecatelja. Simbol je okružen plavom linijom.</translation>
     </message>
     <message>
         <source>Uncrossable marsh, border line</source>
@@ -6699,7 +6703,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A crossable marsh, usually with a distinct edge. The symbol should be combined with vegetation symbols to show runnability and openness. Where a small marsh area should be combined with either 403/404 it is permitted to use 401/402 to improve legibility.</source>
         <comment>Description of symbol 310</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazna močvara, obično s jasno vidljivim rubom. Simbol treba kombinirati sa simbolima vegetacije kako bi se prikazale prohodnost i otvorenost. Ako malo močvarno područje treba kombinirati s 403/404, radi bolje čitljivosti dopušteno je koristiti 401/402.</translation>
     </message>
     <message>
         <source>Marsh, minimum size</source>
@@ -6714,7 +6718,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A special small water feature. The definition of the symbol must always be given in the map legend.</source>
         <comment>Description of symbol 314</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Poseban mali vodeni objekt. Značenje simbola uvijek mora biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Open land</source>
@@ -6724,7 +6728,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Cultivated land, fields, meadows, grassland, etc. without trees, offering easy running. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
         <comment>Description of symbol 401</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obrađeno zemljište, polja, livade, pašnjaci i sl. bez drveća, lako prohodni. Ako žute površine postanu prevladavajuće, umjesto pune žute može se koristiti raster (75 %).</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
@@ -6734,7 +6738,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Meadows with scattered trees or bushes, with grass or similar ground cover offering easy running. Areas smaller than 10 mm at the maps scale are shown as open land (401). Individual trees may be added (418, 419, 420). If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
         <comment>Description of symbol 402</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Livade s raštrkanim drvećem ili grmljem, s travom ili sličnim pokrovom tla, lako prohodne. Područja manja od 10 mm u mjerilu karte prikazuju se kao otvoreno zemljište (401). Mogu se dodati pojedinačna stabla (418, 419, 420). Ako žute površine postanu prevladavajuće, umjesto pune žute može se koristiti raster (75 %).</translation>
     </message>
     <message>
         <source>Rough open land</source>
@@ -6744,7 +6748,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Heath, moorland, felled areas, newly planted areas (trees lower than ca. 1 m) or other generally open land with rough ground vegetation, heather or tall grass. Symbol 403 may be combined with symbols 407 and 409 to show reduced runnability.</source>
         <comment>Description of symbol 403</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vrištine, tresetišta, sječine, novo zasađena područja (stabla niža od oko 1 m) ili drugo uglavnom otvoreno zemljište s grubom prizemnom vegetacijom, vrijeskom ili visokom travom. Simbol 403 može se kombinirati sa simbolima 407 i 409 kako bi se prikazala smanjena prohodnost.</translation>
     </message>
     <message>
         <source>Rough open land with scattered trees</source>
@@ -6754,7 +6758,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Where there are scattered trees in rough open land, areas of white (or green) should appear in the tone. Such an area may be generalised by using a regular pattern of large white dots in the yellow screen. Areas smaller than 16 mm in the maps scale are shown as rough open land (403). Individual trees may be added (418, 419, 420).</source>
         <comment>Description of symbol 404</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako na grubom otvorenom zemljištu ima raštrkanog drveća, u tonu se trebaju pojaviti bijela (ili zelena) područja. Takvo područje može se generalizirati pravilnim uzorkom velikih bijelih točaka u žutom rasteru. Područja manja od 16 mm u mjerilu karte prikazuju se kao grubo otvoreno zemljište (403). Mogu se dodati pojedinačna stabla (418, 419, 420).</translation>
     </message>
     <message>
         <source>Forest: good visibility</source>
@@ -6764,7 +6768,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Typically open forest for the particular type of terrain. Wherever a part of the forest is too dense to be traversed pushing or carrying a bicycle, no white should appear on the map.</source>
         <comment>Description of symbol 405</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Tipična otvorena šuma za određenu vrstu terena. Gdje god je dio šume pregust da bi se kroz njega prošlo gurajući ili noseći bicikl, na karti ne treba biti bijele boje.</translation>
     </message>
     <message>
         <source>Forest: reduced visibility</source>
@@ -6774,7 +6778,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>An area with dense trees (low visibility) which reduces the speed of traversing the forest pushing or carrying a bicycle significantly or even makes it impossible to traverse.</source>
         <comment>Description of symbol 406</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s gustim drvećem (slaba vidljivost) koje znatno usporava ili čak onemogućuje prolazak kroz šumu gurajući ili noseći bicikl.</translation>
     </message>
     <message>
         <source>Orchard</source>
@@ -6784,7 +6788,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Land planted with fruit trees or bushes. The dot lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
         <comment>Description of symbol 412</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljište zasađeno voćkama ili grmljem. Nizovi točaka mogu biti usmjereni tako da prikazuju smjer sadnje. Ako žute površine postanu prevladavajuće, umjesto pune žute može se koristiti raster (75 %).</translation>
     </message>
     <message>
         <source>Vineyard</source>
@@ -6794,7 +6798,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The green lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
         <comment>Description of symbol 413</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zelene linije mogu biti usmjerene tako da prikazuju smjer sadnje. Ako žute površine postanu prevladavajuće, umjesto pune žute može se koristiti raster (75 %).</translation>
     </message>
     <message>
         <source>Special vegetation feature</source>
@@ -6804,7 +6808,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
         <comment>Description of symbol 418</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Simboli 418, 419 i 420 mogu se koristiti za posebne male vegetacijske objekte. Značenje simbola mora u svakom slučaju biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Special vegetation feature</source>
@@ -6814,7 +6818,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
         <comment>Description of symbol 419</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Simboli 418, 419 i 420 mogu se koristiti za posebne male vegetacijske objekte. Značenje simbola mora u svakom slučaju biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Special vegetation feature</source>
@@ -6824,7 +6828,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
         <comment>Description of symbol 420</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Simboli 418, 419 i 420 mogu se koristiti za posebne male vegetacijske objekte. Značenje simbola mora u svakom slučaju biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Motorway</source>
@@ -6834,7 +6838,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A road with two carriageways. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
         <comment>Description of symbol 501.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta s dva kolnika. Širinu simbola treba crtati u mjerilu, ali ne manju od najmanje širine. Vanjske granične linije mogu se zamijeniti simbolima 519, 521, 522 ili 524 ako je ograda ili zid toliko blizu ruba autoceste da ih praktički nije moguće prikazati zasebnim simbolom. Prostor između crnih linija mora biti ispunjen smeđom bojom (50 %). Cesta u izgradnji može se prikazati isprekidanim linijama.</translation>
     </message>
     <message>
         <source>Major road, minimum width</source>
@@ -6844,7 +6848,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Road wider than 5m. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
         <comment>Description of symbol 502</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta šira od 5 m. Širinu simbola treba crtati u mjerilu, ali ne manju od najmanje širine. Vanjske granične linije mogu se zamijeniti simbolima 519, 521, 522 ili 524 ako je ograda ili zid toliko blizu ruba ceste da ih praktički nije moguće prikazati zasebnim simbolom. Prostor između crnih linija mora biti ispunjen smeđom bojom (50 %). Cesta u izgradnji može se prikazati isprekidanim linijama.</translation>
     </message>
     <message>
         <source>Minor road</source>
@@ -6854,7 +6858,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Road 3-5 m wide. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
         <comment>Description of symbol 503</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta široka 3–5 m. Prostor između crnih linija mora biti ispunjen smeđom bojom (50 %). Cesta u izgradnji može se prikazati isprekidanim linijama.</translation>
     </message>
     <message>
         <source>Track: fast riding</source>
@@ -6864,7 +6868,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A track with stabilised surface, at least 1.5 m wide. Forest road or well-maintained track with no obstacles. Speed 75-100 %.</source>
         <comment>Description of symbol 831</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Široki put s učvršćenom podlogom, širok najmanje 1,5 m. Šumska cesta ili dobro održavan put bez prepreka. Brzina 75–100 %.</translation>
     </message>
     <message>
         <source>Path: fast riding</source>
@@ -6874,7 +6878,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Well-maintained path narrower than 1.5 m wide. Smooth, clean path with no erosion or obstacles. Speed 75-100 %.</source>
         <comment>Description of symbol 832</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dobro održavan uski put, uži od 1,5 m. Gladak, čist put bez erozije i prepreka. Brzina 75–100 %.</translation>
     </message>
     <message>
         <source>Track: medium riding</source>
@@ -6884,7 +6888,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A track at least 1.5 m wide with some reduction in speed with the possibility of small obstacles such as stones, rocks, ruts, grass, sand or mud. Speed 50-75 %.</source>
         <comment>Description of symbol 833</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Široki put, širok najmanje 1,5 m, s ponešto smanjenom brzinom i mogućim malim preprekama kao što su kamenje, stijene, kolotečine, trava, pijesak ili blato. Brzina 50–75 %.</translation>
     </message>
     <message>
         <source>Path: medium riding</source>
@@ -6894,7 +6898,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A path narrower than 1.5 m wide with some reduction in speed with the possibility of small obstacles such as stones, rocks, ruts, grass, sand or mud. Speed 50-75 %.</source>
         <comment>Description of symbol 834</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uski put, uži od 1,5 m, s ponešto smanjenom brzinom i mogućim malim preprekama kao što su kamenje, stijene, kolotečine, trava, pijesak ili blato. Brzina 50–75 %.</translation>
     </message>
     <message>
         <source>Track: slow riding</source>
@@ -6904,7 +6908,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A track at least 1.5 m wide, with obstacles that require the riders to choose their way to avoid obstacles such as stones, rocks, ruts, grass, sand or mud. Possibility of rocky surfaces. Pedaling is more difficult, riding is slowed. Skilled/fit riders will pass. Less skilled/fit riders may have to dismount. Speed 25-50 %.</source>
         <comment>Description of symbol 835</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Široki put, širok najmanje 1,5 m, s preprekama zbog kojih vozači moraju birati put kako bi izbjegli kamenje, stijene, kolotečine, travu, pijesak ili blato. Moguće su stjenovite podloge. Okretanje pedala je teže, vožnja je usporena. Vješti/spremni vozači proći će. Manje vješti/spremni vozači možda će morati sići s bicikla. Brzina 25–50 %.</translation>
     </message>
     <message>
         <source>Path: slow riding</source>
@@ -6914,7 +6918,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A path narrower than 1.5 m wide, with sufficient obstacles to require the riders to choose their way to avoid obstacles such as stones, rocks, ruts, grass, sand or mud. Possibility of rocky surfaces. Pedaling is more difficult, riding is slowed. Skilled/fit riders will pass. Less skilled/fit riders may have to dismount. Speed 25-50 %.</source>
         <comment>Description of symbol 836</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uski put, uži od 1,5 m, s dovoljno prepreka da vozači moraju birati put kako bi izbjegli kamenje, stijene, kolotečine, travu, pijesak ili blato. Moguće su stjenovite podloge. Okretanje pedala je teže, vožnja je usporena. Vješti/spremni vozači proći će. Manje vješti/spremni vozači možda će morati sići s bicikla. Brzina 25–50 %.</translation>
     </message>
     <message>
         <source>Track: difficult to ride</source>
@@ -6924,7 +6928,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A track at least 1.5 m wide, with difficult obstacles such as roots, deep sand/mud, erosion or rocky steps. Very slow riding or impossible to ride. Skilled/fit riders may be required to dismount. Speed max 25 %.</source>
         <comment>Description of symbol 837</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Široki put, širok najmanje 1,5 m, s teškim preprekama kao što su korijenje, dubok pijesak/blato, erozija ili stjenovite stepenice. Vrlo spora vožnja ili vožnja nije moguća. I vješti/spremni vozači možda će morati sići s bicikla. Brzina najviše 25 %.</translation>
     </message>
     <message>
         <source>Path: difficult to ride</source>
@@ -6934,7 +6938,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A path less than 1.5 m wide, with difficult obstacles such as roots, deep sand/mud, erosion or rocky steps. Very slow riding or impossible riding. Skilled/fit riders may be required to dismount. Speed max 25 %.</source>
         <comment>Description of symbol 838</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uski put, uži od 1,5 m, s teškim preprekama kao što su korijenje, dubok pijesak/blato, erozija ili stjenovite stepenice. Vrlo spora vožnja ili vožnja nije moguća. I vješti/spremni vozači možda će morati sići s bicikla. Brzina najviše 25 %.</translation>
     </message>
     <message>
         <source>Narrow ride</source>
@@ -6944,7 +6948,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Non-ridable narrow forest rides should be represented.</source>
         <comment>Description of symbol 509.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Treba prikazati uske šumske prosjeke kojima se ne može voziti.</translation>
     </message>
     <message>
         <source>Railway</source>
@@ -6954,7 +6958,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A railway or other kind of railed track (tramway, truckway, etc.).</source>
         <comment>Description of symbol 515</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Željeznička pruga ili druga vrsta tračnica (tramvajska pruga, industrijski kolosijek itd.).</translation>
     </message>
     <message>
         <source>Power line</source>
@@ -6964,7 +6968,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Power line, cableway or skilift. The bars indicate the exact location of the pylons.</source>
         <comment>Description of symbol 516</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dalekovod, žičara ili ski-lift. Poprečne crtice prikazuju točan položaj stupova.</translation>
     </message>
     <message>
         <source>Major power line</source>
@@ -6974,7 +6978,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the powerline.</source>
         <comment>Description of symbol 517</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovodi crtaju se dvostrukom linijom. Razmak između linija može prikazivati širinu dalekovoda.</translation>
     </message>
     <message>
         <source>Tunnel</source>
@@ -6984,7 +6988,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A way under roads, railways, etc. which may be used by the runner. This symbol is used whether or not the tunnel has a track leading to it.</source>
         <comment>Description of symbol 518</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prolaz ispod cesta, pruga i sl. koji natjecatelj smije koristiti. Ovaj se simbol koristi bez obzira na to vodi li do tunela put.</translation>
     </message>
     <message>
         <source>Tunnel, minimum size</source>
@@ -6994,7 +6998,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A way under roads, railways, etc. which may be used by the runner. This symbol is used whether or not the tunnel has a track leading to it.</source>
         <comment>Description of symbol 518.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prolaz ispod cesta, pruga i sl. koji natjecatelj smije koristiti. Ovaj se simbol koristi bez obzira na to vodi li do tunela put.</translation>
     </message>
     <message>
         <source>Stone wall</source>
@@ -7004,7 +7008,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>This stone wall symbol should represent all visible walls. If a stone wall is forbidden to cross, it shall be marked with the symbol 707 (uncrossable boundary).</source>
         <comment>Description of symbol 521</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim simbolom kamenog zida treba prikazati sve vidljive zidove. Ako je kameni zid zabranjeno prijeći, označava se simbolom 707 (neprelazna granica).</translation>
     </message>
     <message>
         <source>High fence</source>
@@ -7014,7 +7018,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A boarded or wire fence higher than ca 1.5 m, not crossable to the average orienteer, eg. deer fence.</source>
         <comment>Description of symbol 524</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Daščana ili žičana ograda viša od oko 1,5 m koju prosječan orijentacist ne može prijeći, npr. ograda protiv divljači.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -7024,7 +7028,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>All ways through or over high fences or walls must be indicated. The symbol may also be used for a gate through or stile over a stone wall (521) or a fence (524) or a pipeline (534).</source>
         <comment>Description of symbol 525</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Svi prolazi kroz visoke ograde ili zidove ili preko njih moraju biti označeni. Simbol se može koristiti i za vrata kroz kameni zid (521) ili ogradu (524) ili ljestve za prelaženje preko njih ili preko cjevovoda (534).</translation>
     </message>
     <message>
         <source>Building</source>
@@ -7034,7 +7038,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.</source>
         <comment>Description of symbol 526</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Građevina se prikazuje svojim tlocrtom koliko to mjerilo dopušta.</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
@@ -7049,7 +7053,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Houses and gardens and other built up areas. Roads, buildings and other significant features within a settlement must be shown. If all buildings cannot be shown, an alternative symbol (black line screen) may be used.</source>
         <comment>Description of symbol 527</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kuće, vrtovi i druga izgrađena područja. Ceste, građevine i drugi značajni objekti unutar naselja moraju biti prikazani. Ako nije moguće prikazati sve građevine, može se koristiti zamjenski simbol (raster crnih linija).</translation>
     </message>
     <message>
         <source>Paved area</source>
@@ -7059,7 +7063,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>An area of hard standing used for parking or other purposes.</source>
         <comment>Description of symbol 529</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s tvrdom podlogom koje se koristi za parkiranje ili u druge svrhe.</translation>
     </message>
     <message>
         <source>Paved area, bounding line</source>
@@ -7079,7 +7083,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A firing range is shown with a special symbol to indicate the need for caution. Associated buildings are individually marked.</source>
         <comment>Description of symbol 531</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Strelište se prikazuje posebnim simbolom kako bi se upozorilo na potreban oprez. Pripadajuće građevine označavaju se pojedinačno.</translation>
     </message>
     <message>
         <source>Grave</source>
@@ -7089,7 +7093,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A distinct grave marked by a stone or shrine. Location is at the centre of gravity of the symbol, which is orientated to north. A cemetery is shown by using grave symbols as space permits.</source>
         <comment>Description of symbol 532</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv grob označen kamenom ili svetištem. Položaj je u težištu simbola, koji je usmjeren prema sjeveru. Groblje se prikazuje simbolima groba koliko to prostor dopušta.</translation>
     </message>
     <message>
         <source>Uncrossable pipeline</source>
@@ -7099,7 +7103,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A pipeline which cannot be crossed. If an uncrossable pipeline is forbidden to cross, it shall be marked with the symbol 707 (uncrossable boundary).</source>
         <comment>Description of symbol 534</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cjevovod koji se ne može prijeći. Ako je neprelazni cjevovod zabranjeno prijeći, označava se simbolom 707 (neprelazna granica).</translation>
     </message>
     <message>
         <source>High tower</source>
@@ -7109,7 +7113,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A high tower or large pylon, standing above the level of the surrounding forest. Location is at the centre of gravity of the symbol.</source>
         <comment>Description of symbol 535</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visoki toranj ili veliki stup koji se uzdiže iznad razine okolne šume. Položaj je u težištu simbola.</translation>
     </message>
     <message>
         <source>Small tower</source>
@@ -7119,7 +7123,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>An obvious shooting platform or seat, or small tower. Location is at the centre of gravity of the symbol.</source>
         <comment>Description of symbol 536</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uočljiva čeka ili mali toranj. Položaj je u težištu simbola.</translation>
     </message>
     <message>
         <source>Fodder rack</source>
@@ -7129,7 +7133,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A fodder rack which is free standing or built on to a tree. Location is at the centre of gravity of the symbol. For land access reasons these may be omitted.</source>
         <comment>Description of symbol 538</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Hranilica, samostojeća ili pričvršćena za stablo. Položaj je u težištu simbola. Zbog pravila o pristupu zemljištu može se izostaviti.</translation>
     </message>
     <message>
         <source>Special man-made feature</source>
@@ -7139,7 +7143,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
         <comment>Description of symbol 539</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim se simbolima prikazuju posebni umjetni objekti. Značenje simbola mora u svakom slučaju biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Special man-made feature</source>
@@ -7149,7 +7153,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
         <comment>Description of symbol 540</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim se simbolima prikazuju posebni umjetni objekti. Značenje simbola mora u svakom slučaju biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Magnetic north line, blue</source>
@@ -7159,7 +7163,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north. At the scale of 1:5000, 1:7500 and 1:10000 the spacing of north lines on the map should be 30 mm, while at the scale of 1:15000 and 1:20000 the spacing on the map should be 20 mm. North lines may be broken where they obscure small features such as boulders, cliffs, stream junctions, and path ends.</source>
         <comment>Description of symbol 601.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linije magnetskog sjevera su linije na karti usmjerene prema magnetskom sjeveru. U mjerilima 1:5000, 1:7500 i 1:10000 razmak linija sjevera na karti treba biti 30 mm, a u mjerilima 1:15000 i 1:20000 razmak na karti treba biti 20 mm. Linije sjevera mogu se prekinuti ondje gdje prekrivaju male objekte kao što su kameni blokovi, stjenoviti odroni, ušća potoka i krajevi putova.</translation>
     </message>
     <message>
         <source>North lines pattern, blue</source>
@@ -7174,7 +7178,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>At least three registration marks must be placed within the frame of a map in a non-symmetrical position. In addition, a colour check should also be possible.</source>
         <comment>Description of symbol 602</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Unutar okvira karte moraju se u nesimetričnom položaju postaviti najmanje tri registracijske oznake. Osim toga, treba biti moguća i provjera boja.</translation>
     </message>
     <message>
         <source>Spot height, dot</source>
@@ -7184,7 +7188,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
         <comment>Description of symbol 603.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visinske kote služe za grubu procjenu visinskih razlika. Visina se navodi zaokružena na cijeli metar. Brojke su usmjerene prema sjeveru. Razine vode navode se bez točke.</translation>
     </message>
     <message>
         <source>Spot height, text</source>
@@ -7194,7 +7198,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
         <comment>Description of symbol 603.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visinske kote služe za grubu procjenu visinskih razlika. Visina se navodi zaokružena na cijeli metar. Brojke su usmjerene prema sjeveru. Razine vode navode se bez točke.</translation>
     </message>
     <message>
         <source>Start</source>
@@ -7204,7 +7208,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The start or map issue point (if not at the start) is shown by an equilateral triangle which points in the direction of the first control. The centre of the triangle shows the precise position of the start point.</source>
         <comment>Description of symbol 701</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Start ili mjesto preuzimanja karte (ako nije na startu) prikazuje se jednakostraničnim trokutom okrenutim prema prvoj kontrolnoj točki. Središte trokuta prikazuje točan položaj startne točke.</translation>
     </message>
     <message>
         <source>Control point</source>
@@ -7214,7 +7218,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The control points are shown with circles. The centre of the circle shows the precise position of the feature. Sections of circles should be omitted to leave important detail showing.</source>
         <comment>Description of symbol 702</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolne točke prikazuju se kružnicama. Središte kružnice prikazuje točan položaj objekta. Dijelove kružnica treba izostaviti kako bi važne pojedinosti ostale vidljive.</translation>
     </message>
     <message>
         <source>Control point with focus point (in MTBO maps)</source>
@@ -7224,7 +7228,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The focus point (i.e. the point in the centre of a control circle) can be used when it is necessary to clarify the exact position of a control for instance in a dense track network. The focus point shall be used in case of necessity when the exact position of a control is not clear. A focus point helps to specify the exact track where a control is situated.</source>
         <comment>Description of symbol 840</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Fokusna točka (tj. točka u središtu kružnice kontrolne točke) može se koristiti kada je potrebno pojasniti točan položaj kontrolne točke, npr. u gustoj mreži putova. Fokusna točka koristi se po potrebi, kada točan položaj kontrolne točke nije jasan. Fokusna točka pomaže odrediti točan put na kojem se kontrolna točka nalazi.</translation>
     </message>
     <message>
         <source>Control number</source>
@@ -7234,7 +7238,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
         <comment>Description of symbol 703</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Broj kontrolne točke postavlja se blizu kružnice kontrolne točke tako da ne prekriva važne pojedinosti. Brojevi su usmjereni prema sjeveru.</translation>
     </message>
     <message>
         <source>Line</source>
@@ -7244,7 +7248,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Where controls are to be visited in order, the start, control points and finish are joined together by straight lines. Sections of lines should be omitted to leave important detail showing.</source>
         <comment>Description of symbol 704</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada se kontrolne točke obilaze zadanim redom, start, kontrolne točke i cilj spajaju se ravnim linijama. Dijelove linija treba izostaviti kako bi važne pojedinosti ostale vidljive.</translation>
     </message>
     <message>
         <source>Marked route</source>
@@ -7254,7 +7258,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A marked route is shown on the map with a dashed line. If the symbol is used instead of symbol 704 before or after a control, it represents an obligatory route for the competitors. The symbol can also be used in areas where off-track riding is forbidden to represent allowed routes that are marked in the terrain.</source>
         <comment>Description of symbol 705</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put prikazuje se na karti isprekidanom linijom. Ako se simbol koristi umjesto simbola 704 prije ili nakon kontrolne točke, predstavlja obavezan put za natjecatelje. Simbol se može koristiti i na područjima na kojima je vožnja izvan putova zabranjena, za prikaz dopuštenih putova označenih na terenu.</translation>
     </message>
     <message>
         <source>Finish</source>
@@ -7264,7 +7268,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The finish is shown by two concentric circles.</source>
         <comment>Description of symbol 706</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cilj se prikazuje dvjema koncentričnim kružnicama.</translation>
     </message>
     <message>
         <source>Uncrossable boundary</source>
@@ -7274,7 +7278,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A boundary which it is not permitted to cross.</source>
         <comment>Description of symbol 707</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granica koju nije dopušteno prijeći.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -7284,7 +7288,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A crossing point through or over a wall or fence, or across a road or railway or through a tunnel or an out-of-bounds area is drawn on the map with two lines curving outwards.</source>
         <comment>Description of symbol 708</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijelaz kroz zid ili ogradu ili preko njih, preko ceste ili pruge, kroz tunel ili zabranjeno područje crta se na karti dvjema linijama zakrivljenima prema van.</translation>
     </message>
     <message>
         <source>Out-of-bounds area</source>
@@ -7294,7 +7298,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>An out-of-bounds area is shown with vertical stripes. A bounding line may be drawn. The areas which may be dangerous to competitors shall be presented by this symbol.</source>
         <comment>Description of symbol 709</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje prikazuje se okomitim prugama. Može se nacrtati granična linija. Područja koja mogu biti opasna za natjecatelje prikazuju se ovim simbolom.</translation>
     </message>
     <message>
         <source>Out-of-bounds area, bounding line</source>
@@ -7309,7 +7313,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>A route which is out-of-bounds and forbidden to cross is shown with a zigzag. The zigzag line should be as continuous as possible. If there is a crossing point over the forbidden route, it shall be presented like a gate by two perpendicular lines over the forbidden route. Also a longer crossing section shall be presented clearly on the map by using the perpendicular lines at the end of the zigzag lines.</source>
         <comment>Description of symbol 711.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Put kojim je zabranjeno kretanje i koji je zabranjeno prijeći prikazuje se cik-cak linijom. Cik-cak linija treba biti što neprekinutija. Ako preko zabranjenog puta postoji prijelaz, prikazuje se kao vrata, dvjema okomitim linijama preko zabranjenog puta. I duži dio prijelaza mora biti jasno prikazan na karti okomitim linijama na kraju cik-cak linija.</translation>
     </message>
     <message>
         <source>First aid post</source>
@@ -7319,7 +7323,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The location of a first aid post.</source>
         <comment>Description of symbol 712</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto prve pomoći.</translation>
     </message>
     <message>
         <source>Refreshment point</source>
@@ -7329,7 +7333,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>The location of a refreshment point which is not at a control.</source>
         <comment>Description of symbol 713</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto osvježenja koje nije na kontrolnoj točki.</translation>
     </message>
     <message>
         <source>Dangerous object across tracks or paths, stairs</source>
@@ -7339,7 +7343,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>These barriers must be highly visible on the map and should be overprinted in purple. The symbol should be used for all obstacles that are difficult to cross. For uncrossable barrier, symbol 844 shall be used. This symbol can be used for stairs. There is no particular stair symbol.</source>
         <comment>Description of symbol 843</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Te prepreke moraju biti vrlo uočljive na karti i treba ih otisnuti purpurnom bojom. Simbol treba koristiti za sve prepreke koje je teško prijeći. Za neprelazne prepreke koristi se simbol 844. Ovaj se simbol može koristiti za stepenice. Poseban simbol za stepenice ne postoji.</translation>
     </message>
     <message>
         <source>Uncrossable barrier / forbidden to cross</source>
@@ -7349,7 +7353,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>This symbol can be used for all spots that are forbidden or impossible to pass, e.g. uncrossable barriers; fences or walls that are forbidden or impossible to cross; short sections of roads, tracks or paths that are forbidden to use (for longer sections, symbol 711 shall be used). In spots where two tracks or paths almost meet, but the situation is not obvious on the map, this symbol can be used to indicate that crossing is forbidden.</source>
         <comment>Description of symbol 844</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj se simbol može koristiti za sva mjesta kroz koja je zabranjeno ili nemoguće proći, npr. neprelazne prepreke; ograde ili zidove koje je zabranjeno ili nemoguće prijeći; kratke dijelove cesta ili putova koje je zabranjeno koristiti (za duže dijelove koristi se simbol 711). Na mjestima gdje se dva puta gotovo spajaju, a to na karti nije očito, ovim se simbolom može označiti da je prijelaz zabranjen.</translation>
     </message>
     <message>
         <source>Simple Orienteering Course</source>
@@ -7361,7 +7365,9 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
 
 The purple line will extend a bit into the finish symbol. This is a shortcoming of this simple approach.</source>
         <comment>Description of symbol 799</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj simbol omogućuje jednostavnu i brzu izradu staza za trening.
+
+Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pristupa.</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
@@ -7371,7 +7377,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The OpenOrienteering Logo.</source>
         <comment>Description of symbol 999</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Logotip OpenOrienteering.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -7381,7 +7387,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An intermediate contour line. Form lines are used where more information can be given about the shape of the ground. They are used only where representation is not possible with ordinary contours. Only one form line may be used between neighbouring contours.</source>
         <comment>Description of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Međuizohipsa. Pomoćne izohipse koriste se ondje gdje se može dati više podataka o obliku tla. Koriste se samo ondje gdje prikaz običnim izohipsama nije moguć. Između susjednih izohipsa smije se koristiti samo jedna pomoćna izohipsa.</translation>
     </message>
     <message>
         <source>Small earth wall</source>
@@ -7391,7 +7397,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small or partly ruined earth wall shall be shown with a dashed line. Minimum height is 0.5 m.</source>
         <comment>Description of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali ili djelomično porušeni zemljani nasip prikazuje se isprekidanom linijom. Najmanja visina je 0,5 m.</translation>
     </message>
     <message>
         <source>Small erosion gully</source>
@@ -7401,7 +7407,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small erosion gully or trench. Minimum depth 0.5 m.</source>
         <comment>Description of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala vododerina ili rov. Najmanja dubina 0,5 m.</translation>
     </message>
     <message>
         <source>Small knoll</source>
@@ -7411,7 +7417,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small obvious mound or rocky knoll which cannot be drawn to scale with a contour (diameter of mound less than ca. 5 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. The symbol may not touch a contour line.</source>
         <comment>Description of symbol 112</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali uočljiv humak ili kamena glavica koja se ne može prikazati izohipsom u mjerilu (promjer humka manji od oko 5 m). Glavica treba biti najmanje 1 m viša od okolnog tla. Simbol ne smije dodirivati izohipsu.</translation>
     </message>
     <message>
         <source>Elongated knoll</source>
@@ -7421,7 +7427,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small obvious elongated knoll which cannot be drawn to scale with a contour (length less than 12 m and width less than 4 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. Knolls larger than this must be shown by contours. The symbol may not be drawn in free form or such that two elongated knoll symbols overlap. The symbol may not touch a contour line.</source>
         <comment>Description of symbol 113</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala uočljiva izdužena glavica koja se ne može prikazati izohipsom u mjerilu (duljina manja od 12 m i širina manja od 4 m). Glavica treba biti najmanje 1 m viša od okolnog tla. Veće glavice moraju se prikazati izohipsama. Simbol se ne smije crtati u slobodnom obliku niti tako da se dva simbola izdužene glavice prekrivaju. Simbol ne smije dodirivati izohipsu.</translation>
     </message>
     <message>
         <source>Small depression</source>
@@ -7431,7 +7437,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Small shallow natural depressions and hollows (minimum diameter 2 m) which cannot be shown to scale by contours are represented by a semicircle. Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol, which is orientated to north. Symbol 116 is used for man-made pits.</source>
         <comment>Description of symbol 115</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Male plitke prirodne udubine i ulegnuća (najmanjeg promjera 2 m) koja se ne mogu prikazati izohipsama u mjerilu prikazuju se polukrugom. Najmanja dubina u odnosu na okolno tlo treba biti 1 m. Položaj je težište simbola, koji je usmjeren prema sjeveru. Za umjetne rupe koristi se simbol 116.</translation>
     </message>
     <message>
         <source>Pit</source>
@@ -7441,7 +7447,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Pits and holes with distinct steep sides which cannot be shown to scale by symbol 106 (minimum diameter 2 m). Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol which is orientated to north.</source>
         <comment>Description of symbol 116</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rupe i jame s jasno vidljivim strmim stranama koje se ne mogu prikazati u mjerilu simbolom 106 (najmanjeg promjera 2 m). Najmanja dubina u odnosu na okolno tlo treba biti 1 m. Položaj je težište simbola, koji je usmjeren prema sjeveru.</translation>
     </message>
     <message>
         <source>Broken ground, small</source>
@@ -7451,7 +7457,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An area of pits or knolls which is too intricate to be shown in detail. The density of randomly placed dots may vary according to the detail on the ground.</source>
         <comment>Description of symbol 117.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje rupa ili glavica koje je previše razvedeno da bi se prikazalo detaljno. Gustoća nasumično postavljenih točaka može se mijenjati ovisno o pojedinostima na terenu.</translation>
     </message>
     <message>
         <source>Broken ground, big</source>
@@ -7461,7 +7467,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The size of the dots may vary.</source>
         <comment>Description of symbol 117.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veličina točaka može biti različita.</translation>
     </message>
     <message>
         <source>Special land form feature</source>
@@ -7471,7 +7477,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>This symbol can be used for a special small land form feature. The definition of the symbol must be given in the map legend.</source>
         <comment>Description of symbol 118</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj simbol može se koristiti za poseban mali reljefni oblik. Značenje simbola mora biti navedeno u legendi karte.</translation>
     </message>
     <message>
         <source>Passable rock face</source>
@@ -7481,7 +7487,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small vertical rock face (minimum height 1 m) may be shown without tags. If the direction of fall of the rock face is not apparent from the contours or to improve legibility, short tags should be drawn in the direction of the fall. For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
         <comment>Description of symbol 203</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala okomita stijena (najmanje visine 1 m) može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod prelaznih stijena prikazanih bez zubaca krajevi linije mogu biti zaobljeni radi bolje čitljivosti.</translation>
     </message>
     <message>
         <source>Passable rock face, minimum size</source>
@@ -7491,7 +7497,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small vertical rock face (minimum height 1 m) may be shown without tags. If the direction of fall of the rock face is not apparent from the contours or to improve legibility, short tags should be drawn in the direction of the fall. For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
         <comment>Description of symbol 203.0.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala okomita stijena (najmanje visine 1 m) može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod prelaznih stijena prikazanih bez zubaca krajevi linije mogu biti zaobljeni radi bolje čitljivosti.</translation>
     </message>
     <message>
         <source>Passable rock face, no tags</source>
@@ -7501,7 +7507,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
         <comment>Description of symbol 203.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se ako je smjer pada stijene vidljiv iz izohipsa i čitljivost je dobra.</translation>
     </message>
     <message>
         <source>Passable rock face, no tags, minimum size</source>
@@ -7511,7 +7517,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
         <comment>Description of symbol 203.1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se ako je smjer pada stijene vidljiv iz izohipsa i čitljivost je dobra.</translation>
     </message>
     <message>
         <source>Passable rock face, no tags, rounded</source>
@@ -7521,7 +7527,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
         <comment>Description of symbol 203.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kod prelaznih stijena prikazanih bez zubaca krajevi linije mogu biti zaobljeni radi bolje čitljivosti.</translation>
     </message>
     <message>
         <source>Passable rock face, no tags, rounded, minimum size</source>
@@ -7531,7 +7537,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
         <comment>Description of symbol 203.2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kod prelaznih stijena prikazanih bez zubaca krajevi linije mogu biti zaobljeni radi bolje čitljivosti.</translation>
     </message>
     <message>
         <source>Rocky pit</source>
@@ -7541,7 +7547,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Rocky pits, holes or mineshafts which may constitute a danger to the runner. Location is the centre of gravity of the symbol, which is orientated to north.</source>
         <comment>Description of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamene jame, rupe ili rudnička okna koji mogu biti opasni za natjecatelja. Položaj je težište simbola, koji je usmjeren prema sjeveru.</translation>
     </message>
     <message>
         <source>Cave</source>
@@ -7551,7 +7557,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A cave is represented by the same symbol as a rocky pit. In this case the symbol should be orientated to point up the slope as indicated opposite. The centre of gravity of the symbol marks the opening.</source>
         <comment>Description of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Špilja se prikazuje istim simbolom kao kamena jama. U tom slučaju simbol treba biti okrenut uz padinu, kako je prikazano na slici. Težište simbola označava otvor.</translation>
     </message>
     <message>
         <source>Large boulder</source>
@@ -7561,7 +7567,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A particularly large and distinct boulder. For gigantic boulders symbol 202 should be used.</source>
         <comment>Description of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Osobito velik i jasno vidljiv kameni blok. Za goleme kamene blokove treba koristiti simbol 202.</translation>
     </message>
     <message>
         <source>Boulder field</source>
@@ -7571,7 +7577,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An area which is covered with so many blocks of stone that they cannot be marked individually is shown with randomly orientated solid triangles with sides of ratio 8:6:5. A minimum of two triangles should be used. The going is indicated by the density of the triangles. To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
         <comment>Description of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje prekriveno s toliko kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično usmjerenim punim trokutima sa stranicama u omjeru 8:6:5. Treba koristiti najmanje dva trokuta. Prohodnost se prikazuje gustoćom trokuta. Kako bi se prikazala razlika između područja kamenih blokova sa znatno različitom veličinom blokova, dopušteno je trokute povećati za 20 %.</translation>
     </message>
     <message>
         <source>Boulder field, large</source>
@@ -7581,7 +7587,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
         <comment>Description of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kako bi se prikazala razlika između područja kamenih blokova sa znatno različitom veličinom blokova, dopušteno je trokute povećati za 20 %.</translation>
     </message>
     <message>
         <source>Boulder cluster</source>
@@ -7591,7 +7597,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small distinct group of boulders so closely clustered together that they cannot be marked individually. The symbol is an equilateral triangle orientated to the north. To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
         <comment>Description of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno. Simbol je jednakostranični trokut usmjeren prema sjeveru. Kako bi se prikazala razlika između grupa kamenih blokova znatno različite veličine, dopušteno je ovaj simbol povećati za 25 % (1,0 mm).</translation>
     </message>
     <message>
         <source>Boulder cluster, large</source>
@@ -7601,7 +7607,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
         <comment>Description of symbol 209.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kako bi se prikazala razlika između grupa kamenih blokova znatno različite veličine, dopušteno je ovaj simbol povećati za 25 % (1,0 mm).</translation>
     </message>
     <message>
         <source>Waterhole</source>
@@ -7611,7 +7617,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, which is orientated to north.</source>
         <comment>Description of symbol 303</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rupa ispunjena vodom ili vodena površina premala da bi se prikazala u mjerilu. Položaj je težište simbola, koji je usmjeren prema sjeveru.</translation>
     </message>
     <message>
         <source>Narrow marsh</source>
@@ -7621,7 +7627,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A marsh or trickle of water which is too narrow to be shown with symbol 310 (less than ca. 5 m wide).</source>
         <comment>Description of symbol 308</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Močvara ili tanak mlaz vode preuzak da bi se prikazao simbolom 310 (uži od oko 5 m).</translation>
     </message>
     <message>
         <source>Indistinct marsh</source>
@@ -7631,7 +7637,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An indistinct or seasonal marsh or area of gradual transition from marsh to firm ground, which is crossable. The edge is generally indistinct and the vegetation similar to that of the surrounding ground. The symbol should be combined with vegetation symbols to show runnability and openness.</source>
         <comment>Description of symbol 311</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slabo izražena ili sezonska močvara ili područje postupnog prijelaza iz močvare u čvrsto tlo, koje je prelazno. Rub je uglavnom nejasan, a vegetacija slična onoj na okolnom tlu. Simbol treba kombinirati sa simbolima vegetacije kako bi se prikazale prohodnost i otvorenost.</translation>
     </message>
     <message>
         <source>Indistinct marsh, minimum size</source>
@@ -7646,7 +7652,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Wells and captive springs, which are clearly visible on the ground.</source>
         <comment>Description of symbol 312</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Bunari i kaptirani izvori koji su na terenu jasno vidljivi.</translation>
     </message>
     <message>
         <source>Spring</source>
@@ -7656,7 +7662,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The source of a stream with a distinct outflow. The symbol is orientated to open downstream.</source>
         <comment>Description of symbol 313</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvor potoka s jasno vidljivim otjecanjem. Simbol je usmjeren tako da se otvara nizvodno.</translation>
     </message>
     <message>
         <source>Undergrowth: slow running</source>
@@ -7666,7 +7672,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 60-80% of normal speed. This symbol may not be combined with 406 or 408.</source>
         <comment>Description of symbol 407</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje gustog podrasta, ali inače dobre vidljivosti (kupine, vrijesak, nisko grmlje, uključujući odsječene grane), koje smanjuje brzinu trčanja na oko 60–80 % normalne brzine. Ovaj simbol ne smije se kombinirati s 406 ni 408.</translation>
     </message>
     <message>
         <source>Forest: difficult to run</source>
@@ -7676,7 +7682,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An area with dense trees or thicket (low visibility) which reduce running to ca. 20-60% of normal speed.</source>
         <comment>Description of symbol 408</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s gustim drvećem ili gustišem (slaba vidljivost) koje smanjuje brzinu trčanja na oko 20–60 % normalne brzine.</translation>
     </message>
     <message>
         <source>Undergrowth: difficult to run</source>
@@ -7686,7 +7692,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 20-60% of normal speed. This symbol may not be combined with 406 or 408.</source>
         <comment>Description of symbol 409</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje gustog podrasta, ali inače dobre vidljivosti (kupine, vrijesak, nisko grmlje, uključujući odsječene grane), koje smanjuje brzinu trčanja na oko 20–60 % normalne brzine. Ovaj simbol ne smije se kombinirati s 406 ni 408.</translation>
     </message>
     <message>
         <source>Vegetation: very difficult to run, impassable</source>
@@ -7696,7 +7702,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to ca. 0-20% of normal speed.</source>
         <comment>Description of symbol 410</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja smanjena je na oko 0–20 % normalne brzine.</translation>
     </message>
     <message>
         <source>Vegetation: very difficult to run, impassable, line</source>
@@ -7706,7 +7712,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Line of minimum width for symbol 410.</source>
         <comment>Description of symbol 410.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija najmanje širine za simbol 410.</translation>
     </message>
     <message>
         <source>Forest runnable in one direction, 1</source>
@@ -7716,7 +7722,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
         <comment>Description of symbol 411.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako je šuma u jednom smjeru dobro prohodna, a u drugima slabije, u rasteru se ostavljaju bijele pruge koje prikazuju smjer dobre prohodnosti.</translation>
     </message>
     <message>
         <source>Forest runnable in one direction, 2</source>
@@ -7726,7 +7732,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
         <comment>Description of symbol 411.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako je šuma u jednom smjeru dobro prohodna, a u drugima slabije, u rasteru se ostavljaju bijele pruge koje prikazuju smjer dobre prohodnosti.</translation>
     </message>
     <message>
         <source>Forest runnable in one direction, 3</source>
@@ -7736,7 +7742,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
         <comment>Description of symbol 411.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako je šuma u jednom smjeru dobro prohodna, a u drugima slabije, u rasteru se ostavljaju bijele pruge koje prikazuju smjer dobre prohodnosti.</translation>
     </message>
     <message>
         <source>Distinct cultivation boundary</source>
@@ -7746,7 +7752,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The boundary of cultivated land when not shown with other symbols (fence, wall, path, etc.) is shown with a black line. A permanent boundary between different types of cultivated land is also shown with this symbol.</source>
         <comment>Description of symbol 414</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granica obrađenog zemljišta, kada nije prikazana drugim simbolima (ograda, zid, put itd.), prikazuje se crnom linijom. Ovim se simbolom prikazuje i trajna granica između različitih vrsta obrađenog zemljišta.</translation>
     </message>
     <message>
         <source>Cultivated land</source>
@@ -7756,7 +7762,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Cultivated land which is seasonally out-of-bounds due to growing crops may be shown with a black dot screen.</source>
         <comment>Description of symbol 415</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obrađeno zemljište koje je zbog usjeva sezonski zabranjeno može se prikazati rasterom crnih točaka.</translation>
     </message>
     <message>
         <source>Distinct vegetation boundary</source>
@@ -7766,7 +7772,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A distinct forest edge or very distinct vegetation boundary within the forest.</source>
         <comment>Description of symbol 416</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv rub šume ili vrlo jasno vidljiva granica vegetacije unutar šume.</translation>
     </message>
     <message>
         <source>Motorway, under construction</source>
@@ -7776,7 +7782,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A road under construction may be shown with broken lines.</source>
         <comment>Description of symbol 501.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta u izgradnji može se prikazati isprekidanim linijama.</translation>
     </message>
     <message>
         <source>Major road, minimum width, under construction</source>
@@ -7786,7 +7792,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A road under construction may be shown with broken lines.</source>
         <comment>Description of symbol 502.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta u izgradnji može se prikazati isprekidanim linijama.</translation>
     </message>
     <message>
         <source>Minor road, under construction</source>
@@ -7796,7 +7802,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A road under construction may be shown with broken lines.</source>
         <comment>Description of symbol 503.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta u izgradnji može se prikazati isprekidanim linijama.</translation>
     </message>
     <message>
         <source>Road</source>
@@ -7806,7 +7812,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A maintained road suitable for motor vehicles in all weather. Width less than 3 m.</source>
         <comment>Description of symbol 504</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Održavana cesta prikladna za motorna vozila po svakom vremenu. Širina manja od 3 m.</translation>
     </message>
     <message>
         <source>Vehicle track</source>
@@ -7816,7 +7822,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A track or poorly maintained road suitable for vehicles only when travelling slowly. Width less than 3 m.</source>
         <comment>Description of symbol 505</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kolni put ili slabo održavana cesta kojom vozila mogu voziti samo polako. Širina manja od 3 m.</translation>
     </message>
     <message>
         <source>Footpath</source>
@@ -7826,7 +7832,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A large path, or old vehicle track, which is distinct on the ground.</source>
         <comment>Description of symbol 506</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Širok pješački put ili stari kolni put koji je na terenu jasno vidljiv.</translation>
     </message>
     <message>
         <source>Small path</source>
@@ -7836,7 +7842,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A small path or (temporary) forest extraction track which can be followed at competition speed.</source>
         <comment>Description of symbol 507</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Puteljak ili (privremena) šumska vlaka koju je moguće pratiti natjecateljskom brzinom.</translation>
     </message>
     <message>
         <source>Less distinct small path</source>
@@ -7846,7 +7852,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A less distinct small path or forestry extraction track.</source>
         <comment>Description of symbol 508</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slabije izražen puteljak ili šumska vlaka.</translation>
     </message>
     <message>
         <source>Narrow ride</source>
@@ -7856,7 +7862,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A distinct ride, less than ca. 5 m wide. A ride is a linear break in the forest (usually plantation) which does not have a distinct path along it. Where there is a path along a ride, symbols 507 or 508 should be used in place of symbol 509.</source>
         <comment>Description of symbol 509</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiva prosjeka, uža od oko 5 m. Prosjeka je linijski prekid u šumi (obično u nasadu) uz koji nema jasno vidljivog puta. Ako uz prosjeku postoji put, umjesto simbola 509 treba koristiti simbol 507 ili 508.</translation>
     </message>
     <message>
         <source>Footbridge</source>
@@ -7867,7 +7873,8 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
         <source>A footbridge with no path leading to it.
 Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm over both sides of the stream!</source>
         <comment>Description of symbol 512</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pješački most do kojeg ne vodi put.
+Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje strane potoka prelazi 0,5 mm!</translation>
     </message>
     <message>
         <source>Stone wall</source>
@@ -7877,7 +7884,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A stone wall or stone-faced bank.</source>
         <comment>Description of symbol 519</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kameni zid ili kamenom obložen nasip.</translation>
     </message>
     <message>
         <source>Ruined stone wall</source>
@@ -7887,7 +7894,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A ruined stone wall may be shown by a dashed line.</source>
         <comment>Description of symbol 520</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Porušeni kameni zid može se prikazati isprekidanom linijom.</translation>
     </message>
     <message>
         <source>Fence</source>
@@ -7897,7 +7904,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A wooden or wire fence less than ca. 1.5 m high.</source>
         <comment>Description of symbol 522</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Drvena ili žičana ograda niža od oko 1,5 m.</translation>
     </message>
     <message>
         <source>Ruined fence</source>
@@ -7907,7 +7914,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A ruined fence may be shown with a dashed line.</source>
         <comment>Description of symbol 523</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Porušena ograda može se prikazati isprekidanom linijom.</translation>
     </message>
     <message>
         <source>Settlement</source>
@@ -7917,7 +7924,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Houses and gardens and other built up areas. Roads, buildings and other significant features within a settlement must be shown. If all buildings cannot be shown, an alternative symbol (black line screen) may be used.</source>
         <comment>Description of symbol 527.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kuće, vrtovi i druga izgrađena područja. Ceste, građevine i drugi značajni objekti unutar naselja moraju biti prikazani. Ako nije moguće prikazati sve građevine, može se koristiti zamjenski simbol (raster crnih linija).</translation>
     </message>
     <message>
         <source>Permanently out of bounds</source>
@@ -7927,7 +7934,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Areas which are permanently forbidden to the runner are shown as out of bounds. The screen is superimposed on the normal map detail. A bounding line may be drawn if there is no natural boundary (see 709).</source>
         <comment>Description of symbol 528</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područja koja su natjecatelju trajno zabranjena prikazuju se kao zabranjena. Raster se postavlja preko uobičajenih pojedinosti karte. Ako ne postoji prirodna granica, može se nacrtati granična linija (vidi 709).</translation>
     </message>
     <message>
         <source>Permanently out of bounds, bounding line</source>
@@ -7937,7 +7944,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A bounding line may be drawn if there is no natural boundary (see 709).</source>
         <comment>Description of symbol 528.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako ne postoji prirodna granica, može se nacrtati granična linija (vidi 709).</translation>
     </message>
     <message>
         <source>Ruin</source>
@@ -7947,7 +7954,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>The ground plan of a ruin is shown to scale, down to the minimum size shown opposite. Very small ruins may be drawn with a solid line.</source>
         <comment>Description of symbol 530</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Tlocrt ruševine prikazuje se u mjerilu, do najmanje veličine prikazane na slici. Vrlo male ruševine mogu se nacrtati punom linijom.</translation>
     </message>
     <message>
         <source>Ruin, no dashes</source>
@@ -7957,7 +7964,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Very small ruins may be drawn with a solid line.</source>
         <comment>Description of symbol 530.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vrlo male ruševine mogu se nacrtati punom linijom.</translation>
     </message>
     <message>
         <source>Ruin, minimum size</source>
@@ -7967,7 +7974,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Very small ruins may be drawn with a solid line.</source>
         <comment>Description of symbol 530.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vrlo male ruševine mogu se nacrtati punom linijom.</translation>
     </message>
     <message>
         <source>Crossable pipeline</source>
@@ -7977,7 +7984,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A pipeline (gas, water, oil, etc.) above ground level which can be crossed over or under.</source>
         <comment>Description of symbol 533</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cjevovod (plin, voda, nafta itd.) iznad razine tla koji se može prijeći preko ili ispod njega.</translation>
     </message>
     <message>
         <source>Cairn</source>
@@ -7987,7 +7994,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Cairn, memorial stone or boundary stone (or a trigonometric point in some countries) more than 0.5 m high.</source>
         <comment>Description of symbol 537</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kameno obilježje, spomen-kamen ili granični kamen (u nekim zemljama i trigonometrijska točka) viši od 0,5 m.</translation>
     </message>
     <message>
         <source>Magnetic north line</source>
@@ -7997,7 +8004,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north. Their spacing on the map should be 33.33 mm which represents 500 m on the ground at the scale of 1:15 000. For maps with other scales lines placing should be at intervals which represents a round number of meters (e.g. 50 m, 100 m, 250 m, 500 m) and the spacing should be between 20 mm and 40 mm on the map. North lines may be broken where they obscure small features such as boulders, knolls, cliffs, stream junctions, path ends, etc. In areas with very few water features, blue lines may be used.</source>
         <comment>Description of symbol 601</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linije magnetskog sjevera su linije na karti usmjerene prema magnetskom sjeveru. Njihov razmak na karti treba biti 33,33 mm, što u mjerilu 1:15 000 odgovara 500 m na terenu. Na kartama drugih mjerila linije treba postaviti u razmacima koji odgovaraju okruglom broju metara (npr. 50 m, 100 m, 250 m, 500 m), a razmak na karti treba biti između 20 mm i 40 mm. Linije sjevera mogu se prekinuti ondje gdje prekrivaju male objekte kao što su kameni blokovi, glavice, stjenoviti odroni, ušća potoka, krajevi putova itd. Na područjima s vrlo malo vodenih objekata mogu se koristiti plave linije.</translation>
     </message>
     <message>
         <source>North lines pattern</source>
@@ -8012,7 +8019,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A dashed line indicates intermittent marking on the ground.</source>
         <comment>Description of symbol 709.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Isprekidana linija označava da je granica na terenu označena s prekidima.</translation>
     </message>
     <message>
         <source>Dangerous area</source>
@@ -8022,7 +8029,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>An area presenting danger to the competitor is shown with cross-hatched diagonal lines.</source>
         <comment>Description of symbol 710</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje opasno za natjecatelja prikazuje se ukrštenim dijagonalnim linijama.</translation>
     </message>
     <message>
         <source>Forbidden route</source>
@@ -8032,7 +8039,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>A route which is out-of-bounds is shown with crosses.</source>
         <comment>Description of symbol 711</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeni put prikazuje se križićima.</translation>
     </message>
 </context>
 <context>
@@ -8417,7 +8424,16 @@ The minimum length of a contour knoll is 0.9 mm (footprint 13.5 m) and the minim
 A depression must accommodate a slope line, so the minimum length is 1.1 mm (footprint 16.5 m) and the minimum width is 0.7 mm (footprint 10.5 m) outside measure. Smaller, prominent depressions can be represented using symbol Small depression (111) or they can be exaggerated to satisfy the minimum dimension.
 Contours should be adapted (not broken) in order not to touch symbol Small knoll (109) or Small elongated knoll (110).</source>
         <comment>Description of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 m. Za ravne terene može se koristiti ekvidistanca od 2,5 m.
+Padnice se mogu crtati na nižoj strani izohipse kako bi se pojasnio smjer nagiba. Ako se koriste, treba ih postaviti u uvale.
+Zatvorena izohipsa prikazuje uzvišenje ili udubinu. Udubina mora imati barem jednu padnicu. Najmanja visina/dubina treba biti 1 m.
+Odnosi između susjednih izohipsa su važni. Susjedne izohipse prikazuju oblik i građu terena. Treba izbjegavati sitne pojedinosti na izohipsama jer one prikrivaju glavna obilježja terena.
+Istaknute oblike, kao što su udubine, uvale, nosovi, zemljani pokosi i terase, možda će trebati prikazati uvećano.
+Apsolutna visinska točnost nije osobito važna, ali relativnu visinsku razliku između susjednih oblika treba na karti prikazati što točnije. Dopušteno je malo promijeniti visinu izohipse ako se time poboljšava prikaz nekog oblika. To odstupanje ne smije biti veće od 25 % ekvidistance, a pritom treba paziti na susjedne oblike.
+Najmanji zavoj izohipse iznosi 0,25 mm od sredine do sredine linije (na terenu 4 m). Otvor uvale ili nosa mora biti širi od 0,5 mm od sredine do sredine linije (na terenu 8 m).
+Najmanja duljina uzvišenja prikazanog izohipsom je 0,9 mm (na terenu 13,5 m), a najmanja širina 0,6 mm (na terenu 9 m), mjereno izvana. Manja istaknuta uzvišenja mogu se prikazati simbolom Glavica (109) ili Izdužena glavica (110) ili se na karti mogu uvećati do najmanje dopuštene veličine.
+U udubinu mora stati padnica, pa je najmanja duljina 1,1 mm (na terenu 16,5 m), a najmanja širina 0,7 mm (na terenu 10,5 m), mjereno izvana. Manje istaknute udubine mogu se prikazati simbolom Jama (111) ili se mogu uvećati do najmanje dopuštene veličine.
+Izohipse treba prilagoditi (ne prekidati) tako da ne dodiruju simbol Glavica (109) ili Izdužena glavica (110).</translation>
     </message>
     <message>
         <source>Slope line, contour</source>
@@ -8428,7 +8444,8 @@ Contours should be adapted (not broken) in order not to touch symbol Small knoll
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.
 A depression has to have at least one slope line.</source>
         <comment>Description of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Padnice se mogu crtati na nižoj strani izohipse kako bi se pojasnio smjer nagiba. Ako se koriste, treba ih postaviti u uvale.
+Udubina mora imati barem jednu padnicu.</translation>
     </message>
     <message>
         <source>Index contour</source>
@@ -8440,7 +8457,9 @@ A depression has to have at least one slope line.</source>
 An index contour may be represented as an ordinary contour line in an area with much detail. Small contour knolls and depressions are normally not represented using index contours.
 The index contour level must be carefully selected in flat terrain. The ideal level for the index contour is the central contour in the most prominent slopes.</source>
         <comment>Description of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Svaka peta izohipsa crta se debljom linijom. To pomaže pri brzoj procjeni visinske razlike i ukupnog oblika površine terena.
+Na području s mnogo pojedinosti glavna izohipsa može se prikazati kao obična izohipsa. Mala uzvišenja i udubine obično se ne prikazuju glavnim izohipsama.
+Na ravnom terenu razinu glavne izohipse treba pažljivo odabrati. Idealna razina glavne izohipse je središnja izohipsa na najistaknutijim padinama.</translation>
     </message>
     <message>
         <source>Contour value</source>
@@ -8450,7 +8469,7 @@ The index contour level must be carefully selected in flat terrain. The ideal le
     <message>
         <source>An index contour may have a height value assigned. A height value should only be inserted in an index contour in places where other detail is not obscured. It shall be orientated so that the top of the label is on the higher side of the contour. The index value (label) shall be 1.5 mm high and represented in a sans-serif font.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Glavnoj izohipsi može se pridružiti visinska vrijednost. Vrijednost se upisuje u glavnu izohipsu samo na mjestima gdje ne prekriva druge pojedinosti. Mora biti usmjerena tako da je vrh brojke na višoj strani izohipse. Vrijednost (brojka) mora biti visoka 1,5 mm i napisana fontom bez serifa.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -8462,7 +8481,9 @@ The index contour level must be carefully selected in flat terrain. The ideal le
 Minimum length (non-closed): two dashes.
 Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</source>
         <comment>Description of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pomoćne izohipse koriste se kada treba dati više podataka o obliku tla. Dodaju se samo ondje gdje bi prikaz običnim izohipsama bio nepotpun. Ne smiju se koristiti kao međuizohipse. Između susjednih izohipsa treba koristiti samo jednu pomoćnu izohipsu. Vrlo je važno da se pomoćna izohipsa logično uklapa u sustav izohipsa, pa njezin početak i kraj trebaju biti usporedni sa susjednim izohipsama. Razmaci između crtica pomoćne izohipse moraju biti na razmjerno ravnim dijelovima linije. Pomoćnim izohipsama mogu se razlikovati plosnata uzvišenja i udubine od izraženijih (najmanja visina / dubina treba biti 1 m). Treba izbjegavati pretjeranu upotrebu pomoćnih izohipsa jer narušava trodimenzionalnu sliku oblika tla i otežava čitanje karte.
+Najmanja duljina (nezatvorena): dvije crtice.
+Najmanja duljina uzvišenja ili udubine prikazane pomoćnom izohipsom: 1,1 mm (na terenu 16,5 m)</translation>
     </message>
     <message>
         <source>Slope line, formline</source>
@@ -8472,7 +8493,7 @@ Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</s
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Padnice se mogu crtati na nižoj strani izohipse kako bi se pojasnio smjer nagiba. Ako se koriste, treba ih postaviti u uvale.</translation>
     </message>
     <message>
         <source>Earth bank</source>
@@ -8485,7 +8506,10 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga.
+Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju puni opseg zemljanog pokosa.
+Kod dugih zemljanih pokosa na krajevima je dopušteno koristiti zupce kraće od najmanje duljine. Ako su dva zemljana pokosa blizu jedan drugome, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, minimum size</source>
@@ -8498,7 +8522,10 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga.
+Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju puni opseg zemljanog pokosa.
+Kod dugih zemljanih pokosa na krajevima je dopušteno koristiti zupce kraće od najmanje duljine. Ako su dva zemljana pokosa blizu jedan drugome, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, top line</source>
@@ -8511,7 +8538,10 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga.
+Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju puni opseg zemljanog pokosa.
+Kod dugih zemljanih pokosa na krajevima je dopušteno koristiti zupce kraće od najmanje duljine. Ako su dva zemljana pokosa blizu jedan drugome, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
@@ -8521,7 +8551,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim simbolom prikazuje se puni opseg širokih zemljanih pokosa.</translation>
     </message>
     <message>
         <source>Earth bank, minimum size (from ISOM2000)</source>
@@ -8531,7 +8561,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 104.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Namijenjeno prijelazu s ISOM2000. Za nove karte ne preporučuje se upotreba ove inačice simbola.</translation>
     </message>
     <message>
         <source>Earth wall</source>
@@ -8542,7 +8572,8 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
         <source>Distinct earth wall. Minimum height: 1 m.
 Minimum length: 1.4 mm (footprint 21 m).</source>
         <comment>Description of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv zemljani nasip. Najmanja visina: 1 m.
+Najmanja duljina: 1,4 mm (na terenu 21 m).</translation>
     </message>
     <message>
         <source>Erosion gully</source>
@@ -8554,7 +8585,9 @@ Minimum length: 1.4 mm (footprint 21 m).</source>
 Minimum length: 1.15 mm (footprint 17 m).
 Contour lines should not be broken around this symbol.</source>
         <comment>Description of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vododerina koja je premala da bi se prikazala simbolom Zemljani pokos (104) prikazuje se jednom linijom. Najmanja dubina: 1 m.
+Najmanja duljina: 1,15 mm (na terenu 17 m).
+Izohipse se oko ovog simbola ne prekidaju.</translation>
     </message>
     <message>
         <source>Small knoll</source>
@@ -8567,7 +8600,10 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 7.5 m x 7.5 m.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uočljiv humak ili glavica koja se ne može prikazati izohipsom u mjerilu.
+Najmanja visina: 1 m.
+Simbol ne smije dodirivati ni prekrivati izohipse.
+Veličina na terenu: 7,5 m x 7,5 m.</translation>
     </message>
     <message>
         <source>Small depression</source>
@@ -8581,7 +8617,11 @@ Small depressions with steep sides are represented with symbol Pit (112).
 The symbol shall not touch or overlap other brown symbols. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 12 m x 6 m.</source>
         <comment>Description of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala udubina ili ulegnuće bez strmih strana, premala da bi se prikazala izohipsama.
+Najmanja dubina: 1 m, najmanja širina: 2 m.
+Male udubine sa strmim stranama prikazuju se simbolom Rupa (112).
+Simbol ne smije dodirivati ni prekrivati druge smeđe simbole. Položaj je težište simbola, a simbol je usmjeren prema sjeveru.
+Veličina na terenu: 12 m x 6 m.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
@@ -8595,7 +8635,11 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stjenoviti odron, kamenolom ili zemljani pokos koji je toliko visok i strm da ga je nemoguće prijeći/popeti se ili je opasan.
+Kod okomitih stijena zupci se mogu izostaviti ako nema dovoljno mjesta. Krajevi gornje linije mogu biti zaobljeni ili ravni. Na krajevima se mogu koristiti kraći zupci.
+Razmak između dvaju neprelaznih stjenovitih odrona ili između neprelaznih stjenovitih odrona i simbola drugih neprelaznih objekata mora na karti biti veći od 0,25 mm.
+Kada se neprelazni stjenoviti odron spušta izravno u vodu, pa ga uz rub vode nije moguće zaobići, obalna linija se izostavlja ili zupci moraju jasno prelaziti preko obalne linije. Neprelazni stjenoviti odron treba biti usklađen s izohipsama.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size</source>
@@ -8609,7 +8653,11 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stjenoviti odron, kamenolom ili zemljani pokos koji je toliko visok i strm da ga je nemoguće prijeći/popeti se ili je opasan.
+Kod okomitih stijena zupci se mogu izostaviti ako nema dovoljno mjesta. Krajevi gornje linije mogu biti zaobljeni ili ravni. Na krajevima se mogu koristiti kraći zupci.
+Razmak između dvaju neprelaznih stjenovitih odrona ili između neprelaznih stjenovitih odrona i simbola drugih neprelaznih objekata mora na karti biti veći od 0,25 mm.
+Kada se neprelazni stjenoviti odron spušta izravno u vodu, pa ga uz rub vode nije moguće zaobići, obalna linija se izostavlja ili zupci moraju jasno prelaziti preko obalne linije. Neprelazni stjenoviti odron treba biti usklađen s izohipsama.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Impassable cliff, plan shape representation (from ISOM2000)</source>
@@ -8619,7 +8667,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Namijenjeno prijelazu s ISOM2000. Za nove karte ne preporučuje se upotreba ove inačice simbola.</translation>
     </message>
     <message>
         <source>Impassable cliff, top line</source>
@@ -8633,7 +8681,11 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stjenoviti odron, kamenolom ili zemljani pokos koji je toliko visok i strm da ga je nemoguće prijeći/popeti se ili je opasan.
+Kod okomitih stijena zupci se mogu izostaviti ako nema dovoljno mjesta. Krajevi gornje linije mogu biti zaobljeni ili ravni. Na krajevima se mogu koristiti kraći zupci.
+Razmak između dvaju neprelaznih stjenovitih odrona ili između neprelaznih stjenovitih odrona i simbola drugih neprelaznih objekata mora na karti biti veći od 0,25 mm.
+Kada se neprelazni stjenoviti odron spušta izravno u vodu, pa ga uz rub vode nije moguće zaobići, obalna linija se izostavlja ili zupci moraju jasno prelaziti preko obalne linije. Neprelazni stjenoviti odron treba biti usklađen s izohipsama.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
@@ -8643,7 +8695,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Use this symbol to display the full extent of a wide cliff.</source>
         <comment>Description of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovim simbolom prikazuje se puni opseg širokog stjenovitog odrona.</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size (from ISOM2000)</source>
@@ -8653,7 +8705,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 201.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Namijenjeno prijelazu s ISOM2000. Za nove karte ne preporučuje se upotreba ove inačice simbola.</translation>
     </message>
     <message>
         <source>Cliff</source>
@@ -8667,7 +8719,11 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
+Prelaženje stjenovitog odrona obično usporava kretanje.
+Najmanja visina: 1 m.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
@@ -8681,7 +8737,11 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
+Prelaženje stjenovitog odrona obično usporava kretanje.
+Najmanja visina: 1 m.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
@@ -8695,7 +8755,11 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
+Prelaženje stjenovitog odrona obično usporava kretanje.
+Najmanja visina: 1 m.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
@@ -8709,7 +8773,11 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
+Prelaženje stjenovitog odrona obično usporava kretanje.
+Najmanja visina: 1 m.
+Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
@@ -8719,7 +8787,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 202.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Namijenjeno prijelazu s ISOM2000. Za nove karte ne preporučuje se upotreba ove inačice simbola.</translation>
     </message>
     <message>
         <source>Boulder</source>
@@ -8731,7 +8799,9 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
 To be able to show the distinction between neighbouring (closer than 30 m apart) boulders with significant difference in size, it is permitted to enlarge the symbol to 0.5 mm for some of the boulders.
 Footprint: 6 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv kameni blok (treba biti viši od 1 m) koji se na terenu odmah prepoznaje. Skupine kamenih blokova prikazuju se simbolom Grupa kamenih blokova (207) ili simbolom područja kamenih blokova (208, 209).
+Kako bi se prikazala razlika između susjednih kamenih blokova (udaljenih manje od 30 m) znatno različite veličine, dopušteno je za neke blokove povećati simbol na 0,5 mm.
+Veličina na terenu: promjer 6 m (promjer 7,5 m).</translation>
     </message>
     <message>
         <source>Boulder or large boulder, different size</source>
@@ -8745,7 +8815,11 @@ To be able to show the distinction between neighbouring (closer than 30 metres a
 
 To be able to show the distinction between neighbouring (closer than 30 metres apart) large boulders (205) with significant difference in size, it is permitted to use this symbol (0.5 mm) as an as a reduction of symbol 205 for some of the boulders.</source>
         <comment>Description of symbol 204.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kameni blok veći od susjednih kamenih blokova (204) ili veliki kameni blok manji od susjednih velikih kamenih blokova (205).
+
+Kako bi se prikazala razlika između susjednih kamenih blokova (204) (udaljenih manje od 30 metara) znatno različite veličine, dopušteno je za neke blokove koristiti ovaj simbol (0,5 mm) kao uvećani simbol 204.
+
+Kako bi se prikazala razlika između susjednih velikih kamenih blokova (205) (udaljenih manje od 30 metara) znatno različite veličine, dopušteno je za neke blokove koristiti ovaj simbol (0,5 mm) kao umanjeni simbol 205.</translation>
     </message>
     <message>
         <source>Large boulder</source>
@@ -8757,7 +8831,9 @@ To be able to show the distinction between neighbouring (closer than 30 metres a
 To be able to show the distinction between neighbouring (closer than 30 m apart) large boulders with significant difference in size, it is permitted to reduce the size of the symbol to 0.5 mm for some of the boulders.
 Footprint: 9 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Osobito velik i jasno vidljiv kameni blok. Veliki kameni blok treba biti viši od 2 m.
+Kako bi se prikazala razlika između susjednih velikih kamenih blokova (udaljenih manje od 30 m) znatno različite veličine, dopušteno je za neke blokove smanjiti simbol na 0,5 mm.
+Veličina na terenu: promjer 9 m (promjer 7,5 m).</translation>
     </message>
     <message>
         <source>Gigantic boulder</source>
@@ -8770,7 +8846,10 @@ The gap between gigantic boulders or between gigantic boulders and other impassa
 Minimum width: 0.25 mm (footprint 3.75 m).
 Minimum area: 0.3 mm² (footprint 67 m²).</source>
         <comment>Description of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Golemi kameni blok, kameni stup ili masivni stjenoviti odron prikazuje se tlocrtnim oblikom. Objekti mogu biti različitog oblika i širine.
+Razmak između golemih kamenih blokova ili između golemih kamenih blokova i simbola drugih neprelaznih objekata mora na karti biti veći od 0,15 mm.
+Najmanja širina: 0,25 mm (na terenu 3,75 m).
+Najmanja površina: 0,3 mm² (na terenu 67 m²).</translation>
     </message>
     <message>
         <source>Boulder cluster</source>
@@ -8784,7 +8863,11 @@ To be able to show the distinction between neighbouring (maximum 30 m apart) bou
 The symbol is orientated to north.
 Footprint: 12 m x 10 m.</source>
         <comment>Description of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno. Kameni blokovi u grupi trebaju biti viši od 1 m.
+Grupa kamenih blokova mora se lako prepoznati kao skupina kamenih blokova.
+Kako bi se prikazala razlika između susjednih grupa kamenih blokova (udaljenih najviše 30 m) sa znatno različitom veličinom blokova, dopušteno je za neke grupe povećati ovaj simbol na 120 % (duljina stranice 0,96 mm).
+Simbol je usmjeren prema sjeveru.
+Veličina na terenu: 12 m x 10 m.</translation>
     </message>
     <message>
         <source>Boulder cluster, large</source>
@@ -8794,7 +8877,7 @@ Footprint: 12 m x 10 m.</source>
     <message>
         <source>To be able to show the distinction between neighbouring (maximum 30 m apart) boulder clusters with significant difference in boulder size, it is permitted to use this symbol instead of regular Boulder cluster (207) for some of the boulder clusters.</source>
         <comment>Description of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kako bi se prikazala razlika između susjednih grupa kamenih blokova (udaljenih najviše 30 m) sa znatno različitom veličinom blokova, dopušteno je za neke grupe koristiti ovaj simbol umjesto običnog simbola Grupa kamenih blokova (207).</translation>
     </message>
     <message>
         <source>Boulder field</source>
@@ -8808,7 +8891,11 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje prekriveno s toliko raštrkanih kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Područje kamenih blokova uglavnom ne utječe na prohodnost. Ako je prohodnost područja kamenih blokova smanjena, treba koristiti simbol 209 (gusto područje kamenih blokova) ili simbol kombinirati sa simbolom kamenitog područja.
+Treba koristiti najmanje dva trokuta. Jedan trokut može se koristiti ako je kombiniran s drugim simbolima stijenja (npr. neposredno ispod simbola stjenovitih odrona (201, 202), uz simbole kamenih blokova (204–206) ili u kombinaciji sa simbolima kamenitog područja (210–212)).
+Najveća udaljenost između susjednih trokuta, od sredine do sredine, je 1,2 mm. Najmanja udaljenost između susjednih trokuta, od sredine do sredine, je 0,75 mm.
+Gustoća: 0,8–1 simbol / mm². Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, dopušteno je neke trokute povećati na 120 %.
+Veličina pojedinačnog trokuta na terenu: 12 m x 6 m.</translation>
     </message>
     <message>
         <source>Boulder field, single triangle</source>
@@ -8822,7 +8909,11 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje prekriveno s toliko raštrkanih kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Područje kamenih blokova uglavnom ne utječe na prohodnost. Ako je prohodnost područja kamenih blokova smanjena, treba koristiti simbol 209 (gusto područje kamenih blokova) ili simbol kombinirati sa simbolom kamenitog područja.
+Treba koristiti najmanje dva trokuta. Jedan trokut može se koristiti ako je kombiniran s drugim simbolima stijenja (npr. neposredno ispod simbola stjenovitih odrona (201, 202), uz simbole kamenih blokova (204–206) ili u kombinaciji sa simbolima kamenitog područja (210–212)).
+Najveća udaljenost između susjednih trokuta, od sredine do sredine, je 1,2 mm. Najmanja udaljenost između susjednih trokuta, od sredine do sredine, je 0,75 mm.
+Gustoća: 0,8–1 simbol / mm². Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, dopušteno je neke trokute povećati na 120 %.
+Veličina pojedinačnog trokuta na terenu: 12 m x 6 m.</translation>
     </message>
     <message>
         <source>Boulder field, single triangle, enlarged</source>
@@ -8832,7 +8923,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.</source>
         <comment>Description of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, dopušteno je neke trokute povećati na 120 %.</translation>
     </message>
     <message>
         <source>Dense boulder field</source>
@@ -8845,7 +8936,10 @@ The maximum centre to centre distance between neighbouring triangles is 0.6 mm.
 Density: 2-3 symbols / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje prekriveno s toliko kamenih blokova da se ne mogu označiti pojedinačno i koje utječe na prohodnost prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Moraju se koristiti najmanje dva trokuta.
+Najveća udaljenost između susjednih trokuta, od sredine do sredine, je 0,6 mm.
+Gustoća: 2–3 simbola / mm². Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, dopušteno je neke trokute povećati na 120 %.
+Veličina pojedinačnog trokuta na terenu: 12 m x 6 m.</translation>
     </message>
     <message>
         <source>Body of water that shall not be crossed, with bank line</source>
@@ -8855,7 +8949,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>When a body of water is not covered with ice or shall not be crossed, the colour of the area shall be 100% blue. A black bank line indicates that the feature shall not be crossed.</source>
         <comment>Description of symbol 301.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada vodena površina nije prekrivena ledom ili se ne smije prelaziti, područje je obojeno sa 100 % plave. Crna obalna linija označava da se objekt ne smije prelaziti.</translation>
     </message>
     <message>
         <source>Body of water that shall not be crossed</source>
@@ -8865,7 +8959,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>When a body of water is not covered with ice or shall not be crossed, the colour of the area shall be 100% blue. A black bank line indicates that the feature shall not be crossed.</source>
         <comment>Description of symbol 301.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada vodena površina nije prekrivena ledom ili se ne smije prelaziti, područje je obojeno sa 100 % plave. Crna obalna linija označava da se objekt ne smije prelaziti.</translation>
     </message>
     <message>
         <source>Body of water that shall not be crossed, bank line</source>
@@ -8875,7 +8969,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>A black bank line indicates that the feature shall not be crossed.</source>
         <comment>Description of symbol 301.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna obalna linija označava da se objekt ne smije prelaziti.</translation>
     </message>
     <message>
         <source>Crossable body of water, with bank line</source>
@@ -8885,7 +8979,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>When a body of water is allowed to be crossed, the colour shall be 50% blue. The bank line of the crossable waterbody is presented in ski orienteering map like in ISOM Shallow body of water (302).</source>
         <comment>Description of symbol 301.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je vodenu površinu dopušteno prijeći, obojena je sa 50 % plave. Obalna linija prelazne vodene površine prikazuje se na karti za skijašku orijentaciju kao u ISOM-u kod simbola Plitka vodena površina (302).</translation>
     </message>
     <message>
         <source>Crossable body of water</source>
@@ -8895,7 +8989,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>When a body of water is allowed to be crossed, the colour shall be 50% blue. The bank line of the crossable waterbody is presented in ski orienteering map like in ISOM Shallow body of water (302).</source>
         <comment>Description of symbol 302.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je vodenu površinu dopušteno prijeći, obojena je sa 50 % plave. Obalna linija prelazne vodene površine prikazuje se na karti za skijašku orijentaciju kao u ISOM-u kod simbola Plitka vodena površina (302).</translation>
     </message>
     <message>
         <source>Crossable body of water, bank line</source>
@@ -8905,7 +8999,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>The bank line of the crossable waterbody is presented in ski orienteering map like in ISOM Shallow body of water (302).</source>
         <comment>Description of symbol 302.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obalna linija prelazne vodene površine prikazuje se na karti za skijašku orijentaciju kao u ISOM-u kod simbola Plitka vodena površina (302).</translation>
     </message>
     <message>
         <source>Crossable watercourse</source>
@@ -8916,7 +9010,8 @@ Footprint of individual triangle: 12 m x 6 m.</source>
         <source>Should be at least 2 m wide.
 Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 304</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Treba biti širok najmanje 2 m.
+Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
     </message>
     <message>
         <source>Small crossable watercourse</source>
@@ -8926,7 +9021,7 @@ Minimum length (isolated): 1 mm (footprint 15 m).</source>
     <message>
         <source>Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
     </message>
     <message>
         <source>Marsh (in ski orienteering map)</source>
@@ -8936,7 +9031,7 @@ Minimum length (isolated): 1 mm (footprint 15 m).</source>
     <message>
         <source>The marshes shall be shown with the same symbol as Indistinct marsh (310) in the orienteering map specification, so that the track symbols drawn can be read more clearly.</source>
         <comment>Description of symbol 310.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Močvare se prikazuju istim simbolom kao Slabo izražena močvara (310) u specifikaciji orijentacijskih karata, kako bi se ucrtani simboli trasa mogli jasnije čitati.</translation>
     </message>
     <message>
         <source>Open land</source>
@@ -8948,7 +9043,9 @@ Minimum length (isolated): 1 mm (footprint 15 m).</source>
 Shall not be combined with area symbols other than Broken ground (113), Boulder field (208), Marsh (308) and Indistinct marsh (310).
 Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 401</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvoreno zemljište s pokrovom tla (trava, mahovina i slično) koje je prohodnije od tipične otvorene šume. Ako žute površine postanu prevladavajuće, može se koristiti raster (75 % umjesto pune žute).
+Ne smije se kombinirati s površinskim simbolima osim simbola Izlomljeno zemljište (113), Područje kamenih blokova (208), Močvara (308) i Slabo izražena močvara (310).
+Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
@@ -8963,7 +9060,12 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).
 Smaller areas must either be left out, exaggerated or shown using symbol Open land (401).
 The symbol is orientated to north.</source>
         <comment>Description of symbol 402</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područja s raštrkanim drvećem ili grmljem na otvorenom zemljištu mogu se generalizirati pravilnim uzorkom velikih točaka u žutom rasteru. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Istaknuta pojedinačna stabla mogu se dodati simbolom Istaknuto veliko drvo (417). Ako žute površine postanu prevladavajuće, može se koristiti raster (75 % umjesto pune žute).
+Ne smije se kombinirati s površinskim simbolima osim simbola Izlomljeno zemljište (113), simbola Područje kamenih blokova (208) ili simbola močvare (308, 310).
+Najmanja širina: 1,5 mm (na terenu 22,5 m).
+Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).
+Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno zemljište (401).
+Simbol je usmjeren prema sjeveru.</translation>
     </message>
     <message>
         <source>Rough open land</source>
@@ -8976,7 +9078,10 @@ May be combined with symbol Vegetation: slow running, good visibility (407) or V
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).
 Smaller areas must either be left out, exaggerated or shown using symbol Open land (401).</source>
         <comment>Description of symbol 403</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vrištine, tresetišta, sječine, novo zasađena područja (stabla niža od oko 1 m) ili drugo uglavnom otvoreno zemljište s grubom prizemnom vegetacijom, vrijeskom ili visokom travom, jednako prohodno kao tipična otvorena šuma.
+Može se kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).
+Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno zemljište (401).</translation>
     </message>
     <message>
         <source>Rough open land with scattered trees</source>
@@ -8991,7 +9096,12 @@ Minimum width: 1.5 mm (footprint 22.5 m).
 Minimum area: 2.5 mm x 2.5 mm (footprint 37.5 m x 37.5 m).
 Smaller areas must either be left out, exaggerated or shown using symbol Rough open land (403).</source>
         <comment>Description of symbol 404</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područja s raštrkanim drvećem ili grmljem na grubom otvorenom zemljištu mogu se generalizirati pravilnim uzorkom velikih točaka u žutom rasteru.
+Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Samo se inačica s bijelim točkama može kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
+Simbol je usmjeren prema sjeveru.
+Najmanja širina: 1,5 mm (na terenu 22,5 m).
+Najmanja površina: 2,5 mm x 2,5 mm (na terenu 37,5 m x 37,5 m).
+Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Grubo otvoreno zemljište (403).</translation>
     </message>
     <message>
         <source>Forest</source>
@@ -9005,7 +9115,11 @@ For openings in symbol Open land (401), the minimum area is 0.7 mm x 0.7 mm (foo
 For openings in symbol Vegetation: walk (408), the minimum area is 0.7 mm x 0.7 mm (footprint 10.5 m x 10.5 m).
 For openings in symbol Vegetation: fight (410) the minimum area is 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 405</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Tipična otvorena šuma za određenu vrstu terena. Ako nijedan dio šume nije lako prohodan, na karti ne treba biti bijele boje.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m) za otvore u rasterima drugih boja, osim u sljedećim slučajevima:
+Za otvore u simbolu Otvoreno zemljište (401) najmanja površina je 0,7 mm x 0,7 mm (na terenu 10,5 m x 10,5 m).
+Za otvore u simbolu Vegetacija: hodanje (408) najmanja površina je 0,7 mm x 0,7 mm (na terenu 10,5 m x 10,5 m).
+Za otvore u simbolu Vegetacija: probijanje (410) najmanja površina je 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Vegetation: slow running</source>
@@ -9018,7 +9132,10 @@ Where runnability is better in one direction, a regular pattern of white stripes
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).
 Minimum width: 0.4 mm (footprint 6 m).</source>
         <comment>Description of symbol 406</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s gustom vegetacijom (slaba vidljivost) koja smanjuje brzinu trčanja na oko 60–80 % normalne brzine.
+Ako je prohodnost bolja u jednom smjeru, u rasteru se ostavlja pravilan uzorak bijelih pruga koji prikazuje smjer lakšeg trčanja.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).
+Najmanja širina: 0,4 mm (na terenu 6 m).</translation>
     </message>
     <message>
         <source>Vegetation: slow running, normal running in one direction</source>
@@ -9031,7 +9148,10 @@ Where runnability is better in one direction, a regular pattern of white stripes
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).
 Minimum width: 0.4 mm (footprint 6 m).</source>
         <comment>Description of symbol 406.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s gustom vegetacijom (slaba vidljivost) koja smanjuje brzinu trčanja na oko 60–80 % normalne brzine.
+Ako je prohodnost bolja u jednom smjeru, u rasteru se ostavlja pravilan uzorak bijelih pruga koji prikazuje smjer lakšeg trčanja.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).
+Najmanja širina: 0,4 mm (na terenu 6 m).</translation>
     </message>
     <message>
         <source>Vegetation: slow running, minimum width</source>
@@ -9041,7 +9161,7 @@ Minimum width: 0.4 mm (footprint 6 m).</source>
     <message>
         <source>An area with dense vegetation (low visibility) which reduces running speed.</source>
         <comment>Description of symbol 406.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s gustom vegetacijom (slaba vidljivost) koja smanjuje brzinu kretanja.</translation>
     </message>
     <message>
         <source>Orchard</source>
@@ -9054,7 +9174,10 @@ Must be combined with either symbol Open land (401) or Rough open land (403).
 May be combined with symbol Vegetation: slow running, good visibility (407) or Vegetation: walk, good visibility (409) to show reduced runnability.
 Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <comment>Description of symbol 413</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljište zasađeno drvećem ili grmljem, obično u pravilnom rasporedu. Nizovi točaka mogu biti usmjereni tako da prikazuju smjer sadnje.
+Mora se kombinirati sa simbolom Otvoreno zemljište (401) ili Grubo otvoreno zemljište (403).
+Može se kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
+Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).</translation>
     </message>
     <message>
         <source>Orchard, rough open land</source>
@@ -9067,7 +9190,10 @@ Must be combined with either symbol Open land (401) or Rough open land (403).
 May be combined with symbol Vegetation: slow running, good visibility (407) or Vegetation: walk, good visibility (409) to show reduced runnability.
 Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <comment>Description of symbol 413.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljište zasađeno drvećem ili grmljem, obično u pravilnom rasporedu. Nizovi točaka mogu biti usmjereni tako da prikazuju smjer sadnje.
+Mora se kombinirati sa simbolom Otvoreno zemljište (401) ili Grubo otvoreno zemljište (403).
+Može se kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
+Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).</translation>
     </message>
     <message>
         <source>Vineyard or similar</source>
@@ -9078,7 +9204,8 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <source>A vineyard or similar cultivated land containing dense rows of plants offering good or normal runnability in the direction of planting. The lines shall be orientated to show the direction of planting. At least three lines shall be clearly visible. Must be combined with either symbol Open land (401) or Rough open land (403).
 Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <comment>Description of symbol 414</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vinograd ili slično obrađeno zemljište s gustim redovima biljaka koje je u smjeru sadnje dobro ili normalno prohodno. Linije moraju biti usmjerene tako da prikazuju smjer sadnje. Najmanje tri linije moraju biti jasno vidljive. Mora se kombinirati sa simbolom Otvoreno zemljište (401) ili Grubo otvoreno zemljište (403).
+Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).</translation>
     </message>
     <message>
         <source>Vineyard or similar, rough open land</source>
@@ -9089,7 +9216,8 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <source>A vineyard or similar cultivated land containing dense rows of plants offering good or normal runnability in the direction of planting. The lines shall be orientated to show the direction of planting. At least three lines shall be clearly visible. Must be combined with either symbol Open land (401) or Rough open land (403).
 Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <comment>Description of symbol 414.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vinograd ili slično obrađeno zemljište s gustim redovima biljaka koje je u smjeru sadnje dobro ili normalno prohodno. Linije moraju biti usmjerene tako da prikazuju smjer sadnje. Najmanje tri linije moraju biti jasno vidljive. Mora se kombinirati sa simbolom Otvoreno zemljište (401) ili Grubo otvoreno zemljište (403).
+Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).</translation>
     </message>
     <message>
         <source>Distinct cultivation boundary</source>
@@ -9100,7 +9228,8 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <source>A boundary of cultivated land vegetation (symbols 401, 412, 413, 414) or a boundary between areas of cultivated land when not shown with other symbols (fence, wall, path, etc.).
 Minimum length: 2 mm (footprint 30 m).</source>
         <comment>Description of symbol 415</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granica vegetacije obrađenog zemljišta (simboli 401, 412, 413, 414) ili granica između obrađenih površina kada nije prikazana drugim simbolima (ograda, zid, put itd.).
+Najmanja duljina: 2 mm (na terenu 30 m).</translation>
     </message>
     <message>
         <source>Distinct vegetation boundary</source>
@@ -9114,7 +9243,11 @@ A disadvantage with a green line is that it cannot be used to show distinct vege
 Minimum length, black dot implementation: 5 dots (2.5 mm - footprint 37 m).
 Minimum length, green line implementation: 4 dashes (1.8 mm - footprint 27 m).</source>
         <comment>Description of symbol 416</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv rub šume ili granica vegetacije unutar šume.
+Vrlo jasno vidljivi rubovi šume i granice vegetacije mogu se prikazati simbolom granice obrađenog zemljišta. Na jednoj karti može se koristiti samo jedan od simbola granice vegetacije (crna točkasta linija ili zelena isprekidana linija). Za područja s mnogo stijenja preporučuje se za granice vegetacije koristiti zelenu isprekidanu liniju.
+Nedostatak zelene linije je to što se njome ne mogu prikazati jasne granice vegetacije oko simbola Vegetacija: probijanje (410) i unutar njega. U takvim se slučajevima umjesto nje može koristiti simbol Jasna granica obrađenog zemljišta (415).
+Najmanja duljina, izvedba s crnim točkama: 5 točaka (2,5 mm – na terenu 37 m).
+Najmanja duljina, izvedba sa zelenom linijom: 4 crtice (1,8 mm – na terenu 27 m).</translation>
     </message>
     <message>
         <source>Prominent vegetation feature</source>
@@ -9126,7 +9259,9 @@ Minimum length, green line implementation: 4 dashes (1.8 mm - footprint 27 m).</
 The definition of the symbol must be given on the map.
 Footprint: 13.5 m x 13.5 m.</source>
         <comment>Description of symbol 419</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Simbol je usmjeren prema sjeveru.
+Značenje simbola mora biti navedeno na karti.
+Veličina na terenu: 13,5 m x 13,5 m.</translation>
     </message>
     <message>
         <source>Paved area, with bounding line</source>
@@ -9137,7 +9272,8 @@ Footprint: 13.5 m x 13.5 m.</source>
         <source>An area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. Paved areas should be bordered (or framed) by a thin black line where they have a distinct boundary.
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 501</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Popločene površine s jasnom granicom treba omeđiti tankom crnom linijom.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     </message>
     <message>
         <source>Paved area</source>
@@ -9148,7 +9284,8 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <source>An area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. Paved areas should be bordered (or framed) by a thin black line where they have a distinct boundary.
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 501.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Popločene površine s jasnom granicom treba omeđiti tankom crnom linijom.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     </message>
     <message>
         <source>Paved area, bounding line</source>
@@ -9158,7 +9295,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Paved areas should be bordered (or framed) by a thin black line where they have a distinct boundary.</source>
         <comment>Description of symbol 501.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Popločene površine s jasnom granicom treba omeđiti tankom crnom linijom.</translation>
     </message>
     <message>
         <source>Wide road, minimum width</source>
@@ -9170,7 +9307,9 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
 The space between the black lines is filled with brown (50%).
 A road with two carriageways can be represented using two wide road symbols side by side, keeping only one of the road edges in the middle.</source>
         <comment>Description of symbol 502</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Širinu treba crtati u mjerilu, ali ne manju od najmanje širine (0,3 + 2*0,14 mm – na terenu 8,7 m). Vanjske granične linije mogu se zamijeniti drugim crnim linijskim simbolima, kao što su Ograda (516), Neprelazna ograda (518), Zid (513) ili Neprelazni zid (515), ako je objekt toliko blizu ruba ceste da ga praktički nije moguće prikazati zasebnim simbolom.
+Prostor između crnih linija ispunjen je smeđom bojom (50 %).
+Cesta s dva kolnika može se prikazati dvama simbolima široke ceste jedan uz drugi, pri čemu se u sredini zadržava samo jedan rub ceste.</translation>
     </message>
     <message>
         <source>Wide road, 0.5 mm (from ISOM2000)</source>
@@ -9180,7 +9319,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 502.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Namijenjeno prijelazu s ISOM2000. Za nove karte ne preporučuje se upotreba ove inačice simbola.</translation>
     </message>
     <message>
         <source>Road with two carriageways</source>
@@ -9192,7 +9331,9 @@ A road with two carriageways can be represented using two wide road symbols side
 The space between the black lines is filled with brown (50%).
 A road with two carriageways can be represented using two wide road symbols side by side, keeping only one of the road edges in the middle.</source>
         <comment>Description of symbol 502.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Širinu treba crtati u mjerilu, ali ne manju od najmanje širine (0,3 + 2*0,14 mm – na terenu 8,7 m). Vanjske granične linije mogu se zamijeniti drugim crnim linijskim simbolima, kao što su Ograda (516), Neprelazna ograda (518), Zid (513) ili Neprelazni zid (515), ako je objekt toliko blizu ruba ceste da ga praktički nije moguće prikazati zasebnim simbolom.
+Prostor između crnih linija ispunjen je smeđom bojom (50 %).
+Cesta s dva kolnika može se prikazati dvama simbolima široke ceste jedan uz drugi, pri čemu se u sredini zadržava samo jedan rub ceste.</translation>
     </message>
     <message>
         <source>Road</source>
@@ -9202,7 +9343,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>A maintained road suitable for motor vehicles in all weather. Width less than 5 m.</source>
         <comment>Description of symbol 503</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Održavana cesta prikladna za motorna vozila po svakom vremenu. Širina manja od 5 m.</translation>
     </message>
     <message>
         <source>Vehicle track</source>
@@ -9214,7 +9355,9 @@ A road with two carriageways can be represented using two wide road symbols side
 For indistinct junctions the dashes of the symbols are not joined.
 Minimum length (isolated): two dashes (6.25 mm - footprint 94 m).</source>
         <comment>Description of symbol 504</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kolni put ili slabo održavana cesta kojom vozila mogu voziti samo polako. Kod jasno vidljivih račvanja crtice simbola spajaju se na račvanju.
+Kod slabo vidljivih račvanja crtice simbola se ne spajaju.
+Najmanja duljina (samostalno): dvije crtice (6,25 mm – na terenu 94 m).</translation>
     </message>
     <message>
         <source>Narrow ride</source>
@@ -9230,7 +9373,13 @@ Green 30%: slow running.
 Green 60%: walk.
 Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <comment>Description of symbol 508</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka ili istaknuti trag kroz teren (šumska vlaka, pjeskoviti trag, skijaški trag) uz koji nema jasno vidljivog prohodnog puta. Prohodnost se prikazuje nešto debljom žutom, zelenom ili bijelom linijom u pozadini.
+Bez pozadine: prohodnost jednaka okolini.
+Žuta 100 %: lako trčanje.
+Bijela u zelenoj: normalna prohodnost.
+Zelena 30 %: sporo trčanje.
+Zelena 60 %: hodanje.
+Najmanja duljina: dvije crtice (3,25 mm – na terenu 48 m).</translation>
     </message>
     <message>
         <source>Narrow ride, easy running</source>
@@ -9241,7 +9390,8 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
 Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <comment>Description of symbol 508.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka ili istaknuti trag kroz teren (šumska vlaka, pjeskoviti trag, skijaški trag) uz koji nema jasno vidljivog prohodnog puta. Prohodnost se prikazuje nešto debljom žutom, zelenom ili bijelom linijom u pozadini.
+Najmanja duljina: dvije crtice (3,25 mm – na terenu 48 m).</translation>
     </message>
     <message>
         <source>Narrow ride, normal runnability</source>
@@ -9252,7 +9402,8 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
 Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <comment>Description of symbol 508.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka ili istaknuti trag kroz teren (šumska vlaka, pjeskoviti trag, skijaški trag) uz koji nema jasno vidljivog prohodnog puta. Prohodnost se prikazuje nešto debljom žutom, zelenom ili bijelom linijom u pozadini.
+Najmanja duljina: dvije crtice (3,25 mm – na terenu 48 m).</translation>
     </message>
     <message>
         <source>Narrow ride, slow running</source>
@@ -9263,7 +9414,8 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
 Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
         <comment>Description of symbol 508.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka ili istaknuti trag kroz teren (šumska vlaka, pjeskoviti trag, skijaški trag) uz koji nema jasno vidljivog prohodnog puta. Prohodnost se prikazuje nešto debljom žutom, zelenom ili bijelom linijom u pozadini.
+Najmanja duljina: dvije crtice (3,25 mm – na terenu 48 m).</translation>
     </message>
     <message>
         <source>Railway</source>
@@ -9275,7 +9427,9 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
 If it is forbidden to run along the railway, it shall be combined with symbol Out-of-bounds route (711). If it is forbidden to cross the railway, it must be combined with symbol Area that shall not be entered (520) or Out-of-bounds area (709).
 Minimum length (isolated): two dashes (4 mm - footprint 60 m).</source>
         <comment>Description of symbol 509</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Željeznička pruga ili druga vrsta tračnica.
+Ako je zabranjeno trčati uz prugu, kombinira se sa simbolom Zabranjeni put (711). Ako je zabranjeno prijeći prugu, mora se kombinirati sa simbolom Područje u koje je zabranjen ulaz (520) ili Zabranjeno područje (709).
+Najmanja duljina (samostalno): dvije crtice (4 mm – na terenu 60 m).</translation>
     </message>
     <message>
         <source>Power line, cableway or skilift</source>
@@ -9287,7 +9441,9 @@ Minimum length (isolated): two dashes (4 mm - footprint 60 m).</source>
 If a section of a power line, cableway or skilift goes along a road or path (and does not offer significant additional navigational value) it should be omitted.
 Minimum length (isolated): 5 mm (footprint: 75 m).</source>
         <comment>Description of symbol 510</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dalekovod, žičara ili ski-lift. Poprečne crtice prikazuju točan položaj stupova. Linija se može prekinuti radi bolje čitljivosti.
+Ako dio dalekovoda, žičare ili ski-lifta prolazi uz cestu ili put (i ne pridonosi znatno orijentaciji), treba ga izostaviti.
+Najmanja duljina (samostalno): 5 mm (na terenu 75 m).</translation>
     </message>
     <message>
         <source>Major power line, minimum width</source>
@@ -9298,7 +9454,8 @@ Minimum length (isolated): 5 mm (footprint: 75 m).</source>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the power line. The lines may be broken to improve legibility.
 Very large carrying masts shall be represented in plan shape using outline of symbol Building (521) or with symbol High tower (524).</source>
         <comment>Description of symbol 511</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovodi crtaju se dvostrukom linijom. Razmak između linija može prikazivati širinu dalekovoda. Linije se mogu prekinuti radi bolje čitljivosti.
+Vrlo veliki nosivi stupovi prikazuju se tlocrtnim oblikom pomoću obruba simbola Građevina (521) ili simbolom Visoki toranj (524).</translation>
     </message>
     <message>
         <source>Major power line</source>
@@ -9308,7 +9465,7 @@ Very large carrying masts shall be represented in plan shape using outline of sy
     <message>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the power line. The lines may be broken to improve legibility. The bars show the exact location of the pylons. Very large carrying masts shall be represented in plan shape using outline of symbol Building (521) or with symbol High tower (524).</source>
         <comment>Description of symbol 511.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovodi crtaju se dvostrukom linijom. Razmak između linija može prikazivati širinu dalekovoda. Linije se mogu prekinuti radi bolje čitljivosti. Poprečne crtice prikazuju točan položaj stupova. Vrlo veliki nosivi stupovi prikazuju se tlocrtnim oblikom pomoću obruba simbola Građevina (521) ili simbolom Visoki toranj (524).</translation>
     </message>
     <message>
         <source>Major power line, large carrying masts</source>
@@ -9318,7 +9475,7 @@ Very large carrying masts shall be represented in plan shape using outline of sy
     <message>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the powerline. The bars show the exact location of the pylons. The lines may be broken to improve legibility. Very large carrying masts shall be represented in plan shape using symbol 521 (building) or with symbol 524 (high tower).</source>
         <comment>Description of symbol 511.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovodi crtaju se dvostrukom linijom. Razmak između linija može prikazivati širinu dalekovoda. Poprečne crtice prikazuju točan položaj stupova. Linije se mogu prekinuti radi bolje čitljivosti. Vrlo veliki nosivi stupovi prikazuju se tlocrtnim oblikom simbolom 521 (građevina) ili simbolom 524 (visoki toranj).</translation>
     </message>
     <message>
         <source>Bridge / tunnel</source>
@@ -9331,7 +9488,10 @@ If it is not possible to get through a tunnel (or under a bridge), it shall be o
 Minimum length (of baseline): 0.4 mm (footprint 6 m).
 Small bridges connected to a track/path are shown by centring a track dash on the crossing. Tracks/paths are broken for water course crossings without bridges. A small footbridge with no path leading to it is represented with a single dash.</source>
         <comment>Description of symbol 512</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mostovi i tuneli prikazuju se istim osnovnim simbolima.
+Ako kroz tunel (ili ispod mosta) nije moguće proći, izostavlja se.
+Najmanja duljina (osnovne linije): 0,4 mm (na terenu 6 m).
+Mali mostovi na kolnom ili pješačkom putu prikazuju se tako da se crtica puta centrira na prijelazu. Na prijelazima preko vodenih tokova bez mosta putovi se prekidaju. Mali pješački most do kojeg ne vodi put prikazuje se jednom crticom.</translation>
     </message>
     <message>
         <source>Bridge / tunnel, minimum size</source>
@@ -9344,7 +9504,10 @@ If it is not possible to get through a tunnel (or under a bridge), it shall be o
 Minimum length (of baseline): 0.4 mm (footprint 6 m).
 Small bridges connected to a track/path are shown by centring a track dash on the crossing. Tracks/paths are broken for water course crossings without bridges. A small footbridge with no path leading to it is represented with a single dash.</source>
         <comment>Description of symbol 512.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mostovi i tuneli prikazuju se istim osnovnim simbolima.
+Ako kroz tunel (ili ispod mosta) nije moguće proći, izostavlja se.
+Najmanja duljina (osnovne linije): 0,4 mm (na terenu 6 m).
+Mali mostovi na kolnom ili pješačkom putu prikazuju se tako da se crtica puta centrira na prijelazu. Na prijelazima preko vodenih tokova bez mosta putovi se prekidaju. Mali pješački most do kojeg ne vodi put prikazuje se jednom crticom.</translation>
     </message>
     <message>
         <source>Footbridge</source>
@@ -9355,7 +9518,8 @@ Small bridges connected to a track/path are shown by centring a track dash on th
         <source>A small footbridge with no path leading to it is represented with a single dash.
 Note: if the stream is wider than 0.25 mm, adjust this symbol so it extends 0.5 mm over both sides of the stream!</source>
         <comment>Description of symbol 512.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali pješački most do kojeg ne vodi put prikazuje se jednom crticom.
+Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje strane potoka prelazi 0,5 mm!</translation>
     </message>
     <message>
         <source>Wall</source>
@@ -9367,7 +9531,9 @@ Note: if the stream is wider than 0.25 mm, adjust this symbol so it extends 0.5 
 Minimum height: 1 m.
 Minimum length (isolated): 1.4 mm (footprint 21 m).</source>
         <comment>Description of symbol 513</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Značajan zid od kamena, betona, drva ili drugih materijala.
+Najmanja visina: 1 m.
+Najmanja duljina (samostalno): 1,4 mm (na terenu 21 m).</translation>
     </message>
     <message>
         <source>Impassable wall</source>
@@ -9378,7 +9544,8 @@ Minimum length (isolated): 1.4 mm (footprint 21 m).</source>
         <source>An impassable or uncrossable wall, normally more than 1.5 m high.
 Minimum length (isolated): 3 mm (footprint 45 m).</source>
         <comment>Description of symbol 515</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprolazan ili neprelazan zid, obično viši od 1,5 m.
+Najmanja duljina (samostalno): 3 mm (na terenu 45 m).</translation>
     </message>
     <message>
         <source>Fence</source>
@@ -9389,7 +9556,8 @@ Minimum length (isolated): 3 mm (footprint 45 m).</source>
         <source>If the fence forms an enclosed area, tags should be placed inside.
 Minimum length (isolated): 1.5 mm (footprint 22.5 m).</source>
         <comment>Description of symbol 516</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako ograda zatvara neko područje, zupci se postavljaju s unutarnje strane.
+Najmanja duljina (samostalno): 1,5 mm (na terenu 22,5 m).</translation>
     </message>
     <message>
         <source>Impassable fence</source>
@@ -9401,7 +9569,9 @@ Minimum length (isolated): 1.5 mm (footprint 22.5 m).</source>
 If the fence forms an enclosed area, tags should be placed inside.
 Minimum length (isolated): 2 mm (footprint 30 m).</source>
         <comment>Description of symbol 518</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprolazna ili neprelazna ograda, obično viša od 1,5 m.
+Ako ograda zatvara neko područje, zupci se postavljaju s unutarnje strane.
+Najmanja duljina (samostalno): 2 mm (na terenu 30 m).</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -9412,7 +9582,8 @@ Minimum length (isolated): 2 mm (footprint 30 m).</source>
         <source>A way through or over a wall, fence or other linear feature, including a gate or stile.
 For impassable features, the line shall be broken at the crossing point. For passable features, the line shall not be broken if passing involves a degree of climb.</source>
         <comment>Description of symbol 519</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prolaz kroz zid, ogradu ili drugi linijski objekt ili preko njih, uključujući vrata ili ljestve za prelaženje.
+Kod neprelaznih objekata linija se na mjestu prijelaza prekida. Kod prelaznih objekata linija se ne prekida ako prelaženje zahtijeva penjanje.</translation>
     </message>
     <message>
         <source>Area that shall not be entered</source>
@@ -9427,7 +9598,12 @@ The vertical black stripes version of the symbol is orientated to north.
 An out-of-bounds area shall not be entered.
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 520</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje u koje je zabranjen ulaz je npr. privatna kuća, vrt, tvornica ili drugo industrijsko područje. Unutar takvog područja prikazuju se samo izohipse i istaknuti objekti kao što su željezničke pruge i velike građevine. Okomite crne pruge mogu se koristiti za područja na kojima je važno potpuno prikazati teren (npr. kada je dio šume zabranjen). Područje se prekida na mjestima gdje kroz njega prolazi put.
+Zabranjena područja s jasnom granicom omeđuju se crnom graničnom linijom ili drugom crnom linijom. Ako granica nije jasna, crna linija se ne crta.
+Za privremena zabranjena područja može se koristiti simbol za ucrtavanje staze 709.
+Inačica simbola s okomitim crnim prugama usmjerena je prema sjeveru.
+U zabranjeno područje ne smije se ulaziti.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     </message>
     <message>
         <source>Area that shall not be entered, solid colour, bounding line</source>
@@ -9437,7 +9613,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Out-of-bound areas with a clear border shall be bounded by a black boundary line or another black line. If the border is unclear no black line shall occur.</source>
         <comment>Description of symbol 520.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjena područja s jasnom granicom omeđuju se crnom graničnom linijom ili drugom crnom linijom. Ako granica nije jasna, crna linija se ne crta.</translation>
     </message>
     <message>
         <source>Area that shall not be entered, stripes</source>
@@ -9452,7 +9628,12 @@ The vertical black stripes version of the symbol is orientated to north.
 An out-of-bounds area shall not be entered.
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 520.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje u koje je zabranjen ulaz je npr. privatna kuća, vrt, tvornica ili drugo industrijsko područje. Unutar takvog područja prikazuju se samo izohipse i istaknuti objekti kao što su željezničke pruge i velike građevine. Okomite crne pruge mogu se koristiti za područja na kojima je važno potpuno prikazati teren (npr. kada je dio šume zabranjen). Područje se prekida na mjestima gdje kroz njega prolazi put.
+Zabranjena područja s jasnom granicom omeđuju se crnom graničnom linijom ili drugom crnom linijom. Ako granica nije jasna, crna linija se ne crta.
+Za privremena zabranjena područja može se koristiti simbol za ucrtavanje staze 709.
+Inačica simbola s okomitim crnim prugama usmjerena je prema sjeveru.
+U zabranjeno područje ne smije se ulaziti.
+Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     </message>
     <message>
         <source>Area that shall not be entered, stripes, bounding line</source>
@@ -9462,7 +9643,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Out-of-bound areas with a clear border shall be bounded by a black boundary line or another black line. If the border is unclear no black line shall occur.</source>
         <comment>Description of symbol 520.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjena područja s jasnom granicom omeđuju se crnom graničnom linijom ili drugom crnom linijom. Ako granica nije jasna, crna linija se ne crta.</translation>
     </message>
     <message>
         <source>Building</source>
@@ -9477,7 +9658,12 @@ Buildings within forbidden areas are generalised.
 Areas totally contained within a building shall not be mapped (they shall be represented as being part of the building). Minimum gap indicating a passage between buildings and between buildings and other impassable features should be 0.4 mm.
 Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
         <comment>Description of symbol 521</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Građevina se prikazuje svojim tlocrtom koliko to mjerilo dopušta.
+U urbanim područjima građevine veće od 75 m x 75 m mogu se prikazati tamnosivom ispunom.
+Prolazi kroz građevine moraju biti široki najmanje 0,3 mm (na terenu 4,5 m).
+Građevine unutar zabranjenih područja prikazuju se generalizirano.
+Područja potpuno zatvorena unutar građevine ne kartiraju se (prikazuju se kao dio građevine). Najmanji razmak koji označava prolaz između građevina te između građevina i drugih neprelaznih objekata treba biti 0,4 mm.
+Najmanja površina: 0,5 mm x 0,5 mm (na terenu 7,5 m x 7,5 m).</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
@@ -9492,7 +9678,12 @@ Buildings within forbidden areas are generalised.
 Areas totally contained within a building shall not be mapped (they shall be represented as being part of the building). Minimum gap indicating a passage between buildings and between buildings and other impassable features should be 0.4 mm.
 Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
         <comment>Description of symbol 521.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Građevina se prikazuje svojim tlocrtom koliko to mjerilo dopušta.
+U urbanim područjima građevine veće od 75 m x 75 m mogu se prikazati tamnosivom ispunom.
+Prolazi kroz građevine moraju biti široki najmanje 0,3 mm (na terenu 4,5 m).
+Građevine unutar zabranjenih područja prikazuju se generalizirano.
+Područja potpuno zatvorena unutar građevine ne kartiraju se (prikazuju se kao dio građevine). Najmanji razmak koji označava prolaz između građevina te između građevina i drugih neprelaznih objekata treba biti 0,4 mm.
+Najmanja površina: 0,5 mm x 0,5 mm (na terenu 7,5 m x 7,5 m).</translation>
     </message>
     <message>
         <source>Large building with outline</source>
@@ -9507,7 +9698,12 @@ Buildings within forbidden areas are generalised.
 Areas totally contained within a building shall not be mapped (they shall be represented as being part of the building). Minimum gap indicating a passage between buildings and between buildings and other impassable features should be 0.4 mm.
 Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
         <comment>Description of symbol 521.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Građevina se prikazuje svojim tlocrtom koliko to mjerilo dopušta.
+U urbanim područjima građevine veće od 75 m x 75 m mogu se prikazati tamnosivom ispunom.
+Prolazi kroz građevine moraju biti široki najmanje 0,3 mm (na terenu 4,5 m).
+Građevine unutar zabranjenih područja prikazuju se generalizirano.
+Područja potpuno zatvorena unutar građevine ne kartiraju se (prikazuju se kao dio građevine). Najmanji razmak koji označava prolaz između građevina te između građevina i drugih neprelaznih objekata treba biti 0,4 mm.
+Najmanja površina: 0,5 mm x 0,5 mm (na terenu 7,5 m x 7,5 m).</translation>
     </message>
     <message>
         <source>Large building</source>
@@ -9522,7 +9718,12 @@ Buildings within forbidden areas are generalised.
 Areas totally contained within a building shall not be mapped (they shall be represented as being part of the building). Minimum gap indicating a passage between buildings and between buildings and other impassable features should be 0.4 mm.
 Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
         <comment>Description of symbol 521.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Građevina se prikazuje svojim tlocrtom koliko to mjerilo dopušta.
+U urbanim područjima građevine veće od 75 m x 75 m mogu se prikazati tamnosivom ispunom.
+Prolazi kroz građevine moraju biti široki najmanje 0,3 mm (na terenu 4,5 m).
+Građevine unutar zabranjenih područja prikazuju se generalizirano.
+Područja potpuno zatvorena unutar građevine ne kartiraju se (prikazuju se kao dio građevine). Najmanji razmak koji označava prolaz između građevina te između građevina i drugih neprelaznih objekata treba biti 0,4 mm.
+Najmanja površina: 0,5 mm x 0,5 mm (na terenu 7,5 m x 7,5 m).</translation>
     </message>
     <message>
         <source>Large building, outline</source>
@@ -9537,7 +9738,12 @@ Buildings within forbidden areas are generalised.
 Areas totally contained within a building shall not be mapped (they shall be represented as being part of the building). Minimum gap indicating a passage between buildings and between buildings and other impassable features should be 0.4 mm.
 Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
         <comment>Description of symbol 521.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Građevina se prikazuje svojim tlocrtom koliko to mjerilo dopušta.
+U urbanim područjima građevine veće od 75 m x 75 m mogu se prikazati tamnosivom ispunom.
+Prolazi kroz građevine moraju biti široki najmanje 0,3 mm (na terenu 4,5 m).
+Građevine unutar zabranjenih područja prikazuju se generalizirano.
+Područja potpuno zatvorena unutar građevine ne kartiraju se (prikazuju se kao dio građevine). Najmanji razmak koji označava prolaz između građevina te između građevina i drugih neprelaznih objekata treba biti 0,4 mm.
+Najmanja površina: 0,5 mm x 0,5 mm (na terenu 7,5 m x 7,5 m).</translation>
     </message>
     <message>
         <source>High tower</source>
@@ -9549,7 +9755,9 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
 The symbol is orientated to north.
 Footprint: 21 m in diameter.</source>
         <comment>Description of symbol 524</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visoki toranj ili veliki stup. Ako je u šumi, mora biti vidljiv iznad razine okolne šume. Tornjevi s većim tlocrtom moraju se prikazati simbolom Građevina (521).
+Simbol je usmjeren prema sjeveru.
+Veličina na terenu: promjer 21 m.</translation>
     </message>
     <message>
         <source>Small tower</source>
@@ -9562,7 +9770,10 @@ Location is at the centre of gravity of the symbol.
 The symbol is orientated to north.
 Footprint: 15 m x 15 m.</source>
         <comment>Description of symbol 525</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uočljiv mali toranj, platforma ili čeka.
+Položaj je u težištu simbola.
+Simbol je usmjeren prema sjeveru.
+Veličina na terenu: 15 m x 15 m.</translation>
     </message>
     <message>
         <source>Prominent impassable line feature</source>
@@ -9573,7 +9784,8 @@ Footprint: 15 m x 15 m.</source>
         <source>An impassable man-made line feature. For example, a high pipeline (gas, water, oil, heat, etc.) or a bobsleigh / skeleton track. The definition of the symbol must be given on the map.
 Minimum length: 2 mm (footprint 30 m).</source>
         <comment>Description of symbol 529</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni umjetni linijski objekt, npr. visoki cjevovod (plin, voda, nafta, toplina itd.) ili staza za bob / skeleton. Značenje simbola mora biti navedeno na karti.
+Najmanja duljina: 2 mm (na terenu 30 m).</translation>
     </message>
     <message>
         <source>Prominent man-made feature – ring</source>
@@ -9585,7 +9797,9 @@ Minimum length: 2 mm (footprint 30 m).</source>
 The definition of the symbol must be given on the map.
 Footprint: 12 m in diameter.</source>
         <comment>Description of symbol 530</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Položaj je u težištu simbola.
+Značenje simbola mora biti navedeno na karti.
+Veličina na terenu: promjer 12 m.</translation>
     </message>
     <message>
         <source>Prominent man-made feature – x</source>
@@ -9598,7 +9812,10 @@ The symbol is orientated to north.
 The definition of the symbol must be given on the map.
 Footprint: 12 m x 12 m.</source>
         <comment>Description of symbol 531</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Položaj je u težištu simbola.
+Simbol je usmjeren prema sjeveru.
+Značenje simbola mora biti navedeno na karti.
+Veličina na terenu: 12 m x 12 m.</translation>
     </message>
     <message>
         <source>Magnetic north line</source>
@@ -9609,7 +9826,8 @@ Footprint: 12 m x 12 m.</source>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
 North lines shall be broken to improve the legibility of the map, for instance where they would obscure small features. In areas with very few water features, blue lines may be used.</source>
         <comment>Description of symbol 601.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linije magnetskog sjevera su linije na karti usmjerene prema magnetskom sjeveru, usporedne s rubovima papira. Njihov razmak na karti iznosi 20 mm, što u mjerilu 1:15 000 odgovara 300 m na terenu. Ako se karta poveća na 1:10 000, razmak linija na karti iznosi 30 mm.
+Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi prekrile male objekte. Na područjima s vrlo malo vodenih objekata mogu se koristiti plave linije.</translation>
     </message>
     <message>
         <source>North lines pattern</source>
@@ -9620,7 +9838,8 @@ North lines shall be broken to improve the legibility of the map, for instance w
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
 North lines shall be broken to improve the legibility of the map, for instance where they would obscure small features. In areas with very few water features, blue lines may be used.</source>
         <comment>Description of symbol 601.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linije magnetskog sjevera su linije na karti usmjerene prema magnetskom sjeveru, usporedne s rubovima papira. Njihov razmak na karti iznosi 20 mm, što u mjerilu 1:15 000 odgovara 300 m na terenu. Ako se karta poveća na 1:10 000, razmak linija na karti iznosi 30 mm.
+Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi prekrile male objekte. Na područjima s vrlo malo vodenih objekata mogu se koristiti plave linije.</translation>
     </message>
     <message>
         <source>Magnetic north line, blue</source>
@@ -9631,7 +9850,8 @@ North lines shall be broken to improve the legibility of the map, for instance w
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
 North lines shall be broken to improve the legibility of the map, for instance where they would obscure small features. In areas with very few water features, blue lines may be used.</source>
         <comment>Description of symbol 601.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linije magnetskog sjevera su linije na karti usmjerene prema magnetskom sjeveru, usporedne s rubovima papira. Njihov razmak na karti iznosi 20 mm, što u mjerilu 1:15 000 odgovara 300 m na terenu. Ako se karta poveća na 1:10 000, razmak linija na karti iznosi 30 mm.
+Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi prekrile male objekte. Na područjima s vrlo malo vodenih objekata mogu se koristiti plave linije.</translation>
     </message>
     <message>
         <source>North lines pattern, blue</source>
@@ -9642,7 +9862,8 @@ North lines shall be broken to improve the legibility of the map, for instance w
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
 North lines shall be broken to improve the legibility of the map, for instance where they would obscure small features. In areas with very few water features, blue lines may be used.</source>
         <comment>Description of symbol 601.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linije magnetskog sjevera su linije na karti usmjerene prema magnetskom sjeveru, usporedne s rubovima papira. Njihov razmak na karti iznosi 20 mm, što u mjerilu 1:15 000 odgovara 300 m na terenu. Ako se karta poveća na 1:10 000, razmak linija na karti iznosi 30 mm.
+Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi prekrile male objekte. Na područjima s vrlo malo vodenih objekata mogu se koristiti plave linije.</translation>
     </message>
     <message>
         <source>Start</source>
@@ -9652,7 +9873,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>The place where the orienteering starts. The centre of the triangle shows the precise position where the orienteering course starts. The start must be on a clearly identifiable point on the map. The triangle points in the direction of the first control.</source>
         <comment>Description of symbol 701</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem počinje orijentacija. Središte trokuta prikazuje točan položaj početka orijentacijske staze. Start mora biti na točki koja se na karti jasno prepoznaje. Trokut je okrenut prema prvoj kontrolnoj točki.</translation>
     </message>
     <message>
         <source>Map issue point</source>
@@ -9662,7 +9883,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>If there is a marked route to the start point, the map issue point is marked using this symbol.</source>
         <comment>Description of symbol 702</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako do startne točke vodi označeni put, mjesto preuzimanja karte označava se ovim simbolom.</translation>
     </message>
     <message>
         <source>Control point and focus point</source>
@@ -9672,7 +9893,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>The focus point (i.e. the point in the centre of a control circle) shall be used to clarify the exact position of a control.</source>
         <comment>Description of symbol 703</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Fokusna točka (tj. točka u središtu kružnice kontrolne točke) koristi se za pojašnjenje točnog položaja kontrolne točke.</translation>
     </message>
     <message>
         <source>Control number</source>
@@ -9683,7 +9904,8 @@ North lines shall be broken to improve the legibility of the map, for instance w
         <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail.
 The numbers are orientated to north.</source>
         <comment>Description of symbol 704</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Broj kontrolne točke postavlja se blizu kružnice kontrolne točke tako da ne prekriva važne pojedinosti.
+Brojevi su usmjereni prema sjeveru.</translation>
     </message>
     <message>
         <source>Course line</source>
@@ -9693,7 +9915,7 @@ The numbers are orientated to north.</source>
     <message>
         <source>Where controls are to be visited in order, the sequence is shown using straight lines from the start to the first control and then from each control to the next one. Sections of lines should be omitted to leave important detail showing. The line should be drawn via mandatory crossing points. There should be gaps between the line and the control circle in order to increase the readability of the underlying detail close to the control.</source>
         <comment>Description of symbol 705</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada se kontrolne točke obilaze zadanim redom, redoslijed se prikazuje ravnim linijama od starta do prve kontrolne točke, a zatim od svake kontrolne točke do sljedeće. Dijelove linija treba izostaviti kako bi važne pojedinosti ostale vidljive. Linija se crta preko obaveznih prijelaza. Između linije i kružnice kontrolne točke treba ostaviti razmak radi bolje čitljivosti pojedinosti u blizini kontrolne točke.</translation>
     </message>
     <message>
         <source>Finish</source>
@@ -9703,7 +9925,7 @@ The numbers are orientated to north.</source>
     <message>
         <source>The end of the course.</source>
         <comment>Description of symbol 706</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kraj staze.</translation>
     </message>
     <message>
         <source>Marked route</source>
@@ -9714,7 +9936,8 @@ The numbers are orientated to north.</source>
         <source>A marked route that is a part of the course. It is mandatory to follow the marked route.
 Minimum length: 2 dashes (4.5 mm – footprint: 67.5 m).</source>
         <comment>Description of symbol 707</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put koji je dio staze. Označeni put obavezno se mora slijediti.
+Najmanja duljina: 2 crtice (4,5 mm – na terenu 67,5 m).</translation>
     </message>
     <message>
         <source>Out-of-bounds area</source>
@@ -9729,7 +9952,12 @@ Minimum length: 2 dashes (4.5 mm – footprint: 67.5 m).</source>
 An out-of-bounds area shall not be entered.
 Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <comment>Description of symbol 709</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje. Ako ne postoji prirodna granica, može se nacrtati granična linija, i to:
+– puna linija označava da je granica na terenu neprekinuto označena (trakicama i sl.),
+– isprekidana linija označava da je granica na terenu označena s prekidima,
+– bez linije znači da granica na terenu nije označena.
+U zabranjeno područje ne smije se ulaziti.
+Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).</translation>
     </message>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
@@ -9739,7 +9967,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>A solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground.</source>
         <comment>Description of symbol 709.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Puna linija označava da je granica na terenu neprekinuto označena (trakicama i sl.).</translation>
     </message>
     <message>
         <source>Out-of-bounds area, dashed boundary</source>
@@ -9749,7 +9977,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>A dashed line indicates intermittent marking on the ground.</source>
         <comment>Description of symbol 709.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Isprekidana linija označava da je granica na terenu označena s prekidima.</translation>
     </message>
     <message>
         <source>Equipment deposit</source>
@@ -9759,7 +9987,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>A deposit for spare equipment in the terrain.</source>
         <comment>Description of symbol 715</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na terenu za odlaganje rezervne opreme.</translation>
     </message>
     <message>
         <source>Simple SkiO Course</source>
@@ -9771,7 +9999,9 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
 
 The purple line will extend a bit into the finish symbol. This is a shortcoming of this simple approach.</source>
         <comment>Description of symbol 799</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj simbol omogućuje jednostavnu i brzu izradu staza za trening.
+
+Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pristupa.</translation>
     </message>
     <message>
         <source>Very wide track &gt; 3.0 m</source>
@@ -9781,7 +10011,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Very fast, wide ski tracks in ski centres, made with a ski trail groomer or a track leveller.</source>
         <comment>Description of symbol 801</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vrlo brze, široke skijaške trase u skijaškim centrima, uređene ratrakom ili strojem za ravnanje staza.</translation>
     </message>
     <message>
         <source>Wide track 1.5 - 3.0 m</source>
@@ -9791,7 +10021,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A fast, skateable track made by a snow mobile, width usually 1.5 - 3.0 m. Skateable tracks rougher and softer than the wide skateable tracks in the area.</source>
         <comment>Description of symbol 802</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Brza trasa za klizni korak koju su uredile motorne sanjke, obično široka 1,5 - 3,0 m. Trase za klizni korak grublje su i mekše od širokih trasa za klizni korak na tom području.</translation>
     </message>
     <message>
         <source>Track 1.0 - 1.5 m</source>
@@ -9801,7 +10031,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A good track made by a snow mobile, usually 1.0 - 1.5 m wide. In steep slopes, tracks may be made wider to reduce widening during competition.</source>
         <comment>Description of symbol 803</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dobra trasa koju su uredile motorne sanjke, obično široka 1,0 - 1,5 m. Na strmim padinama trase se mogu urediti šire kako bi se smanjilo njihovo širenje tijekom natjecanja.</translation>
     </message>
     <message>
         <source>Track, slow 0.8 - 1.0 m</source>
@@ -9813,7 +10043,9 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
 
 In order to clarify a junction, the beginning of a slow track is drawn with a short line.</source>
         <comment>Description of symbol 804</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Gruba, spora trasa s malo snijega ili s nešto granja. Ovaj se simbol ne koristi na strmim padinama ako širina trase omogućuje penjanje raskoračnim korakom (&quot;riblja kost&quot;) ili usporavanje i zaustavljanje plužnim položajem.
+
+Kako bi se pojasnilo račvanje, početak spore trase crta se kratkom linijom.</translation>
     </message>
     <message>
         <source>Road covered with snow</source>
@@ -9823,7 +10055,7 @@ In order to clarify a junction, the beginning of a slow track is drawn with a sh
     <message>
         <source>Snowploughed, skiable roads are drawn with a normal road symbol but wider.</source>
         <comment>Description of symbol 805</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ceste očišćene od snijega po kojima se može skijati crtaju se običnim simbolom ceste, ali širim.</translation>
     </message>
     <message>
         <source>Sanded or snowless road, line symbol</source>
@@ -9833,7 +10065,7 @@ In order to clarify a junction, the beginning of a slow track is drawn with a sh
     <message>
         <source>A road on the map which is sanded or snowless during the competition. A chain of V-marks across the road symbol show that the road is not skiable. Snowless roads and heavily sanded roads should normally be marked as forbidden routes.</source>
         <comment>Description of symbol 806</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta na karti koja je tijekom natjecanja posipana ili bez snijega. Niz oznaka u obliku slova V preko simbola ceste pokazuje da se po cesti ne može skijati. Ceste bez snijega i jako posipane ceste obično treba označiti kao zabranjene putove.</translation>
     </message>
     <message>
         <source>Sanded or snowless road, single symbol</source>
@@ -9843,7 +10075,7 @@ In order to clarify a junction, the beginning of a slow track is drawn with a sh
     <message>
         <source>A road on the map which is sanded or snowless during the competition. A chain of V-marks across the road symbol show that the road is not skiable. Snowless roads and heavily sanded roads should normally be marked as forbidden routes.</source>
         <comment>Description of symbol 806.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta na karti koja je tijekom natjecanja posipana ili bez snijega. Niz oznaka u obliku slova V preko simbola ceste pokazuje da se po cesti ne može skijati. Ceste bez snijega i jako posipane ceste obično treba označiti kao zabranjene putove.</translation>
     </message>
     <message>
         <source>Unploughed road</source>
@@ -9853,7 +10085,7 @@ In order to clarify a junction, the beginning of a slow track is drawn with a sh
     <message>
         <source>A road which is not opened for traffic, no skiable track.</source>
         <comment>Description of symbol 807</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta koja nije otvorena za promet, bez trase za skijanje.</translation>
     </message>
     <message>
         <source>Prepared area</source>
@@ -9864,7 +10096,8 @@ In order to clarify a junction, the beginning of a slow track is drawn with a sh
         <source>Slalom slopes (alpine skiing slopes) and other areas which are wide, skiable and hard.
 The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so every edge can be read clearly.</source>
         <comment>Description of symbol 808</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slalomske staze (staze za alpsko skijanje) i druga široka, tvrda područja po kojima se može skijati.
+Granice uređenih područja prikazuju se uskom zelenom linijom (0,13 mm) kako bi se svaki rub mogao jasno čitati.</translation>
     </message>
     <message>
         <source>Prepared area, fill pattern</source>
@@ -9875,7 +10108,8 @@ The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so
         <source>Slalom slopes (alpine skiing slopes) and other areas which are wide, skiable and hard.
 The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so every edge can be read clearly.</source>
         <comment>Description of symbol 808.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slalomske staze (staze za alpsko skijanje) i druga široka, tvrda područja po kojima se može skijati.
+Granice uređenih područja prikazuju se uskom zelenom linijom (0,13 mm) kako bi se svaki rub mogao jasno čitati.</translation>
     </message>
     <message>
         <source>Prepared area, boundary</source>
@@ -9885,7 +10119,7 @@ The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so
     <message>
         <source>The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so every edge can be read clearly.</source>
         <comment>Description of symbol 808.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granice uređenih područja prikazuju se uskom zelenom linijom (0,13 mm) kako bi se svaki rub mogao jasno čitati.</translation>
     </message>
     <message>
         <source>Forbidden route, crossable, line symbol</source>
@@ -9897,7 +10131,9 @@ The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so
 At least two symbols must be used to mark a forbidden route.
 The symbol Forbidden route (711) is drawn in a larger size in a ski orienteering map so that it is more clearly visible in the track network.</source>
         <comment>Description of symbol 809</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linijski objekti označeni simbolom zabranjenog puta mogu se prijeći, ali se njima ne smije kretati.
+Za označavanje zabranjenog puta moraju se koristiti najmanje dva simbola.
+Simbol Zabranjeni put (711) crta se na karti za skijašku orijentaciju u većoj veličini kako bi bio jasnije vidljiv u mreži trasa.</translation>
     </message>
     <message>
         <source>Forbidden route, crossable, single symbol</source>
@@ -9909,7 +10145,9 @@ The symbol Forbidden route (711) is drawn in a larger size in a ski orienteering
 At least two symbols must be used to mark a forbidden route.
 The symbol Forbidden route (711) is drawn in a larger size in a ski orienteering map so that it is more clearly visible in the track network.</source>
         <comment>Description of symbol 809.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linijski objekti označeni simbolom zabranjenog puta mogu se prijeći, ali se njima ne smije kretati.
+Za označavanje zabranjenog puta moraju se koristiti najmanje dva simbola.
+Simbol Zabranjeni put (711) crta se na karti za skijašku orijentaciju u većoj veličini kako bi bio jasnije vidljiv u mreži trasa.</translation>
     </message>
     <message>
         <source>Public snow mobile route</source>
@@ -9919,7 +10157,7 @@ The symbol Forbidden route (711) is drawn in a larger size in a ski orienteering
     <message>
         <source>A public and marked route for snow mobiles that may be in use during the ski orienteering competition. These routes are often uneven and of varying width and quality. The organizers must inform competitors in the competition instructions about the quality of such routes (e.g. with photographs) and ensure the safety of the competitors by temporarily closing the route, manning the route or by other means informing any snow mobile drivers about the possibility of encountering ski orienteers on the route. If the safety of the competitors can not be guaranteed, the route must be marked as forbidden and safe passages must be ensured.</source>
         <comment>Description of symbol 813</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Javna i označena ruta za motorne sanjke koja se može koristiti tijekom natjecanja u skijaškoj orijentaciji. Takve su rute često neravne, različite širine i kvalitete. Organizatori moraju u uputama za natjecanje obavijestiti natjecatelje o kvaliteti takvih ruta (npr. fotografijama) i osigurati sigurnost natjecatelja privremenim zatvaranjem rute, postavljanjem osoblja na rutu ili na drugi način obavijestiti vozače motornih sanjki da na ruti mogu naići na skijaše orijentaciste. Ako sigurnost natjecatelja nije moguće zajamčiti, ruta se mora označiti kao zabranjena i moraju se osigurati sigurni prijelazi.</translation>
     </message>
     <message>
         <source>Forbidden route, forbidden to cross</source>
@@ -9930,7 +10168,8 @@ The symbol Forbidden route (711) is drawn in a larger size in a ski orienteering
         <source>Linear features marked with the forbidden route symbol can not be followed, and can not be crossed except at specially marked crossing points. Do not enter road regardless of whether the road is badly plowed, ice-covered, no traffic etc.
 A route which is out-of-bounds and forbidden to cross is shown with a zigzag. The zigzag line should be as continuous as possible. If there is a crossing point over the forbidden route, it shall be presented like a gate by two perpendicular lines over the forbidden route. Also a longer crossing section shall be presented clearly on the map by using the perpendicular lines at the end of the zigzag lines.</source>
         <comment>Description of symbol 814</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linijskim objektima označenima simbolom zabranjenog puta ne smije se kretati i ne smiju se prelaziti, osim na posebno označenim prijelazima. Na cestu se ne smije stupiti bez obzira na to je li loše očišćena, zaleđena, bez prometa i sl.
+Put kojim je zabranjeno kretanje i koji je zabranjeno prijeći prikazuje se cik-cak linijom. Cik-cak linija treba biti što neprekinutija. Ako preko zabranjenog puta postoji prijelaz, prikazuje se kao vrata, dvjema okomitim linijama preko zabranjenog puta. I duži dio prijelaza mora biti jasno prikazan na karti okomitim linijama na kraju cik-cak linija.</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
@@ -9940,7 +10179,7 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
     <message>
         <source>The OpenOrienteering Logo.</source>
         <comment>Description of symbol 999</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Logotip OpenOrienteering.</translation>
     </message>
 </context>
 <context>
@@ -9985,7 +10224,9 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
 
 The purple line will extend a bit into the finish symbol. This is a shortcoming of this simple approach.</source>
         <comment>Description of symbol 799</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj simbol omogućuje jednostavnu i brzu izradu staza za trening.
+
+Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pristupa.</translation>
     </message>
     <message>
         <source>Start</source>
@@ -9995,7 +10236,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The start or map issue point (if not at the start) is shown by an equilateral triangle which points in the direction of the first control. The centre of the triangle shows the precise position of the start point.</source>
         <comment>Description of symbol 701</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Start ili mjesto preuzimanja karte (ako nije na startu) prikazuje se jednakostraničnim trokutom okrenutim prema prvoj kontrolnoj točki. Središte trokuta prikazuje točan položaj startne točke.</translation>
     </message>
     <message>
         <source>Control point</source>
@@ -10005,7 +10246,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The control points are shown with circles. The centre of the circle shows the precise position of the feature. Sections of circles should be omitted to leave important detail showing.</source>
         <comment>Description of symbol 702</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolne točke prikazuju se kružnicama. Središte kružnice prikazuje točan položaj objekta. Dijelove kružnica treba izostaviti kako bi važne pojedinosti ostale vidljive.</translation>
     </message>
     <message>
         <source>Control number</source>
@@ -10015,7 +10256,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
         <comment>Description of symbol 703</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Broj kontrolne točke postavlja se blizu kružnice kontrolne točke tako da ne prekriva važne pojedinosti. Brojevi su usmjereni prema sjeveru.</translation>
     </message>
     <message>
         <source>Line</source>
@@ -10025,7 +10266,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Where controls are to be visited in order, the start, control points and finish are joined together by straight lines. Sections of lines should be omitted to leave important detail showing.</source>
         <comment>Description of symbol 704</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada se kontrolne točke obilaze zadanim redom, start, kontrolne točke i cilj spajaju se ravnim linijama. Dijelove linija treba izostaviti kako bi važne pojedinosti ostale vidljive.</translation>
     </message>
     <message>
         <source>Marked route</source>
@@ -10035,7 +10276,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A marked route is shown on the map with a dashed line.</source>
         <comment>Description of symbol 705</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put prikazuje se na karti isprekidanom linijom.</translation>
     </message>
     <message>
         <source>Finish</source>
@@ -10045,7 +10286,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>The finish is shown by two concentric circles.</source>
         <comment>Description of symbol 706</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cilj se prikazuje dvjema koncentričnim kružnicama.</translation>
     </message>
     <message>
         <source>Uncrossable boundary</source>
@@ -10055,7 +10296,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A boundary which it is not permitted to cross.</source>
         <comment>Description of symbol 707</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granica koju nije dopušteno prijeći.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -10065,7 +10306,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>A crossing point through or over a wall or fence, or across a road or railway or through a tunnel or an out-of-bounds area is drawn on the map with two lines curving outwards.</source>
         <comment>Description of symbol 708</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijelaz kroz zid ili ogradu ili preko njih, preko ceste ili pruge, kroz tunel ili zabranjeno područje crta se na karti dvjema linijama zakrivljenima prema van.</translation>
     </message>
     <message>
         <source>Out-of-bounds area</source>
@@ -10079,7 +10320,11 @@ A bounding line may be drawn if there is no natural boundary, as follows:
 - a dashed line indicates intermittent marking on the ground,
 - no line indicates no marking on the ground.</source>
         <comment>Description of symbol 709</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje (vidi i simbol 528) prikazuje se okomitim prugama.
+Ako ne postoji prirodna granica, može se nacrtati granična linija, i to:
+- puna linija označava da je granica na terenu neprekinuto označena (trakicama i sl.),
+- isprekidana linija označava da je granica na terenu označena s prekidima,
+- bez linije znači da granica na terenu nije označena.</translation>
     </message>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
@@ -10089,7 +10334,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>A solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground.</source>
         <comment>Description of symbol 709.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Puna linija označava da je granica na terenu neprekinuto označena (trakicama i sl.).</translation>
     </message>
     <message>
         <source>Out-of-bounds area, dashed boundary</source>
@@ -10099,7 +10344,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>A dashed line indicates intermittent marking on the ground.</source>
         <comment>Description of symbol 709.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Isprekidana linija označava da je granica na terenu označena s prekidima.</translation>
     </message>
     <message>
         <source>Dangerous area</source>
@@ -10109,7 +10354,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>An area presenting danger to the competitor is shown with cross-hatched diagonal lines.</source>
         <comment>Description of symbol 710</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje opasno za natjecatelja prikazuje se ukrštenim dijagonalnim linijama.</translation>
     </message>
     <message>
         <source>Forbidden route</source>
@@ -10119,7 +10364,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>A route which is out-of-bounds is shown with crosses.</source>
         <comment>Description of symbol 711</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeni put prikazuje se križićima.</translation>
     </message>
     <message>
         <source>First aid post</source>
@@ -10129,7 +10374,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>The location of a first aid post.</source>
         <comment>Description of symbol 712</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto prve pomoći.</translation>
     </message>
     <message>
         <source>Refreshment point</source>
@@ -10139,7 +10384,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>The location of a refreshment point which is not at a control.</source>
         <comment>Description of symbol 713</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto osvježenja koje nije na kontrolnoj točki.</translation>
     </message>
     <message>
         <source>Heading: Single line for event title or classes</source>
@@ -10149,7 +10394,7 @@ A bounding line may be drawn if there is no natural boundary, as follows:
     <message>
         <source>Optionally this block can be used as [ Classes line ] between [ Event title ] and [ Course nature ].</source>
         <comment>Description of symbol 99.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj se blok po želji može koristiti kao [ redak s kategorijama ] između [ naziva natjecanja ] i [ podataka o stazi ].</translation>
     </message>
     <message>
         <source>Heading: Event title, two lines</source>
@@ -10172,7 +10417,10 @@ A bounding line may be drawn if there is no natural boundary, as follows:
  - The course length is given in kilometres rounded to the nearest 0.1 km.
  - The height climb is given in metres rounded to the nearest 5 m.</source>
         <comment>Description of symbol 99.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj blok opisuje glavne podatke o stazi. Svrha mu je pomoći u procjeni težine staze.
+ - Shema: | Oznaka staze | Duljina | Visinska razlika |
+ - Duljina staze navodi se u kilometrima, zaokružena na 0,1 km.
+ - Visinska razlika navodi se u metrima, zaokružena na 5 m.</translation>
     </message>
     <message>
         <source>Description of individual control</source>
@@ -10191,7 +10439,16 @@ F: Dimensions, combinations
 G: Location of the control flag
 H: Other information</source>
         <comment>Description of symbol 99.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Shema stupaca: |A|B|C|D|E|F|G|H|
+
+A: Redni broj kontrolne točke
+B: Kodni broj
+C: Koji od sličnih detalja
+D: Glavni detalj
+E: Dodatni opis detalja
+F: Dimenzije / kombinacije detalja
+G: Položaj kontrolne točke (zastavice)
+H: Ostale informacije</translation>
     </message>
     <message>
         <source>Textual description of individual control</source>
@@ -10204,7 +10461,10 @@ H: Other information</source>
 A: Control number
 B: Control code</source>
         <comment>Description of symbol 99.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Shema stupaca: |A|B|Tekst|
+
+A: Redni broj kontrolne točke
+B: Kodni broj</translation>
     </message>
     <message>
         <source>Thicker horizontal line</source>
@@ -10216,7 +10476,9 @@ B: Control code</source>
 
 In this symbol set, you need to add this symbol manually after the start location row and after every three consequent rows of 99.3 Description of individual control.</source>
         <comment>Description of symbol 99.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nakon svakog trećeg opisa i s obje strane svake posebne upute treba koristiti deblju horizontalnu liniju.
+
+U ovom skupu simbola ovaj simbol morate dodati ručno nakon retka sa startnim mjestom i nakon svaka tri uzastopna retka simbola 99.3 Opis pojedine kontrolne točke.</translation>
     </message>
     <message>
         <source>|A| Start location</source>
@@ -10228,7 +10490,9 @@ In this symbol set, you need to add this symbol manually after the start locatio
 
 Map symbol: ISOM 701</source>
         <comment>Description of symbol 99.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prikazuje se u prvom retku opisa, a opisuje se kao da je glavni detalj.
+
+Simbol na karti: ISOM 701</translation>
     </message>
     <message>
         <source>|A| Control number</source>
@@ -10240,7 +10504,9 @@ Map symbol: ISOM 701</source>
 
 Map symbol: ISOM 703</source>
         <comment>Description of symbol 99.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolne točke numeriraju se redoslijedom kojim ih treba obići, osim ako je opis za natjecanje po izboru (score).
+
+Simbol na karti: ISOM 703</translation>
     </message>
     <message>
         <source>|B| Control code</source>
@@ -10250,7 +10516,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The control code should be a number greater than 30.</source>
         <comment>Description of symbol 99.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kodni broj treba biti veći od 30.</translation>
     </message>
     <message>
         <source>|C| Northern</source>
@@ -10260,7 +10526,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| North Eastern</source>
@@ -10270,7 +10536,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| Eastern</source>
@@ -10280,7 +10546,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.1.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| South Eastern</source>
@@ -10290,7 +10556,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more south eastern of two similar features, or the south-eastern-most of several similar features.</source>
         <comment>Description of symbol 0.2.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jugoistočniji od dva slična detalja ili najjugoistočniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| Southern</source>
@@ -10300,7 +10566,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.1.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| South western</source>
@@ -10310,7 +10576,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.2.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| Western</source>
@@ -10320,7 +10586,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.1.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| North Western</source>
@@ -10330,7 +10596,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>The more northern of two similar features, or the northern-most of several similar features.</source>
         <comment>Description of symbol 0.2.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Sjeverniji od dva slična detalja ili najsjeverniji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| Upper</source>
@@ -10340,7 +10606,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>Where the control feature is the middle one of a number of similar features.</source>
         <comment>Description of symbol 0.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je glavni detalj srednji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| Lower</source>
@@ -10350,7 +10616,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>Where the control feature is the middle one of a number of similar features.</source>
         <comment>Description of symbol 0.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je glavni detalj srednji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|C| Middle</source>
@@ -10360,7 +10626,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>Where the control feature is the middle one of a number of similar features.</source>
         <comment>Description of symbol 0.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je glavni detalj srednji od više sličnih detalja.</translation>
     </message>
     <message>
         <source>|D| Terrace</source>
@@ -10370,7 +10636,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>A level area on a slope.</source>
         <comment>Description of symbol 1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zaravnjeni dio terena na padini.</translation>
     </message>
     <message>
         <source>|D| Spur</source>
@@ -10380,7 +10646,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>A contour projection or “nose” rising from the surrounding ground.</source>
         <comment>Description of symbol 1.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dio terena izbočen iz okolnog terena.</translation>
     </message>
     <message>
         <source>|D| Re-entrant</source>
@@ -10390,7 +10656,7 @@ Map symbol: ISOM 703</source>
     <message>
         <source>A contour indentation; a valley; the opposite of a spur.</source>
         <comment>Description of symbol 1.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uvučen dio terena; dolina; suprotno od nosa.</translation>
     </message>
     <message>
         <source>|D| Earth bank</source>
@@ -10402,7 +10668,9 @@ Map symbol: ISOM 703</source>
 
 Map symbol: ISOM 106</source>
         <comment>Description of symbol 1.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nagla promjena visine terena jasno uočljiva u odnosu na okolni teren.
+
+Simbol na karti: ISOM 106</translation>
     </message>
     <message>
         <source>|D| Quarry</source>
@@ -10414,7 +10682,9 @@ Map symbol: ISOM 106</source>
 
 Map symbol: ISOM 106</source>
         <comment>Description of symbol 1.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem se iskopava šljunak, pijesak ili kamen, na ravnom ili nagnutom terenu.
+
+Simbol na karti: ISOM 106</translation>
     </message>
     <message>
         <source>|D| Earth wall</source>
@@ -10426,7 +10696,9 @@ Map symbol: ISOM 106</source>
 
 Map symbols: ISOM 107, 108</source>
         <comment>Description of symbol 1.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uski nasip od zemlje koji se izdiže iznad okolnog terena; može biti djelomično obložen kamenom, najčešće umjetno napravljen. U kombinaciji sa simbolom 8.11 prikazuje porušeni zemljani nasip.
+
+Simboli na karti: ISOM 107, 108</translation>
     </message>
     <message>
         <source>|D| Erosion gully</source>
@@ -10438,7 +10710,9 @@ Map symbols: ISOM 107, 108</source>
 
 Map symbol: ISOM 109</source>
         <comment>Description of symbol 1.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vododerina ili rov nastao erozijom, najčešće suh.
+
+Simbol na karti: ISOM 109</translation>
     </message>
     <message>
         <source>|D| Small erosion gully</source>
@@ -10450,7 +10724,9 @@ Map symbol: ISOM 109</source>
 
 Map symbol: ISOM 110</source>
         <comment>Description of symbol 1.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala vododerina ili rov, najčešće suh.
+
+Simbol na karti: ISOM 110</translation>
     </message>
     <message>
         <source>|D| Hill</source>
@@ -10462,7 +10738,9 @@ Map symbol: ISOM 110</source>
 
 Map symbols: ISOM 101, 111</source>
         <comment>Description of symbol 1.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Najviša točka. Na karti se prikazuje izohipsama.
+
+Simboli na karti: ISOM 101, 111</translation>
     </message>
     <message>
         <source>|D| Knol</source>
@@ -10474,7 +10752,9 @@ Map symbols: ISOM 101, 111</source>
 
 Map symbols: ISOM 112, 113</source>
         <comment>Description of symbol 1.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali uočljiv brežuljak. U kombinaciji sa simbolom 8.6 prikazuje kamenu glavicu.
+
+Simboli na karti: ISOM 112, 113</translation>
     </message>
     <message>
         <source>|D| Saddle</source>
@@ -10484,7 +10764,7 @@ Map symbols: ISOM 112, 113</source>
     <message>
         <source>The low point between two higher points.</source>
         <comment>Description of symbol 1.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Najniža točka između dvije više točke.</translation>
     </message>
     <message>
         <source>|D| Depression</source>
@@ -10496,7 +10776,9 @@ Map symbols: ISOM 112, 113</source>
 
 Map symbol: ISOM 114</source>
         <comment>Description of symbol 1.12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Udubljeni dio terena od kojeg se tlo uzdiže na sve strane. Na karti se prikazuje izohipsama.
+
+Simbol na karti: ISOM 114</translation>
     </message>
     <message>
         <source>|D| Small depression</source>
@@ -10508,7 +10790,9 @@ Map symbol: ISOM 114</source>
 
 Map symbol: ISOM 115</source>
         <comment>Description of symbol 1.13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala, plitka, prirodna udubina ili ulegnuće od kojeg se tlo uzdiže na sve strane.
+
+Simbol na karti: ISOM 115</translation>
     </message>
     <message>
         <source>|D| Pit</source>
@@ -10520,7 +10804,9 @@ Map symbol: ISOM 115</source>
 
 Map symbols: ISOM 116, 204</source>
         <comment>Description of symbol 1.14</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rupa ili udubljenje s jasno vidljivim strmim stranama. Obično umjetno napravljena. U kombinaciji sa simbolom 8.6 prikazuje kamenu jamu.
+
+Simboli na karti: ISOM 116, 204</translation>
     </message>
     <message>
         <source>|D| Broken ground </source>
@@ -10532,7 +10818,9 @@ Map symbols: ISOM 116, 204</source>
 
 Map symbol: ISOM 107</source>
         <comment>Description of symbol 1.15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno izlomljeno tlo s objektima premalima ili prebrojnima da bi se kartirali pojedinačno, uključujući životinjske jazbine.
+
+Simbol na karti: ISOM 107</translation>
     </message>
     <message>
         <source>|D| Ant hill (termite mound)</source>
@@ -10542,7 +10830,7 @@ Map symbol: ISOM 107</source>
     <message>
         <source>The mound made by ants or termites.</source>
         <comment>Description of symbol 1.16</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Humak koji su izgradili mravi ili termiti.</translation>
     </message>
     <message>
         <source>|D| Cliff, Rock face</source>
@@ -10554,7 +10842,9 @@ Map symbol: ISOM 107</source>
 
 Map symbols: ISOM 201, 203</source>
         <comment>Description of symbol 2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stjenoviti odron ili stijena. Može biti prelazan ili neprelazan.
+
+Simboli na karti: ISOM 201, 203</translation>
     </message>
     <message>
         <source>|D| Rock pillar</source>
@@ -10566,7 +10856,9 @@ Map symbols: ISOM 201, 203</source>
 
 Map symbol: ISOM 202</source>
         <comment>Description of symbol 2.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visoki, prirodni kameni stup.
+
+Simbol na karti: ISOM 202</translation>
     </message>
     <message>
         <source>|D| Cave</source>
@@ -10578,7 +10870,9 @@ Map symbol: ISOM 202</source>
 
 Map symbol: ISOM 205</source>
         <comment>Description of symbol 2.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Otvor u stijeni ili padini brda, koji često vodi u podzemne prostore.
+
+Simbol na karti: ISOM 205</translation>
     </message>
     <message>
         <source>|D| Boulder</source>
@@ -10590,7 +10884,9 @@ Map symbol: ISOM 205</source>
 
 Map symbols: ISOM 206, 207</source>
         <comment>Description of symbol 2.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti samostojeći blok kamena ili stijene.
+
+Simboli na karti: ISOM 206, 207</translation>
     </message>
     <message>
         <source>|D| Boulder field</source>
@@ -10602,7 +10898,9 @@ Map symbols: ISOM 206, 207</source>
 
 Map symbol: ISOM 208</source>
         <comment>Description of symbol 2.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje prekriveno s toliko kamenih blokova da se ne mogu pojedinačno kartirati.
+
+Simbol na karti: ISOM 208</translation>
     </message>
     <message>
         <source>|D| Boulder cluster</source>
@@ -10614,7 +10912,9 @@ Map symbol: ISOM 208</source>
 
 Map symbol: ISOM 209</source>
         <comment>Description of symbol 2.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu pojedinačno kartirati.
+
+Simbol na karti: ISOM 209</translation>
     </message>
     <message>
         <source>|D| Stony ground</source>
@@ -10626,7 +10926,9 @@ Map symbol: ISOM 209</source>
 
 Map symbol: ISOM 210</source>
         <comment>Description of symbol 2.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje prekriveno mnoštvom malog kamenja ili stijena.
+
+Simbol na karti: ISOM 210</translation>
     </message>
     <message>
         <source>|D| Bare rock</source>
@@ -10638,7 +10940,9 @@ Map symbol: ISOM 210</source>
 
 Map symbol: ISOM 212</source>
         <comment>Description of symbol 2.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prohodno stjenovito područje bez pokrova zemlje i vegetacije.
+
+Simbol na karti: ISOM 212</translation>
     </message>
     <message>
         <source>|D| Narrow passage</source>
@@ -10648,7 +10952,7 @@ Map symbol: ISOM 212</source>
     <message>
         <source>A gap between two cliffs or rock faces that face each other.</source>
         <comment>Description of symbol 2.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prolaz između dva stjenovita odrona ili dvije stijene okrenute jedna prema drugoj.</translation>
     </message>
     <message>
         <source>|D| Lake</source>
@@ -10660,7 +10964,9 @@ Map symbol: ISOM 212</source>
 
 Map symbol: ISOM 301</source>
         <comment>Description of symbol 3.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Najviša točka. Na karti se prikazuje izohipsama.
+
+Simbol na karti: ISOM 301</translation>
     </message>
     <message>
         <source>|D| Pond</source>
@@ -10672,7 +10978,9 @@ Map symbol: ISOM 301</source>
 
 Map symbol: ISOM 302</source>
         <comment>Description of symbol 3.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala vodena površina.
+
+Simbol na karti: ISOM 302</translation>
     </message>
     <message>
         <source>|D| Waterhole</source>
@@ -10684,7 +10992,9 @@ Map symbol: ISOM 302</source>
 
 Map symbol: ISOM 303</source>
         <comment>Description of symbol 3.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rupa ili ulegnuće ispunjeno vodom.
+
+Simbol na karti: ISOM 303</translation>
     </message>
     <message>
         <source>|D| River, Stream, Watercourse</source>
@@ -10696,7 +11006,9 @@ Map symbol: ISOM 303</source>
 
 Map symbols: ISOM 304, 305, 306</source>
         <comment>Description of symbol 3.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prirodni ili umjetni vodeni tok s tekućom ili stajaćom vodom.
+
+Simboli na karti: ISOM 304, 305, 306</translation>
     </message>
     <message>
         <source>|D| Minor water channel, Ditch</source>
@@ -10708,7 +11020,9 @@ Map symbols: ISOM 304, 305, 306</source>
 
 Map symbol: ISOM 307</source>
         <comment>Description of symbol 3.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prirodni ili umjetni manji kanal u kojem voda može biti samo povremeno.
+
+Simbol na karti: ISOM 307</translation>
     </message>
     <message>
         <source>|D| Narrow marsh</source>
@@ -10720,7 +11034,9 @@ Map symbol: ISOM 307</source>
 
 Map symbol: ISOM 308</source>
         <comment>Description of symbol 3.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uska močvara ili tanak mlaz vode, preuzak da bi se na karti prikazao simbolom močvare.
+
+Simbol na karti: ISOM 308</translation>
     </message>
     <message>
         <source>|D| Marsh</source>
@@ -10732,7 +11048,9 @@ Map symbol: ISOM 308</source>
 
 Map symbols: ISOM 309, 310, 311</source>
         <comment>Description of symbol 3.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stalno mokro područje s močvarnom vegetacijom.
+
+Simboli na karti: ISOM 309, 310, 311</translation>
     </message>
     <message>
         <source>|D| Firm ground in marsh</source>
@@ -10744,7 +11062,9 @@ Map symbols: ISOM 309, 310, 311</source>
 
 Map symbols: ISOM 309, 310, 311</source>
         <comment>Description of symbol 3.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dio terena koji nije močvaran, a nalazi se unutar močvare ili između dvije močvare.
+
+Simboli na karti: ISOM 309, 310, 311</translation>
     </message>
     <message>
         <source>|D| Well</source>
@@ -10756,7 +11076,9 @@ Map symbols: ISOM 309, 310, 311</source>
 
 Map symbol: ISOM 312</source>
         <comment>Description of symbol 3.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Okno s vodom ili kaptirani izvor, jasno vidljiv na terenu. Često s nekom vrstom umjetnog ograđenja.
+
+Simbol na karti: ISOM 312</translation>
     </message>
     <message>
         <source>|D| Spring</source>
@@ -10768,7 +11090,9 @@ Map symbol: ISOM 312</source>
 
 Map symbol: ISOM 313</source>
         <comment>Description of symbol 3.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvor vodenog toka s jasno vidljivim otjecanjem.
+
+Simbol na karti: ISOM 313</translation>
     </message>
     <message>
         <source>|D| Water tank, Water trough</source>
@@ -10778,7 +11102,7 @@ Map symbol: ISOM 313</source>
     <message>
         <source>A man made water container.</source>
         <comment>Description of symbol 3.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Umjetno izgrađen spremnik za vodu.</translation>
     </message>
     <message>
         <source>|D| Open land</source>
@@ -10790,7 +11114,9 @@ Map symbol: ISOM 313</source>
 
 Map symbols: ISOM 401, 403</source>
         <comment>Description of symbol 4.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje bez drveća. Travnjak, livada ili polje. Također vrištine ili tresetišta.
+
+Simboli na karti: ISOM 401, 403</translation>
     </message>
     <message>
         <source>|D| Semi-open land</source>
@@ -10802,7 +11128,9 @@ Map symbols: ISOM 401, 403</source>
 
 Map symbols: ISOM 402, 404</source>
         <comment>Description of symbol 4.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje otvorenog zemljišta s raštrkanim drvećem ili grmljem.
+
+Simboli na karti: ISOM 402, 404</translation>
     </message>
     <message>
         <source>|D| Forest corner</source>
@@ -10812,7 +11140,7 @@ Map symbols: ISOM 402, 404</source>
     <message>
         <source>The corner or tip of a forested area projecting into open land.</source>
         <comment>Description of symbol 4.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kut ili vrh šumovitog područja koji ulazi u otvoreno zemljište.</translation>
     </message>
     <message>
         <source>|D| Clearing</source>
@@ -10824,7 +11152,9 @@ Map symbols: ISOM 402, 404</source>
 
 Map symbols: ISOM 401, 403</source>
         <comment>Description of symbol 4.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala površina bez drveća unutar šume.
+
+Simboli na karti: ISOM 401, 403</translation>
     </message>
     <message>
         <source>|D| Thicket</source>
@@ -10836,7 +11166,9 @@ Map symbols: ISOM 401, 403</source>
 
 Map symbols: ISOM 408, 410</source>
         <comment>Description of symbol 4.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Malo područje šume gdje je drveće ili podrast toliko gusto da otežava prolazak.
+
+Simboli na karti: ISOM 408, 410</translation>
     </message>
     <message>
         <source>|D| Linear thicket</source>
@@ -10848,7 +11180,9 @@ Map symbols: ISOM 408, 410</source>
 
 Map symbol: ISOM 410</source>
         <comment>Description of symbol 4.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Umjetno zasađen niz drveća ili grmlja koji je teško prijeći.
+
+Simbol na karti: ISOM 410</translation>
     </message>
     <message>
         <source>|D| Vegetation boundary</source>
@@ -10860,7 +11194,9 @@ Map symbol: ISOM 410</source>
 
 Map symbol: ISOM 416</source>
         <comment>Description of symbol 4.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiva granica između različitih vrsta drveća ili vegetacije.
+
+Simbol na karti: ISOM 416</translation>
     </message>
     <message>
         <source>|D| Copse</source>
@@ -10872,7 +11208,9 @@ Map symbol: ISOM 416</source>
 
 Map symbols: ISOM 405, 406</source>
         <comment>Description of symbol 4.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Malo područje drveća na otvorenom prostoru.
+
+Simboli na karti: ISOM 405, 406</translation>
     </message>
     <message>
         <source>|D| Distinctive tree</source>
@@ -10882,7 +11220,7 @@ Map symbols: ISOM 405, 406</source>
     <message>
         <source>An unusual or distinctive tree in either open land or forest; frequently information is also given as to its type.</source>
         <comment>Description of symbol 4.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neuobičajeno ili uočljivo drvo na otvorenom prostoru ili u šumi; često se navodi i njegova vrsta.</translation>
     </message>
     <message>
         <source>|D| Tree stump, Root stock</source>
@@ -10892,7 +11230,7 @@ Map symbols: ISOM 405, 406</source>
     <message>
         <source>The stump of a tree. The upturned root of a fallen tree, with or without the trunk.</source>
         <comment>Description of symbol 4.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Panj drveta. Izvaljeni korijen oborenog stabla, sa ili bez debla.</translation>
     </message>
     <message>
         <source>|D| Road</source>
@@ -10904,7 +11242,9 @@ Map symbols: ISOM 405, 406</source>
 
 Map symbols: ISOM 501, 502, 503, 504</source>
         <comment>Description of symbol 5.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta s asfaltiranom, tucaničkom ili zemljanom podlogom, prikladna za vozila u normalnim vremenskim uvjetima.
+
+Simboli na karti: ISOM 501, 502, 503, 504</translation>
     </message>
     <message>
         <source>|D| Track / Path</source>
@@ -10916,7 +11256,9 @@ Map symbols: ISOM 501, 502, 503, 504</source>
 
 Map symbols: ISOM 505, 506, 507, 508</source>
         <comment>Description of symbol 5.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vidljiv put koji su napravili ljudi ili životinje. Kolnim putovima mogu voziti terenska vozila.
+
+Simboli na karti: ISOM 505, 506, 507, 508</translation>
     </message>
     <message>
         <source>|D| Ride</source>
@@ -10928,7 +11270,9 @@ Map symbols: ISOM 505, 506, 507, 508</source>
 
 Map symbol: ISOM 509</source>
         <comment>Description of symbol 5.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljiv linijski prekid u šumi uz koji nema jasno vidljivog puta.
+
+Simbol na karti: ISOM 509</translation>
     </message>
     <message>
         <source>|D| Bridge</source>
@@ -10940,7 +11284,9 @@ Map symbol: ISOM 509</source>
 
 Map symbols: ISOM 512, 513</source>
         <comment>Description of symbol 5.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijelaz preko vodenog toka ili drugog linijskog objekta.
+
+Simboli na karti: ISOM 512, 513</translation>
     </message>
     <message>
         <source>|D| Power line</source>
@@ -10952,7 +11298,9 @@ Map symbols: ISOM 512, 513</source>
 
 Map symbols: ISOM 516, 517</source>
         <comment>Description of symbol 5.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Električni ili telefonski vod, žičara ili ski-lift.
+
+Simboli na karti: ISOM 516, 517</translation>
     </message>
     <message>
         <source>|D| Power line pylon</source>
@@ -10964,7 +11312,9 @@ Map symbols: ISOM 516, 517</source>
 
 Map symbols: ISOM 516, 517</source>
         <comment>Description of symbol 5.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stup električnog ili telefonskog voda, žičare ili ski-lifta.
+
+Simboli na karti: ISOM 516, 517</translation>
     </message>
     <message>
         <source>|D| Tunnel</source>
@@ -10976,7 +11326,9 @@ Map symbols: ISOM 516, 517</source>
 
 Map symbol: ISOM 518</source>
         <comment>Description of symbol 5.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prolaz ispod cesta, pruga i sl.
+
+Simbol na karti: ISOM 518</translation>
     </message>
     <message>
         <source>|D| Stone wall</source>
@@ -10988,7 +11340,9 @@ Map symbol: ISOM 518</source>
 
 Map symbols: ISOM 519, 520, 521</source>
         <comment>Description of symbol 5.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kameni granični zid ili kamenom obložen nasip. U kombinaciji sa simbolom 8.11 prikazuje porušeni kameni zid.
+
+Simboli na karti: ISOM 519, 520, 521</translation>
     </message>
     <message>
         <source>|D| Fence</source>
@@ -11000,7 +11354,9 @@ Map symbols: ISOM 519, 520, 521</source>
 
 Map symbols: ISOM 522, 523, 524</source>
         <comment>Description of symbol 5.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Žičana ili drvena ograda. U kombinaciji sa simbolom 8.11 prikazuje porušenu ogradu.
+
+Simboli na karti: ISOM 522, 523, 524</translation>
     </message>
     <message>
         <source>|D| Crossing point</source>
@@ -11012,7 +11368,9 @@ Map symbols: ISOM 522, 523, 524</source>
 
 Map symbol: ISOM 525</source>
         <comment>Description of symbol 5.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prolaz kroz zid, ogradu ili cjevovod ili preko njih, uključujući vrata ili ljestve za prelaženje.
+
+Simbol na karti: ISOM 525</translation>
     </message>
     <message>
         <source>|D| Building</source>
@@ -11024,7 +11382,9 @@ Map symbol: ISOM 525</source>
 
 Map symbol: ISOM 526</source>
         <comment>Description of symbol 5.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Samostojeća zidana, drvena ili kamena konstrukcija.
+
+Simbol na karti: ISOM 526</translation>
     </message>
     <message>
         <source>|D| Paved area</source>
@@ -11036,7 +11396,9 @@ Map symbol: ISOM 526</source>
 
 Map symbol: ISOM 529</source>
         <comment>Description of symbol 5.12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje s tvrdom podlogom koje se koristi za parkiranje ili u druge svrhe.
+
+Simbol na karti: ISOM 529</translation>
     </message>
     <message>
         <source>|D| Ruin</source>
@@ -11048,7 +11410,9 @@ Map symbol: ISOM 529</source>
 
 Map symbol: ISOM 530</source>
         <comment>Description of symbol 5.13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ostaci porušene građevine.
+
+Simbol na karti: ISOM 530</translation>
     </message>
     <message>
         <source>|D| Pipeline</source>
@@ -11060,7 +11424,9 @@ Map symbol: ISOM 530</source>
 
 Map symbols: ISOM 533, 534</source>
         <comment>Description of symbol 5.14</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cjevovod (plin, voda, nafta itd.) iznad razine tla.
+
+Simboli na karti: ISOM 533, 534</translation>
     </message>
     <message>
         <source>|D| Tower</source>
@@ -11072,7 +11438,9 @@ Map symbols: ISOM 533, 534</source>
 
 Map symbols: ISOM 535, 536</source>
         <comment>Description of symbol 5.15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visoka metalna, drvena ili zidana konstrukcija, obično izgrađena za nadzor šume.
+
+Simboli na karti: ISOM 535, 536</translation>
     </message>
     <message>
         <source>|D| Shooting platform</source>
@@ -11084,7 +11452,9 @@ Map symbols: ISOM 535, 536</source>
 
 Map symbol: ISOM 536</source>
         <comment>Description of symbol 5.16</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Konstrukcija pričvršćena za stablo na kojoj može sjediti lovac ili promatrač.
+
+Simbol na karti: ISOM 536</translation>
     </message>
     <message>
         <source>|D| Boundary stone, Cairn</source>
@@ -11096,7 +11466,9 @@ Map symbol: ISOM 536</source>
 
 Map symbol: ISOM 537</source>
         <comment>Description of symbol 5.17</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Umjetno postavljen kamen ili hrpa kamenja. Kameno obilježje, spomen-kamen, granični kamen ili trigonometrijska točka.
+
+Simbol na karti: ISOM 537</translation>
     </message>
     <message>
         <source>|D| Fodder rack</source>
@@ -11108,7 +11480,9 @@ Map symbol: ISOM 537</source>
 
 Map symbol: ISOM 538</source>
         <comment>Description of symbol 5.18</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Konstrukcija za hranjenje divljači.
+
+Simbol na karti: ISOM 538</translation>
     </message>
     <message>
         <source>|D| Charcoal burning ground</source>
@@ -11118,7 +11492,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>The clear remains of an area where charcoal was burned. A small level man made area on a slope. (A platform).</source>
         <comment>Description of symbol 5.19</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasno vidljivi ostaci mjesta na kojem se pekao ugljen. Mala umjetno izravnana površina na padini (zaravan).</translation>
     </message>
     <message>
         <source>|D| Monument or Statue</source>
@@ -11128,7 +11502,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>A monument, memorial or statue.</source>
         <comment>Description of symbol 5.20</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Spomenik, spomen-obilježje ili kip.</translation>
     </message>
     <message>
         <source>|D| Building pass through</source>
@@ -11138,7 +11512,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>An arcade, indoor passage or route through a building.</source>
         <comment>Description of symbol 5.23</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Arkada, natkriveni prolaz ili put kroz građevinu.</translation>
     </message>
     <message>
         <source>|D| Stairway</source>
@@ -11148,7 +11522,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>A stairway of at least two steps.</source>
         <comment>Description of symbol 5.24</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stubište od najmanje dvije stepenice.</translation>
     </message>
     <message>
         <source>|D| Special item</source>
@@ -11158,7 +11532,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>If used, an explanation of its meaning must be supplied to competitors in the pre-race information.</source>
         <comment>Description of symbol 6.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako se koristi, njegovo značenje mora se objasniti natjecateljima u obavijestima prije natjecanja.</translation>
     </message>
     <message>
         <source>|D| Special item</source>
@@ -11168,7 +11542,7 @@ Map symbol: ISOM 538</source>
     <message>
         <source>If used, an explanation of its meaning must be supplied to competitors in the pre-race information.</source>
         <comment>Description of symbol 6.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ako se koristi, njegovo značenje mora se objasniti natjecateljima u obavijestima prije natjecanja.</translation>
     </message>
     <message>
         <source>|D| Country Specific features (template)</source>
@@ -11180,7 +11554,9 @@ Map symbol: ISOM 538</source>
 
 The default line shows a box of 5 mm by 5mm and can be removed from the final symbols.</source>
         <comment>Description of symbol 7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uvođenje lokalnih simbola općenito se ne preporučuje. Ako se lokalni simboli koriste, na natjecanjima na koja se očekuju i strani natjecatelji podatke o njima treba objaviti natjecateljima u obavijestima prije natjecanja.
+
+Zadana linija prikazuje okvir veličine 5 mm x 5 mm i može se ukloniti iz konačnih simbola.</translation>
     </message>
     <message>
         <source>|E| Low</source>
@@ -11190,7 +11566,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the control feature is particularly low or flat at but this is not indicated on the map; e.g. Hill, low.</source>
         <comment>Description of symbol 8.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je glavni detalj osobito nizak ili ravan, a to nije vidljivo iz karte; npr. vrh, nisko.</translation>
     </message>
     <message>
         <source>|E| Shallow</source>
@@ -11200,7 +11576,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the control feature is particularly shallow but this is not indicated on the map; e.g. Re-entrant, shallow.</source>
         <comment>Description of symbol 8.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je glavni detalj osobito plitak, a to nije vidljivo iz karte; npr. uvala, plitko.</translation>
     </message>
     <message>
         <source>|E| Deep</source>
@@ -11210,7 +11586,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the control feature is particularly deep but this is not indicated on the map; e.g. Pit, deep.</source>
         <comment>Description of symbol 8.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je glavni detalj osobito dubok, a to nije vidljivo iz karte; npr. rupa, duboko.</translation>
     </message>
     <message>
         <source>|E| Overgrown</source>
@@ -11220,7 +11596,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the feature is partially covered in undergrowth or bushes that are not indicated on the map; e.g. Ruin, overgrown.</source>
         <comment>Description of symbol 8.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je objekt djelomično prekriven podrastom ili grmljem koji nisu prikazani na karti; npr. ruševina, zarašteno.</translation>
     </message>
     <message>
         <source>|E| Open</source>
@@ -11230,7 +11606,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the feature is in an area where the tree cover is less than the surroundings but this is not indicated on the map; e.g. Marsh, open.</source>
         <comment>Description of symbol 8.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je objekt na području s manje drveća nego u okolini, a to nije vidljivo iz karte; npr. močvara, otvoreno.</translation>
     </message>
     <message>
         <source>|E| Rocky, Stony </source>
@@ -11240,7 +11616,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the feature is in an area of rocky or stony ground not indicated on the map; e.g. Pit, rocky.</source>
         <comment>Description of symbol 8.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je objekt na kamenitom ili stjenovitom tlu koje nije prikazano na karti; npr. rupa, kameno.</translation>
     </message>
     <message>
         <source>|E| Marshy</source>
@@ -11250,7 +11626,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the feature is in an area of marshy ground not indicated on the map; e.g. Re-entrant, marshy.</source>
         <comment>Description of symbol 8.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je objekt na močvarnom tlu koje nije prikazano na karti; npr. uvala, močvarno.</translation>
     </message>
     <message>
         <source>|E| Sandy</source>
@@ -11260,7 +11636,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the feature is in an area of sandy ground not indicated on the map; e.g. Spur, sandy.</source>
         <comment>Description of symbol 8.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je objekt na pjeskovitom tlu koje nije prikazano na karti; npr. nos, pjeskovito.</translation>
     </message>
     <message>
         <source>|E| Needle leaved</source>
@@ -11270,7 +11646,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the tree or trees associated with the control feature have needle shaped leaves; e.g. Distinctive tree, needle leaved.</source>
         <comment>Description of symbol 8.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je drvo ili drveće povezano s glavnim detaljem crnogorično; npr. karakteristično drvo, crnogorično.</translation>
     </message>
     <message>
         <source>|E| Broad leaved</source>
@@ -11280,7 +11656,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the tree or trees associated with the control feature are broad-leaved; e.g. Copse, broad leaved.</source>
         <comment>Description of symbol 8.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je drvo ili drveće povezano s glavnim detaljem bjelogorično; npr. skupina drveća, bjelogorično.</translation>
     </message>
     <message>
         <source>|E| Ruined</source>
@@ -11290,7 +11666,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Where the feature has fallen to ground level; e.g. Fence, ruined.</source>
         <comment>Description of symbol 8.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je objekt pao na tlo; npr. ograda, porušeno.</translation>
     </message>
     <message>
         <source>|F| Height or Depth</source>
@@ -11300,7 +11676,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Height or Depth of the feature in metres; e.g. 2.6</source>
         <comment>Description of symbol 9.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visina ili dubina detalja u metrima; npr. 2.6</translation>
     </message>
     <message>
         <source>|F| Size</source>
@@ -11310,7 +11686,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Horizontal dimensions of the feature in metres; e.g. 8 x 4</source>
         <comment>Description of symbol 9.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Površinske dimenzije detalja u metrima; npr. 8 x 4</translation>
     </message>
     <message>
         <source>|F| Slash for height on slope</source>
@@ -11320,7 +11696,7 @@ The default line shows a box of 5 mm by 5mm and can be removed from the final sy
     <message>
         <source>Use with text symbol 9.4</source>
         <comment>Description of symbol 9.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se s tekstualnim simbolom 9.4</translation>
     </message>
     <message>
         <source>|F| Heights of two features, or on slope</source>
@@ -11341,7 +11717,18 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
 2.0
 3.0</source>
         <comment>Description of symbol 9.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ovaj tekstualni simbol koristite za navođenje dvaju brojeva u različitim recima.
+
+9.3 Visina na padini: visina detalja na padini u metrima.
+Za odvajanje brojeva koristite kosu crtu, simbol 9.3; npr.
+
+0.5/
+    / 3.0
+
+9.4 Visina dva detalja: visine dvaju detalja s kontrolnom točkom između njih. Brojeve napišite jedan iznad drugoga; npr.
+
+2.0
+3.0</translation>
     </message>
     <message>
         <source>|F| Crossing</source>
@@ -11351,7 +11738,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>The point at which two linear features cross. The two features which either cross or meet must be shown in columns |D| and |E|.</source>
         <comment>Description of symbol 10.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem se križaju dva linijska detalja. Oba detalja koja se križaju ili spajaju moraju biti prikazana u stupcima |D| i |E|.</translation>
     </message>
     <message>
         <source>|F| Junction</source>
@@ -11361,7 +11748,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>The point at which two linear features meet. The two features which either cross or meet must be shown in columns |D| and |E|.</source>
         <comment>Description of symbol 10.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem se spajaju dva linijska detalja. Oba detalja koja se križaju ili spajaju moraju biti prikazana u stupcima |D| i |E|.</translation>
     </message>
     <message>
         <source>|G| North Side</source>
@@ -11371,7 +11758,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| North east Side</source>
@@ -11381,7 +11768,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| East Side</source>
@@ -11391,7 +11778,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| South east Side</source>
@@ -11401,7 +11788,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| South Side</source>
@@ -11411,7 +11798,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| South west Side</source>
@@ -11421,7 +11808,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| West Side</source>
@@ -11431,7 +11818,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| North west Side</source>
@@ -11441,7 +11828,7 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
     <message>
         <source>Used where the feature extends above the surface of the ground; e.g. Boulder, north east side; Ruin, west side.</source>
         <comment>Description of symbol 11.1.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj izdiže iznad površine tla; npr. kameni blok, sjeveroistočna strana; ruševina, zapadna strana.</translation>
     </message>
     <message>
         <source>|G| North Edge</source>
@@ -11453,7 +11840,9 @@ Use the slash symbol 9.3 for separating the numbers; e.g.
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| North east Edge</source>
@@ -11465,7 +11854,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| East Edge</source>
@@ -11477,7 +11868,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| South east Edge</source>
@@ -11489,7 +11882,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| South Edge</source>
@@ -11501,7 +11896,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| South west Edge</source>
@@ -11513,7 +11910,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| West Edge</source>
@@ -11525,7 +11924,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| North west Edge</source>
@@ -11537,7 +11938,9 @@ b) The feature extends over a significant area and the control is situated on th
 a) The feature extends down from the surface of the surrounding ground and the control is situated on the edge at ground level; e.g. Depression, south east edge.
 b) The feature extends over a significant area and the control is situated on the border of that area; e.g. Marsh, west edge; Clearing, north west edge.</source>
         <comment>Description of symbol 11.2.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) se detalj spušta ispod površine okolnog tla, a kontrolna točka je na rubu, u razini tla; npr. vrtača, jugoistočni rub.
+b) se detalj proteže preko većeg područja, a kontrolna točka je na granici tog područja; npr. močvara, zapadni rub; čistina, sjeverozapadni rub.</translation>
     </message>
     <message>
         <source>|G| North Part</source>
@@ -11547,7 +11950,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| North east Part</source>
@@ -11557,7 +11960,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| East Part</source>
@@ -11567,7 +11970,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| South east Part</source>
@@ -11577,7 +11980,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| South Part</source>
@@ -11587,7 +11990,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| South west part</source>
@@ -11597,7 +12000,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| West Part</source>
@@ -11607,7 +12010,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| North west Part</source>
@@ -11617,7 +12020,7 @@ b) The feature extends over a significant area and the control is situated on th
     <message>
         <source>Used where the feature extends over a significant area and the control is located neither at the centre, nor on any of the edges; e.g. Marsh, west part; Depression, south east part.</source>
         <comment>Description of symbol 11.3.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada se detalj proteže preko većeg područja, a kontrolna točka nije ni u središtu ni na rubovima; npr. močvara, zapadni dio; vrtača, jugoistočni dio.</translation>
     </message>
     <message>
         <source>|G| North Corner (inside)</source>
@@ -11630,7 +12033,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| North east Corner (inside)</source>
@@ -11643,7 +12049,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| East Corner (inside)</source>
@@ -11656,7 +12065,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| South east Corner (inside)</source>
@@ -11669,7 +12081,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| South Corner (inside)</source>
@@ -11682,7 +12097,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| South west Corner (inside)</source>
@@ -11695,7 +12113,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| West Corner (inside)</source>
@@ -11708,7 +12129,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| North west Corner (inside)</source>
@@ -11721,7 +12145,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Open lan
 b) A linear feature turns a corner; e.g. Fence, south corner (inside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.4.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. otvoreno zemljište, istočni kut (unutarnji).
+b) Linijski detalj tvori kut; npr. ograda, južni kut (unutarnji).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| North Corner (outside)</source>
@@ -11734,7 +12161,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| North east Corner (outside)</source>
@@ -11747,7 +12177,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| East Corner (outside)</source>
@@ -11760,7 +12193,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| South east Corner (outside)</source>
@@ -11773,7 +12209,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| South Corner (outside)</source>
@@ -11786,7 +12225,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| South west Corner (outside)</source>
@@ -11799,7 +12241,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| West Corner (outside)</source>
@@ -11812,7 +12257,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| North west Corner (outside)</source>
@@ -11825,7 +12273,10 @@ a) The edge of a feature turns through an angle of 45-135 degrees; e.g. Ruin, no
 b) A linear feature turns a corner; e.g. Stone wall, south west corner (outside).
 The orientation of the symbol indicates the direction in which the corner points.</source>
         <comment>Description of symbol 11.5.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada:
+a) Rub detalja zakreće pod kutom od 45–135 stupnjeva; npr. ruševina, sjeverozapadni kut (vanjski).
+b) Linijski detalj tvori kut; npr. kameni zid, jugozapadni kut (vanjski).
+Usmjerenje simbola pokazuje smjer u kojem je kut okrenut.</translation>
     </message>
     <message>
         <source>|G| North Tip</source>
@@ -11835,7 +12286,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| North east Tip</source>
@@ -11845,7 +12296,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| East Tip</source>
@@ -11855,7 +12306,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| South east Tip</source>
@@ -11865,7 +12316,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| South Tip</source>
@@ -11875,7 +12326,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| South west Tip</source>
@@ -11885,7 +12336,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| West Tip</source>
@@ -11895,7 +12346,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| North west Tip</source>
@@ -11905,7 +12356,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where the edge of a feature turns through an angle of less than 45 degrees; e.g. Marsh, south west tip.</source>
         <comment>Description of symbol 11.6.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada rub detalja zakreće pod kutom manjim od 45 stupnjeva; npr. močvara, jugozapadni vrh.</translation>
     </message>
     <message>
         <source>|G| Bend</source>
@@ -11915,7 +12366,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Used where a linear feature makes a smooth change of direction; e.g. Path bend; River bend.</source>
         <comment>Description of symbol 11.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se kada linijski detalj blago mijenja smjer; npr. zavoj puta; zavoj rijeke.</translation>
     </message>
     <message>
         <source>|G| North End</source>
@@ -11925,7 +12376,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| North east End</source>
@@ -11935,7 +12386,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| East End</source>
@@ -11945,7 +12396,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| South east End</source>
@@ -11955,7 +12406,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| South End</source>
@@ -11965,7 +12416,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| South west End</source>
@@ -11975,7 +12426,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| West End</source>
@@ -11985,7 +12436,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| North west End</source>
@@ -11995,7 +12446,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The point at which a linear feature ends or starts; e.g. Ride, north west end; Stone wall, south end.</source>
         <comment>Description of symbol 11.8.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto na kojem linijski detalj završava ili počinje; npr. prosjeka, sjeverozapadni kraj; kameni zid, južni kraj.</translation>
     </message>
     <message>
         <source>|G| Upper Part</source>
@@ -12005,7 +12456,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Where the feature extends over two or more contours and the control is located near the top; e.g. Erosion Gully, upper part.</source>
         <comment>Description of symbol 11.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada se detalj proteže preko dviju ili više izohipsa, a kontrolna točka nalazi se blizu vrha; npr. vododerina, gornji dio.</translation>
     </message>
     <message>
         <source>|G| Lower Part</source>
@@ -12015,7 +12466,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Where the feature extends over two or more contours and the control is located near the bottom; e.g. Re-entrant, lower part.</source>
         <comment>Description of symbol 11.10</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada se detalj proteže preko dviju ili više izohipsa, a kontrolna točka nalazi se blizu dna; npr. uvala, donji dio.</translation>
     </message>
     <message>
         <source>|G| Top</source>
@@ -12025,7 +12476,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Where the control is located at the highest point of the feature and this is not the usual location; e.g. Cliff, top.</source>
         <comment>Description of symbol 11.11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je kontrolna točka na najvišoj točki detalja, a to nije uobičajen položaj; npr. stjenoviti odron, na vrhu.</translation>
     </message>
     <message>
         <source>|G| Beneath</source>
@@ -12035,7 +12486,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Where the control is located underneath the feature; e.g. Pipeline, beneath.</source>
         <comment>Description of symbol 11.12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je kontrolna točka ispod detalja; npr. cjevovod, ispod.</translation>
     </message>
     <message>
         <source>|G| Foot (no direction)</source>
@@ -12045,7 +12496,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Where the control is located at the lower junction of the slope of the feature and the surface of the surrounding area; e.g. Earth bank, foot.</source>
         <comment>Description of symbol 11.13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je kontrolna točka na donjem spoju padine detalja i površine okolnog područja; npr. zemljani pokos, podnožje.</translation>
     </message>
     <message>
         <source>|G| North Foot</source>
@@ -12055,7 +12506,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| North east Foot</source>
@@ -12065,7 +12516,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| East Foot</source>
@@ -12075,7 +12526,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| South east Foot</source>
@@ -12085,7 +12536,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| South Foot</source>
@@ -12095,7 +12546,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| South west Foot</source>
@@ -12105,7 +12556,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.6</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| West Foot</source>
@@ -12115,7 +12566,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| North west Foot</source>
@@ -12125,7 +12576,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>As above, but where the feature is large enough for the control to be placed in more than one location around it; e.g. Hill, north east foot.</source>
         <comment>Description of symbol 11.14.8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kao gore, ali kada je detalj dovoljno velik da se kontrolna točka može postaviti na više mjesta oko njega; npr. vrh, sjeveroistočno podnožje.</translation>
     </message>
     <message>
         <source>|G| Between</source>
@@ -12135,7 +12586,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Where the control is located between two features; e.g. Between thickets; Between boulder and knoll. The two features which the control is between must be shown separately in columns |D| and |E|.</source>
         <comment>Description of symbol 11.15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kada je kontrolna točka između dva detalja; npr. između gustiša; između kamenog bloka i glavice. Oba detalja između kojih je kontrolna točka moraju biti zasebno prikazana u stupcima |D| i |E|.</translation>
     </message>
     <message>
         <source>|G| First aid post</source>
@@ -12145,7 +12596,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Control site where First aid is available.</source>
         <comment>Description of symbol 12.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolna točka na kojoj je dostupna prva pomoć.</translation>
     </message>
     <message>
         <source>|G| Refreshment point</source>
@@ -12155,7 +12606,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Control site where Refreshments are available.</source>
         <comment>Description of symbol 12.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolna točka na kojoj je dostupno osvježenje.</translation>
     </message>
     <message>
         <source>|G| Radio or TV control</source>
@@ -12165,7 +12616,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Location of a Radio or TV control.</source>
         <comment>Description of symbol 12.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Položaj radio ili TV kontrolne točke.</translation>
     </message>
     <message>
         <source>|G| Control check</source>
@@ -12175,7 +12626,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Manned control site where the control card is checked.</source>
         <comment>Description of symbol 12.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolna točka s osobljem na kojoj se pregledava kontrolni karton.</translation>
     </message>
     <message>
         <source>Taped Route, away from control</source>
@@ -12185,7 +12636,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>A marked route is to be followed away from a particular control. Re-emphasises what is shown on the map.</source>
         <comment>Description of symbol 13.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Od određene kontrolne točke treba slijediti označeni put. Naglašava ono što je prikazano na karti.</translation>
     </message>
     <message>
         <source>Taped Route, between controls</source>
@@ -12195,7 +12646,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>A marked route is to be followed between controls. Re-emphasises what is shown on the map.</source>
         <comment>Description of symbol 13.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Između kontrolnih točaka treba slijediti označeni put. Naglašava ono što je prikazano na karti.</translation>
     </message>
     <message>
         <source>Mandatory crossing point</source>
@@ -12205,7 +12656,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Mandatory crossing points (or points) between two controls. Re-emphasises what is shown on the map.</source>
         <comment>Description of symbol 13.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obavezan prijelaz (ili prijelazi) između dviju kontrolnih točaka. Naglašava ono što je prikazano na karti.</translation>
     </message>
     <message>
         <source>Mandatory passage through out of bounds area</source>
@@ -12215,7 +12666,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Mandatory route between two controls. Re-emphasises what is shown on the map.</source>
         <comment>Description of symbol 13.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obavezan put između dviju kontrolnih točaka. Naglašava ono što je prikazano na karti.</translation>
     </message>
     <message>
         <source>Taped Route from Control to Map Exchange</source>
@@ -12225,7 +12676,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>At a map exchange, or if a marked route is to be followed from a control to a map exchange, this instruction follows the last control description of the first part of the course.</source>
         <comment>Description of symbol 13.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kod izmjene karte, ili ako se od kontrolne točke do izmjene karte mora slijediti označeni put, ova uputa slijedi nakon opisa posljednje kontrolne točke prvog dijela staze.</translation>
     </message>
     <message>
         <source>Taped Route from last control to Finish</source>
@@ -12235,7 +12686,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Mandatory route from the last control to the Finish. Re-emphasises what is shown on the map. Gives the distance from the last control to Finish.</source>
         <comment>Description of symbol 14.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obavezan put od zadnje kontrolne točke do cilja. Naglašava ono što je prikazano na karti. Navodi udaljenost od zadnje kontrolne točke do cilja.</translation>
     </message>
     <message>
         <source>Taped Route from finish funnel to Finish</source>
@@ -12245,7 +12696,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The competitor has to navigate from the last control to finish funnel, and then follow tapes. Gives the distance from the last control to Finish.</source>
         <comment>Description of symbol 14.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Natjecatelj se od zadnje kontrolne točke do ciljnog koridora mora orijentirati sam, a zatim slijediti trakice. Navodi udaljenost od zadnje kontrolne točke do cilja.</translation>
     </message>
     <message>
         <source>Navigation from last control to Finish (no Taped Route)</source>
@@ -12255,7 +12706,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>The competitor has to navigate from the last control to finish. No tapes. Gives the distance from the last control to Finish.</source>
         <comment>Description of symbol 14.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Natjecatelj se od zadnje kontrolne točke do cilja mora orijentirati sam. Bez trakica. Navodi udaljenost od zadnje kontrolne točke do cilja.</translation>
     </message>
     <message>
         <source>Length of special route</source>
@@ -12265,7 +12716,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>This is used with the special instruction (13.x) to give the distance from the last control to the end of the route (control, map exchange, or finish).</source>
         <comment>Description of symbol 13.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Koristi se s posebnom uputom (13.x) za navođenje udaljenosti od zadnje kontrolne točke do kraja rute (kontrolne točke, izmjene karte ili cilja).</translation>
     </message>
 </context>
 </TS>
