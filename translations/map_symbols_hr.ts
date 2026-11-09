@@ -6,182 +6,182 @@
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Purpurna za tisak staze</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Bijela za tisak staze</translation>
     </message>
     <message>
         <source>Black 100%</source>
         <comment>Color 2</comment>
-        <translation>Crna 100%</translation>
+        <translation type="unfinished">Crna 100%</translation>
     </message>
     <message>
         <source>Green 100%</source>
         <comment>Color 3</comment>
-        <translation>Zelena 100%</translation>
+        <translation type="unfinished">Zelena 100%</translation>
     </message>
     <message>
         <source>White for railway</source>
         <comment>Color 4</comment>
-        <translation>Bijela za željeznicu</translation>
+        <translation type="unfinished">Bijela za željeznicu</translation>
     </message>
     <message>
         <source>Blue 100%</source>
         <comment>Color 5</comment>
-        <translation>Plava 100%</translation>
+        <translation type="unfinished">Plava 100%</translation>
     </message>
     <message>
         <source>Brown 100%</source>
         <comment>Color 6</comment>
-        <translation>Smeđa 100%</translation>
+        <translation type="unfinished">Smeđa 100%</translation>
     </message>
     <message>
         <source>Purple for track symbols</source>
         <comment>Color 7</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Purpurna za simbole staze</translation>
     </message>
     <message>
         <source>Black below purple for track symbols</source>
         <comment>Color 8</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna ispod purpurne za simbole staze</translation>
     </message>
     <message>
         <source>Black 65%</source>
         <comment>Color 9</comment>
-        <translation>Crna 65%</translation>
+        <translation type="unfinished">Crna 65%</translation>
     </message>
     <message>
         <source>Black 20%</source>
         <comment>Color 10</comment>
-        <translation>Crna 20%</translation>
+        <translation type="unfinished">Crna 20%</translation>
     </message>
     <message>
         <source>Upper brown 50%</source>
         <comment>Color 11</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Gornja smeđa 50%</translation>
     </message>
     <message>
         <source>Black below upper brown 50%</source>
         <comment>Color 12</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna ispod gornje smeđe 50%</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
         <comment>Color 13</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Donja smeđa 50%</translation>
     </message>
     <message>
         <source>Black below lower brown 50%</source>
         <comment>Color 14</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna ispod donje smeđe 50%</translation>
     </message>
     <message>
         <source>Blue 100% for area features</source>
         <comment>Color 15</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Plava 100% za površinske objekte</translation>
     </message>
     <message>
         <source>Blue 70%</source>
         <comment>Color 16</comment>
-        <translation>Plava 70%</translation>
+        <translation type="unfinished">Plava 70%</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 17</comment>
-        <translation>Plava 50%</translation>
+        <translation type="unfinished">Plava 50%</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 18</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Yellow 100% for narrow ride</source>
         <comment>Color 19</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Žuta 100% za prosjeke</translation>
     </message>
     <message>
         <source>Green 60% for narrow ride</source>
         <comment>Color 20</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zelena 60% za prosjeke</translation>
     </message>
     <message>
         <source>Green 30% for narrow ride</source>
         <comment>Color 21</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zelena 30% za prosjeke</translation>
     </message>
     <message>
         <source>White over green</source>
         <comment>Color 22</comment>
-        <translation>Bijela preko zelene</translation>
+        <translation type="unfinished">Bijela preko zelene</translation>
     </message>
     <message>
         <source>Yellow 100%/Green 50%</source>
         <comment>Color 23</comment>
-        <translation>Žuta 100%/Zelena 50%</translation>
+        <translation type="unfinished">Žuta 100%/Zelena 50%</translation>
     </message>
     <message>
         <source>Black 25% (Grey)</source>
         <comment>Color 24</comment>
-        <translation>Crna 25% (siva)</translation>
+        <translation type="unfinished">Crna 25% (siva)</translation>
     </message>
     <message>
         <source>Green 100%/Black 50%</source>
         <comment>Color 25</comment>
-        <translation>Zelena 100%/Crna 50%</translation>
+        <translation type="unfinished">Zelena 100%/Crna 50%</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
         <comment>Color 26</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zelena 100% za površinske objekte</translation>
     </message>
     <message>
         <source>Green 60%</source>
         <comment>Color 27</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zelena 60%</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 28</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green 100% for undergrowth</source>
         <comment>Color 29</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zelena 100% za podrast</translation>
     </message>
     <message>
         <source>White over yellow</source>
         <comment>Color 30</comment>
-        <translation>Bijela preko žute</translation>
+        <translation type="unfinished">Bijela preko žute</translation>
     </message>
     <message>
         <source>Black for open land</source>
         <comment>Color 31</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Crna za otvoreno zemljište</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 32</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 100% for area features</source>
         <comment>Color 33</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Žuta 100% za površinske objekte</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 34</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 m. A contour interval of 2.5 m may be used for flat terrains.
@@ -200,7 +200,7 @@ Contours should be adapted (not broken) in order not to touch symbol Small knoll
     <message>
         <source>Slope line, contour</source>
         <comment>Name of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Padnica, izohipsa</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.
@@ -211,7 +211,7 @@ A depression has to have at least one slope line.</source>
     <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Glavna izohipsa</translation>
     </message>
     <message>
         <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface.
@@ -223,7 +223,7 @@ The index contour level must be carefully selected in flat terrain. The ideal le
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.1</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>An index contour may have a height value assigned. A height value should only be inserted in an index contour in places where other detail is not obscured. It shall be orientated so that the top of the label is on the higher side of the contour. The index value (label) shall be 1.5 mm high and represented in a sans-serif font.</source>
@@ -233,7 +233,7 @@ The index contour level must be carefully selected in flat terrain. The ideal le
     <message>
         <source>Form line</source>
         <comment>Name of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pomoćna izohipsa</translation>
     </message>
     <message>
         <source>Form lines are used where more information must be given about the shape of the ground. Form lines are added only where representation would be incomplete with ordinary contours. They shall not be used as intermediate contours. Only one form line should be used between neighbouring contours. It is very important that a form line fits logically into the contour system, so the start and end of a form line should be parallel to the neighbouring contours. The gaps between the form line dashes must be placed on reasonably straight sections of the form line. Form lines can be used to differentiate flat knolls and depressions from more distinct ones (minimum height / depth should be 1 m). Excessive use of form lines must be avoided as this disturbs the three-dimensional picture of the ground shape and will complicate map reading.
@@ -245,7 +245,7 @@ Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</s
     <message>
         <source>Slope line, formline</source>
         <comment>Name of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Padnica, pomoćna izohipsa</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
@@ -255,7 +255,7 @@ Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</s
     <message>
         <source>Earth bank</source>
         <comment>Name of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -268,7 +268,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos, najmanje veličine</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -281,7 +281,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Earth bank, top line</source>
         <comment>Name of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos, gornja linija</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -294,7 +294,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos, zupci</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
@@ -304,7 +304,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Earth bank, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 104.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani pokos, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -314,7 +314,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Earth wall</source>
         <comment>Name of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zemljani nasip</translation>
     </message>
     <message>
         <source>Distinct earth wall. Minimum height: 1 m.
@@ -325,7 +325,7 @@ Minimum length: 1.4 mm (footprint 21 m).</source>
     <message>
         <source>Ruined earth wall</source>
         <comment>Name of symbol 106</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Porušeni zemljani nasip</translation>
     </message>
     <message>
         <source>A ruined or less distinct earth wall. Minimum height: 0.5 m.
@@ -336,7 +336,7 @@ Minimum length: two dashes (3.65 mm - footprint 55 m). If shorter, the object mu
     <message>
         <source>Erosion gully</source>
         <comment>Name of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vododerina</translation>
     </message>
     <message>
         <source>An erosion gully which is too small to be shown using symbol Earth bank (104) is shown by a single line. Minimum depth: 1 m.
@@ -348,7 +348,7 @@ Contour lines should not be broken around this symbol.</source>
     <message>
         <source>Small erosion gully</source>
         <comment>Name of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Suhi jarak</translation>
     </message>
     <message>
         <source>A small erosion gully, dry ditch or trench. Minimum depth: 0.5 m.
@@ -360,7 +360,7 @@ Contour lines should be broken around this symbol.</source>
     <message>
         <source>Small knoll</source>
         <comment>Name of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Glavica</translation>
     </message>
     <message>
         <source>An obvious mound or knoll which cannot be drawn to scale with a contour.
@@ -373,7 +373,7 @@ Footprint: 7.5 m x 7.5 m.</source>
     <message>
         <source>Small elongated knoll</source>
         <comment>Name of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izdužena glavica</translation>
     </message>
     <message>
         <source>An obvious elongated knoll which cannot be drawn to scale with a contour.
@@ -386,7 +386,7 @@ Footprint: 12 m x 6 m.</source>
     <message>
         <source>Small depression</source>
         <comment>Name of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jama</translation>
     </message>
     <message>
         <source>A small depression or hollow without steep sides that is too small to be shown by contours.
@@ -400,7 +400,7 @@ Footprint: 12 m x 6 m.</source>
     <message>
         <source>Pit</source>
         <comment>Name of symbol 112</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rupa</translation>
     </message>
     <message>
         <source>Pits and holes with distinct steep sides which cannot be shown to scale using symbol Earth bank (104).
@@ -414,7 +414,7 @@ Footprint: 10.5 m x 12 m.</source>
     <message>
         <source>Broken ground</source>
         <comment>Name of symbol 113</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izlomljeno zemljište</translation>
     </message>
     <message>
         <source>An area of pits and / or knolls which is too intricate to be shown in detail, or other types of rough and uneven ground that is clearly distinguishable but has little impact on runnability.
@@ -430,7 +430,7 @@ The dots shall not be arranged to form a single point wide line.</source>
     <message>
         <source>Broken ground, individual dot</source>
         <comment>Name of symbol 113.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izlomljeno zemljište, pojedinačna točka</translation>
     </message>
     <message>
         <source>An area of pits and / or knolls which is too intricate to be shown in detail, or other types of rough and uneven ground that is clearly distinguishable but has little impact on runnability.
@@ -447,7 +447,7 @@ Density: 3-4 dots / mm².</source>
     <message>
         <source>Very broken ground</source>
         <comment>Name of symbol 114</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vrlo izlomljeno zemljište</translation>
     </message>
     <message>
         <source>An area of pits and/or knolls, which is too intricate to be shown in detail, or other types of rough and uneven ground that is clearly distinguishable and affects runnability.
@@ -463,7 +463,7 @@ The dots shall not be arranged to form a single point wide line.</source>
     <message>
         <source>Prominent landform feature</source>
         <comment>Name of symbol 115</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti reljefni oblik</translation>
     </message>
     <message>
         <source>The feature must be very clearly distinguishable from its surroundings.
@@ -477,7 +477,7 @@ Footprint: 13.5 m x 11.5 m.</source>
     <message>
         <source>Impassable cliff</source>
         <comment>Name of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -491,7 +491,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, najmanje veličine</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -505,7 +505,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Impassable cliff, plan shape representation (from ISOM2000)</source>
         <comment>Name of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, prikaz u tlocrtu (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -515,7 +515,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Impassable cliff, top line</source>
         <comment>Name of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, gornja linija</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -529,7 +529,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Impassable cliff, tag line</source>
         <comment>Name of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, zupci</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of a wide cliff.</source>
@@ -539,7 +539,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Impassable cliff, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 201.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni stjenoviti odron, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -549,7 +549,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Klipa</translation>
+        <translation type="unfinished">Klipa</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -563,7 +563,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Klipa, najmanje veličine</translation>
+        <translation type="unfinished">Klipa, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -577,7 +577,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Klipa, s oznakama</translation>
+        <translation type="unfinished">Klipa, s oznakama</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -591,7 +591,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Klipa, s oznakama, najmanje veličine</translation>
+        <translation type="unfinished">Klipa, s oznakama, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -605,7 +605,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
+        <translation type="unfinished">Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -615,7 +615,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Rocky pit or cave (without a distinct entrance)</source>
         <comment>Name of symbol 203.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamena jama ili špilja (bez jasno vidljivog ulaza)</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts without a distinct entrance which may constitute a danger to the competitor.
@@ -629,7 +629,7 @@ Footprint: 10.5 m x 12 m.</source>
     <message>
         <source>Cave or rocky pit (with a distinct entrance)</source>
         <comment>Name of symbol 203.2</comment>
-        <translation>Špilja ili jama u stijeni (s pravim ulazom)</translation>
+        <translation type="unfinished">Špilja ili jama u stijeni (s pravim ulazom)</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts with a distinct entrance which may constitute a danger to the competitor. Minimum depth: 1 m.
@@ -641,7 +641,7 @@ Rocky pits larger than 5 m in diameter should be exaggerated and represented usi
     <message>
         <source>Rocky pit or cave with distinct entrance (from ISOM2000)</source>
         <comment>Name of symbol 203.9</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamena jama ili špilja s jasno vidljivim ulazom (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -651,7 +651,7 @@ Rocky pits larger than 5 m in diameter should be exaggerated and represented usi
     <message>
         <source>Boulder</source>
         <comment>Name of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kameni blok</translation>
     </message>
     <message>
         <source>A distinct boulder (should be higher than 1 m), which is immediately identifiable on the ground. Groups of boulders are represented using symbol Boulder cluster (207) or a boulder field symbol (208, 209).
@@ -663,7 +663,7 @@ Footprint: 6 m diameter (7.5 m diameter).</source>
     <message>
         <source>Boulder or large boulder, different size</source>
         <comment>Name of symbol 204.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kameni blok ili veliki kameni blok, druge veličine</translation>
     </message>
     <message>
         <source>A boulder which is larger than neighboring boulders (204), or a large boulder which is smaller than neighboring large boulders (205).
@@ -677,7 +677,7 @@ To be able to show the distinction between neighbouring (closer than 30 metres a
     <message>
         <source>Large boulder</source>
         <comment>Name of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki kameni blok</translation>
     </message>
     <message>
         <source>A particularly large and distinct boulder. A large boulder should be more than 2 m high.
@@ -689,7 +689,7 @@ Footprint: 9 m diameter (7.5 m diameter).</source>
     <message>
         <source>Gigantic boulder</source>
         <comment>Name of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Golemi kameni blok</translation>
     </message>
     <message>
         <source>A gigantic boulder, rock pillar or massive cliff shall be represented in plan shape. The objects can vary in shape and width.
@@ -702,7 +702,7 @@ Minimum area: 0.3 mm² (footprint 67 m²).</source>
     <message>
         <source>Boulder cluster</source>
         <comment>Name of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Grupa kamenih blokova</translation>
     </message>
     <message>
         <source>A distinct group of boulders so closely clustered together that they cannot be marked individually. The boulders in the cluster should be higher than 1 m.
@@ -716,7 +716,7 @@ Footprint: 12 m x 10 m.</source>
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Grupa kamenih blokova, velika</translation>
     </message>
     <message>
         <source>To be able to show the distinction between neighbouring (maximum 30 m apart) boulder clusters with significant difference in boulder size, it is permitted to use this symbol instead of regular Boulder cluster (207) for some of the boulder clusters.</source>
@@ -726,7 +726,7 @@ Footprint: 12 m x 10 m.</source>
     <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje kamenih blokova</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually, is shown with randomly placed and orientated solid triangles. A boulder field will generally not impact runnability. If the runnability of the boulder field is reduced, symbol 209 (dense boulder field) should be used or the symbol should be combined with a stony ground symbol.
@@ -740,7 +740,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>Boulder field, single triangle</source>
         <comment>Name of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje kamenih blokova, pojedinačni trokut</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually, is shown with randomly placed and orientated solid triangles. A boulder field will generally not impact runnability. If the runnability of the boulder field is reduced, symbol 209 (dense boulder field) should be used or the symbol should be combined with a stony ground symbol.
@@ -754,7 +754,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>Boulder field, single triangle, enlarged</source>
         <comment>Name of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje kamenih blokova, pojedinačni trokut, uvećan</translation>
     </message>
     <message>
         <source>To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.</source>
@@ -764,7 +764,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>Dense boulder field</source>
         <comment>Name of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Gusto područje kamenih blokova</translation>
     </message>
     <message>
         <source>An area which is covered with so many blocks of stone that they cannot be marked individually and the runnability is affected, is shown with randomly placed and orientated solid triangles. A minimum of two triangles must be used.
@@ -777,7 +777,7 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>Stony ground, slow running</source>
         <comment>Name of symbol 210</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamenito područje, sporo trčanje</translation>
     </message>
     <message>
         <source>Stony or rocky ground which reduces runnability to about 60-80% of normal speed.
@@ -793,7 +793,7 @@ To avoid confusion with symbol Distinct vegetation boundary (416), the dots shou
     <message>
         <source>Stony ground, individual dot</source>
         <comment>Name of symbol 210.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamenito područje, pojedinačna točka</translation>
     </message>
     <message>
         <source>Stony or rocky ground which reduces runnability to about 60-80% of normal speed.
@@ -809,7 +809,7 @@ To avoid confusion with symbol Distinct vegetation boundary (416), the dots shou
     <message>
         <source>Stony ground, walk</source>
         <comment>Name of symbol 211</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamenito područje, hodanje</translation>
     </message>
     <message>
         <source>Stony or rocky ground which reduces the runnability significantly (to about 20-60% of normal speed).
@@ -825,7 +825,7 @@ To avoid confusion with symbol Distinct vegetation boundary (416), the dots shou
     <message>
         <source>Stony ground, fight</source>
         <comment>Name of symbol 212</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kamenito područje, probijanje</translation>
     </message>
     <message>
         <source>Stony or rocky ground which is hardly passable (less than 20% of normal speed).
@@ -841,7 +841,7 @@ To avoid confusion with symbol Distinct vegetation boundary (416), the dots shou
     <message>
         <source>Sandy ground</source>
         <comment>Name of symbol 213</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pjeskovito tlo</translation>
     </message>
     <message>
         <source>An area of soft sandy ground where runnability is reduced to less than 80% of normal speed.
@@ -853,7 +853,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>A runnable area of rock without earth or vegetation should be shown as bare rock.
@@ -866,7 +866,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Trench</source>
         <comment>Name of symbol 215</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Rov</translation>
     </message>
     <message>
         <source>Rocky or artificial trench. Minimum depth should be 1 m.
@@ -880,7 +880,7 @@ Collapsed and easily crossable trenches should be mapped as erosion gullies.</so
     <message>
         <source>Uncrossable body of water (full colour), with bank line</source>
         <comment>Name of symbol 301</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna vodena površina (puna boja), s obalnom linijom</translation>
     </message>
     <message>
         <source>The black bank line emphasises that the feature is uncrossable.
@@ -893,7 +893,7 @@ Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Uncrossable body of water (full colour)</source>
         <comment>Name of symbol 301.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna vodena površina (puna boja)</translation>
     </message>
     <message>
         <source>Dominant areas of water may be shown with 70% colour. Small areas of water and bodies of water that have narrow parts shall always be shown with full colour.
@@ -905,7 +905,7 @@ Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Uncrossable body of water (dominant), with bank line</source>
         <comment>Name of symbol 301.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna vodena površina (prevladavajuća), s obalnom linijom</translation>
     </message>
     <message>
         <source>The black bank line emphasises that the feature is uncrossable.
@@ -918,7 +918,7 @@ Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Uncrossable body of water (dominant)</source>
         <comment>Name of symbol 301.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna vodena površina (prevladavajuća)</translation>
     </message>
     <message>
         <source>Dominant areas of water may be shown with 70% colour. Small areas of water and bodies of water that have narrow parts shall always be shown with full colour.
@@ -930,7 +930,7 @@ Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Uncrossable body of water, bank line</source>
         <comment>Name of symbol 301.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna vodena površina, obalna linija</translation>
     </message>
     <message>
         <source>A black bank line indicates that the feature cannot be crossed.</source>
@@ -940,7 +940,7 @@ Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Shallow body of water, with solid outline</source>
         <comment>Name of symbol 302</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Plitka vodena površina, s punim obrubom</translation>
     </message>
     <message>
         <source>A shallow seasonal or periodic body of water may be represented using a dashed outline. Small shallow water bodies may be represented as 100% blue (without an outline).
@@ -954,7 +954,7 @@ Minimum area (full colour): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Shallow body of water</source>
         <comment>Name of symbol 302.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Plitka vodena površina</translation>
     </message>
     <message>
         <source>A shallow seasonal or periodic body of water may be represented using a dashed outline. Small shallow water bodies may be represented as 100% blue (without an outline).
@@ -968,7 +968,7 @@ Minimum area (full colour): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Shallow body of water, solid outline</source>
         <comment>Name of symbol 302.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Plitka vodena površina, puni obrub</translation>
     </message>
     <message>
         <source>Use this symbol to represent the outline of a shallow body of water which is not seasonal or periodic.</source>
@@ -978,7 +978,7 @@ Minimum area (full colour): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Shallow body of water, dashed outline</source>
         <comment>Name of symbol 302.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Plitka vodena površina, isprekidani obrub</translation>
     </message>
     <message>
         <source>Use this symbol to represent the outline of a shallow seasonal or periodic body of water.</source>
@@ -988,7 +988,7 @@ Minimum area (full colour): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Small shallow body of water (full colour)</source>
         <comment>Name of symbol 302.5</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mala plitka vodena površina (puna boja)</translation>
     </message>
     <message>
         <source>Small shallow water bodies may be represented using this symbol (without an outline).
@@ -1000,7 +1000,7 @@ Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
@@ -1011,7 +1011,7 @@ Footprint: 10.5 m x 12 m.</source>
     <message>
         <source>Crossable watercourse</source>
         <comment>Name of symbol 304</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prelazni vodeni tok</translation>
     </message>
     <message>
         <source>Should be at least 2 m wide.
@@ -1022,7 +1022,7 @@ Minimum length (isolated): 1 mm (footprint 15 m).</source>
     <message>
         <source>Small crossable watercourse</source>
         <comment>Name of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali prelazni vodeni tok</translation>
     </message>
     <message>
         <source>Minimum length (isolated): 1 mm (footprint 15 m).</source>
@@ -1032,7 +1032,7 @@ Minimum length (isolated): 1 mm (footprint 15 m).</source>
     <message>
         <source>Minor/seasonal water channel</source>
         <comment>Name of symbol 306</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Manji ili povremeni vodeni jarak</translation>
     </message>
     <message>
         <source>A natural or man-made minor water channel which may contain water only intermittently.
@@ -1043,7 +1043,7 @@ Minimum length (isolated): two dashes (2.75 mm - footprint 41 m).</source>
     <message>
         <source>Uncrossable marsh, with outline</source>
         <comment>Name of symbol 307</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna močvara, s obrubom</translation>
     </message>
     <message>
         <source>A marsh which is uncrossable or dangerous for the competitor. The black outline emphasises that the feature is uncrossable. The black outline is omitted for boundaries between uncrossable marsh and symbol Uncrossable body of water (301). The symbol may be combined with a rough open land symbol (403, 404) to show openness.
@@ -1055,7 +1055,7 @@ Minimum width: 0.3 mm (inside). Minimum area: 0.5 mm² (inside).</source>
     <message>
         <source>Uncrossable marsh</source>
         <comment>Name of symbol 307.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna močvara</translation>
     </message>
     <message>
         <source>A marsh which is uncrossable or dangerous for the competitor. The black outline emphasises that the feature is uncrossable. The black outline is omitted for boundaries between uncrossable marsh and symbol Uncrossable body of water (301). The symbol may be combined with a rough open land symbol (403, 404) to show openness.
@@ -1067,7 +1067,7 @@ Minimum width: 0.3 mm (inside). Minimum area: 0.5 mm² (inside).</source>
     <message>
         <source>Uncrossable marsh, outline</source>
         <comment>Name of symbol 307.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna močvara, obrub</translation>
     </message>
     <message>
         <source>The black outline emphasises that the feature is uncrossable.</source>
@@ -1077,7 +1077,7 @@ Minimum width: 0.3 mm (inside). Minimum area: 0.5 mm² (inside).</source>
     <message>
         <source>Marsh</source>
         <comment>Name of symbol 308</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Močvara</translation>
     </message>
     <message>
         <source>A crossable marsh, usually with a distinct edge.
@@ -1090,7 +1090,7 @@ Minimum area: 0.5 mm x 0.4 mm (footprint 7.5 m x 6 m).</source>
     <message>
         <source>Marsh, minimum size</source>
         <comment>Name of symbol 308.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Močvara, najmanje veličine</translation>
     </message>
     <message>
         <source>A crossable marsh, usually with a distinct edge.
@@ -1103,7 +1103,7 @@ Minimum area: 0.5 mm x 0.4 mm (footprint 7.5 m x 6 m).</source>
     <message>
         <source>Narrow marsh</source>
         <comment>Name of symbol 309</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Močvarni trag</translation>
     </message>
     <message>
         <source>A marsh or trickle of water which is too narrow (less than about 5 m wide) to be shown with the marsh symbol.
@@ -1114,7 +1114,7 @@ Minimum length (isolated): two dots (0.7 mm - footprint 10.5 m).</source>
     <message>
         <source>Indistinct marsh</source>
         <comment>Name of symbol 310</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slabo izražena močvara</translation>
     </message>
     <message>
         <source>An indistinct marsh, seasonal marsh or an area of gradual transition from marsh to firm ground, which is crossable. The edge is generally indistinct and the vegetation similar to that of the surrounding ground.
@@ -1127,7 +1127,7 @@ Minimum area: 2.0 mm x 0.7 mm (footprint 30 m x 10.5 m).</source>
     <message>
         <source>Indistinct marsh, minimum size</source>
         <comment>Name of symbol 310.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slabo izražena močvara, najmanje veličine</translation>
     </message>
     <message>
         <source>An indistinct marsh, seasonal marsh or an area of gradual transition from marsh to firm ground, which is crossable. The edge is generally indistinct and the vegetation similar to that of the surrounding ground.
@@ -1140,7 +1140,7 @@ Minimum area: 2.0 mm x 0.7 mm (footprint 30 m x 10.5 m).</source>
     <message>
         <source>Well, fountain or water tank</source>
         <comment>Name of symbol 311</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Bunar, fontana ili rezervoar</translation>
     </message>
     <message>
         <source>A prominent well, fountain, water tank or captive spring.
@@ -1151,7 +1151,7 @@ Footprint: 12 m x 12 m.</source>
     <message>
         <source>Spring</source>
         <comment>Name of symbol 312</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Izvor</translation>
     </message>
     <message>
         <source>A source of water.
@@ -1164,7 +1164,7 @@ Footprint: 13.5 m x 7 m.</source>
     <message>
         <source>Prominent water feature</source>
         <comment>Name of symbol 313</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti vodeni detalj</translation>
     </message>
     <message>
         <source>The symbol is orientated to north.
@@ -1176,7 +1176,7 @@ Footprint: 13.5 m x 13.5 m.</source>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Open land that has a ground cover (grass, moss or similar) which offers better runnability than typical open forest. If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -1188,7 +1188,7 @@ Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -1203,7 +1203,7 @@ The symbol is orientated to north.</source>
     <message>
         <source>Open land with scattered bushes (green dots)</source>
         <comment>Name of symbol 402.1</comment>
-        <translation>Otvoreno polje s razbacanim grmljem (zelene točke)</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim grmljem (zelene točke)</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -1218,7 +1218,7 @@ The symbol is orientated to north.</source>
     <message>
         <source>Rough open land</source>
         <comment>Name of symbol 403</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Grubo otvoreno zemljište</translation>
     </message>
     <message>
         <source>Heath, moorland, felled areas, newly planted areas (trees lower than ca. 1 m) or other generally open land with rough ground vegetation, heather or tall grass offering the same runnability as typical open forest.
@@ -1231,7 +1231,7 @@ Smaller areas must either be left out, exaggerated or shown using symbol Open la
     <message>
         <source>Rough open land with scattered trees</source>
         <comment>Name of symbol 404</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Grubo otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in rough open land may be generalised by using a regular pattern of large dots in the yellow screen.
@@ -1246,7 +1246,7 @@ Smaller areas must either be left out, exaggerated or shown using symbol Rough o
     <message>
         <source>Rough open land with scattered bushes (green dots)</source>
         <comment>Name of symbol 404.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Grubo otvoreno zemljište s raštrkanim grmljem (zelene točke)</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in rough open land may be generalised by using a regular pattern of large dots in the yellow screen.
@@ -1261,7 +1261,7 @@ Smaller areas must either be left out, exaggerated or shown using symbol Rough o
     <message>
         <source>Forest</source>
         <comment>Name of symbol 405</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Šuma</translation>
     </message>
     <message>
         <source>Typical open forest for the particular type of terrain. If no part of the forest is easily runnable then no white should appear on the map.
@@ -1275,7 +1275,7 @@ For openings in symbol Vegetation: fight (410) the minimum area is 0.55 mm x 0.5
     <message>
         <source>Vegetation: slow running</source>
         <comment>Name of symbol 406</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: sporo trčanje</translation>
     </message>
     <message>
         <source>An area with dense vegetation (low visibility) which reduces running to about 60-80% of normal speed.
@@ -1288,7 +1288,7 @@ Minimum width: 0.4 mm (footprint 6 m).</source>
     <message>
         <source>Vegetation: slow running, normal running in one direction</source>
         <comment>Name of symbol 406.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: sporo trčanje, normalno trčanje u jednom smjeru</translation>
     </message>
     <message>
         <source>An area with dense vegetation (low visibility) which reduces running to about 60-80% of normal speed.
@@ -1301,7 +1301,7 @@ Minimum width: 0.4 mm (footprint 6 m).</source>
     <message>
         <source>Vegetation: slow running, good visibility</source>
         <comment>Name of symbol 407</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: sporo trčanje, dobra vidljivost</translation>
     </message>
     <message>
         <source>An area of good visibility and reduced runnability, due to, for instance, undergrowth (brambles, heather, low bushes, cut branches). Running speed is reduced to about 60-80% of normal speed.
@@ -1313,7 +1313,7 @@ Minimum area: 1.5 mm x 1 mm (footprint 22.5 m x 15 m).</source>
     <message>
         <source>Vegetation: walk</source>
         <comment>Name of symbol 408</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: hodanje</translation>
     </message>
     <message>
         <source>An area with dense trees or thickets (low visibility) which reduce running to about 20-60% of normal speed. Where runnability is better in one direction, a regular pattern of white or green 20% stripes is left in the screen to show the direction of better running.
@@ -1325,7 +1325,7 @@ Minimum width: 0.3 mm (footprint 4.5 m).</source>
     <message>
         <source>Vegetation: walk, normal running in one direction</source>
         <comment>Name of symbol 408.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: hodanje, normalno trčanje u jednom smjeru</translation>
     </message>
     <message>
         <source>An area with dense trees or thickets (low visibility) which reduce running to about 20-60% of normal speed. Where runnability is better in one direction, a regular pattern of white or green 20% stripes is left in the screen to show the direction of better running.
@@ -1337,7 +1337,7 @@ Minimum width: 0.3 mm (footprint 4.5 m).</source>
     <message>
         <source>Vegetation: walk, slow running in one direction</source>
         <comment>Name of symbol 408.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: hodanje, sporo trčanje u jednom smjeru</translation>
     </message>
     <message>
         <source>An area with dense trees or thickets (low visibility) which reduce running to about 20-60% of normal speed. Where runnability is better in one direction, a regular pattern of white or green 20% stripes is left in the screen to show the direction of better running.
@@ -1349,7 +1349,7 @@ Minimum width: 0.3 mm (footprint 4.5 m).</source>
     <message>
         <source>Vegetation: walk, good visibility</source>
         <comment>Name of symbol 409</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: hodanje, dobra vidljivost</translation>
     </message>
     <message>
         <source>An area of good visibility that is difficult to run through, due to, for instance, undergrowth (brambles, heather, low bushes, cut branches). Running speed is reduced to about 20-60% of normal speed.
@@ -1362,7 +1362,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Vegetation: fight</source>
         <comment>Name of symbol 410</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: probijanje</translation>
     </message>
     <message>
         <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to less than about 20% of normal speed.
@@ -1375,7 +1375,7 @@ Minimum width: 0.25 mm (footprint 3.8 m).</source>
     <message>
         <source>Vegetation: fight, normal running in one direction</source>
         <comment>Name of symbol 410.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: probijanje, normalno trčanje u jednom smjeru</translation>
     </message>
     <message>
         <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to less than about 20% of normal speed.
@@ -1388,7 +1388,7 @@ Minimum width: 0.25 mm (footprint 3.8 m).</source>
     <message>
         <source>Vegetation: fight, slow running in one direction</source>
         <comment>Name of symbol 410.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: probijanje, sporo trčanje u jednom smjeru</translation>
     </message>
     <message>
         <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to less than about 20% of normal speed.
@@ -1401,7 +1401,7 @@ Minimum width: 0.25 mm (footprint 3.8 m).</source>
     <message>
         <source>Vegetation: fight, walk in one direction</source>
         <comment>Name of symbol 410.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: probijanje, hodanje u jednom smjeru</translation>
     </message>
     <message>
         <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to less than about 20% of normal speed.
@@ -1414,7 +1414,7 @@ Minimum width: 0.25 mm (footprint 3.8 m).</source>
     <message>
         <source>Vegetation: fight, minimum width</source>
         <comment>Name of symbol 410.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija: probijanje, najmanje širine</translation>
     </message>
     <message>
         <source>An area of dense vegetation (trees or undergrowth) which is effectively impassable.
@@ -1425,7 +1425,7 @@ Minimum width: 0.35 mm</source>
     <message>
         <source>Vegetation, impassable (from ISOM 2017, first edition)</source>
         <comment>Name of symbol 411</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vegetacija, neprohodna (po ISOM 2017, prvo izdanje)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM 2000. Use either Vegetation: fight (410) or Area that shall not be entered (520) instead.</source>
@@ -1435,7 +1435,7 @@ Minimum width: 0.35 mm</source>
     <message>
         <source>Cultivated land</source>
         <comment>Name of symbol 412</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obrađeno zemljište</translation>
     </message>
     <message>
         <source>Cultivated land, normally used for growing crops. Runnability may vary according to the type of crops grown and the time of year. For agroforestry, symbol Forest (405) or Open land with scattered trees (402) may be used instead of yellow.
@@ -1449,7 +1449,7 @@ Minimum area: 3 mm x 3 mm (footprint 45 m x 45 m).</source>
     <message>
         <source>Cultivated land (black pattern)</source>
         <comment>Name of symbol 412.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Obrađeno zemljište (crni uzorak)</translation>
     </message>
     <message>
         <source>Cultivated land. This symbol must be used together with another symbol:
@@ -1465,7 +1465,7 @@ Minimum area: 3 mm x 3 mm (footprint 45 m x 45 m).</source>
     <message>
         <source>Orchard</source>
         <comment>Name of symbol 413</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Voćnjak</translation>
     </message>
     <message>
         <source>Land planted with trees or bushes, normally in a regular pattern. The dot lines may be orientated to show the direction of planting.
@@ -1478,7 +1478,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Orchard, rough open land</source>
         <comment>Name of symbol 413.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Voćnjak, grubo otvoreno zemljište</translation>
     </message>
     <message>
         <source>Land planted with trees or bushes, normally in a regular pattern. The dot lines may be orientated to show the direction of planting.
@@ -1491,7 +1491,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Vineyard or similar</source>
         <comment>Name of symbol 414</comment>
-        <translation>Vinograd ili slično</translation>
+        <translation type="unfinished">Vinograd ili slično</translation>
     </message>
     <message>
         <source>A vineyard or similar cultivated land containing dense rows of plants offering good or normal runnability in the direction of planting. The lines shall be orientated to show the direction of planting. At least three lines shall be clearly visible. Must be combined with either symbol Open land (401) or Rough open land (403).
@@ -1502,7 +1502,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Vineyard or similar, rough open land</source>
         <comment>Name of symbol 414.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vinograd ili slično, grubo otvoreno zemljište</translation>
     </message>
     <message>
         <source>A vineyard or similar cultivated land containing dense rows of plants offering good or normal runnability in the direction of planting. The lines shall be orientated to show the direction of planting. At least three lines shall be clearly visible. Must be combined with either symbol Open land (401) or Rough open land (403).
@@ -1513,7 +1513,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Distinct cultivation boundary</source>
         <comment>Name of symbol 415</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasna granica obrađenog zemljišta</translation>
     </message>
     <message>
         <source>A boundary of cultivated land vegetation (symbols 401, 412, 413, 414) or a boundary between areas of cultivated land when not shown with other symbols (fence, wall, path, etc.).
@@ -1524,7 +1524,7 @@ Minimum length: 2 mm (footprint 30 m).</source>
     <message>
         <source>Distinct vegetation boundary</source>
         <comment>Name of symbol 416</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasna granica vegetacije</translation>
     </message>
     <message>
         <source>A distinct forest edge or vegetation boundary within the forest.
@@ -1538,7 +1538,7 @@ Minimum length, green line implementation: 4 dashes (1.8 mm - footprint 27 m).</
     <message>
         <source>Distinct vegetation boundary, green dashed line</source>
         <comment>Name of symbol 416.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jasna granica vegetacije, zelena isprekidana linija</translation>
     </message>
     <message>
         <source>A distinct forest edge or vegetation boundary within the forest.
@@ -1552,7 +1552,7 @@ Minimum length, green line implementation: 4 dashes (1.8 mm - footprint 27 m).</
     <message>
         <source>Prominent large tree</source>
         <comment>Name of symbol 417</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuto veliko drvo</translation>
     </message>
     <message>
         <source>Footprint: 13.5 m x 13.5 m.</source>
@@ -1562,7 +1562,7 @@ Minimum length, green line implementation: 4 dashes (1.8 mm - footprint 27 m).</
     <message>
         <source>Prominent bush or tree</source>
         <comment>Name of symbol 418</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti grm ili drvo</translation>
     </message>
     <message>
         <source>Use sparingly, as it is easily mistaken for symbol Small knoll (109).
@@ -1573,7 +1573,7 @@ Footprint: 9.0 m x 9.0 m.</source>
     <message>
         <source>Prominent vegetation feature</source>
         <comment>Name of symbol 419</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti vegetacijski detalj</translation>
     </message>
     <message>
         <source>The symbol is orientated to north.
@@ -1585,7 +1585,7 @@ Footprint: 13.5 m x 13.5 m.</source>
     <message>
         <source>Paved area, with bounding line</source>
         <comment>Name of symbol 501</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Popločena površina, s graničnom linijom</translation>
     </message>
     <message>
         <source>An area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. Paved areas should be bordered (or framed) by a thin black line where they have a distinct boundary.
@@ -1596,7 +1596,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Paved area</source>
         <comment>Name of symbol 501.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Popločena površina</translation>
     </message>
     <message>
         <source>An area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. Paved areas should be bordered (or framed) by a thin black line where they have a distinct boundary.
@@ -1607,7 +1607,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Paved area, bounding line</source>
         <comment>Name of symbol 501.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Popločena površina, granična linija</translation>
     </message>
     <message>
         <source>Paved areas should be bordered (or framed) by a thin black line where they have a distinct boundary.</source>
@@ -1617,7 +1617,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Wide road, minimum width</source>
         <comment>Name of symbol 502</comment>
-        <translation>Široka cesta, najmanja širina</translation>
+        <translation type="unfinished">Široka cesta, najmanja širina</translation>
     </message>
     <message>
         <source>The width should be drawn to scale, but not smaller than the minimum width (0.3 + 2*0.14 mm - footprint 8.7 m). The outer boundary lines may be replaced with other black line symbols, such as symbol Fence (516), Impassable fence (518), Wall (513) or Impassable wall (515) if the feature is so close to the road edge that it cannot practically be shown as a separate symbol.
@@ -1629,7 +1629,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Wide road, 0.5 mm (from ISOM2000)</source>
         <comment>Name of symbol 502.1</comment>
-        <translation>Široka cesta, 0,5 mm (po ISOM2000)</translation>
+        <translation type="unfinished">Široka cesta, 0,5 mm (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -1639,7 +1639,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Road with two carriageways</source>
         <comment>Name of symbol 502.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta s dva kolnika</translation>
     </message>
     <message>
         <source>The width should be drawn to scale, but not smaller than the minimum width (0.3 + 2*0.14 mm - footprint 8.7 m). The outer boundary lines may be replaced with other black line symbols, such as symbol Fence (516), Impassable fence (518), Wall (513) or Impassable wall (515) if the feature is so close to the road edge that it cannot practically be shown as a separate symbol.
@@ -1651,7 +1651,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Road</source>
         <comment>Name of symbol 503</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cesta</translation>
     </message>
     <message>
         <source>A maintained road suitable for motor vehicles in all weather. Width less than 5 m.</source>
@@ -1661,7 +1661,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Vehicle track</source>
         <comment>Name of symbol 504</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kolni put</translation>
     </message>
     <message>
         <source>A track or poorly maintained road suitable for vehicles only when travelling slowly. For distinct junctions the dashes of the symbols are joined at the junction.
@@ -1673,7 +1673,7 @@ Minimum length (isolated): two dashes (6.25 mm - footprint 94 m).</source>
     <message>
         <source>Footpath</source>
         <comment>Name of symbol 505</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pješački put</translation>
     </message>
     <message>
         <source>An easily runnable path, bicycle track or old vehicle track.
@@ -1686,7 +1686,7 @@ Minimum length (isolated): two dashes (4.25 mm - footprint 64 m)</source>
     <message>
         <source>Small footpath</source>
         <comment>Name of symbol 506</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Puteljak</translation>
     </message>
     <message>
         <source>A runnable small path or (temporary) forest extraction track which can be followed at competition speed.
@@ -1699,7 +1699,7 @@ Minimum length (isolated): two dashes (2.25 mm - footprint 34 m).</source>
     <message>
         <source>Less distinct small footpath</source>
         <comment>Name of symbol 507</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Slabo vidljiv puteljak</translation>
     </message>
     <message>
         <source>A runnable less distinct / visible small path or forestry extraction track.
@@ -1710,7 +1710,7 @@ Minimum length: two sections of double dashes (5.3 mm - footprint 79.5 m).</sour
     <message>
         <source>Narrow ride</source>
         <comment>Name of symbol 508</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka</translation>
     </message>
     <message>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
@@ -1726,7 +1726,7 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
     <message>
         <source>Narrow ride, easy running</source>
         <comment>Name of symbol 508.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka, lako trčanje</translation>
     </message>
     <message>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
@@ -1737,7 +1737,7 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
     <message>
         <source>Narrow ride, normal runnability</source>
         <comment>Name of symbol 508.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka, normalna prohodnost</translation>
     </message>
     <message>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
@@ -1748,7 +1748,7 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
     <message>
         <source>Narrow ride, slow running</source>
         <comment>Name of symbol 508.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka, sporo trčanje</translation>
     </message>
     <message>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
@@ -1759,7 +1759,7 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
     <message>
         <source>Narrow ride, walk</source>
         <comment>Name of symbol 508.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prosjeka, hodanje</translation>
     </message>
     <message>
         <source>A forest ride or a prominent trace (forestry extraction track, sandy track, ski track) through the terrain which does not have a distinct runnable path along it. Runnability is shown using a slightly thicker line of yellow, green or white as background.
@@ -1770,7 +1770,7 @@ Minimum length: two dashes (3.25 mm - footprint 48 m).</source>
     <message>
         <source>Railway</source>
         <comment>Name of symbol 509</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Željeznička pruga</translation>
     </message>
     <message>
         <source>A railway or other kind of railed track.
@@ -1782,7 +1782,7 @@ Minimum length (isolated): two dashes (4 mm - footprint 60 m).</source>
     <message>
         <source>Power line, cableway or skilift</source>
         <comment>Name of symbol 510</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Dalekovod, žičara ili ski-lift</translation>
     </message>
     <message>
         <source>Power line, cableway or skilift. The bars show the exact location of the pylons. The line may be broken to improve legibility.
@@ -1794,7 +1794,7 @@ Minimum length (isolated): 5 mm (footprint: 75 m).</source>
     <message>
         <source>Major power line, minimum width</source>
         <comment>Name of symbol 511</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovod, najmanje širine</translation>
     </message>
     <message>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the power line. The lines may be broken to improve legibility.
@@ -1805,7 +1805,7 @@ Very large carrying masts shall be represented in plan shape using outline of sy
     <message>
         <source>Major power line</source>
         <comment>Name of symbol 511.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovod</translation>
     </message>
     <message>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the power line. The lines may be broken to improve legibility. The bars show the exact location of the pylons. Very large carrying masts shall be represented in plan shape using outline of symbol Building (521) or with symbol High tower (524).</source>
@@ -1815,7 +1815,7 @@ Very large carrying masts shall be represented in plan shape using outline of sy
     <message>
         <source>Major power line, large carrying masts</source>
         <comment>Name of symbol 511.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Veliki dalekovod, veliki nosivi stupovi</translation>
     </message>
     <message>
         <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the powerline. The bars show the exact location of the pylons. The lines may be broken to improve legibility. Very large carrying masts shall be represented in plan shape using symbol 521 (building) or with symbol 524 (high tower).</source>
@@ -1825,7 +1825,7 @@ Very large carrying masts shall be represented in plan shape using outline of sy
     <message>
         <source>Bridge / tunnel</source>
         <comment>Name of symbol 512</comment>
-        <translation>Most/tunel</translation>
+        <translation type="unfinished">Most/tunel</translation>
     </message>
     <message>
         <source>Bridges and tunnels are represented using the same basic symbols.
@@ -1838,7 +1838,7 @@ Small bridges connected to a track/path are shown by centring a track dash on th
     <message>
         <source>Bridge / tunnel, minimum size</source>
         <comment>Name of symbol 512.1</comment>
-        <translation>Most/tunel, najmanje veličine</translation>
+        <translation type="unfinished">Most/tunel, najmanje veličine</translation>
     </message>
     <message>
         <source>Bridges and tunnels are represented using the same basic symbols.
@@ -1851,7 +1851,7 @@ Small bridges connected to a track/path are shown by centring a track dash on th
     <message>
         <source>Footbridge</source>
         <comment>Name of symbol 512.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pješački most</translation>
     </message>
     <message>
         <source>A small footbridge with no path leading to it is represented with a single dash.
@@ -1862,7 +1862,7 @@ Note: if the stream is wider than 0.25 mm, adjust this symbol so it extends 0.5 
     <message>
         <source>Wall</source>
         <comment>Name of symbol 513</comment>
-        <translation>Zid</translation>
+        <translation type="unfinished">Zid</translation>
     </message>
     <message>
         <source>A significant wall of stone, concrete, wood or other materials.
@@ -1874,7 +1874,7 @@ Minimum length (isolated): 1.4 mm (footprint 21 m).</source>
     <message>
         <source>Ruined wall</source>
         <comment>Name of symbol 514</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Porušeni zid</translation>
     </message>
     <message>
         <source>A ruined or less distinct wall. Minimum height 0.5 m.
@@ -1885,7 +1885,7 @@ Minimum length: two dashes (3.65 mm - footprint 55 m). If shorter, the object mu
     <message>
         <source>Impassable wall</source>
         <comment>Name of symbol 515</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazni zid</translation>
     </message>
     <message>
         <source>An impassable or uncrossable wall, normally more than 1.5 m high.
@@ -1896,7 +1896,7 @@ Minimum length (isolated): 3 mm (footprint 45 m).</source>
     <message>
         <source>Fence</source>
         <comment>Name of symbol 516</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ograda</translation>
     </message>
     <message>
         <source>If the fence forms an enclosed area, tags should be placed inside.
@@ -1907,7 +1907,7 @@ Minimum length (isolated): 1.5 mm (footprint 22.5 m).</source>
     <message>
         <source>Ruined fence</source>
         <comment>Name of symbol 517</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Porušena ograda</translation>
     </message>
     <message>
         <source>A ruined or less distinct fence. If the fence forms an enclosed area, tags should be placed inside.
@@ -1918,7 +1918,7 @@ Minimum length: two dashes (3.65 mm - footprint 55 m). If shorter, the symbol mu
     <message>
         <source>Impassable fence</source>
         <comment>Name of symbol 518</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Neprelazna ograda</translation>
     </message>
     <message>
         <source>An impassable or uncrossable fence, normally more than 1.5 m high.
@@ -1930,7 +1930,7 @@ Minimum length (isolated): 2 mm (footprint 30 m).</source>
     <message>
         <source>Crossing point</source>
         <comment>Name of symbol 519</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijelaz</translation>
     </message>
     <message>
         <source>A way through or over a wall, fence or other linear feature, including a gate or stile.
@@ -1941,7 +1941,7 @@ For impassable features, the line shall be broken at the crossing point. For pas
     <message>
         <source>Area that shall not be entered</source>
         <comment>Name of symbol 520</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje u koje je zabranjen ulaz</translation>
     </message>
     <message>
         <source>An out-of-bounds area is a feature such as a private house, a garden, a factory or another industrial area. Only contours and prominent features such as railways and large buildings shall be shown inside an out-of-bounds area. Vertical black stripes may be used for areas where it is important to show a complete representation of the terrain (e.g. when a part of the forest is out-of-bounds). The area shall be discontinued where a path or track goes through.
@@ -1956,7 +1956,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Area that shall not be entered, solid colour, bounding line</source>
         <comment>Name of symbol 520.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje u koje je zabranjen ulaz, puna boja, granična linija</translation>
     </message>
     <message>
         <source>Out-of-bound areas with a clear border shall be bounded by a black boundary line or another black line. If the border is unclear no black line shall occur.</source>
@@ -1966,7 +1966,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Area that shall not be entered, stripes</source>
         <comment>Name of symbol 520.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje u koje je zabranjen ulaz, pruge</translation>
     </message>
     <message>
         <source>An out-of-bounds area is a feature such as a private house, a garden, a factory or another industrial area. Only contours and prominent features such as railways and large buildings shall be shown inside an out-of-bounds area. Vertical black stripes may be used for areas where it is important to show a complete representation of the terrain (e.g. when a part of the forest is out-of-bounds). The area shall be discontinued where a path or track goes through.
@@ -1981,7 +1981,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Area that shall not be entered, stripes, bounding line</source>
         <comment>Name of symbol 520.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Područje u koje je zabranjen ulaz, pruge, granična linija</translation>
     </message>
     <message>
         <source>Out-of-bound areas with a clear border shall be bounded by a black boundary line or another black line. If the border is unclear no black line shall occur.</source>
@@ -1991,7 +1991,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -2006,7 +2006,7 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -2021,7 +2021,7 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
     <message>
         <source>Large building with outline</source>
         <comment>Name of symbol 521.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Velika građevina s obrubom</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -2036,7 +2036,7 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
     <message>
         <source>Large building</source>
         <comment>Name of symbol 521.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Velika građevina</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -2051,7 +2051,7 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
     <message>
         <source>Large building, outline</source>
         <comment>Name of symbol 521.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Velika građevina, obrub</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -2066,7 +2066,7 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
     <message>
         <source>Canopy with outline</source>
         <comment>Name of symbol 522</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nadstrešnica s obrubom</translation>
     </message>
     <message>
         <source>An accessible and runnable area with roof.
@@ -2078,7 +2078,7 @@ Minimum (inside) width: 0.3 mm (footprint 4.5 m).</source>
     <message>
         <source>Canopy</source>
         <comment>Name of symbol 522.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nadstrešnica</translation>
     </message>
     <message>
         <source>An accessible and runnable area with roof.
@@ -2090,7 +2090,7 @@ Minimum (inside) width: 0.3 mm (footprint 4.5 m).</source>
     <message>
         <source>Canopy, outline</source>
         <comment>Name of symbol 522.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Nadstrešnica, obrub</translation>
     </message>
     <message>
         <source>An accessible and runnable area with roof.
@@ -2102,7 +2102,7 @@ Minimum (inside) width: 0.3 mm (footprint 4.5 m).</source>
     <message>
         <source>Ruin</source>
         <comment>Name of symbol 523</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ruševina</translation>
     </message>
     <message>
         <source>A ruined building. The ground plan of a ruin is shown to scale, down to the minimum size. Ruins that are so small that they cannot be drawn to scale may be represented using a solid line.
@@ -2113,7 +2113,7 @@ Minimum area (outside measures): 0.8 mm x 0.8 mm (footprint 12 m x 12 m).</sourc
     <message>
         <source>Ruin, minimum size</source>
         <comment>Name of symbol 523.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ruševina, najmanje veličine</translation>
     </message>
     <message>
         <source>A ruined building. The ground plan of a ruin is shown to scale, down to the minimum size. Ruins that are so small that they cannot be drawn to scale may be represented using a solid line.
@@ -2124,7 +2124,7 @@ Minimum area (outside measures): 0.8 mm x 0.8 mm (footprint 12 m x 12 m).</sourc
     <message>
         <source>High tower</source>
         <comment>Name of symbol 524</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visoki toranj</translation>
     </message>
     <message>
         <source>A high tower or large pylon. If it is in a forest, it must be visible above the level of the surrounding forest.Towers with a larger footprint must be represented using symbol Building (521).
@@ -2136,7 +2136,7 @@ Footprint: 21 m in diameter.</source>
     <message>
         <source>Small tower</source>
         <comment>Name of symbol 525</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mali toranj</translation>
     </message>
     <message>
         <source>An obvious small tower, platform or seat.
@@ -2149,7 +2149,7 @@ Footprint: 15 m x 15 m.</source>
     <message>
         <source>Cairn</source>
         <comment>Name of symbol 526</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granični kamen ili obilježje</translation>
     </message>
     <message>
         <source>A prominent cairn, memorial stone, boundary stone or trigonometric point.
@@ -2161,7 +2161,7 @@ Footprint: 12 m in diameter.</source>
     <message>
         <source>Fodder rack</source>
         <comment>Name of symbol 527</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Hranilica</translation>
     </message>
     <message>
         <source>A fodder rack, which is free standing or attached to a tree.
@@ -2174,7 +2174,7 @@ Footprint: 13.5 m x 13.5 m.</source>
     <message>
         <source>Prominent line feature</source>
         <comment>Name of symbol 528</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti linijski detalj</translation>
     </message>
     <message>
         <source>A prominent man-made line feature. For example, a low pipeline (gas, water, oil, heat, etc.) or a bobsleigh / skeleton track that is clearly visible. The definition of the symbol must be given on the map.
@@ -2185,7 +2185,7 @@ Minimum length: 1.5 mm (footprint 22.5 m).</source>
     <message>
         <source>Prominent impassable line feature</source>
         <comment>Name of symbol 529</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti neprelazni linijski detalj</translation>
     </message>
     <message>
         <source>An impassable man-made line feature. For example, a high pipeline (gas, water, oil, heat, etc.) or a bobsleigh / skeleton track. The definition of the symbol must be given on the map.
@@ -2196,7 +2196,7 @@ Minimum length: 2 mm (footprint 30 m).</source>
     <message>
         <source>Prominent man-made feature – ring</source>
         <comment>Name of symbol 530</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti umjetni objekt – krug</translation>
     </message>
     <message>
         <source>Location is at the centre of gravity of the symbol.
@@ -2208,7 +2208,7 @@ Footprint: 12 m in diameter.</source>
     <message>
         <source>Prominent man-made feature – x</source>
         <comment>Name of symbol 531</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Istaknuti umjetni objekt – križić</translation>
     </message>
     <message>
         <source>Location is at the centre of gravity of the symbol.
@@ -2221,7 +2221,7 @@ Footprint: 12 m x 12 m.</source>
     <message>
         <source>Stairway</source>
         <comment>Name of symbol 532</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stepenice</translation>
     </message>
     <message>
         <source>A distinct stairway through the terrain which helps to climb very steep slopes or to cross over impassable objects. A stairway going through rock passages or between impassable objects may be drawn without border lines.
@@ -2234,7 +2234,7 @@ Minimum width: 0.4 mm (IM).</source>
     <message>
         <source>Stairway, without border lines</source>
         <comment>Name of symbol 532.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Stepenice, bez rubnih linija</translation>
     </message>
     <message>
         <source>A distinct stairway through the terrain which helps to climb very steep slopes or to cross over impassable objects. A stairway going through rock passages or between impassable objects may be drawn without border lines.
@@ -2246,7 +2246,7 @@ An easily runnable stairway or indistinct stairway should be drawn as a footpath
     <message>
         <source>Magnetic north line</source>
         <comment>Name of symbol 601.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija magnetskog sjevera</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2257,7 +2257,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>North lines pattern</source>
         <comment>Name of symbol 601.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uzorak linija sjevera</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2268,7 +2268,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>Magnetic north line, blue</source>
         <comment>Name of symbol 601.3</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija magnetskog sjevera, plava</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2279,7 +2279,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>North lines pattern, blue</source>
         <comment>Name of symbol 601.4</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Uzorak linija sjevera, plavi</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2290,7 +2290,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>Registration mark</source>
         <comment>Name of symbol 602</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Registracijska oznaka</translation>
     </message>
     <message>
         <source>At least three registration marks may be placed in the corners of the map. These can be used for printing courses on already printed maps. In addition, it allows a check of colour registration when printing colours separately.</source>
@@ -2300,7 +2300,7 @@ North lines shall be broken to improve the legibility of the map, for instance w
     <message>
         <source>Spot height, dot</source>
         <comment>Name of symbol 603.0</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visinska kota, točka</translation>
     </message>
     <message>
         <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre.
@@ -2312,7 +2312,7 @@ Spot heights must only be used where they do not conflict with other symbols.</s
     <message>
         <source>Spot height, text</source>
         <comment>Name of symbol 603.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Visinska kota, tekst</translation>
     </message>
     <message>
         <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre.
@@ -2324,7 +2324,7 @@ Spot heights must only be used where they do not conflict with other symbols.</s
     <message>
         <source>Start</source>
         <comment>Name of symbol 701</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Start</translation>
     </message>
     <message>
         <source>The place where the orienteering starts. The centre of the triangle shows the precise position where the orienteering course starts. The start must be on a clearly identifiable point on the map. The triangle points in the direction of the first control.</source>
@@ -2334,7 +2334,7 @@ Spot heights must only be used where they do not conflict with other symbols.</s
     <message>
         <source>Map issue point</source>
         <comment>Name of symbol 702</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mjesto preuzimanja karte</translation>
     </message>
     <message>
         <source>If there is a marked route to the start point, the map issue point is marked using this symbol.</source>
@@ -2344,7 +2344,7 @@ Spot heights must only be used where they do not conflict with other symbols.</s
     <message>
         <source>Control point</source>
         <comment>Name of symbol 703</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Kontrolna točka</translation>
     </message>
     <message>
         <source>For point features, the centre of the circle shall be the centre of the symbol. For line and area features, the centre of the circle shows the precise position of the control marker. Controls shall only be placed on points that are clearly identifiable on the map.
@@ -2356,7 +2356,7 @@ Footprint 75 m</source>
     <message>
         <source>Control number</source>
         <comment>Name of symbol 704</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Broj kontrolne točke</translation>
     </message>
     <message>
         <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail.
@@ -2367,7 +2367,7 @@ The numbers are orientated to north.</source>
     <message>
         <source>Course line</source>
         <comment>Name of symbol 705</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Linija staze</translation>
     </message>
     <message>
         <source>Where controls are to be visited in order, the sequence is shown using straight lines from the start to the first control and then from each control to the next one. Sections of lines should be omitted to leave important detail showing. The line should be drawn via mandatory crossing points. There should be gaps between the line and the control circle in order to increase the readability of the underlying detail close to the control.</source>
@@ -2377,7 +2377,7 @@ The numbers are orientated to north.</source>
     <message>
         <source>Finish</source>
         <comment>Name of symbol 706</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cilj</translation>
     </message>
     <message>
         <source>The end of the course.</source>
@@ -2387,7 +2387,7 @@ The numbers are orientated to north.</source>
     <message>
         <source>Marked route</source>
         <comment>Name of symbol 707</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Označeni put</translation>
     </message>
     <message>
         <source>A marked route that is a part of the course. It is mandatory to follow the marked route.
@@ -2398,7 +2398,7 @@ Minimum length: 2 dashes (4.5 mm – footprint: 67.5 m).</source>
     <message>
         <source>Out-of-bounds boundary</source>
         <comment>Name of symbol 708</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Granica zabranjenog područja</translation>
     </message>
     <message>
         <source>A boundary which it is not permitted to cross.
@@ -2410,7 +2410,7 @@ Minimum length: 1 mm (footprint: 15 m).</source>
     <message>
         <source>Out-of-bounds area</source>
         <comment>Name of symbol 709</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje</translation>
     </message>
     <message>
         <source>An out-of-bounds area. A bounding line may be drawn if there is no natural boundary, as follows:
@@ -2425,7 +2425,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
         <comment>Name of symbol 709.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje, puna granica</translation>
     </message>
     <message>
         <source>A solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground.</source>
@@ -2435,7 +2435,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Out-of-bounds area, dashed boundary</source>
         <comment>Name of symbol 709.2</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeno područje, isprekidana granica</translation>
     </message>
     <message>
         <source>A dashed line indicates intermittent marking on the ground.</source>
@@ -2445,7 +2445,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Crossing point</source>
         <comment>Name of symbol 710</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prijelaz</translation>
     </message>
     <message>
         <source>A crossing point, for instance through or over a wall or fence, across a road or railway, through a tunnel or out-of-bounds area, or over an uncrossable boundary is drawn on the map with two lines curving outwards. The lines shall reflect the length of the crossing.</source>
@@ -2455,7 +2455,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Out-of-bounds route</source>
         <comment>Name of symbol 711</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeni put</translation>
     </message>
     <message>
         <source>A route which is out-of-bounds. Competitors are allowed to cross directly over a forbidden route, but it is forbidden to go along it.
@@ -2467,7 +2467,7 @@ Minimum length: 2 symbols (6 mm – footprint 90 m).</source>
     <message>
         <source>Out-of-bounds route, single cross</source>
         <comment>Name of symbol 711.1</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Zabranjeni put, pojedinačni križić</translation>
     </message>
     <message>
         <source>A route which is out-of-bounds. Competitors are allowed to cross directly over a forbidden route, but it is forbidden to go along it.
@@ -2479,7 +2479,7 @@ Minimum length: 2 symbols (6 mm – footprint 90 m).</source>
     <message>
         <source>First aid post</source>
         <comment>Name of symbol 712</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Prva pomoć</translation>
     </message>
     <message>
         <source>The location of a first aid post.</source>
@@ -2489,7 +2489,7 @@ Minimum length: 2 symbols (6 mm – footprint 90 m).</source>
     <message>
         <source>Refreshment point</source>
         <comment>Name of symbol 713</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Osvježenje</translation>
     </message>
     <message>
         <source>The location of a refreshment point which is not at a control.</source>
@@ -2499,7 +2499,7 @@ Minimum length: 2 symbols (6 mm – footprint 90 m).</source>
     <message>
         <source>Simple Orienteering Course</source>
         <comment>Name of symbol 799</comment>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Jednostavna orijentacijska staza</translation>
     </message>
     <message>
         <source>This symbol provides a simple and quick way to make training courses.
@@ -2511,7 +2511,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
     <message>
         <source>The OpenOrienteering Logo.</source>
@@ -2524,247 +2524,247 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Purple</source>
         <comment>Color 0</comment>
-        <translation>Purpurna</translation>
+        <translation type="unfinished">Purpurna</translation>
     </message>
     <message>
         <source>Black</source>
         <comment>Color 1</comment>
-        <translation>Crna</translation>
+        <translation type="unfinished">Crna</translation>
     </message>
     <message>
         <source>Opaque White below Black</source>
         <comment>Color 2</comment>
-        <translation>Neprozirna bijela ispod crne</translation>
+        <translation type="unfinished">Neprozirna bijela ispod crne</translation>
     </message>
     <message>
         <source>Black 65%</source>
         <comment>Color 3</comment>
-        <translation>Crna 65%</translation>
+        <translation type="unfinished">Crna 65%</translation>
     </message>
     <message>
         <source>Black 20%</source>
         <comment>Color 4</comment>
-        <translation>Crna 20%</translation>
+        <translation type="unfinished">Crna 20%</translation>
     </message>
     <message>
         <source>Brown 50%</source>
         <comment>Color 5</comment>
-        <translation>Smeđa 50%</translation>
+        <translation type="unfinished">Smeđa 50%</translation>
     </message>
     <message>
         <source>Black below light browns</source>
         <comment>Color 6</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation type="unfinished">Crna ispod svjetlo smeđih</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 7</comment>
-        <translation>Neprozirne plava</translation>
+        <translation type="unfinished">Neprozirne plava</translation>
     </message>
     <message>
         <source>Blue</source>
         <comment>Color 8</comment>
-        <translation>Plava</translation>
+        <translation type="unfinished">Plava</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 9</comment>
-        <translation>Plava 50%</translation>
+        <translation type="unfinished">Plava 50%</translation>
     </message>
     <message>
         <source>Brown</source>
         <comment>Color 10</comment>
-        <translation>Smeđa</translation>
+        <translation type="unfinished">Smeđa</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 11</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Black 25% (Grey)</source>
         <comment>Color 12</comment>
-        <translation>Crna 25% (siva)</translation>
+        <translation type="unfinished">Crna 25% (siva)</translation>
     </message>
     <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 13</comment>
-        <translation>Zelena 50%, žuta</translation>
+        <translation type="unfinished">Zelena 50%, žuta</translation>
     </message>
     <message>
         <source>Green</source>
         <comment>Color 14</comment>
-        <translation>Zelena</translation>
+        <translation type="unfinished">Zelena</translation>
     </message>
     <message>
         <source>Opaque Yellow</source>
         <comment>Color 15</comment>
-        <translation>Neprozirna žuta</translation>
+        <translation type="unfinished">Neprozirna žuta</translation>
     </message>
     <message>
         <source>Opaque White over Green</source>
         <comment>Color 16</comment>
-        <translation>Neprozirna bijela preko zelene</translation>
+        <translation type="unfinished">Neprozirna bijela preko zelene</translation>
     </message>
     <message>
         <source>Opaque Green 20%</source>
         <comment>Color 17</comment>
-        <translation>Neprozirna zelena 20%</translation>
+        <translation type="unfinished">Neprozirna zelena 20%</translation>
     </message>
     <message>
         <source>Opaque Green 50%</source>
         <comment>Color 18</comment>
-        <translation>Neprozirna zelena 50%</translation>
+        <translation type="unfinished">Neprozirna zelena 50%</translation>
     </message>
     <message>
         <source>Green, Black 50%</source>
         <comment>Color 19</comment>
-        <translation>Zelena, crna 50%</translation>
+        <translation type="unfinished">Zelena, crna 50%</translation>
     </message>
     <message>
         <source>Opaque Green</source>
         <comment>Color 20</comment>
-        <translation>Neprozirna zelena</translation>
+        <translation type="unfinished">Neprozirna zelena</translation>
     </message>
     <message>
         <source>Green 50%</source>
         <comment>Color 21</comment>
-        <translation>Zelena 50%</translation>
+        <translation type="unfinished">Zelena 50%</translation>
     </message>
     <message>
         <source>Green 20%</source>
         <comment>Color 22</comment>
-        <translation>Zelena 20%</translation>
+        <translation type="unfinished">Zelena 20%</translation>
     </message>
     <message>
         <source>Green below light greens</source>
         <comment>Color 23</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation type="unfinished">Zelena ispod svijetlo zelenih</translation>
     </message>
     <message>
         <source>Green 50% over Yellow</source>
         <comment>Color 24</comment>
-        <translation>Zelena 50% preko žute</translation>
+        <translation type="unfinished">Zelena 50% preko žute</translation>
     </message>
     <message>
         <source>White over Yellow</source>
         <comment>Color 25</comment>
-        <translation>Bijela preko žute</translation>
+        <translation type="unfinished">Bijela preko žute</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 26</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 27</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. A contour interval of 2.5 metres may be used for flat terrains. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
         <comment>Description of symbol 101</comment>
-        <translation>Linija koja povezuje točke jednake visine. Uopičajeni vertikalni razmak među slojnicama je 5 metara. Razmak od 2,5 metara može se koristiti za ravne terene. Najmanji zavoj na slojnici je 0,25 mm od centra do sredine linije.</translation>
+        <translation type="unfinished">Linija koja povezuje točke jednake visine. Uopičajeni vertikalni razmak među slojnicama je 5 metara. Razmak od 2,5 metara može se koristiti za ravne terene. Najmanji zavoj na slojnici je 0,25 mm od centra do sredine linije.</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.1</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation type="unfinished">Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Klipa</translation>
+        <translation type="unfinished">Klipa</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Klipa, najmanje veličine</translation>
+        <translation type="unfinished">Klipa, najmanje veličine</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Klipa, s oznakama</translation>
+        <translation type="unfinished">Klipa, s oznakama</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Klipa, s oznakama, najmanje veličine</translation>
+        <translation type="unfinished">Klipa, s oznakama, najmanje veličine</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
+        <translation type="unfinished">Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Vineyard</source>
         <comment>Name of symbol 414</comment>
-        <translation>Vinograd</translation>
+        <translation type="unfinished">Vinograd</translation>
     </message>
     <message>
         <source>Wide road, minimum width</source>
         <comment>Name of symbol 502</comment>
-        <translation>Široka cesta, najmanja širina</translation>
+        <translation type="unfinished">Široka cesta, najmanja širina</translation>
     </message>
     <message>
         <source>Bridge / tunnel</source>
         <comment>Name of symbol 512</comment>
-        <translation>Most/tunel</translation>
+        <translation type="unfinished">Most/tunel</translation>
     </message>
     <message>
         <source>Bridge / tunnel, minimum size</source>
         <comment>Name of symbol 512.1</comment>
-        <translation>Most/tunel, najmanje veličine</translation>
+        <translation type="unfinished">Most/tunel, najmanje veličine</translation>
     </message>
     <message>
         <source>Wall</source>
         <comment>Name of symbol 513</comment>
-        <translation>Zid</translation>
+        <translation type="unfinished">Zid</translation>
     </message>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
 </context>
 <context>
@@ -2772,182 +2772,182 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Purple</source>
         <comment>Color 0</comment>
-        <translation>Purpurna</translation>
+        <translation type="unfinished">Purpurna</translation>
     </message>
     <message>
         <source>Black</source>
         <comment>Color 1</comment>
-        <translation>Crna</translation>
+        <translation type="unfinished">Crna</translation>
     </message>
     <message>
         <source>Brown 50%</source>
         <comment>Color 2</comment>
-        <translation>Smeđa 50%</translation>
+        <translation type="unfinished">Smeđa 50%</translation>
     </message>
     <message>
         <source>Black below light browns</source>
         <comment>Color 3</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation type="unfinished">Crna ispod svjetlo smeđih</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 4</comment>
-        <translation>Neprozirne plava</translation>
+        <translation type="unfinished">Neprozirne plava</translation>
     </message>
     <message>
         <source>Blue</source>
         <comment>Color 5</comment>
-        <translation>Plava</translation>
+        <translation type="unfinished">Plava</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 6</comment>
-        <translation>Plava 50%</translation>
+        <translation type="unfinished">Plava 50%</translation>
     </message>
     <message>
         <source>Brown</source>
         <comment>Color 7</comment>
-        <translation>Smeđa</translation>
+        <translation type="unfinished">Smeđa</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 8</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Black 30%</source>
         <comment>Color 9</comment>
-        <translation>Crna 30%</translation>
+        <translation type="unfinished">Crna 30%</translation>
     </message>
     <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 10</comment>
-        <translation>Zelena 50%, žuta</translation>
+        <translation type="unfinished">Zelena 50%, žuta</translation>
     </message>
     <message>
         <source>Opaque White over Green</source>
         <comment>Color 12</comment>
-        <translation>Neprozirna bijela preko zelene</translation>
+        <translation type="unfinished">Neprozirna bijela preko zelene</translation>
     </message>
     <message>
         <source>Opaque Green</source>
         <comment>Color 13</comment>
-        <translation>Neprozirna zelena</translation>
+        <translation type="unfinished">Neprozirna zelena</translation>
     </message>
     <message>
         <source>Green</source>
         <comment>Color 14</comment>
-        <translation>Zelena</translation>
+        <translation type="unfinished">Zelena</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 16</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green below light greens</source>
         <comment>Color 17</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation type="unfinished">Zelena ispod svijetlo zelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 18</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 19</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>White over Yellow 70%</source>
         <comment>Color 20</comment>
-        <translation>Bijela preko žute 70%</translation>
+        <translation type="unfinished">Bijela preko žute 70%</translation>
     </message>
     <message>
         <source>Yellow 70%</source>
         <comment>Color 21</comment>
-        <translation>Žuta 70%</translation>
+        <translation type="unfinished">Žuta 70%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 105</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation type="unfinished">Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cave</source>
         <comment>Name of symbol 205</comment>
-        <translation>Špilja</translation>
+        <translation type="unfinished">Špilja</translation>
     </message>
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation type="unfinished">Otvorena pješčana zemlja</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation>Zdenac</translation>
+        <translation type="unfinished">Zdenac</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Vineyard</source>
         <comment>Name of symbol 413</comment>
-        <translation>Vinograd</translation>
+        <translation type="unfinished">Vinograd</translation>
     </message>
     <message>
         <source>Motorway</source>
         <comment>Name of symbol 501.0</comment>
-        <translation>Autoput</translation>
+        <translation type="unfinished">Autoput</translation>
     </message>
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autoput, u izgradnji</translation>
+        <translation type="unfinished">Autoput, u izgradnji</translation>
     </message>
     <message>
         <source>Building</source>
         <comment>Name of symbol 526</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
 </context>
 <context>
@@ -2965,17 +2965,17 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Black 100%</source>
         <comment>Color 2</comment>
-        <translation>Crna 100%</translation>
+        <translation type="unfinished">Crna 100%</translation>
     </message>
     <message>
         <source>Green 100%</source>
         <comment>Color 3</comment>
-        <translation>Zelena 100%</translation>
+        <translation type="unfinished">Zelena 100%</translation>
     </message>
     <message>
         <source>White for railway</source>
         <comment>Color 4</comment>
-        <translation>Bijela za željeznicu</translation>
+        <translation type="unfinished">Bijela za željeznicu</translation>
     </message>
     <message>
         <source>Purple for track symbols</source>
@@ -2990,32 +2990,32 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Blue 100%</source>
         <comment>Color 7</comment>
-        <translation>Plava 100%</translation>
+        <translation type="unfinished">Plava 100%</translation>
     </message>
     <message>
         <source>Brown 100%</source>
         <comment>Color 8</comment>
-        <translation>Smeđa 100%</translation>
+        <translation type="unfinished">Smeđa 100%</translation>
     </message>
     <message>
         <source>Black 60%</source>
         <comment>Color 9</comment>
-        <translation>Crna 60%</translation>
+        <translation type="unfinished">Crna 60%</translation>
     </message>
     <message>
         <source>Black 50%</source>
         <comment>Color 10</comment>
-        <translation>Crna 50%</translation>
+        <translation type="unfinished">Crna 50%</translation>
     </message>
     <message>
         <source>Black 20%</source>
         <comment>Color 11</comment>
-        <translation>Crna 20%</translation>
+        <translation type="unfinished">Crna 20%</translation>
     </message>
     <message>
         <source>White over light brown</source>
         <comment>Color 12</comment>
-        <translation>Bijela preko svjetlo smeđe</translation>
+        <translation type="unfinished">Bijela preko svjetlo smeđe</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
@@ -3040,27 +3040,27 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Blue 70%</source>
         <comment>Color 17</comment>
-        <translation>Plava 70%</translation>
+        <translation type="unfinished">Plava 70%</translation>
     </message>
     <message>
         <source>Blue 30%</source>
         <comment>Color 18</comment>
-        <translation>Plava 30%</translation>
+        <translation type="unfinished">Plava 30%</translation>
     </message>
     <message>
         <source>OpenOrienteering Blue</source>
         <comment>Color 19</comment>
-        <translation>OpenOrienteering plava</translation>
+        <translation type="unfinished">OpenOrienteering plava</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 20</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>White over green</source>
         <comment>Color 21</comment>
-        <translation>Bijela preko zelene</translation>
+        <translation type="unfinished">Bijela preko zelene</translation>
     </message>
     <message>
         <source>Green 50%/Yellow 100%</source>
@@ -3070,7 +3070,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Black 30% for bare rock</source>
         <comment>Color 23</comment>
-        <translation>Crna 30% za stijenu</translation>
+        <translation type="unfinished">Crna 30% za stijenu</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
@@ -3085,7 +3085,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Green 30%</source>
         <comment>Color 26</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green 100% for undergrowth</source>
@@ -3095,7 +3095,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>White over yellow</source>
         <comment>Color 28</comment>
-        <translation>Bijela preko žute</translation>
+        <translation type="unfinished">Bijela preko žute</translation>
     </message>
     <message>
         <source>Black for open land</source>
@@ -3105,17 +3105,17 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Yellow 100%</source>
         <comment>Color 30</comment>
-        <translation>Žuta 100%</translation>
+        <translation type="unfinished">Žuta 100%</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 31</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>A line joining points of equal height.
@@ -3158,12 +3158,12 @@ However, contour lines shall be cut out for better legibility, if they touch the
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.2</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. The labels shall be orientated so that the top of the label is on the higher side of the contour. They are inserted in the index contours in positions where other detail is not obscured.</source>
         <comment>Description of symbol 102.2</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Oznake se moraju usmjeriti tako da se vrh oznake nalazi na gornjoj strani izohipse. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen.</translation>
+        <translation type="unfinished">Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Oznake se moraju usmjeriti tako da se vrh oznake nalazi na gornjoj strani izohipse. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -3540,7 +3540,7 @@ Footprint: 4.4 m x 5.0 m.</source>
     <message>
         <source>Cave (with a distinct entrance)</source>
         <comment>Name of symbol 203.1</comment>
-        <translation>Špilja (s pravim ulazom)</translation>
+        <translation type="unfinished">Špilja (s pravim ulazom)</translation>
     </message>
     <message>
         <source>A cave with distinct entrance which may constitute a danger to the competitor.
@@ -3553,7 +3553,7 @@ Footprint: 4.4 m x 5.0 m.</source>
     <message>
         <source>Cave (with a distinct entrance) (from ISSOM)</source>
         <comment>Name of symbol 203.9</comment>
-        <translation>Špilja (s pravim ulazom) (po ISSOM)</translation>
+        <translation type="unfinished">Špilja (s pravim ulazom) (po ISSOM)</translation>
     </message>
     <message>
         <source>A cave with distinct entrance which may constitute a danger to the competitor.
@@ -3722,7 +3722,7 @@ Density: Minimum 3 dots.</source>
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 213</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation type="unfinished">Otvorena pješčana zemlja</translation>
     </message>
     <message>
         <source>An area of sandy ground or soft gravel with no vegetation which reduces runnability.
@@ -3736,7 +3736,7 @@ Minimum area: 1 mm² (footprint 16 m²).</source>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>An area of runnable rock without earth or vegetation.
@@ -3847,7 +3847,7 @@ Minimum area (inside): 0.5 mm² (footprint 8 m²)</source>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale.
@@ -4005,7 +4005,7 @@ Footprint: 4.8 m in diameter.</source>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>An area of cultivated land, lawn, field, meadow, grassland, bark mulch etc. without trees, offering very good runnability.
@@ -4017,7 +4017,7 @@ Minimum area: 0.5 mm² (footprint 8 m²).</source>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>An area of meadows with scattered trees or bushes, with grass or similar ground cover offering very good runnability.
@@ -4031,7 +4031,7 @@ Smaller areas must be left out, exaggerated or shown using the symbol Open land 
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402.1</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>An area of meadows with scattered trees or bushes, with grass or similar ground cover offering very good runnability.
@@ -4658,7 +4658,7 @@ The bars indicate the exact location of the pylons. If a section of a power line
     <message>
         <source>Bridge, one side</source>
         <comment>Name of symbol 512</comment>
-        <translation>Most, jedna strana</translation>
+        <translation type="unfinished">Most, jedna strana</translation>
     </message>
     <message>
         <source>A bridge is a structure spanning and permitting passage over a river, chasm, road or the like.
@@ -4669,7 +4669,7 @@ The bars indicate the exact location of the pylons. If a section of a power line
     <message>
         <source>Bridge, minimum width</source>
         <comment>Name of symbol 512.1</comment>
-        <translation>Most, najmanje širine</translation>
+        <translation type="unfinished">Most, najmanje širine</translation>
     </message>
     <message>
         <source>A bridge is a structure spanning and permitting passage over a river, chasm, road or the like.
@@ -4793,7 +4793,7 @@ Minimum area: 0.25 mm² (footprint 4 m²).</source>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -4807,7 +4807,7 @@ Minimum area: 0.25 mm² (footprint 4 m²).</source>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -4821,7 +4821,7 @@ Minimum area: 0.25 mm² (footprint 4 m²).</source>
     <message>
         <source>Building, fill</source>
         <comment>Name of symbol 521.3</comment>
-        <translation>Zgrada, ispuna</translation>
+        <translation type="unfinished">Zgrada, ispuna</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -4835,7 +4835,7 @@ Minimum area: 0.25 mm² (footprint 4 m²).</source>
     <message>
         <source>Building, outline</source>
         <comment>Name of symbol 521.4</comment>
-        <translation>Zgrada, kontura</translation>
+        <translation type="unfinished">Zgrada, kontura</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -5297,7 +5297,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
     <message>
         <source>The OpenOrienteering Logo.</source>
@@ -5310,172 +5310,172 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Purple</source>
         <comment>Color 0</comment>
-        <translation>Purpurna</translation>
+        <translation type="unfinished">Purpurna</translation>
     </message>
     <message>
         <source>Black</source>
         <comment>Color 2</comment>
-        <translation>Crna</translation>
+        <translation type="unfinished">Crna</translation>
     </message>
     <message>
         <source>Opaque White below Black</source>
         <comment>Color 3</comment>
-        <translation>Neprozirna bijela ispod crne</translation>
+        <translation type="unfinished">Neprozirna bijela ispod crne</translation>
     </message>
     <message>
         <source>Black 50%</source>
         <comment>Color 6</comment>
-        <translation>Crna 50%</translation>
+        <translation type="unfinished">Crna 50%</translation>
     </message>
     <message>
         <source>Black 30%</source>
         <comment>Color 7</comment>
-        <translation>Crna 30%</translation>
+        <translation type="unfinished">Crna 30%</translation>
     </message>
     <message>
         <source>Black 20%</source>
         <comment>Color 8</comment>
-        <translation>Crna 20%</translation>
+        <translation type="unfinished">Crna 20%</translation>
     </message>
     <message>
         <source>Black below light browns</source>
         <comment>Color 15</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation type="unfinished">Crna ispod svjetlo smeđih</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 16</comment>
-        <translation>Neprozirne plava</translation>
+        <translation type="unfinished">Neprozirne plava</translation>
     </message>
     <message>
         <source>Blue</source>
         <comment>Color 17</comment>
-        <translation>Plava</translation>
+        <translation type="unfinished">Plava</translation>
     </message>
     <message>
         <source>Blue 30%</source>
         <comment>Color 19</comment>
-        <translation>Plava 30%</translation>
+        <translation type="unfinished">Plava 30%</translation>
     </message>
     <message>
         <source>Brown</source>
         <comment>Color 21</comment>
-        <translation>Smeđa</translation>
+        <translation type="unfinished">Smeđa</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 22</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 24</comment>
-        <translation>Zelena 50%, žuta</translation>
+        <translation type="unfinished">Zelena 50%, žuta</translation>
     </message>
     <message>
         <source>Green, Black 50%</source>
         <comment>Color 26</comment>
-        <translation>Zelena, crna 50%</translation>
+        <translation type="unfinished">Zelena, crna 50%</translation>
     </message>
     <message>
         <source>Opaque Green</source>
         <comment>Color 27</comment>
-        <translation>Neprozirna zelena</translation>
+        <translation type="unfinished">Neprozirna zelena</translation>
     </message>
     <message>
         <source>Green</source>
         <comment>Color 28</comment>
-        <translation>Zelena</translation>
+        <translation type="unfinished">Zelena</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 30</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green below light greens</source>
         <comment>Color 31</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation type="unfinished">Zelena ispod svijetlo zelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 32</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 33</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>White over Yellow 70%</source>
         <comment>Color 34</comment>
-        <translation>Bijela preko žute 70%</translation>
+        <translation type="unfinished">Bijela preko žute 70%</translation>
     </message>
     <message>
         <source>Yellow 70%</source>
         <comment>Color 35</comment>
-        <translation>Žuta 70%</translation>
+        <translation type="unfinished">Žuta 70%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 105</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation type="unfinished">Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cave</source>
         <comment>Name of symbol 205</comment>
-        <translation>Špilja</translation>
+        <translation type="unfinished">Špilja</translation>
     </message>
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation type="unfinished">Otvorena pješčana zemlja</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Bridge, minimum width</source>
         <comment>Name of symbol 512.1.1</comment>
-        <translation>Most, najmanje širine</translation>
+        <translation type="unfinished">Most, najmanje širine</translation>
     </message>
     <message>
         <source>Bridge, one side</source>
         <comment>Name of symbol 512.1.2</comment>
-        <translation>Most, jedna strana</translation>
+        <translation type="unfinished">Most, jedna strana</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
 </context>
 <context>
@@ -5483,12 +5483,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Purple</source>
         <comment>Color 0</comment>
-        <translation>Purpurna</translation>
+        <translation type="unfinished">Purpurna</translation>
     </message>
     <message>
         <source>Black</source>
         <comment>Color 1</comment>
-        <translation>Crna</translation>
+        <translation type="unfinished">Crna</translation>
     </message>
     <message>
         <source>Lower Purple</source>
@@ -5498,52 +5498,52 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Black 70%</source>
         <comment>Color 3</comment>
-        <translation>Crna 70%</translation>
+        <translation type="unfinished">Crna 70%</translation>
     </message>
     <message>
         <source>Brown 50%</source>
         <comment>Color 4</comment>
-        <translation>Smeđa 50%</translation>
+        <translation type="unfinished">Smeđa 50%</translation>
     </message>
     <message>
         <source>Black below light browns</source>
         <comment>Color 5</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation type="unfinished">Crna ispod svjetlo smeđih</translation>
     </message>
     <message>
         <source>Brown</source>
         <comment>Color 6</comment>
-        <translation>Smeđa</translation>
+        <translation type="unfinished">Smeđa</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 7</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 8</comment>
-        <translation>Neprozirne plava</translation>
+        <translation type="unfinished">Neprozirne plava</translation>
     </message>
     <message>
         <source>Blue</source>
         <comment>Color 9</comment>
-        <translation>Plava</translation>
+        <translation type="unfinished">Plava</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 10</comment>
-        <translation>Plava 50%</translation>
+        <translation type="unfinished">Plava 50%</translation>
     </message>
     <message>
         <source>Black 30%</source>
         <comment>Color 11</comment>
-        <translation>Crna 30%</translation>
+        <translation type="unfinished">Crna 30%</translation>
     </message>
     <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 12</comment>
-        <translation>Zelena 50%, žuta</translation>
+        <translation type="unfinished">Zelena 50%, žuta</translation>
     </message>
     <message>
         <source>Green over White over Green</source>
@@ -5553,22 +5553,22 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Opaque White over Green</source>
         <comment>Color 14</comment>
-        <translation>Neprozirna bijela preko zelene</translation>
+        <translation type="unfinished">Neprozirna bijela preko zelene</translation>
     </message>
     <message>
         <source>Yellow over Green</source>
         <comment>Color 15</comment>
-        <translation>Žuta preko zelene</translation>
+        <translation type="unfinished">Žuta preko zelene</translation>
     </message>
     <message>
         <source>Opaque Green</source>
         <comment>Color 16</comment>
-        <translation>Neprozirna zelena</translation>
+        <translation type="unfinished">Neprozirna zelena</translation>
     </message>
     <message>
         <source>Green</source>
         <comment>Color 17</comment>
-        <translation>Zelena</translation>
+        <translation type="unfinished">Zelena</translation>
     </message>
     <message>
         <source>Green 60%</source>
@@ -5578,37 +5578,37 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Green 30%</source>
         <comment>Color 19</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green below light greens</source>
         <comment>Color 20</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation type="unfinished">Zelena ispod svijetlo zelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 21</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 22</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>White over Yellow 70%</source>
         <comment>Color 23</comment>
-        <translation>Bijela preko žute 70%</translation>
+        <translation type="unfinished">Bijela preko žute 70%</translation>
     </message>
     <message>
         <source>Yellow 70%</source>
         <comment>Color 24</comment>
-        <translation>Žuta 70%</translation>
+        <translation type="unfinished">Žuta 70%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
@@ -5638,12 +5638,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 105</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation type="unfinished">Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
     </message>
     <message>
         <source>Earth bank</source>
@@ -5808,7 +5808,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation type="unfinished">Otvorena pješčana zemlja</translation>
     </message>
     <message>
         <source>An area of soft sandy ground or gravel with no vegetation and where running is slow. Where an area of sandy ground is open but running is good, it is shown as open land (401/402).</source>
@@ -5818,7 +5818,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>A runnable area of rock without earth or vegetation is shown as bare rock. An area of rock covered with grass, moss or other low vegetation is shown as open land (401/402).</source>
@@ -5942,7 +5942,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Cultivated land, fields, meadows, grassland, etc. without trees, offering easy running. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
@@ -5952,7 +5952,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Meadows with scattered trees or bushes, with grass or similar ground cover offering easy running. Areas smaller than 10 mm at the maps scale are shown as open land (401). Individual trees may be added (418, 419, 420). If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
@@ -6012,7 +6012,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Vineyard</source>
         <comment>Name of symbol 413</comment>
-        <translation>Vinograd</translation>
+        <translation type="unfinished">Vinograd</translation>
     </message>
     <message>
         <source>The green lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
@@ -6052,7 +6052,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Motorway</source>
         <comment>Name of symbol 501.0</comment>
-        <translation>Autoput</translation>
+        <translation type="unfinished">Autoput</translation>
     </message>
     <message>
         <source>A road with two carriageways. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
@@ -6252,7 +6252,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Building</source>
         <comment>Name of symbol 526</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.</source>
@@ -6262,7 +6262,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>Settlement</source>
@@ -6589,7 +6589,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
     <message>
         <source>The OpenOrienteering Logo.</source>
@@ -6769,7 +6769,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Cave</source>
         <comment>Name of symbol 205</comment>
-        <translation>Špilja</translation>
+        <translation type="unfinished">Špilja</translation>
     </message>
     <message>
         <source>A cave is represented by the same symbol as a rocky pit. In this case the symbol should be orientated to point up the slope as indicated opposite. The centre of gravity of the symbol marks the opening.</source>
@@ -6829,7 +6829,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, which is orientated to north.</source>
@@ -6864,7 +6864,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation>Zdenac</translation>
+        <translation type="unfinished">Zdenac</translation>
     </message>
     <message>
         <source>Wells and captive springs, which are clearly visible on the ground.</source>
@@ -6994,7 +6994,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autoput, u izgradnji</translation>
+        <translation type="unfinished">Autoput, u izgradnji</translation>
     </message>
     <message>
         <source>A road under construction may be shown with broken lines.</source>
@@ -7263,182 +7263,182 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Purple</source>
         <comment>Color 1</comment>
-        <translation>Purpurna</translation>
+        <translation type="unfinished">Purpurna</translation>
     </message>
     <message>
         <source>Black</source>
         <comment>Color 3</comment>
-        <translation>Crna</translation>
+        <translation type="unfinished">Crna</translation>
     </message>
     <message>
         <source>Brown 50%</source>
         <comment>Color 4</comment>
-        <translation>Smeđa 50%</translation>
+        <translation type="unfinished">Smeđa 50%</translation>
     </message>
     <message>
         <source>Black below light browns</source>
         <comment>Color 5</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation type="unfinished">Crna ispod svjetlo smeđih</translation>
     </message>
     <message>
         <source>Brown</source>
         <comment>Color 6</comment>
-        <translation>Smeđa</translation>
+        <translation type="unfinished">Smeđa</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 7</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 8</comment>
-        <translation>Neprozirne plava</translation>
+        <translation type="unfinished">Neprozirne plava</translation>
     </message>
     <message>
         <source>Blue</source>
         <comment>Color 9</comment>
-        <translation>Plava</translation>
+        <translation type="unfinished">Plava</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 10</comment>
-        <translation>Plava 50%</translation>
+        <translation type="unfinished">Plava 50%</translation>
     </message>
     <message>
         <source>Black 30%</source>
         <comment>Color 11</comment>
-        <translation>Crna 30%</translation>
+        <translation type="unfinished">Crna 30%</translation>
     </message>
     <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 12</comment>
-        <translation>Zelena 50%, žuta</translation>
+        <translation type="unfinished">Zelena 50%, žuta</translation>
     </message>
     <message>
         <source>Opaque White over Green</source>
         <comment>Color 14</comment>
-        <translation>Neprozirna bijela preko zelene</translation>
+        <translation type="unfinished">Neprozirna bijela preko zelene</translation>
     </message>
     <message>
         <source>Opaque Green</source>
         <comment>Color 15</comment>
-        <translation>Neprozirna zelena</translation>
+        <translation type="unfinished">Neprozirna zelena</translation>
     </message>
     <message>
         <source>Green</source>
         <comment>Color 16</comment>
-        <translation>Zelena</translation>
+        <translation type="unfinished">Zelena</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 18</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green below light greens</source>
         <comment>Color 19</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation type="unfinished">Zelena ispod svijetlo zelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 20</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 21</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>White over Yellow 70%</source>
         <comment>Color 22</comment>
-        <translation>Bijela preko žute 70%</translation>
+        <translation type="unfinished">Bijela preko žute 70%</translation>
     </message>
     <message>
         <source>Yellow 70%</source>
         <comment>Color 23</comment>
-        <translation>Žuta 70%</translation>
+        <translation type="unfinished">Žuta 70%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 105</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation type="unfinished">Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Vineyard</source>
         <comment>Name of symbol 413</comment>
-        <translation>Vinograd</translation>
+        <translation type="unfinished">Vinograd</translation>
     </message>
     <message>
         <source>Motorway</source>
         <comment>Name of symbol 501.0</comment>
-        <translation>Autoput</translation>
+        <translation type="unfinished">Autoput</translation>
     </message>
     <message>
         <source>Building</source>
         <comment>Name of symbol 526</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
     <message>
         <source>Cave</source>
         <comment>Name of symbol 205</comment>
-        <translation>Špilja</translation>
+        <translation type="unfinished">Špilja</translation>
     </message>
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation type="unfinished">Otvorena pješčana zemlja</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation type="unfinished">Bunar</translation>
     </message>
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation>Zdenac</translation>
+        <translation type="unfinished">Zdenac</translation>
     </message>
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autoput, u izgradnji</translation>
+        <translation type="unfinished">Autoput, u izgradnji</translation>
     </message>
 </context>
 <context>
@@ -7461,27 +7461,27 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Black 100%</source>
         <comment>Color 3</comment>
-        <translation>Crna 100%</translation>
+        <translation type="unfinished">Crna 100%</translation>
     </message>
     <message>
         <source>Green 100%</source>
         <comment>Color 4</comment>
-        <translation>Zelena 100%</translation>
+        <translation type="unfinished">Zelena 100%</translation>
     </message>
     <message>
         <source>White for railway</source>
         <comment>Color 5</comment>
-        <translation>Bijela za željeznicu</translation>
+        <translation type="unfinished">Bijela za željeznicu</translation>
     </message>
     <message>
         <source>Blue 100%</source>
         <comment>Color 6</comment>
-        <translation>Plava 100%</translation>
+        <translation type="unfinished">Plava 100%</translation>
     </message>
     <message>
         <source>Brown 100%</source>
         <comment>Color 7</comment>
-        <translation>Smeđa 100%</translation>
+        <translation type="unfinished">Smeđa 100%</translation>
     </message>
     <message>
         <source>Purple for track symbols</source>
@@ -7496,12 +7496,12 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Black 65%</source>
         <comment>Color 10</comment>
-        <translation>Crna 65%</translation>
+        <translation type="unfinished">Crna 65%</translation>
     </message>
     <message>
         <source>Black 20%</source>
         <comment>Color 11</comment>
-        <translation>Crna 20%</translation>
+        <translation type="unfinished">Crna 20%</translation>
     </message>
     <message>
         <source>Upper brown 50%</source>
@@ -7531,17 +7531,17 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Blue 70%</source>
         <comment>Color 17</comment>
-        <translation>Plava 70%</translation>
+        <translation type="unfinished">Plava 70%</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 18</comment>
-        <translation>Plava 50%</translation>
+        <translation type="unfinished">Plava 50%</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 19</comment>
-        <translation>OpenOrienteering narančasta</translation>
+        <translation type="unfinished">OpenOrienteering narančasta</translation>
     </message>
     <message>
         <source>Yellow 100% for narrow ride</source>
@@ -7561,22 +7561,22 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>White over green</source>
         <comment>Color 23</comment>
-        <translation>Bijela preko zelene</translation>
+        <translation type="unfinished">Bijela preko zelene</translation>
     </message>
     <message>
         <source>Yellow 100%/Green 50%</source>
         <comment>Color 24</comment>
-        <translation>Žuta 100%/Zelena 50%</translation>
+        <translation type="unfinished">Žuta 100%/Zelena 50%</translation>
     </message>
     <message>
         <source>Black 25% (Grey)</source>
         <comment>Color 25</comment>
-        <translation>Crna 25% (siva)</translation>
+        <translation type="unfinished">Crna 25% (siva)</translation>
     </message>
     <message>
         <source>Green 100%/Black 50%</source>
         <comment>Color 26</comment>
-        <translation>Zelena 100%/Crna 50%</translation>
+        <translation type="unfinished">Zelena 100%/Crna 50%</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
@@ -7591,7 +7591,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Green 30%</source>
         <comment>Color 29</comment>
-        <translation>Zelena 30%</translation>
+        <translation type="unfinished">Zelena 30%</translation>
     </message>
     <message>
         <source>Green 100% for undergrowth</source>
@@ -7601,7 +7601,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>White over yellow</source>
         <comment>Color 31</comment>
-        <translation>Bijela preko žute</translation>
+        <translation type="unfinished">Bijela preko žute</translation>
     </message>
     <message>
         <source>Black for open land</source>
@@ -7611,7 +7611,7 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Yellow</source>
         <comment>Color 33</comment>
-        <translation>Žuta</translation>
+        <translation type="unfinished">Žuta</translation>
     </message>
     <message>
         <source>Yellow 100% for area features</source>
@@ -7621,12 +7621,12 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Yellow 50%</source>
         <comment>Color 35</comment>
-        <translation>Žuta 50%</translation>
+        <translation type="unfinished">Žuta 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation>Izohipsa</translation>
+        <translation type="unfinished">Izohipsa</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 m. A contour interval of 2.5 m may be used for flat terrains.
@@ -7668,7 +7668,7 @@ The index contour level must be carefully selected in flat terrain. The ideal le
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.1</comment>
-        <translation>Vrijednost izohipse</translation>
+        <translation type="unfinished">Vrijednost izohipse</translation>
     </message>
     <message>
         <source>An index contour may have a height value assigned. A height value should only be inserted in an index contour in places where other detail is not obscured. It shall be orientated so that the top of the label is on the higher side of the contour. The index value (label) shall be 1.5 mm high and represented in a sans-serif font.</source>
@@ -7881,7 +7881,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Klipa</translation>
+        <translation type="unfinished">Klipa</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7895,7 +7895,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Klipa, najmanje veličine</translation>
+        <translation type="unfinished">Klipa, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7909,7 +7909,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Klipa, s oznakama</translation>
+        <translation type="unfinished">Klipa, s oznakama</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7923,7 +7923,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Klipa, s oznakama, najmanje veličine</translation>
+        <translation type="unfinished">Klipa, s oznakama, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7937,7 +7937,7 @@ Minimum length: 0.6 mm (footprint 9 m).</source>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
+        <translation type="unfinished">Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -8164,7 +8164,7 @@ Minimum length (isolated): 1 mm (footprint 15 m).</source>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation type="unfinished">Otvoreno polje</translation>
     </message>
     <message>
         <source>Open land that has a ground cover (grass, moss or similar) which offers better runnability than typical open forest. If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -8176,7 +8176,7 @@ Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation type="unfinished">Otvoreno polje s razbacanim stablima</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -8295,7 +8295,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
     <message>
         <source>Vineyard or similar</source>
         <comment>Name of symbol 414</comment>
-        <translation>Vinograd ili slično</translation>
+        <translation type="unfinished">Vinograd ili slično</translation>
     </message>
     <message>
         <source>A vineyard or similar cultivated land containing dense rows of plants offering good or normal runnability in the direction of planting. The lines shall be orientated to show the direction of planting. At least three lines shall be clearly visible. Must be combined with either symbol Open land (401) or Rough open land (403).
@@ -8386,7 +8386,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Wide road, minimum width</source>
         <comment>Name of symbol 502</comment>
-        <translation>Široka cesta, najmanja širina</translation>
+        <translation type="unfinished">Široka cesta, najmanja širina</translation>
     </message>
     <message>
         <source>The width should be drawn to scale, but not smaller than the minimum width (0.3 + 2*0.14 mm - footprint 8.7 m). The outer boundary lines may be replaced with other black line symbols, such as symbol Fence (516), Impassable fence (518), Wall (513) or Impassable wall (515) if the feature is so close to the road edge that it cannot practically be shown as a separate symbol.
@@ -8398,7 +8398,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Wide road, 0.5 mm (from ISOM2000)</source>
         <comment>Name of symbol 502.1</comment>
-        <translation>Široka cesta, 0,5 mm (po ISOM2000)</translation>
+        <translation type="unfinished">Široka cesta, 0,5 mm (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -8546,7 +8546,7 @@ Very large carrying masts shall be represented in plan shape using outline of sy
     <message>
         <source>Bridge / tunnel</source>
         <comment>Name of symbol 512</comment>
-        <translation>Most/tunel</translation>
+        <translation type="unfinished">Most/tunel</translation>
     </message>
     <message>
         <source>Bridges and tunnels are represented using the same basic symbols.
@@ -8559,7 +8559,7 @@ Small bridges connected to a track/path are shown by centring a track dash on th
     <message>
         <source>Bridge / tunnel, minimum size</source>
         <comment>Name of symbol 512.1</comment>
-        <translation>Most/tunel, najmanje veličine</translation>
+        <translation type="unfinished">Most/tunel, najmanje veličine</translation>
     </message>
     <message>
         <source>Bridges and tunnels are represented using the same basic symbols.
@@ -8583,7 +8583,7 @@ Note: if the stream is wider than 0.25 mm, adjust this symbol so it extends 0.5 
     <message>
         <source>Wall</source>
         <comment>Name of symbol 513</comment>
-        <translation>Zid</translation>
+        <translation type="unfinished">Zid</translation>
     </message>
     <message>
         <source>A significant wall of stone, concrete, wood or other materials.
@@ -8690,7 +8690,7 @@ Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -8705,7 +8705,7 @@ Minimum area: 0.5 mm x 0.5 mm (footprint 7.5 m x 7.5 m).</source>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -9158,7 +9158,7 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
     <message>
         <source>OpenOrienteering Logo</source>
         <comment>Name of symbol 999</comment>
-        <translation>OpenOrienteering logotip</translation>
+        <translation type="unfinished">OpenOrienteering logotip</translation>
     </message>
     <message>
         <source>The OpenOrienteering Logo.</source>
@@ -9171,7 +9171,7 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
     <message>
         <source>Purple</source>
         <comment>Color 0</comment>
-        <translation>Purpurna</translation>
+        <translation type="unfinished">Purpurna</translation>
     </message>
     <message>
         <source>Black for control descriptions</source>
@@ -9196,7 +9196,7 @@ A route which is out-of-bounds and forbidden to cross is shown with a zigzag. Th
     <message>
         <source>Black</source>
         <comment>Color 5</comment>
-        <translation>Crna</translation>
+        <translation type="unfinished">Crna</translation>
     </message>
     <message>
         <source>Simple Orienteering Course</source>
@@ -11483,7 +11483,7 @@ The orientation of the symbol indicates the direction in which the corner points
     <message>
         <source>Length of special route</source>
         <comment>Name of symbol 13.0</comment>
-        <translation>Duljina posebne rute</translation>
+        <translation type="unfinished">Duljina posebne rute</translation>
     </message>
     <message>
         <source>This is used with the special instruction (13.x) to give the distance from the last control to the end of the route (control, map exchange, or finish).</source>
