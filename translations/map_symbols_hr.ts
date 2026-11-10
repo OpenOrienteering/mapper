@@ -6,12 +6,12 @@
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished">Purpurna za tisak staze</translation>
+        <translation>Purpurna za pretisak staze</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished">Bijela za tisak staze</translation>
+        <translation>Bijela za pretisak staze</translation>
     </message>
     <message>
         <source>Black 100%</source>
@@ -195,12 +195,12 @@ The minimum length of a contour knoll is 0.9 mm (footprint 13.5 m) and the minim
 A depression must accommodate a slope line, so the minimum length is 1.1 mm (footprint 16.5 m) and the minimum width is 0.7 mm (footprint 10.5 m) outside measure. Smaller, prominent depressions can be represented using symbol Small depression (111) or they can be exaggerated to satisfy the minimum dimension.
 Contours should be adapted (not broken) in order not to touch symbol Small knoll (109) or Small elongated knoll (110).</source>
         <comment>Description of symbol 101</comment>
-        <translation type="unfinished">Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 m. Za ravne terene može se koristiti ekvidistanca od 2,5 m.
+        <translation>Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 m. Za ravne terene može se koristiti ekvidistanca od 2,5 m.
 Padnice se mogu crtati na nižoj strani izohipse kako bi se pojasnio smjer nagiba. Ako se koriste, treba ih postaviti u uvale.
-Zatvorena izohipsa prikazuje uzvišenje ili udubinu. Udubina mora imati barem jednu padnicu. Najmanja visina/dubina treba biti 1 m.
+Zatvorena izohipsa prikazuje uzvišenje ili udubinu. Udubina mora imati barem jednu padnicu. Najmanja visina ili dubina treba biti 1 m.
 Odnosi između susjednih izohipsa su važni. Susjedne izohipse prikazuju oblik i građu terena. Treba izbjegavati sitne pojedinosti na izohipsama jer one prikrivaju glavna obilježja terena.
 Istaknute oblike, kao što su udubine, uvale, nosovi, zemljani pokosi i terase, možda će trebati prikazati uvećano.
-Apsolutna visinska točnost nije osobito važna, ali relativnu visinsku razliku između susjednih oblika treba na karti prikazati što točnije. Dopušteno je malo promijeniti visinu izohipse ako se time poboljšava prikaz nekog oblika. To odstupanje ne smije biti veće od 25 % ekvidistance, a pritom treba paziti na susjedne oblike.
+Apsolutna visinska točnost nije osobito važna, ali relativnu visinsku razliku između susjednih oblika treba na karti prikazati što točnije. Dopušteno je malo promijeniti visinu izohipse ako se time poboljšava prikaz nekog oblika. To odstupanje ne bi trebalo biti veće od 25 % ekvidistance, a pritom se mora voditi računa o susjednim oblicima.
 Najmanji zavoj izohipse iznosi 0,25 mm od sredine do sredine linije (na terenu 4 m). Otvor uvale ili nosa mora biti širi od 0,5 mm od sredine do sredine linije (na terenu 8 m).
 Najmanja duljina uzvišenja prikazanog izohipsom je 0,9 mm (na terenu 13,5 m), a najmanja širina 0,6 mm (na terenu 9 m), mjereno izvana. Manja istaknuta uzvišenja mogu se prikazati simbolom Glavica (109) ili Izdužena glavica (110) ili se na karti mogu uvećati do najmanje dopuštene veličine.
 U udubinu mora stati padnica, pa je najmanja duljina 1,1 mm (na terenu 16,5 m), a najmanja širina 0,7 mm (na terenu 10,5 m), mjereno izvana. Manje istaknute udubine mogu se prikazati simbolom Jama (111) ili se mogu uvećati do najmanje dopuštene veličine.
@@ -252,7 +252,7 @@ Na ravnom terenu razinu glavne izohipse treba pažljivo odabrati. Idealna razina
 Minimum length (non-closed): two dashes.
 Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</source>
         <comment>Description of symbol 103</comment>
-        <translation type="unfinished">Pomoćne izohipse koriste se kada treba dati više podataka o obliku tla. Dodaju se samo ondje gdje bi prikaz običnim izohipsama bio nepotpun. Ne smiju se koristiti kao međuizohipse. Između susjednih izohipsa treba koristiti samo jednu pomoćnu izohipsu. Vrlo je važno da se pomoćna izohipsa logično uklapa u sustav izohipsa, pa njezin početak i kraj trebaju biti usporedni sa susjednim izohipsama. Razmaci između crtica pomoćne izohipse moraju biti na razmjerno ravnim dijelovima linije. Pomoćnim izohipsama mogu se razlikovati plosnata uzvišenja i udubine od izraženijih (najmanja visina / dubina treba biti 1 m). Treba izbjegavati pretjeranu upotrebu pomoćnih izohipsa jer narušava trodimenzionalnu sliku oblika tla i otežava čitanje karte.
+        <translation>Pomoćne izohipse koriste se kada su potrebni dodatni podaci o obliku tla. Dodaju se samo ondje gdje bi prikaz običnim izohipsama bio nepotpun. Ne smiju se koristiti kao međuizohipse. Između susjednih izohipsa treba koristiti samo jednu pomoćnu izohipsu. Vrlo je važno da se pomoćna izohipsa logično uklapa u sustav izohipsa, pa njezin početak i kraj trebaju biti usporedni sa susjednim izohipsama. Razmaci između crtica pomoćne izohipse moraju biti na razmjerno ravnim dijelovima linije. Pomoćnim izohipsama mogu se razlikovati plosnata uzvišenja i udubine od izraženijih (najmanja visina / dubina treba biti 1 m). Treba izbjegavati pretjeranu upotrebu pomoćnih izohipsa jer narušava trodimenzionalnu sliku oblika tla i otežava čitanje karte.
 Najmanja duljina (nezatvorena): dvije crtice.
 Najmanja duljina uzvišenja ili udubine prikazane pomoćnom izohipsom: 1,1 mm (na terenu 16,5 m)</translation>
     </message>
@@ -277,9 +277,9 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104</comment>
-        <translation type="unfinished">Zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga.
-Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju puni opseg zemljanog pokosa.
-Kod dugih zemljanih pokosa na krajevima je dopušteno koristiti zupce kraće od najmanje duljine. Ako su dva zemljana pokosa blizu jedan drugome, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
+        <translation>Zemljani pokos nagla je promjena visine terena koja se jasno razlikuje od okoline, primjerice u šljunčarama i pješčarama te u cestovnim i željezničkim usjecima ili nasipima.
+Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju cijeli opseg zemljanog pokosa.
+Na krajevima dugih zemljanih pokosa dopušteno je koristiti zupce kraće od propisane najmanje duljine. Ako su dva zemljana pokosa međusobno blizu, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
@@ -293,9 +293,9 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.1</comment>
-        <translation type="unfinished">Zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga.
-Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju puni opseg zemljanog pokosa.
-Kod dugih zemljanih pokosa na krajevima je dopušteno koristiti zupce kraće od najmanje duljine. Ako su dva zemljana pokosa blizu jedan drugome, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
+        <translation>Zemljani pokos nagla je promjena visine terena koja se jasno razlikuje od okoline, primjerice u šljunčarama i pješčarama te u cestovnim i željezničkim usjecima ili nasipima.
+Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju cijeli opseg zemljanog pokosa.
+Na krajevima dugih zemljanih pokosa dopušteno je koristiti zupce kraće od propisane najmanje duljine. Ako su dva zemljana pokosa međusobno blizu, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
@@ -309,9 +309,9 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.2</comment>
-        <translation type="unfinished">Zemljani pokos je nagla promjena razine tla koja se jasno razlikuje od okoline, npr. šljunčare ili pješčare, usjeci ili nasipi cesta i željezničkih pruga.
-Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju puni opseg zemljanog pokosa.
-Kod dugih zemljanih pokosa na krajevima je dopušteno koristiti zupce kraće od najmanje duljine. Ako su dva zemljana pokosa blizu jedan drugome, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
+        <translation>Zemljani pokos nagla je promjena visine terena koja se jasno razlikuje od okoline, primjerice u šljunčarama i pješčarama te u cestovnim i željezničkim usjecima ili nasipima.
+Najmanja visina: 1 m. Zemljani pokos može utjecati na prohodnost. Zupci prikazuju cijeli opseg zemljanog pokosa.
+Na krajevima dugih zemljanih pokosa dopušteno je koristiti zupce kraće od propisane najmanje duljine. Ako su dva zemljana pokosa međusobno blizu, zupci se mogu izostaviti. Neprelazni zemljani pokosi prikazuju se simbolom Neprelazni stjenoviti odron (201).
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
@@ -322,7 +322,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 104.3</comment>
-        <translation type="unfinished">Ovim simbolom prikazuje se puni opseg širokih zemljanih pokosa.</translation>
+        <translation>Ovim simbolom prikazuje se cijeli opseg širokih zemljanih pokosa.</translation>
     </message>
     <message>
         <source>Earth bank, minimum size (from ISOM2000)</source>
@@ -382,8 +382,8 @@ Izohipse se oko ovog simbola ne prekidaju.</translation>
 Minimum length (isolated): three dots (1.15 mm - footprint 17 m).
 Contour lines should be broken around this symbol.</source>
         <comment>Description of symbol 108</comment>
-        <translation type="unfinished">Mala vododerina, suhi jarak ili rov. Najmanja dubina: 0,5 m.
-Najmanja duljina (samostalno): tri točke (1,15 mm – na terenu 17 m).
+        <translation>Mala vododerina, suhi jarak ili rov. Najmanja dubina: 0,5 m.
+Najmanja duljina samostalnog simbola: tri točke (1,15 mm – na terenu 17 m).
 Izohipse se oko ovog simbola prekidaju.</translation>
     </message>
     <message>
@@ -397,10 +397,10 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 7.5 m x 7.5 m.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished">Uočljiv humak ili glavica koja se ne može prikazati izohipsom u mjerilu.
+        <translation>Uočljiv humak ili glavica koja se ne može prikazati izohipsom u mjerilu.
 Najmanja visina: 1 m.
 Simbol ne smije dodirivati ni prekrivati izohipse.
-Veličina na terenu: 7,5 m x 7,5 m.</translation>
+Otisak simbola na terenu: 7,5 m x 7,5 m.</translation>
     </message>
     <message>
         <source>Small elongated knoll</source>
@@ -413,10 +413,10 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 12 m x 6 m.</source>
         <comment>Description of symbol 110</comment>
-        <translation type="unfinished">Uočljiva izdužena glavica koja se ne može prikazati izohipsom u mjerilu.
+        <translation>Uočljiva izdužena glavica koja se ne može prikazati izohipsom u mjerilu.
 Najmanja visina: 1 m.
 Simbol ne smije dodirivati ni prekrivati izohipse.
-Veličina na terenu: 12 m x 6 m.</translation>
+Otisak simbola na terenu: 12 m x 6 m.</translation>
     </message>
     <message>
         <source>Small depression</source>
@@ -430,11 +430,11 @@ Small depressions with steep sides are represented with symbol Pit (112).
 The symbol shall not touch or overlap other brown symbols. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 12 m x 6 m.</source>
         <comment>Description of symbol 111</comment>
-        <translation type="unfinished">Mala udubina ili ulegnuće bez strmih strana, premala da bi se prikazala izohipsama.
+        <translation>Mala udubina ili ulegnuće bez strmih strana, premala da bi se prikazala izohipsama.
 Najmanja dubina: 1 m, najmanja širina: 2 m.
 Male udubine sa strmim stranama prikazuju se simbolom Rupa (112).
 Simbol ne smije dodirivati ni prekrivati druge smeđe simbole. Položaj je težište simbola, a simbol je usmjeren prema sjeveru.
-Veličina na terenu: 12 m x 6 m.</translation>
+Otisak simbola na terenu: 12 m x 6 m.</translation>
     </message>
     <message>
         <source>Pit</source>
@@ -448,11 +448,11 @@ A pit larger than 5 m x 5 m should normally be exaggerated and drawn using Earth
 The symbol shall not touch or overlap other brown symbols. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 10.5 m x 12 m.</source>
         <comment>Description of symbol 112</comment>
-        <translation type="unfinished">Rupe i jame s jasno vidljivim strmim stranama koje se ne mogu prikazati u mjerilu simbolom Zemljani pokos (104).
+        <translation>Rupe i jame s jasno vidljivim strmim stranama koje se ne mogu prikazati u mjerilu simbolom Zemljani pokos (104).
 Najmanja dubina: 1 m, najmanja širina: 1 m.
 Rupu veću od 5 m x 5 m obično treba uvećati i nacrtati simbolom Zemljani pokos (104). Rupe bez strmih strana prikazuju se simbolom Jama (111).
 Simbol ne smije dodirivati ni prekrivati druge smeđe simbole. Položaj je težište simbola, a simbol je usmjeren prema sjeveru.
-Veličina na terenu: 10,5 m x 12 m.</translation>
+Otisak simbola na terenu: 10,5 m x 12 m.</translation>
     </message>
     <message>
         <source>Broken ground</source>
@@ -468,7 +468,7 @@ The minimum centre to centre distance between neighbouring dots is 0.5 mm.
 Contours should not be cut in broken ground areas.
 The dots shall not be arranged to form a single point wide line.</source>
         <comment>Description of symbol 113</comment>
-        <translation type="unfinished">Područje rupa i/ili glavica koje je previše razvedeno da bi se prikazalo detaljno ili druge vrste grubog i neravnog tla koje se jasno razlikuje, ali malo utječe na prohodnost.
+        <translation>Područje rupa i/ili glavica koje je previše složeno da bi se prikazalo detaljno ili druge vrste grubog i neravnog tla koje se jasno razlikuje, ali malo utječe na prohodnost.
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu.
 Najmanji broj točaka je tri (na terenu 10 m x 10 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,6 mm.
@@ -491,7 +491,7 @@ Contours should not be cut in broken ground areas.
 The dots shall not be arranged to form a single point wide line.
 Density: 3-4 dots / mm².</source>
         <comment>Description of symbol 113.1</comment>
-        <translation type="unfinished">Područje rupa i/ili glavica koje je previše razvedeno da bi se prikazalo detaljno ili druge vrste grubog i neravnog tla koje se jasno razlikuje, ali malo utječe na prohodnost.
+        <translation>Područje rupa i/ili glavica koje je previše složeno da bi se prikazalo detaljno ili druge vrste grubog i neravnog tla koje se jasno razlikuje, ali malo utječe na prohodnost.
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu.
 Najmanji broj točaka je tri (na terenu 10 m x 10 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,6 mm.
@@ -514,7 +514,7 @@ The minimum centre to centre distance between neighbouring dots is 0.25 mm.
 Contours should not be cut in broken ground areas.
 The dots shall not be arranged to form a single point wide line.</source>
         <comment>Description of symbol 114</comment>
-        <translation type="unfinished">Područje rupa i/ili glavica koje je previše razvedeno da bi se prikazalo detaljno ili druge vrste grubog i neravnog tla koje se jasno razlikuje i utječe na prohodnost.
+        <translation>Područje rupa i/ili glavica koje je previše složeno da bi se prikazalo detaljno ili druge vrste grubog i neravnog tla koje se jasno razlikuje i utječe na prohodnost.
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu.
 Najmanji broj točaka je tri (na terenu 7 m x 7 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,38 mm.
@@ -534,11 +534,11 @@ The symbol shall not touch or overlap other brown symbols.
 The definition of the symbol must be given on the map.
 Footprint: 13.5 m x 11.5 m.</source>
         <comment>Description of symbol 115</comment>
-        <translation type="unfinished">Oblik se mora vrlo jasno razlikovati od okoline.
+        <translation>Oblik se mora vrlo jasno razlikovati od okoline.
 Položaj je težište simbola, koji je usmjeren prema sjeveru.
 Simbol ne smije dodirivati ni prekrivati druge smeđe simbole.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: 13,5 m x 11,5 m.</translation>
+Otisak simbola na terenu: 13,5 m x 11,5 m.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
@@ -627,7 +627,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Stjenoviti odron</translation>
+        <translation>Prelazni stjenoviti odron</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -636,16 +636,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
-Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
-Prelaženje stjenovitog odrona obično usporava kretanje.
+        <translation>Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili ako je potrebno poboljšati čitljivost, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Prikaz stjenovitog odrona treba uskladiti s izohipsama.
+Prelazak preko stjenovitog odrona obično usporava kretanje.
 Najmanja visina: 1 m.
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Stjenoviti odron, najmanje veličine</translation>
+        <translation>Prelazni stjenoviti odron, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -654,16 +654,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.1</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
-Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
-Prelaženje stjenovitog odrona obično usporava kretanje.
+        <translation>Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili ako je potrebno poboljšati čitljivost, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Prikaz stjenovitog odrona treba uskladiti s izohipsama.
+Prelazak preko stjenovitog odrona obično usporava kretanje.
 Najmanja visina: 1 m.
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Stjenoviti odron, sa zupcima</translation>
+        <translation>Prelazni stjenoviti odron, sa zupcima</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -672,16 +672,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.2</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
-Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
-Prelaženje stjenovitog odrona obično usporava kretanje.
+        <translation>Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili ako je potrebno poboljšati čitljivost, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Prikaz stjenovitog odrona treba uskladiti s izohipsama.
+Prelazak preko stjenovitog odrona obično usporava kretanje.
 Najmanja visina: 1 m.
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Stjenoviti odron, sa zupcima, najmanje veličine</translation>
+        <translation>Prelazni stjenoviti odron, sa zupcima, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -690,16 +690,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.3</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili radi bolje čitljivosti, mogu se nacrtati kratki zupci u smjeru nizbrdice.
-Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Stjenoviti odron treba biti usklađen s izohipsama.
-Prelaženje stjenovitog odrona obično usporava kretanje.
+        <translation>Prelazni stjenoviti odron ili kamenolom. Ako smjer pada stjenovitog odrona nije vidljiv iz izohipsa ili ako je potrebno poboljšati čitljivost, mogu se nacrtati kratki zupci u smjeru nizbrdice.
+Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Ako nema zubaca, krajevi osnovne linije moraju biti zaobljeni. Prolaz između dvaju stjenovitih odrona mora biti najmanje 0,2 mm. Prikaz stjenovitog odrona treba uskladiti s izohipsama.
+Prelazak preko stjenovitog odrona obično usporava kretanje.
 Najmanja visina: 1 m.
 Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
+        <translation>Prelazni stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -718,16 +718,16 @@ Rocky pits larger than 5 m in diameter should be exaggerated and represented usi
 Minimum depth: 1 m.
 Footprint: 10.5 m x 12 m.</source>
         <comment>Description of symbol 203.1</comment>
-        <translation type="unfinished">Kamene jame, rupe, špilje ili rudnička okna bez jasno vidljivog ulaza koji mogu biti opasni za natjecatelja.
+        <translation>Kamene jame, rupe, špilje ili rudnička okna bez jasno vidljivog ulaza koji mogu biti opasni za natjecatelja.
 Položaj je težište simbola, a simbol mora biti usmjeren prema sjeveru.
 Kamene jame promjera većeg od 5 m treba uvećati i prikazati simbolima stjenovitih odrona (201, 202).
 Najmanja dubina: 1 m.
-Veličina na terenu: 10,5 m x 12 m.</translation>
+Otisak simbola na terenu: 10,5 m x 12 m.</translation>
     </message>
     <message>
         <source>Cave or rocky pit (with a distinct entrance)</source>
         <comment>Name of symbol 203.2</comment>
-        <translation>Špilja ili kamena jama (s jasno vidljivim ulazom)</translation>
+        <translation>Špilja ili jama u stijeni (s jasno vidljivim ulazom)</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts with a distinct entrance which may constitute a danger to the competitor. Minimum depth: 1 m.
@@ -758,14 +758,14 @@ Kamene jame promjera većeg od 5 m treba uvećati i prikazati simbolima stjenovi
 To be able to show the distinction between neighbouring (closer than 30 m apart) boulders with significant difference in size, it is permitted to enlarge the symbol to 0.5 mm for some of the boulders.
 Footprint: 6 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 204</comment>
-        <translation type="unfinished">Jasno vidljiv kameni blok (treba biti viši od 1 m) koji se na terenu odmah prepoznaje. Skupine kamenih blokova prikazuju se simbolom Grupa kamenih blokova (207) ili simbolom područja kamenih blokova (208, 209).
+        <translation>Jasno vidljiv kameni blok (treba biti viši od 1 m) koji se na terenu odmah prepoznaje. Skupine kamenih blokova prikazuju se simbolom Grupa kamenih blokova (207) ili simbolom područja kamenih blokova (208, 209).
 Kako bi se prikazala razlika između susjednih kamenih blokova (udaljenih manje od 30 m) znatno različite veličine, dopušteno je za neke blokove povećati simbol na 0,5 mm.
-Veličina na terenu: promjer 6 m (promjer 7,5 m).</translation>
+Otisak simbola na terenu: promjer 6 m (promjer 7,5 m).</translation>
     </message>
     <message>
         <source>Boulder or large boulder, different size</source>
         <comment>Name of symbol 204.5</comment>
-        <translation type="unfinished">Kameni blok ili veliki kameni blok, druge veličine</translation>
+        <translation>Kameni blok ili veliki kameni blok, različite veličine</translation>
     </message>
     <message>
         <source>A boulder which is larger than neighboring boulders (204), or a large boulder which is smaller than neighboring large boulders (205).
@@ -790,9 +790,9 @@ Kako bi se prikazala razlika između susjednih velikih kamenih blokova (205) (ud
 To be able to show the distinction between neighbouring (closer than 30 m apart) large boulders with significant difference in size, it is permitted to reduce the size of the symbol to 0.5 mm for some of the boulders.
 Footprint: 9 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 205</comment>
-        <translation type="unfinished">Osobito velik i jasno vidljiv kameni blok. Veliki kameni blok treba biti viši od 2 m.
+        <translation>Osobito velik i jasno vidljiv kameni blok. Veliki kameni blok treba biti viši od 2 m.
 Kako bi se prikazala razlika između susjednih velikih kamenih blokova (udaljenih manje od 30 m) znatno različite veličine, dopušteno je za neke blokove smanjiti simbol na 0,5 mm.
-Veličina na terenu: promjer 9 m (promjer 7,5 m).</translation>
+Otisak simbola na terenu: promjer 9 m (promjer 7,5 m).</translation>
     </message>
     <message>
         <source>Gigantic boulder</source>
@@ -822,16 +822,16 @@ To be able to show the distinction between neighbouring (maximum 30 m apart) bou
 The symbol is orientated to north.
 Footprint: 12 m x 10 m.</source>
         <comment>Description of symbol 207</comment>
-        <translation type="unfinished">Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno. Kameni blokovi u grupi trebaju biti viši od 1 m.
+        <translation>Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno. Kameni blokovi u grupi trebaju biti viši od 1 m.
 Grupa kamenih blokova mora se lako prepoznati kao skupina kamenih blokova.
 Kako bi se prikazala razlika između susjednih grupa kamenih blokova (udaljenih najviše 30 m) sa znatno različitom veličinom blokova, dopušteno je za neke grupe povećati ovaj simbol na 120 % (duljina stranice 0,96 mm).
 Simbol je usmjeren prema sjeveru.
-Veličina na terenu: 12 m x 10 m.</translation>
+Otisak simbola na terenu: 12 m x 10 m.</translation>
     </message>
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 207.1</comment>
-        <translation type="unfinished">Grupa kamenih blokova, velika</translation>
+        <translation>Velika grupa kamenih blokova</translation>
     </message>
     <message>
         <source>To be able to show the distinction between neighbouring (maximum 30 m apart) boulder clusters with significant difference in boulder size, it is permitted to use this symbol instead of regular Boulder cluster (207) for some of the boulder clusters.</source>
@@ -850,8 +850,8 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208</comment>
-        <translation type="unfinished">Područje prekriveno s toliko raštrkanih kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Područje kamenih blokova uglavnom ne utječe na prohodnost. Ako je prohodnost područja kamenih blokova smanjena, treba koristiti simbol 209 (gusto područje kamenih blokova) ili simbol kombinirati sa simbolom kamenitog područja.
-Treba koristiti najmanje dva trokuta. Jedan trokut može se koristiti ako je kombiniran s drugim simbolima stijenja (npr. neposredno ispod simbola stjenovitih odrona (201, 202), uz simbole kamenih blokova (204–206) ili u kombinaciji sa simbolima kamenitog područja (210–212)).
+        <translation>Područje prekriveno s toliko raštrkanih kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Područje kamenih blokova uglavnom ne utječe na prohodnost. Ako je prohodnost područja kamenih blokova smanjena, treba koristiti simbol 209 (gusto područje kamenih blokova) ili simbol kombinirati sa simbolom kamenitog područja.
+Treba koristiti najmanje dva trokuta. Jedan trokut može se koristititi ako je kombiniran s drugim simbolima stijenja (npr. neposredno ispod simbola stjenovitih odrona (201, 202), uz simbole kamenih blokova (204–206) ili u kombinaciji sa simbolima kamenitog područja (210–212)).
 Najveća udaljenost između susjednih trokuta, od sredine do sredine, je 1,2 mm. Najmanja udaljenost između susjednih trokuta, od sredine do sredine, je 0,75 mm.
 Gustoća: 0,8–1 simbol / mm². Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, dopušteno je neke trokute povećati na 120 %.
 Veličina pojedinačnog trokuta na terenu: 12 m x 6 m.</translation>
@@ -868,8 +868,8 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208.1</comment>
-        <translation type="unfinished">Područje prekriveno s toliko raštrkanih kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Područje kamenih blokova uglavnom ne utječe na prohodnost. Ako je prohodnost područja kamenih blokova smanjena, treba koristiti simbol 209 (gusto područje kamenih blokova) ili simbol kombinirati sa simbolom kamenitog područja.
-Treba koristiti najmanje dva trokuta. Jedan trokut može se koristiti ako je kombiniran s drugim simbolima stijenja (npr. neposredno ispod simbola stjenovitih odrona (201, 202), uz simbole kamenih blokova (204–206) ili u kombinaciji sa simbolima kamenitog područja (210–212)).
+        <translation>Područje prekriveno s toliko raštrkanih kamenih blokova da se ne mogu označiti pojedinačno prikazuje se nasumično postavljenim i usmjerenim punim trokutima. Područje kamenih blokova uglavnom ne utječe na prohodnost. Ako je prohodnost područja kamenih blokova smanjena, treba koristiti simbol 209 (gusto područje kamenih blokova) ili simbol kombinirati sa simbolom kamenitog područja.
+Treba koristiti najmanje dva trokuta. Jedan trokut može se koristititi ako je kombiniran s drugim simbolima stijenja (npr. neposredno ispod simbola stjenovitih odrona (201, 202), uz simbole kamenih blokova (204–206) ili u kombinaciji sa simbolima kamenitog područja (210–212)).
 Najveća udaljenost između susjednih trokuta, od sredine do sredine, je 1,2 mm. Najmanja udaljenost između susjednih trokuta, od sredine do sredine, je 0,75 mm.
 Gustoća: 0,8–1 simbol / mm². Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, dopušteno je neke trokute povećati na 120 %.
 Veličina pojedinačnog trokuta na terenu: 12 m x 6 m.</translation>
@@ -914,13 +914,13 @@ The minimum centre to centre distance between neighbouring dots is 0.45 mm.
 Density: 3-4 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 210</comment>
-        <translation type="unfinished">Kamenito ili stjenovito tlo koje smanjuje prohodnost na oko 60–80 % normalne brzine.
+        <translation>Kamenito ili stjenovito tlo koje smanjuje brzinu kretanja na oko 60–80 % uobičajene brzine.
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Ilustracija služi kao primjer gustoće, a kamenito područje može se crtati i točkastim simbolom (pojedinačnim točkama).
 Najmanji broj točaka je tri (na terenu 10 m x 10 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,6 mm.
 Najmanja udaljenost između susjednih točaka, od sredine do sredine, je 0,45 mm.
 Gustoća: 3–4 točke / mm².
-Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.</translation>
+Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.</translation>
     </message>
     <message>
         <source>Stony ground, individual dot</source>
@@ -936,13 +936,13 @@ The minimum centre to centre distance between neighbouring dots is 0.45 mm.
 Density: 3-4 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 210.1</comment>
-        <translation type="unfinished">Kamenito ili stjenovito tlo koje smanjuje prohodnost na oko 60–80 % normalne brzine.
+        <translation>Kamenito ili stjenovito tlo koje smanjuje brzinu kretanja na oko 60–80 % uobičajene brzine.
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Ilustracija služi kao primjer gustoće, a kamenito područje može se crtati i točkastim simbolom (pojedinačnim točkama).
 Najmanji broj točaka je tri (na terenu 10 m x 10 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,6 mm.
 Najmanja udaljenost između susjednih točaka, od sredine do sredine, je 0,45 mm.
 Gustoća: 3–4 točke / mm².
-Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.</translation>
+Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.</translation>
     </message>
     <message>
         <source>Stony ground, walk</source>
@@ -958,13 +958,13 @@ The minimum centre to centre distance between neighbouring dots is 0.32 mm.
 Density: 6-8 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 211</comment>
-        <translation type="unfinished">Kamenito ili stjenovito tlo koje znatno smanjuje prohodnost (na oko 20–60 % normalne brzine).
+        <translation>Kamenito ili stjenovito tlo koje znatno smanjuje brzinu kretanja na oko 20–60 % uobičajene brzine.
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Ilustracija služi kao primjer gustoće, a kamenito područje može se crtati i točkastim simbolom (pojedinačnim točkama).
 Najmanji broj točaka je tri (na terenu 8 m x 8 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,4 mm.
 Najmanja udaljenost između susjednih točaka, od sredine do sredine, je 0,32 mm.
 Gustoća: 6–8 točaka / mm².
-Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.</translation>
+Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.</translation>
     </message>
     <message>
         <source>Stony ground, fight</source>
@@ -980,13 +980,13 @@ The minimum centre to centre distance between neighbouring dots is 0.25 mm.
 Density: 10-12 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 212</comment>
-        <translation type="unfinished">Kamenito ili stjenovito tlo koje je jedva prohodno (manje od 20 % normalne brzine).
+        <translation>Kamenito ili stjenovito tlo koje je vrlo teško prohodno (brzina kretanja manja je od 20 % uobičajene).
 Točke treba rasporediti nasumično, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Ilustracija služi kao primjer gustoće, a kamenito područje može se crtati i točkastim simbolom (pojedinačnim točkama).
 Najmanji broj točaka je tri (na terenu 7 m x 7 m).
 Najveća udaljenost između susjednih točaka, od sredine do sredine, je 0,32 mm.
 Najmanja udaljenost između susjednih točaka, od sredine do sredine, je 0,25 mm.
 Gustoća: 10–12 točaka / mm².
-Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.</translation>
+Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.</translation>
     </message>
     <message>
         <source>Sandy ground</source>
@@ -998,14 +998,14 @@ Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se n
 The symbol is orientated to north.
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 213</comment>
-        <translation type="unfinished">Područje mekanog pjeskovitog tla na kojem je prohodnost smanjena na manje od 80 % normalne brzine.
+        <translation>Područje mekanog pjeskovitog tla na kojem je brzina trčanja manja od 80 % uobičajene brzine.
 Simbol je usmjeren prema sjeveru.
 Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation>Stijena</translation>
+        <translation>Kamena ploča</translation>
     </message>
     <message>
         <source>A runnable area of rock without earth or vegetation should be shown as bare rock.
@@ -1013,9 +1013,9 @@ An area of rock covered with grass, moss or other low vegetation, shall not be s
 An area of less runnable bare rock should be shown using a stony ground symbol (210-212).
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 214</comment>
-        <translation type="unfinished">Prohodno stjenovito područje bez zemlje i vegetacije prikazuje se kao kamena ploča.
+        <translation>Prohodno stjenovito područje bez zemlje i vegetacije prikazuje se kao kamena ploča.
 Stjenovito područje prekriveno travom, mahovinom ili drugom niskom vegetacijom ne smije se prikazati simbolom kamene ploče.
-Slabije prohodnu kamenu ploču treba prikazati simbolom kamenitog područja (210–212).
+Slabije prohodno stjenovito područje treba prikazati simbolom kamenitog područja (210–212).
 Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     </message>
     <message>
@@ -1030,7 +1030,7 @@ Shorter trenches may be exaggerated to the minimum graphical dimension.
 Impassable trenches shall be represented using symbol Impassable cliff (201).
 Collapsed and easily crossable trenches should be mapped as erosion gullies.</source>
         <comment>Description of symbol 215</comment>
-        <translation type="unfinished">Kameni ili umjetni rov. Najmanja dubina treba biti 1 m.
+        <translation>Rov u stijeni ili umjetni rov. Najmanja dubina treba biti 1 m.
 Najmanja duljina: 1 mm (na terenu 15 m).
 Kraći rovovi mogu se produljiti do najmanje grafičke veličine.
 Neprelazni rovovi prikazuju se simbolom Neprelazni stjenoviti odron (201).
@@ -1185,8 +1185,8 @@ Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 10.5 m x 12 m.</source>
         <comment>Description of symbol 303</comment>
-        <translation type="unfinished">Rupa ispunjena vodom ili vodena površina premala da bi se prikazala u mjerilu. Položaj je težište simbola, a simbol je usmjeren prema sjeveru.
-Veličina na terenu: 10,5 m x 12 m.</translation>
+        <translation>Rupa ispunjena vodom ili vodena površina premala da bi se prikazala u mjerilu. Položaj je težište simbola, a simbol je usmjeren prema sjeveru.
+Otisak simbola na terenu: 10,5 m x 12 m.</translation>
     </message>
     <message>
         <source>Crossable watercourse</source>
@@ -1197,8 +1197,8 @@ Veličina na terenu: 10,5 m x 12 m.</translation>
         <source>Should be at least 2 m wide.
 Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 304</comment>
-        <translation type="unfinished">Treba biti širok najmanje 2 m.
-Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
+        <translation>Treba biti širok najmanje 2 m.
+Najmanja duljina samostalnog simbola: 1 mm (na terenu 15 m).</translation>
     </message>
     <message>
         <source>Small crossable watercourse</source>
@@ -1208,7 +1208,7 @@ Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
     <message>
         <source>Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 305</comment>
-        <translation type="unfinished">Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
+        <translation>Najmanja duljina samostalnog simbola: 1 mm (na terenu 15 m).</translation>
     </message>
     <message>
         <source>Minor/seasonal water channel</source>
@@ -1219,8 +1219,8 @@ Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
         <source>A natural or man-made minor water channel which may contain water only intermittently.
 Minimum length (isolated): two dashes (2.75 mm - footprint 41 m).</source>
         <comment>Description of symbol 306</comment>
-        <translation type="unfinished">Prirodni ili umjetni manji vodeni jarak u kojem voda može teći samo povremeno.
-Najmanja duljina (samostalno): dvije crtice (2,75 mm – na terenu 41 m).</translation>
+        <translation>Prirodni ili umjetni manji vodeni jarak u kojem voda može teći samo povremeno.
+Najmanja duljina samostalnog simbola: dvije crtice (2,75 mm – na terenu 41 m).</translation>
     </message>
     <message>
         <source>Uncrossable marsh, with outline</source>
@@ -1232,7 +1232,7 @@ Najmanja duljina (samostalno): dvije crtice (2,75 mm – na terenu 41 m).</trans
 The symbol is orientated to north.
 Minimum width: 0.3 mm (inside). Minimum area: 0.5 mm² (inside).</source>
         <comment>Description of symbol 307</comment>
-        <translation type="unfinished">Močvara koja je neprelazna ili opasna za natjecatelja. Crni obrub naglašava da je objekt neprelazan. Crni obrub se izostavlja na granicama između neprelazne močvare i simbola Neprelazna vodena površina (301). Simbol se može kombinirati sa simbolom grubog otvorenog zemljišta (403, 404) kako bi se prikazala otvorenost.
+        <translation>Močvara koja je neprelazna ili opasna za natjecatelja. Crni obrub naglašava da je objekt neprelazan. Crni se obrub izostavlja na granicama između neprelazne močvare i simbola Neprelazna vodena površina (301). Simbol se može kombinirati sa simbolom grubog otvorenog zemljišta (403, 404) kako bi se prikazala otvorenost.
 Simbol je usmjeren prema sjeveru.
 Najmanja širina: 0,3 mm (iznutra). Najmanja površina: 0,5 mm² (iznutra).</translation>
     </message>
@@ -1246,7 +1246,7 @@ Najmanja širina: 0,3 mm (iznutra). Najmanja površina: 0,5 mm² (iznutra).</tra
 The symbol is orientated to north.
 Minimum width: 0.3 mm (inside). Minimum area: 0.5 mm² (inside).</source>
         <comment>Description of symbol 307.1</comment>
-        <translation type="unfinished">Močvara koja je neprelazna ili opasna za natjecatelja. Crni obrub naglašava da je objekt neprelazan. Crni obrub se izostavlja na granicama između neprelazne močvare i simbola Neprelazna vodena površina (301). Simbol se može kombinirati sa simbolom grubog otvorenog zemljišta (403, 404) kako bi se prikazala otvorenost.
+        <translation>Močvara koja je neprelazna ili opasna za natjecatelja. Crni obrub naglašava da je objekt neprelazan. Crni se obrub izostavlja na granicama između neprelazne močvare i simbola Neprelazna vodena površina (301). Simbol se može kombinirati sa simbolom grubog otvorenog zemljišta (403, 404) kako bi se prikazala otvorenost.
 Simbol je usmjeren prema sjeveru.
 Najmanja širina: 0,3 mm (iznutra). Najmanja površina: 0,5 mm² (iznutra).</translation>
     </message>
@@ -1301,8 +1301,8 @@ Najmanja površina: 0,5 mm x 0,4 mm (na terenu 7,5 m x 6 m).</translation>
         <source>A marsh or trickle of water which is too narrow (less than about 5 m wide) to be shown with the marsh symbol.
 Minimum length (isolated): two dots (0.7 mm - footprint 10.5 m).</source>
         <comment>Description of symbol 309</comment>
-        <translation type="unfinished">Močvara ili tanak mlaz vode preuzak (uži od oko 5 m) da bi se prikazao simbolom močvare.
-Najmanja duljina (samostalno): dvije točke (0,7 mm – na terenu 10,5 m).</translation>
+        <translation>Močvara ili mali vodeni tok širine manje od približno 5 m, preuzak za prikaz simbolom močvare.
+Najmanja duljina samostalnog simbola: dvije točke (0,7 mm – na terenu 10,5 m).</translation>
     </message>
     <message>
         <source>Indistinct marsh</source>
@@ -1315,7 +1315,7 @@ The symbol shall be combined with other symbols to show runnability and openness
 The symbol is orientated to north.
 Minimum area: 2.0 mm x 0.7 mm (footprint 30 m x 10.5 m).</source>
         <comment>Description of symbol 310</comment>
-        <translation type="unfinished">Slabo izražena močvara, sezonska močvara ili područje postupnog prijelaza iz močvare u čvrsto tlo, koje je prelazno. Rub je uglavnom nejasan, a vegetacija slična onoj na okolnom tlu.
+        <translation>Slabo izražena močvara, sezonska močvara ili područje postupnog prijelaza iz močvare u čvrsto tlo, kojim se može proći. Rub je uglavnom nejasan, a vegetacija slična onoj na okolnom tlu.
 Simbol se kombinira s drugim simbolima kako bi se prikazale prohodnost i otvorenost.
 Simbol je usmjeren prema sjeveru.
 Najmanja površina: 2,0 mm x 0,7 mm (na terenu 30 m x 10,5 m).</translation>
@@ -1331,7 +1331,7 @@ The symbol shall be combined with other symbols to show runnability and openness
 The symbol is orientated to north.
 Minimum area: 2.0 mm x 0.7 mm (footprint 30 m x 10.5 m).</source>
         <comment>Description of symbol 310.1</comment>
-        <translation type="unfinished">Slabo izražena močvara, sezonska močvara ili područje postupnog prijelaza iz močvare u čvrsto tlo, koje je prelazno. Rub je uglavnom nejasan, a vegetacija slična onoj na okolnom tlu.
+        <translation>Slabo izražena močvara, sezonska močvara ili područje postupnog prijelaza iz močvare u čvrsto tlo, kojim se može proći. Rub je uglavnom nejasan, a vegetacija slična onoj na okolnom tlu.
 Simbol se kombinira s drugim simbolima kako bi se prikazale prohodnost i otvorenost.
 Simbol je usmjeren prema sjeveru.
 Najmanja površina: 2,0 mm x 0,7 mm (na terenu 30 m x 10,5 m).</translation>
@@ -1339,13 +1339,13 @@ Najmanja površina: 2,0 mm x 0,7 mm (na terenu 30 m x 10,5 m).</translation>
     <message>
         <source>Well, fountain or water tank</source>
         <comment>Name of symbol 311</comment>
-        <translation type="unfinished">Bunar, fontana ili rezervoar</translation>
+        <translation>Zdenac, fontana ili spremnik za vodu</translation>
     </message>
     <message>
         <source>A prominent well, fountain, water tank or captive spring.
 Footprint: 12 m x 12 m.</source>
         <comment>Description of symbol 311</comment>
-        <translation type="unfinished">Istaknuti bunar, fontana, rezervoar ili kaptirani izvor.
+        <translation>Istaknuti zdenac, fontana, rezervoar ili ograđeni izvor.
 Veličina na terenu: 12 m x 12 m.</translation>
     </message>
     <message>
@@ -1359,24 +1359,24 @@ Location is the centre of gravity of the symbol.
 The symbol is orientated to open downstream.
 Footprint: 13.5 m x 7 m.</source>
         <comment>Description of symbol 312</comment>
-        <translation type="unfinished">Izvor vode.
+        <translation>Izvor vode.
 Položaj je težište simbola.
 Simbol je usmjeren tako da se otvara nizvodno.
-Veličina na terenu: 13,5 m x 7 m.</translation>
+Otisak simbola na terenu: 13,5 m x 7 m.</translation>
     </message>
     <message>
         <source>Prominent water feature</source>
         <comment>Name of symbol 313</comment>
-        <translation type="unfinished">Istaknuti vodeni detalj</translation>
+        <translation>Istaknuti vodeni detalj</translation>
     </message>
     <message>
         <source>The symbol is orientated to north.
 The definition of the symbol must be given on the map.
 Footprint: 13.5 m x 13.5 m.</source>
         <comment>Description of symbol 313</comment>
-        <translation type="unfinished">Simbol je usmjeren prema sjeveru.
+        <translation>Simbol je usmjeren prema sjeveru.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: 13,5 m x 13,5 m.</translation>
+Otisak simbola na terenu: 13,5 m x 13,5 m.</translation>
     </message>
     <message>
         <source>Open land</source>
@@ -1395,7 +1395,7 @@ Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -1405,7 +1405,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).
 Smaller areas must either be left out, exaggerated or shown using symbol Open land (401).
 The symbol is orientated to north.</source>
         <comment>Description of symbol 402</comment>
-        <translation type="unfinished">Područja s raštrkanim drvećem ili grmljem na otvorenom zemljištu mogu se generalizirati pravilnim uzorkom velikih točaka u žutom rasteru. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Istaknuta pojedinačna stabla mogu se dodati simbolom Istaknuto veliko drvo (417). Ako žute površine postanu prevladavajuće, može se koristiti raster (75 % umjesto pune žute).
+        <translation>Područja s raštrkanim drvećem ili grmljem na otvorenom zemljištu mogu se generalizirati pravilnim uzorkom velikih točaka u žutom rasteru. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Istaknuta pojedinačna stabla mogu se dodati simbolom Istaknuto veliko stablo (417). Ako žute površine postanu prevladavajuće, može se koristiti raster (75 % umjesto pune žute).
 Ne smije se kombinirati s površinskim simbolima osim simbola Izlomljeno zemljište (113), simbola Područje kamenih blokova (208) ili simbola močvare (308, 310).
 Najmanja širina: 1,5 mm (na terenu 22,5 m).
 Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).
@@ -1425,7 +1425,7 @@ Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).
 Smaller areas must either be left out, exaggerated or shown using symbol Open land (401).
 The symbol is orientated to north.</source>
         <comment>Description of symbol 402.1</comment>
-        <translation type="unfinished">Područja s raštrkanim drvećem ili grmljem na otvorenom zemljištu mogu se generalizirati pravilnim uzorkom velikih točaka u žutom rasteru. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Istaknuta pojedinačna stabla mogu se dodati simbolom Istaknuto veliko drvo (417). Ako žute površine postanu prevladavajuće, može se koristiti raster (75 % umjesto pune žute).
+        <translation>Područja s raštrkanim drvećem ili grmljem na otvorenom zemljištu mogu se generalizirati pravilnim uzorkom velikih točaka u žutom rasteru. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Istaknuta pojedinačna stabla mogu se dodati simbolom Istaknuto veliko stablo (417). Ako žute površine postanu prevladavajuće, može se koristiti raster (75 % umjesto pune žute).
 Ne smije se kombinirati s površinskim simbolima osim simbola Izlomljeno zemljište (113), simbola Područje kamenih blokova (208) ili simbola močvare (308, 310).
 Najmanja širina: 1,5 mm (na terenu 22,5 m).
 Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).
@@ -1451,7 +1451,7 @@ Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno z
     <message>
         <source>Rough open land with scattered trees</source>
         <comment>Name of symbol 404</comment>
-        <translation type="unfinished">Grubo otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation type="unfinished">Grubo otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in rough open land may be generalised by using a regular pattern of large dots in the yellow screen.
@@ -1621,7 +1621,7 @@ Where runnability is better in one direction, a regular pattern of white, green 
 Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).
 Minimum width: 0.25 mm (footprint 3.8 m).</source>
         <comment>Description of symbol 410</comment>
-        <translation type="unfinished">Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja smanjena je na manje od oko 20 % normalne brzine.
+        <translation>Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja manja je od približno 20 % uobičajene brzine.
 Ako je prohodnost bolja u jednom smjeru, u rasteru se ostavlja pravilan uzorak bijelih, 30 % zelenih ili 60 % zelenih pruga koji prikazuje smjer lakšeg trčanja.
 Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).
 Najmanja širina: 0,25 mm (na terenu 3,8 m).</translation>
@@ -1637,7 +1637,7 @@ Where runnability is better in one direction, a regular pattern of white, green 
 Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).
 Minimum width: 0.25 mm (footprint 3.8 m).</source>
         <comment>Description of symbol 410.1</comment>
-        <translation type="unfinished">Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja smanjena je na manje od oko 20 % normalne brzine.
+        <translation>Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja manja je od približno 20 % uobičajene brzine.
 Ako je prohodnost bolja u jednom smjeru, u rasteru se ostavlja pravilan uzorak bijelih, 30 % zelenih ili 60 % zelenih pruga koji prikazuje smjer lakšeg trčanja.
 Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).
 Najmanja širina: 0,25 mm (na terenu 3,8 m).</translation>
@@ -1653,7 +1653,7 @@ Where runnability is better in one direction, a regular pattern of white, green 
 Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).
 Minimum width: 0.25 mm (footprint 3.8 m).</source>
         <comment>Description of symbol 410.2</comment>
-        <translation type="unfinished">Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja smanjena je na manje od oko 20 % normalne brzine.
+        <translation>Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja manja je od približno 20 % uobičajene brzine.
 Ako je prohodnost bolja u jednom smjeru, u rasteru se ostavlja pravilan uzorak bijelih, 30 % zelenih ili 60 % zelenih pruga koji prikazuje smjer lakšeg trčanja.
 Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).
 Najmanja širina: 0,25 mm (na terenu 3,8 m).</translation>
@@ -1669,7 +1669,7 @@ Where runnability is better in one direction, a regular pattern of white, green 
 Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).
 Minimum width: 0.25 mm (footprint 3.8 m).</source>
         <comment>Description of symbol 410.3</comment>
-        <translation type="unfinished">Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja smanjena je na manje od oko 20 % normalne brzine.
+        <translation>Područje guste vegetacije (drveće ili podrast) koje je jedva prohodno. Brzina trčanja manja je od približno 20 % uobičajene brzine.
 Ako je prohodnost bolja u jednom smjeru, u rasteru se ostavlja pravilan uzorak bijelih, 30 % zelenih ili 60 % zelenih pruga koji prikazuje smjer lakšeg trčanja.
 Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).
 Najmanja širina: 0,25 mm (na terenu 3,8 m).</translation>
@@ -1843,38 +1843,38 @@ Najmanja duljina, izvedba sa zelenom linijom: 4 crtice (1,8 mm – na terenu 27 
     <message>
         <source>Prominent large tree</source>
         <comment>Name of symbol 417</comment>
-        <translation type="unfinished">Istaknuto veliko drvo</translation>
+        <translation>Istaknuto veliko stablo</translation>
     </message>
     <message>
         <source>Footprint: 13.5 m x 13.5 m.</source>
         <comment>Description of symbol 417</comment>
-        <translation type="unfinished">Veličina na terenu: 13,5 m x 13,5 m.</translation>
+        <translation>Otisak simbola na terenu: 13,5 m x 13,5 m.</translation>
     </message>
     <message>
         <source>Prominent bush or tree</source>
         <comment>Name of symbol 418</comment>
-        <translation type="unfinished">Istaknuti grm ili drvo</translation>
+        <translation>Istaknuti grm ili stablo</translation>
     </message>
     <message>
         <source>Use sparingly, as it is easily mistaken for symbol Small knoll (109).
 Footprint: 9.0 m x 9.0 m.</source>
         <comment>Description of symbol 418</comment>
-        <translation type="unfinished">Koristite štedljivo jer se lako zamijeni sa simbolom Glavica (109).
-Veličina na terenu: 9,0 m x 9,0 m.</translation>
+        <translation>Koristite štedljivo jer se lako zamijeni sa simbolom Glavica (109).
+Otisak simbola na terenu: 9,0 m x 9,0 m.</translation>
     </message>
     <message>
         <source>Prominent vegetation feature</source>
         <comment>Name of symbol 419</comment>
-        <translation type="unfinished">Istaknuti vegetacijski detalj</translation>
+        <translation>Istaknuti vegetacijski detalj</translation>
     </message>
     <message>
         <source>The symbol is orientated to north.
 The definition of the symbol must be given on the map.
 Footprint: 13.5 m x 13.5 m.</source>
         <comment>Description of symbol 419</comment>
-        <translation type="unfinished">Simbol je usmjeren prema sjeveru.
+        <translation>Simbol je usmjeren prema sjeveru.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: 13,5 m x 13,5 m.</translation>
+Otisak simbola na terenu: 13,5 m x 13,5 m.</translation>
     </message>
     <message>
         <source>Paved area, with bounding line</source>
@@ -1968,9 +1968,9 @@ Cesta s dva kolnika može se prikazati dvama simbolima široke ceste jedan uz dr
 For indistinct junctions the dashes of the symbols are not joined.
 Minimum length (isolated): two dashes (6.25 mm - footprint 94 m).</source>
         <comment>Description of symbol 504</comment>
-        <translation type="unfinished">Kolni put ili slabo održavana cesta kojom vozila mogu voziti samo polako. Kod jasno vidljivih račvanja crtice simbola spajaju se na račvanju.
+        <translation>Kolni put ili slabo održavana cesta kojom vozila mogu voziti samo polako. Kod jasno vidljivih račvanja crtice simbola spajaju se na račvanju.
 Kod slabo vidljivih račvanja crtice simbola se ne spajaju.
-Najmanja duljina (samostalno): dvije crtice (6,25 mm – na terenu 94 m).</translation>
+Najmanja duljina samostalnog simbola: dvije crtice (6,25 mm – na terenu 94 m).</translation>
     </message>
     <message>
         <source>Footpath</source>
@@ -1983,10 +1983,10 @@ For distinct junctions the dashes of the symbols are joined at the junction.
 For indistinct junctions the dashes of the symbols are not joined.
 Minimum length (isolated): two dashes (4.25 mm - footprint 64 m)</source>
         <comment>Description of symbol 505</comment>
-        <translation type="unfinished">Lako prohodan put, biciklistička staza ili stari kolni put.
+        <translation>Lako prohodan put, biciklistička staza ili stari kolni put.
 Kod jasno vidljivih račvanja crtice simbola spajaju se na račvanju.
 Kod slabo vidljivih račvanja crtice simbola se ne spajaju.
-Najmanja duljina (samostalno): dvije crtice (4,25 mm – na terenu 64 m)</translation>
+Najmanja duljina samostalnog simbola: dvije crtice (4,25 mm – na terenu 64 m)</translation>
     </message>
     <message>
         <source>Small footpath</source>
@@ -1999,10 +1999,10 @@ For distinct junctions the dashes of the symbols are joined at the junction.
 For indistinct junctions the dashes of the symbols are not joined.
 Minimum length (isolated): two dashes (2.25 mm - footprint 34 m).</source>
         <comment>Description of symbol 506</comment>
-        <translation type="unfinished">Prohodan puteljak ili (privremena) šumska vlaka koju je moguće pratiti natjecateljskom brzinom.
+        <translation>Prohodan puteljak ili (privremena) šumska vlaka koju je moguće pratiti natjecateljskom brzinom.
 Kod jasno vidljivih račvanja crtice simbola spajaju se na račvanju.
 Kod slabo vidljivih račvanja crtice simbola se ne spajaju.
-Najmanja duljina (samostalno): dvije crtice (2,25 mm – na terenu 34 m).</translation>
+Najmanja duljina samostalnog simbola: dvije crtice (2,25 mm – na terenu 34 m).</translation>
     </message>
     <message>
         <source>Less distinct small footpath</source>
@@ -2013,7 +2013,7 @@ Najmanja duljina (samostalno): dvije crtice (2,25 mm – na terenu 34 m).</trans
         <source>A runnable less distinct / visible small path or forestry extraction track.
 Minimum length: two sections of double dashes (5.3 mm - footprint 79.5 m).</source>
         <comment>Description of symbol 507</comment>
-        <translation type="unfinished">Prohodan slabije izražen / vidljiv puteljak ili šumska vlaka.
+        <translation>Prohodan, slabije izražen ili slabije vidljiv puteljak ili šumska vlaka.
 Najmanja duljina: dva odsječka dvostrukih crtica (5,3 mm – na terenu 79,5 m).</translation>
     </message>
     <message>
@@ -2096,23 +2096,23 @@ Najmanja duljina: dvije crtice (3,25 mm – na terenu 48 m).</translation>
 If it is forbidden to run along the railway, it shall be combined with symbol Out-of-bounds route (711). If it is forbidden to cross the railway, it must be combined with symbol Area that shall not be entered (520) or Out-of-bounds area (709).
 Minimum length (isolated): two dashes (4 mm - footprint 60 m).</source>
         <comment>Description of symbol 509</comment>
-        <translation type="unfinished">Željeznička pruga ili druga vrsta tračnica.
+        <translation>Željeznička pruga ili druga vrsta tračnica.
 Ako je zabranjeno trčati uz prugu, kombinira se sa simbolom Zabranjeni put (711). Ako je zabranjeno prijeći prugu, mora se kombinirati sa simbolom Područje u koje je zabranjen ulaz (520) ili Zabranjeno područje (709).
-Najmanja duljina (samostalno): dvije crtice (4 mm – na terenu 60 m).</translation>
+Najmanja duljina samostalnog simbola: dvije crtice (4 mm – na terenu 60 m).</translation>
     </message>
     <message>
         <source>Power line, cableway or skilift</source>
         <comment>Name of symbol 510</comment>
-        <translation type="unfinished">Dalekovod, žičara ili ski-lift</translation>
+        <translation>Dalekovod, žičara ili skijaška vučnica</translation>
     </message>
     <message>
         <source>Power line, cableway or skilift. The bars show the exact location of the pylons. The line may be broken to improve legibility.
 If a section of a power line, cableway or skilift goes along a road or path (and does not offer significant additional navigational value) it should be omitted.
 Minimum length (isolated): 5 mm (footprint: 75 m).</source>
         <comment>Description of symbol 510</comment>
-        <translation type="unfinished">Dalekovod, žičara ili ski-lift. Poprečne crtice prikazuju točan položaj stupova. Linija se može prekinuti radi bolje čitljivosti.
-Ako dio dalekovoda, žičare ili ski-lifta prolazi uz cestu ili put (i ne pridonosi znatno orijentaciji), treba ga izostaviti.
-Najmanja duljina (samostalno): 5 mm (na terenu 75 m).</translation>
+        <translation>Dalekovod, žičara ili skijaška vučnica. Poprečne crtice prikazuju točan položaj stupova. Linija se može prekinuti radi bolje čitljivosti.
+Ako dio dalekovoda, žičare ili skijaške vučnice prolazi uz cestu ili put (i ne pridonosi znatno orijentaciji), treba ga izostaviti.
+Najmanja duljina samostalnog simbola: 5 mm (na terenu 75 m).</translation>
     </message>
     <message>
         <source>Major power line, minimum width</source>
@@ -2200,9 +2200,9 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
 Minimum height: 1 m.
 Minimum length (isolated): 1.4 mm (footprint 21 m).</source>
         <comment>Description of symbol 513</comment>
-        <translation type="unfinished">Značajan zid od kamena, betona, drva ili drugih materijala.
+        <translation>Značajan zid od kamena, betona, drva ili drugih materijala.
 Najmanja visina: 1 m.
-Najmanja duljina (samostalno): 1,4 mm (na terenu 21 m).</translation>
+Najmanja duljina samostalnog simbola: 1,4 mm (na terenu 21 m).</translation>
     </message>
     <message>
         <source>Ruined wall</source>
@@ -2225,8 +2225,8 @@ Najmanja duljina: dvije crtice (3,65 mm – na terenu 55 m). Ako je kraći, obje
         <source>An impassable or uncrossable wall, normally more than 1.5 m high.
 Minimum length (isolated): 3 mm (footprint 45 m).</source>
         <comment>Description of symbol 515</comment>
-        <translation type="unfinished">Neprolazan ili neprelazan zid, obično viši od 1,5 m.
-Najmanja duljina (samostalno): 3 mm (na terenu 45 m).</translation>
+        <translation>Neprolazan ili neprelazan zid, obično viši od 1,5 m.
+Najmanja duljina samostalnog simbola: 3 mm (na terenu 45 m).</translation>
     </message>
     <message>
         <source>Fence</source>
@@ -2237,8 +2237,8 @@ Najmanja duljina (samostalno): 3 mm (na terenu 45 m).</translation>
         <source>If the fence forms an enclosed area, tags should be placed inside.
 Minimum length (isolated): 1.5 mm (footprint 22.5 m).</source>
         <comment>Description of symbol 516</comment>
-        <translation type="unfinished">Ako ograda zatvara neko područje, zupci se postavljaju s unutarnje strane.
-Najmanja duljina (samostalno): 1,5 mm (na terenu 22,5 m).</translation>
+        <translation>Ako ograda zatvara neko područje, zupci se postavljaju s unutarnje strane.
+Najmanja duljina samostalnog simbola: 1,5 mm (na terenu 22,5 m).</translation>
     </message>
     <message>
         <source>Ruined fence</source>
@@ -2262,9 +2262,9 @@ Najmanja duljina: dvije crtice (3,65 mm – na terenu 55 m). Ako je kraća, simb
 If the fence forms an enclosed area, tags should be placed inside.
 Minimum length (isolated): 2 mm (footprint 30 m).</source>
         <comment>Description of symbol 518</comment>
-        <translation type="unfinished">Neprolazna ili neprelazna ograda, obično viša od 1,5 m.
+        <translation>Neprolazna ili neprelazna ograda, obično viša od 1,5 m.
 Ako ograda zatvara neko područje, zupci se postavljaju s unutarnje strane.
-Najmanja duljina (samostalno): 2 mm (na terenu 30 m).</translation>
+Najmanja duljina samostalnog simbola: 2 mm (na terenu 30 m).</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -2275,7 +2275,7 @@ Najmanja duljina (samostalno): 2 mm (na terenu 30 m).</translation>
         <source>A way through or over a wall, fence or other linear feature, including a gate or stile.
 For impassable features, the line shall be broken at the crossing point. For passable features, the line shall not be broken if passing involves a degree of climb.</source>
         <comment>Description of symbol 519</comment>
-        <translation type="unfinished">Prolaz kroz zid, ogradu ili drugi linijski objekt ili preko njih, uključujući vrata ili ljestve za prelaženje.
+        <translation>Prolaz kroz zid, ogradu ili drugi linijski objekt ili preko njih, uključujući vrata ili prijelaz preko ograde.
 Kod neprelaznih objekata linija se na mjestu prijelaza prekida. Kod prelaznih objekata linija se ne prekida ako prelaženje zahtijeva penjanje.</translation>
     </message>
     <message>
@@ -2301,7 +2301,7 @@ Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     <message>
         <source>Area that shall not be entered, solid colour, bounding line</source>
         <comment>Name of symbol 520.1</comment>
-        <translation type="unfinished">Područje u koje je zabranjen ulaz, puna boja, granična linija</translation>
+        <translation>Područje u koje je zabranjen ulaz, jednobojna ispuna, granična linija</translation>
     </message>
     <message>
         <source>Out-of-bound areas with a clear border shall be bounded by a black boundary line or another black line. If the border is unclear no black line shall occur.</source>
@@ -2514,9 +2514,9 @@ Najmanja površina (mjereno izvana): 0,8 mm x 0,8 mm (na terenu 12 m x 12 m).</t
 The symbol is orientated to north.
 Footprint: 21 m in diameter.</source>
         <comment>Description of symbol 524</comment>
-        <translation type="unfinished">Visoki toranj ili veliki stup. Ako je u šumi, mora biti vidljiv iznad razine okolne šume. Tornjevi s većim tlocrtom moraju se prikazati simbolom Građevina (521).
+        <translation>Visoki toranj ili veliki stup. Ako je u šumi, mora biti vidljiv iznad razine okolne šume. Tornjevi s većim tlocrtom moraju se prikazati simbolom Građevina (521).
 Simbol je usmjeren prema sjeveru.
-Veličina na terenu: promjer 21 m.</translation>
+Otisak simbola na terenu: promjer 21 m.</translation>
     </message>
     <message>
         <source>Small tower</source>
@@ -2529,24 +2529,24 @@ Location is at the centre of gravity of the symbol.
 The symbol is orientated to north.
 Footprint: 15 m x 15 m.</source>
         <comment>Description of symbol 525</comment>
-        <translation type="unfinished">Uočljiv mali toranj, platforma ili čeka.
+        <translation>Uočljiv mali toranj, platforma ili čeka.
 Položaj je u težištu simbola.
 Simbol je usmjeren prema sjeveru.
-Veličina na terenu: 15 m x 15 m.</translation>
+Otisak simbola na terenu: 15 m x 15 m.</translation>
     </message>
     <message>
         <source>Cairn</source>
         <comment>Name of symbol 526</comment>
-        <translation type="unfinished">Granični kamen ili obilježje</translation>
+        <translation>Kameno obilježje</translation>
     </message>
     <message>
         <source>A prominent cairn, memorial stone, boundary stone or trigonometric point.
 Minimum height: 0.5 m.
 Footprint: 12 m in diameter.</source>
         <comment>Description of symbol 526</comment>
-        <translation type="unfinished">Istaknuto kameno obilježje, spomen-kamen, granični kamen ili trigonometrijska točka.
+        <translation>Istaknuto kameno obilježje, spomen-kamen, granični kamen ili trigonometrijska točka.
 Najmanja visina: 0,5 m.
-Veličina na terenu: promjer 12 m.</translation>
+Otisak simbola na terenu: promjer 12 m.</translation>
     </message>
     <message>
         <source>Fodder rack</source>
@@ -2559,15 +2559,15 @@ Location is at the centre of gravity of the symbol.
 The symbol is orientated to north.
 Footprint: 13.5 m x 13.5 m.</source>
         <comment>Description of symbol 527</comment>
-        <translation type="unfinished">Hranilica, samostojeća ili pričvršćena za stablo.
+        <translation>Hranilica, samostojeća ili pričvršćena za stablo.
 Položaj je u težištu simbola.
 Simbol je usmjeren prema sjeveru.
-Veličina na terenu: 13,5 m x 13,5 m.</translation>
+Otisak simbola na terenu: 13,5 m x 13,5 m.</translation>
     </message>
     <message>
         <source>Prominent line feature</source>
         <comment>Name of symbol 528</comment>
-        <translation type="unfinished">Istaknuti linijski detalj</translation>
+        <translation>Istaknuti linijski objekt</translation>
     </message>
     <message>
         <source>A prominent man-made line feature. For example, a low pipeline (gas, water, oil, heat, etc.) or a bobsleigh / skeleton track that is clearly visible. The definition of the symbol must be given on the map.
@@ -2579,7 +2579,7 @@ Najmanja duljina: 1,5 mm (na terenu 22,5 m).</translation>
     <message>
         <source>Prominent impassable line feature</source>
         <comment>Name of symbol 529</comment>
-        <translation type="unfinished">Istaknuti neprelazni linijski detalj</translation>
+        <translation>Istaknuti neprelazni linijski detalj</translation>
     </message>
     <message>
         <source>An impassable man-made line feature. For example, a high pipeline (gas, water, oil, heat, etc.) or a bobsleigh / skeleton track. The definition of the symbol must be given on the map.
@@ -2598,9 +2598,9 @@ Najmanja duljina: 2 mm (na terenu 30 m).</translation>
 The definition of the symbol must be given on the map.
 Footprint: 12 m in diameter.</source>
         <comment>Description of symbol 530</comment>
-        <translation type="unfinished">Položaj je u težištu simbola.
+        <translation>Položaj je u težištu simbola.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: promjer 12 m.</translation>
+Otisak simbola na terenu: promjer 12 m.</translation>
     </message>
     <message>
         <source>Prominent man-made feature – x</source>
@@ -2613,10 +2613,10 @@ The symbol is orientated to north.
 The definition of the symbol must be given on the map.
 Footprint: 12 m x 12 m.</source>
         <comment>Description of symbol 531</comment>
-        <translation type="unfinished">Položaj je u težištu simbola.
+        <translation>Položaj je u težištu simbola.
 Simbol je usmjeren prema sjeveru.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: 12 m x 12 m.</translation>
+Otisak simbola na terenu: 12 m x 12 m.</translation>
     </message>
     <message>
         <source>Stairway</source>
@@ -2651,7 +2651,7 @@ Lako prohodne ili slabo vidljive stepenice crtaju se kao pješački put. Stube s
     <message>
         <source>Magnetic north line</source>
         <comment>Name of symbol 601.1</comment>
-        <translation type="unfinished">Linija magnetskog sjevera</translation>
+        <translation>Sjevernica</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2663,7 +2663,7 @@ Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi pr
     <message>
         <source>North lines pattern</source>
         <comment>Name of symbol 601.2</comment>
-        <translation type="unfinished">Uzorak linija sjevera</translation>
+        <translation>Uzorak sjevernica</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2675,7 +2675,7 @@ Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi pr
     <message>
         <source>Magnetic north line, blue</source>
         <comment>Name of symbol 601.3</comment>
-        <translation type="unfinished">Linija magnetskog sjevera, plava</translation>
+        <translation>Plava sjevernica</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2687,7 +2687,7 @@ Linije sjevera prekidaju se radi bolje čitljivosti karte, npr. ondje gdje bi pr
     <message>
         <source>North lines pattern, blue</source>
         <comment>Name of symbol 601.4</comment>
-        <translation type="unfinished">Uzorak linija sjevera, plavi</translation>
+        <translation>Uzorak sjevernica, plavi</translation>
     </message>
     <message>
         <source>Magnetic north lines are lines placed on the map pointing to magnetic north, parallel to the sides of the paper. Their spacing on the map shall be 20 mm on the map which represents 300 m on the ground at the scale of 1:15 000. If the map is enlarged to 1:10 000, the spacing of the lines will be 30 mm on the map.
@@ -2742,7 +2742,7 @@ Visinske kote smiju se koristiti samo ondje gdje ne ometaju druge simbole.</tran
     <message>
         <source>The place where the orienteering starts. The centre of the triangle shows the precise position where the orienteering course starts. The start must be on a clearly identifiable point on the map. The triangle points in the direction of the first control.</source>
         <comment>Description of symbol 701</comment>
-        <translation type="unfinished">Mjesto na kojem počinje orijentacija. Središte trokuta prikazuje točan položaj početka orijentacijske staze. Start mora biti na točki koja se na karti jasno prepoznaje. Trokut je okrenut prema prvoj kontrolnoj točki.</translation>
+        <translation>Mjesto na kojem počinje orijentiranje. Središte trokuta prikazuje točan položaj početka orijentacijske staze. Start mora biti na točki koja se na karti jasno prepoznaje. Trokut je okrenut prema prvoj kontrolnoj točki.</translation>
     </message>
     <message>
         <source>Map issue point</source>
@@ -2788,7 +2788,7 @@ Brojevi su usmjereni prema sjeveru.</translation>
     <message>
         <source>Where controls are to be visited in order, the sequence is shown using straight lines from the start to the first control and then from each control to the next one. Sections of lines should be omitted to leave important detail showing. The line should be drawn via mandatory crossing points. There should be gaps between the line and the control circle in order to increase the readability of the underlying detail close to the control.</source>
         <comment>Description of symbol 705</comment>
-        <translation type="unfinished">Kada se kontrolne točke obilaze zadanim redom, redoslijed se prikazuje ravnim linijama od starta do prve kontrolne točke, a zatim od svake kontrolne točke do sljedeće. Dijelove linija treba izostaviti kako bi važne pojedinosti ostale vidljive. Linija se crta preko obaveznih prijelaza. Između linije i kružnice kontrolne točke treba ostaviti razmak radi bolje čitljivosti pojedinosti u blizini kontrolne točke.</translation>
+        <translation>Kada se kontrolne točke obilaze zadanim redom, redoslijed se prikazuje ravnim linijama od starta do prve kontrolne točke, a zatim od svake kontrolne točke do sljedeće. Dijelove linija treba izostaviti kako bi važne pojedinosti ostale vidljive. Linija se crta preko obveznih prijelaza. Između linije i kružnice kontrolne točke treba ostaviti razmak radi bolje čitljivosti pojedinosti u blizini kontrolne točke.</translation>
     </message>
     <message>
         <source>Finish</source>
@@ -2809,7 +2809,7 @@ Brojevi su usmjereni prema sjeveru.</translation>
         <source>A marked route that is a part of the course. It is mandatory to follow the marked route.
 Minimum length: 2 dashes (4.5 mm – footprint: 67.5 m).</source>
         <comment>Description of symbol 707</comment>
-        <translation type="unfinished">Označeni put koji je dio staze. Označeni put obavezno se mora slijediti.
+        <translation>Označeni put koji je dio staze. Označenim putem obvezno se mora kretati.
 Najmanja duljina: 2 crtice (4,5 mm – na terenu 67,5 m).</translation>
     </message>
     <message>
@@ -2839,8 +2839,8 @@ Najmanja duljina: 1 mm (na terenu 15 m).</translation>
 An out-of-bounds area shall not be entered.
 Minimum area: 2 mm x 2 mm (footprint 30 m x 30 m).</source>
         <comment>Description of symbol 709</comment>
-        <translation type="unfinished">Zabranjeno područje. Ako ne postoji prirodna granica, može se nacrtati granična linija, i to:
-– puna linija označava da je granica na terenu neprekinuto označena (trakicama i sl.),
+        <translation>Zabranjeno područje. Ako ne postoji prirodna granica, može se nacrtati granična linija, i to:
+– puna linija označava da je granica na terenu neprekinuto označena (trakama i sl.),
 – isprekidana linija označava da je granica na terenu označena s prekidima,
 – bez linije znači da granica na terenu nije označena.
 U zabranjeno područje ne smije se ulaziti.
@@ -2849,17 +2849,17 @@ Najmanja površina: 2 mm x 2 mm (na terenu 30 m x 30 m).</translation>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
         <comment>Name of symbol 709.1</comment>
-        <translation type="unfinished">Zabranjeno područje, puna granica</translation>
+        <translation>Zabranjeno područje, neprekinuta granična linija</translation>
     </message>
     <message>
         <source>A solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground.</source>
         <comment>Description of symbol 709.1</comment>
-        <translation type="unfinished">Puna linija označava da je granica na terenu neprekinuto označena (trakicama i sl.).</translation>
+        <translation>Puna linija označava da je granica na terenu neprekinuto označena (trakama i sl.).</translation>
     </message>
     <message>
         <source>Out-of-bounds area, dashed boundary</source>
         <comment>Name of symbol 709.2</comment>
-        <translation type="unfinished">Zabranjeno područje, isprekidana granica</translation>
+        <translation>Zabranjeno područje, isprekidana granična linija</translation>
     </message>
     <message>
         <source>A dashed line indicates intermittent marking on the ground.</source>
@@ -3099,7 +3099,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. A contour interval of 2.5 metres may be used for flat terrains. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
         <comment>Description of symbol 101</comment>
-        <translation>Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 metara. Za ravne terene može se koristiti ekvidistanca od 2,5 metra. Najmanji zavoj izohipse iznosi 0,25 mm, mjereno od sredine do sredine linija.</translation>
+        <translation>Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 m. Na ravnim terenima može se primjenjivati ekvidistanca od 2,5 m. Najmanji zavoj izohipse iznosi 0,25 mm, mjereno od sredine do sredine linije.</translation>
     </message>
     <message>
         <source>Contour value</source>
@@ -3109,37 +3109,37 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
+        <translation>Visinske vrijednosti izohipsa mogu se upisati radi lakše procjene većih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne zaklanjaju druge pojedinosti. Brojke treba usmjeriti tako da im je vrh na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Stjenoviti odron</translation>
+        <translation>Prelazni stjenoviti odron</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Stjenoviti odron, najmanje veličine</translation>
+        <translation>Prelazni stjenoviti odron, najmanje veličine</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Stjenoviti odron, sa zupcima</translation>
+        <translation>Prelazni stjenoviti odron, sa zupcima</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Stjenoviti odron, sa zupcima, najmanje veličine</translation>
+        <translation>Prelazni stjenoviti odron, sa zupcima, najmanje veličine</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
+        <translation>Prelazni stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation type="unfinished">Stijena</translation>
+        <translation>Kamena ploča</translation>
     </message>
     <message>
         <source>Waterhole</source>
@@ -3154,7 +3154,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>Vineyard</source>
@@ -3184,7 +3184,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation type="unfinished">Zgrada</translation>
+        <translation>Zgrada</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
@@ -3312,7 +3312,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
+        <translation>Visinske vrijednosti izohipsa mogu se upisati radi lakše procjene većih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne zaklanjaju druge pojedinosti. Brojke treba usmjeriti tako da im je vrh na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cave</source>
@@ -3322,12 +3322,12 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvoreno pjeskovito tlo</translation>
+        <translation>Otvoreno pjeskovito zemljište</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation type="unfinished">Stijena</translation>
+        <translation>Kamena ploča</translation>
     </message>
     <message>
         <source>Waterhole</source>
@@ -3337,7 +3337,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation type="unfinished">Zdenac</translation>
+        <translation>Zdenac</translation>
     </message>
     <message>
         <source>Open land</source>
@@ -3347,7 +3347,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>Vineyard</source>
@@ -3362,7 +3362,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autocesta, u izgradnji</translation>
+        <translation>Autocesta u izgradnji</translation>
     </message>
     <message>
         <source>Building</source>
@@ -3385,12 +3385,12 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished">Purpurna za tisak staze</translation>
+        <translation>Purpurna za pretisak staze</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished">Bijela za tisak staze</translation>
+        <translation>Bijela za pretisak staze</translation>
     </message>
     <message>
         <source>Black 100%</source>
@@ -3445,7 +3445,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>White over light brown</source>
         <comment>Color 12</comment>
-        <translation>Bijela preko svijetlosmeđe</translation>
+        <translation>Bijela preko svjetlo smeđe</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
@@ -3500,7 +3500,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Black 30% for bare rock</source>
         <comment>Color 23</comment>
-        <translation type="unfinished">Crna 30% za stijenu</translation>
+        <translation>Crna 30% za kamenu ploču</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
@@ -3553,10 +3553,10 @@ The standard vertical interval between contours is 2 or 2.5 m. To emphasize the 
 Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.
 However, contour lines shall be cut out for better legibility, if they touch the following symbols: Small earth wall (105), Small knoll (109), Small elongated knoll (110), Small depression (111), Pit or hole (112), Prominent landform feature (115), Stairway (532). The relative height difference between neighbouring features must be represented on the map as accurately as possible. Absolute height accuracy is of less importance. It is permissible to alter the height of a contour slightly if this will improve the representation of a feature. This deviation should not exceed 25% of the contour interval and attention must be paid to neighbouring features. The smallest bend in a contour is 0.4 mm from centre to centre of the line.</source>
         <comment>Description of symbol 101</comment>
-        <translation type="unfinished">Linija koja povezuje točke jednake visine.
-Uobičajena ekvidistanca je 2 ili 2,5 m. Kako bi se naglasio trodimenzionalni dojam slike izohipsa, izohipse se prikazuju kao neprekinute linije kroz sve simbole, pa i kroz simbole Građevina (521) i Nadstrešnica (522).
+        <translation>Linija koja povezuje točke jednake visine.
+Uobičajena ekvidistanca je 2 ili 2,5 m. Kako bi se naglasio trodimenzionalni prikaz reljefa, izohipse se prikazuju kao neprekinute linije kroz sve simbole, pa i kroz simbole Građevina (521) i Nadstrešnica (522).
 Padnice se mogu crtati na nižoj strani izohipse kako bi se pojasnio smjer nagiba. Ako se koriste, treba ih postaviti u uvale.
-Ipak, radi bolje čitljivosti izohipse se prekidaju ako dodiruju sljedeće simbole: Mali zemljani nasip (105), Glavica (109), Izdužena glavica (110), Jama (111), Rupa (112), Istaknuti reljefni oblik (115), Stepenice (532). Relativnu visinsku razliku između susjednih oblika treba na karti prikazati što točnije. Apsolutna visinska točnost manje je važna. Dopušteno je malo promijeniti visinu izohipse ako se time poboljšava prikaz nekog oblika. To odstupanje ne smije biti veće od 25 % ekvidistance, a pritom treba paziti na susjedne oblike. Najmanji zavoj izohipse iznosi 0,4 mm od sredine do sredine linije.</translation>
+Ipak, radi bolje čitljivosti izohipse se prekidaju ako dodiruju sljedeće simbole: Mali zemljani nasip (105), Glavica (109), Izdužena glavica (110), Jama (111), Rupa (112), Istaknuti reljefni oblik (115), Stepenice (532). Relativnu visinsku razliku između susjednih oblika treba na karti prikazati što točnije. Apsolutna visinska točnost manje je važna. Dopušteno je malo promijeniti visinu izohipse ako se time poboljšava prikaz nekog oblika. To odstupanje ne bi trebalo biti veće od 25 % ekvidistance, a pritom se mora voditi računa o susjednim oblicima. Najmanji zavoj izohipse iznosi 0,4 mm od sredine do sredine linije.</translation>
     </message>
     <message>
         <source>Slope line, contour</source>
@@ -3596,7 +3596,7 @@ Ipak, radi bolje čitljivosti izohipse se prekidaju ako dodiruju sljedeće simbo
     <message>
         <source>Contour values may be included to aid assessment of large height differences. The labels shall be orientated so that the top of the label is on the higher side of the contour. They are inserted in the index contours in positions where other detail is not obscured.</source>
         <comment>Description of symbol 102.2</comment>
-        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Oznake se moraju usmjeriti tako da se vrh oznake nalazi na gornjoj strani izohipse. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -3606,7 +3606,7 @@ Ipak, radi bolje čitljivosti izohipse se prekidaju ako dodiruju sljedeće simbo
     <message>
         <source>An intermediate contour line. Form lines are used where more information can be given about the shape of the ground. They are used only where representation is not possible with ordinary contours. Only one form line may be used between neighbouring contours.</source>
         <comment>Description of symbol 103</comment>
-        <translation type="unfinished">Međuizohipsa. Pomoćne izohipse koriste se ondje gdje se može dati više podataka o obliku tla. Koriste se samo ondje gdje prikaz običnim izohipsama nije moguć. Između susjednih izohipsa smije se koristiti samo jedna pomoćna izohipsa.</translation>
+        <translation>Međuizohipsa. Pomoćne izohipse koriste se ondje gdje su potrebni dodatni podaci o obliku tla. Koriste se samo ondje gdje prikaz običnim izohipsama nije moguć. Između susjednih izohipsa smije se koristiti samo jedna pomoćna izohipsa.</translation>
     </message>
     <message>
         <source>Slope line, form line</source>
@@ -3693,10 +3693,10 @@ Contour lines should be broken around this symbol.
 Minimum depth: 0.5 m.
 Minimum length (isolated): three dots (1.6 mm - footprint 6.4 m).</source>
         <comment>Description of symbol 108</comment>
-        <translation type="unfinished">Mala vododerina ili rov.
+        <translation>Mala vododerina ili rov.
 Izohipse se oko ovog simbola prekidaju.
 Najmanja dubina: 0,5 m.
-Najmanja duljina (samostalno): tri točke (1,6 mm – na terenu 6,4 m).</translation>
+Najmanja duljina samostalnog simbola: tri točke (1,6 mm – na terenu 6,4 m).</translation>
     </message>
     <message>
         <source>Small knoll</source>
@@ -3708,9 +3708,9 @@ Najmanja duljina (samostalno): tri točke (1,6 mm – na terenu 6,4 m).</transla
 Minimum height: 0.5 m.
 Footprint: 3 m in diameter.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished">Mali uočljiv humak ili kamena glavica koja se ne može prikazati u mjerilu simbolom Izohipsa (101), Glavna izohipsa (102) ili Pomoćna izohipsa (103). Simbol ne smije dodirivati ni prekrivati izohipse.
+        <translation>Mali uočljiv humak ili kamena glavica koja se ne može prikazati u mjerilu simbolom Izohipsa (101), Glavna izohipsa (102) ili Pomoćna izohipsa (103). Simbol ne smije dodirivati ni prekrivati izohipse.
 Najmanja visina: 0,5 m.
-Veličina na terenu: promjer 3 m.</translation>
+Otisak simbola na terenu: promjer 3 m.</translation>
     </message>
     <message>
         <source>Small elongated knoll</source>
@@ -3722,9 +3722,9 @@ Veličina na terenu: promjer 3 m.</translation>
 Minimum height: 0.5 m.
 Footprint: 4.8 m x 2.4 m.</source>
         <comment>Description of symbol 110</comment>
-        <translation type="unfinished">Mala uočljiva izdužena glavica koja se ne može prikazati u mjerilu simbolom Izohipsa (101), Glavna izohipsa (102) ili Pomoćna izohipsa (103). Najveća duljina treba biti 6 m, a najveća širina 2 m. Veće glavice prikazuju se izohipsama. Simbol se ne smije crtati u slobodnom obliku niti tako da se dva simbola izdužene glavice dodiruju ili prekrivaju. Simbol ne smije dodirivati ni prekrivati izohipse.
+        <translation>Mala uočljiva izdužena glavica koja se ne može prikazati u mjerilu simbolom Izohipsa (101), Glavna izohipsa (102) ili Pomoćna izohipsa (103). Najveća duljina treba biti 6 m, a najveća širina 2 m. Veće glavice prikazuju se izohipsama. Simbol se ne smije crtati u slobodnom obliku niti tako da se dva simbola izdužene glavice dodiruju ili prekrivaju. Simbol ne smije dodirivati ni prekrivati izohipse.
 Najmanja visina: 0,5 m.
-Veličina na terenu: 4,8 m x 2,4 m.</translation>
+Otisak simbola na terenu: 4,8 m x 2,4 m.</translation>
     </message>
     <message>
         <source>Small depression</source>
@@ -3737,10 +3737,10 @@ Minimum depth: 0.5 m.
 Minimum width: 1 m.
 Footprint: 4.8 m x 2.4 m.</source>
         <comment>Description of symbol 111</comment>
-        <translation type="unfinished">Mala plitka prirodna udubina ili ulegnuće koje se ne može prikazati simbolom Izohipsa (101) ili Pomoćna izohipsa (103) prikazuje se polukrugom. Simbol ne smije dodirivati ni prekrivati druge smeđe simbole.
+        <translation>Mala plitka prirodna udubina ili ulegnuće koje se ne može prikazati simbolom Izohipsa (101) ili Pomoćna izohipsa (103) prikazuje se polukrugom. Simbol ne smije dodirivati ni prekrivati druge smeđe simbole.
 Najmanja dubina: 0,5 m.
 Najmanja širina: 1 m.
-Veličina na terenu: 4,8 m x 2,4 m.</translation>
+Otisak simbola na terenu: 4,8 m x 2,4 m.</translation>
     </message>
     <message>
         <source>Pit or hole</source>
@@ -3753,10 +3753,10 @@ Minimum depth: 0.5 m.
 Minimum width: 1 m.
 Footprint: 4.4 m x 5.0 m.</source>
         <comment>Description of symbol 112</comment>
-        <translation type="unfinished">Rupa ili jama s jasno vidljivim strmim stranama koja se ne može prikazati u mjerilu simbolom Zemljani pokos (104).
+        <translation>Rupa ili jama s jasno vidljivim strmim stranama koja se ne može prikazati u mjerilu simbolom Zemljani pokos (104).
 Najmanja dubina: 0,5 m.
 Najmanja širina: 1 m.
-Veličina na terenu: 4,4 m x 5,0 m.</translation>
+Otisak simbola na terenu: 4,4 m x 5,0 m.</translation>
     </message>
     <message>
         <source>Broken ground</source>
@@ -3825,10 +3825,10 @@ The symbol shall not touch or overlap contour lines or other brown symbols.
 The definition of the symbol must be given on the map.
 Footprint: 5.4 m x 4.6 m.</source>
         <comment>Description of symbol 115</comment>
-        <translation type="unfinished">Mali reljefni oblik koji je značajan ili istaknut.
+        <translation>Mali reljefni oblik koji je značajan ili istaknut.
 Simbol ne smije dodirivati ni prekrivati izohipse ni druge smeđe simbole.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: 5,4 m x 4,6 m.</translation>
+Otisak simbola na terenu: 5,4 m x 4,6 m.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
@@ -3943,8 +3943,8 @@ A small vertical rock face may be shown without tags. If the direction of fall o
 Minimum height: 0.6 m.
 Minimum length: 0.9 mm (footprint 3.6 m).</source>
         <comment>Description of symbol 202.1</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom.
-Mala okomita stijena može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Kod prelaznih stijena prikazanih bez zubaca kraj linije mora biti zaobljen radi bolje čitljivosti.
+        <translation>Prelazni stjenoviti odron ili kamenolom.
+Mala okomita stijena može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Kod prelaznih stijena prikazanih bez zubaca kraj linije mora biti zaobljen radi bolje čitljivosti.
 Najmanja visina: 0,6 m.
 Najmanja duljina: 0,9 mm (na terenu 3,6 m).</translation>
     </message>
@@ -3959,8 +3959,8 @@ A small vertical rock face may be shown without tags. If the direction of fall o
 Minimum height: 0.6 m.
 Minimum length: 0.9 mm (footprint 3.6 m).</source>
         <comment>Description of symbol 202.2</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom.
-Mala okomita stijena može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Kod prelaznih stijena prikazanih bez zubaca kraj linije mora biti zaobljen radi bolje čitljivosti.
+        <translation>Prelazni stjenoviti odron ili kamenolom.
+Mala okomita stijena može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Kod prelaznih stijena prikazanih bez zubaca kraj linije mora biti zaobljen radi bolje čitljivosti.
 Najmanja visina: 0,6 m.
 Najmanja duljina: 0,9 mm (na terenu 3,6 m).</translation>
     </message>
@@ -3975,8 +3975,8 @@ Short tags must be drawn in the direction of the fall. For non-vertical cliffs, 
 Minimum height: 0.6 m.
 Minimum length: 0.9 mm (footprint 3.6 m).</source>
         <comment>Description of symbol 202.3</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom.
-Kratki zupci moraju se nacrtati u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg.
+        <translation>Prelazni stjenoviti odron ili kamenolom.
+Kratki zupci moraju se nacrtati u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg.
 Najmanja visina: 0,6 m.
 Najmanja duljina: 0,9 mm (na terenu 3,6 m).</translation>
     </message>
@@ -3988,7 +3988,7 @@ Najmanja duljina: 0,9 mm (na terenu 3,6 m).</translation>
     <message>
         <source>If the direction of fall of the rock face is not apparent from the contours, or to improve legibility, short tags should be drawn in the direction of the fall. For non-vertical cliffs, the tags should be drawn to show the full horizontal extent.</source>
         <comment>Description of symbol 202.4</comment>
-        <translation type="unfinished">Ako smjer pada stijene nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg.</translation>
+        <translation>Ako smjer pada stijene nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg.</translation>
     </message>
     <message>
         <source>Passable rock face, small (rounded ends, no tags; minimum size, from ISSOM)</source>
@@ -4011,8 +4011,8 @@ A small vertical rock face may be shown without tags. If the direction of fall o
 Minimum height: 0.6 m.
 Minimum length: 0.9 mm (footprint 3.6 m).</source>
         <comment>Description of symbol 202.9</comment>
-        <translation type="unfinished">Prelazni stjenoviti odron ili kamenolom.
-Mala okomita stijena može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati puni vodoravni opseg. Kod prelaznih stijena prikazanih bez zubaca kraj linije mora biti zaobljen radi bolje čitljivosti.
+        <translation>Prelazni stjenoviti odron ili kamenolom.
+Mala okomita stijena može se prikazati bez zubaca. Ako smjer pada nije vidljiv iz izohipsa ili radi bolje čitljivosti, treba nacrtati kratke zupce u smjeru pada. Kod stjenovitih odrona koji nisu okomiti zupci trebaju prikazivati njihov cijeli vodoravni opseg. Kod prelaznih stijena prikazanih bez zubaca kraj linije mora biti zaobljen radi bolje čitljivosti.
 Najmanja visina: 0,6 m.
 Najmanja duljina: 0,9 mm (na terenu 3,6 m).</translation>
     </message>
@@ -4027,10 +4027,10 @@ Location is the centre of gravity of the symbol.
 Minimum depth: 0.5 m.
 Footprint: 4.4 m x 5.0 m.</source>
         <comment>Description of symbol 203</comment>
-        <translation type="unfinished">Kamena jama, rupa, špilja (bez jasno vidljivog ulaza) ili rudničko okno koje može biti opasno za natjecatelja.
+        <translation>Kamena jama, rupa, špilja (bez jasno vidljivog ulaza) ili rudničko okno koje može biti opasno za natjecatelja.
 Položaj je težište simbola.
 Najmanja dubina: 0,5 m.
-Veličina na terenu: 4,4 m x 5,0 m.</translation>
+Otisak simbola na terenu: 4,4 m x 5,0 m.</translation>
     </message>
     <message>
         <source>Cave (with a distinct entrance)</source>
@@ -4043,10 +4043,10 @@ Location is the centre of gravity of the symbol, and the symbol should point int
 Minimum depth: 0.5 m.
 Footprint: 4.4 m x 5.0 m.</source>
         <comment>Description of symbol 203.1</comment>
-        <translation type="unfinished">Špilja s jasno vidljivim ulazom koja može biti opasna za natjecatelja.
+        <translation>Špilja s jasno vidljivim ulazom koja može biti opasna za natjecatelja.
 Položaj je težište simbola, a simbol treba biti okrenut prema unutrašnjosti špilje.
 Najmanja dubina: 0,5 m.
-Veličina na terenu: 4,4 m x 5,0 m.</translation>
+Otisak simbola na terenu: 4,4 m x 5,0 m.</translation>
     </message>
     <message>
         <source>Cave (with a distinct entrance) (from ISSOM)</source>
@@ -4059,10 +4059,10 @@ Location is the centre of gravity of the symbol, and the symbol should point int
 Minimum depth: 0.5 m.
 Footprint: 4.4 m x 5.0 m.</source>
         <comment>Description of symbol 203.9</comment>
-        <translation type="unfinished">Špilja s jasno vidljivim ulazom koja može biti opasna za natjecatelja.
+        <translation>Špilja s jasno vidljivim ulazom koja može biti opasna za natjecatelja.
 Položaj je težište simbola, a simbol treba biti okrenut prema unutrašnjosti špilje.
 Najmanja dubina: 0,5 m.
-Veličina na terenu: 4,4 m x 5,0 m.</translation>
+Otisak simbola na terenu: 4,4 m x 5,0 m.</translation>
     </message>
     <message>
         <source>Boulder</source>
@@ -4074,9 +4074,9 @@ Veličina na terenu: 4,4 m x 5,0 m.</translation>
 Every boulder marked on the map shall be immediately identifiable on the ground.
 Footprint: 2.4 m in diameter.</source>
         <comment>Description of symbol 204</comment>
-        <translation type="unfinished">Mali jasno vidljiv kameni blok.
+        <translation>Mali jasno vidljiv kameni blok.
 Svaki kameni blok označen na karti mora se na terenu odmah prepoznati.
-Veličina na terenu: promjer 2,4 m.</translation>
+Otisak simbola na terenu: promjer 2,4 m.</translation>
     </message>
     <message>
         <source>Large boulder</source>
@@ -4087,8 +4087,8 @@ Veličina na terenu: promjer 2,4 m.</translation>
         <source>A particularly large and distinct boulder.
 Footprint: 3.6 m in diameter.</source>
         <comment>Description of symbol 205</comment>
-        <translation type="unfinished">Osobito velik i jasno vidljiv kameni blok.
-Veličina na terenu: promjer 3,6 m.</translation>
+        <translation>Osobito velik i jasno vidljiv kameni blok.
+Otisak simbola na terenu: promjer 3,6 m.</translation>
     </message>
     <message>
         <source>Gigantic boulder or rock pillar</source>
@@ -4116,9 +4116,9 @@ Najmanja površina: 0,75 mm2 (na terenu 12 m²)</translation>
 The boulders in the cluster should be higher than 0.5 m. A boulder cluster must be easily identifiable as a group of boulders. To be able to show the distinction between neighbouring (maximum 8 m apart) boulder clusters with significant difference in boulder size, it is permitted to enlarge this symbol by 20% (edge length 1.44 mm) for some of the boulder clusters.
 Footprint: 4.8 m x 4.0 m</source>
         <comment>Description of symbol 207</comment>
-        <translation type="unfinished">Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno.
+        <translation>Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno.
 Kameni blokovi u grupi trebaju biti viši od 0,5 m. Grupa kamenih blokova mora se lako prepoznati kao skupina kamenih blokova. Kako bi se prikazala razlika između susjednih grupa kamenih blokova (udaljenih najviše 8 m) sa znatno različitom veličinom blokova, dopušteno je za neke grupe povećati ovaj simbol za 20 % (duljina stranice 1,44 mm).
-Veličina na terenu: 4,8 m x 4,0 m</translation>
+Otisak simbola na terenu: 4,8 m x 4,0 m</translation>
     </message>
     <message>
         <source>Boulder cluster, large</source>
@@ -4130,9 +4130,9 @@ Veličina na terenu: 4,8 m x 4,0 m</translation>
 The boulders in the cluster should be higher than 0.5 m. A boulder cluster must be easily identifiable as a group of boulders. To be able to show the distinction between neighbouring (maximum 8 m apart) boulder clusters with significant difference in boulder size, it is permitted to enlarge this symbol by 20% (edge length 1.44 mm) for some of the boulder clusters.
 Footprint: 4.8 m x 4.0 m</source>
         <comment>Description of symbol 207.1</comment>
-        <translation type="unfinished">Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno.
+        <translation>Jasno vidljiva skupina kamenih blokova toliko zbijenih da se ne mogu označiti pojedinačno.
 Kameni blokovi u grupi trebaju biti viši od 0,5 m. Grupa kamenih blokova mora se lako prepoznati kao skupina kamenih blokova. Kako bi se prikazala razlika između susjednih grupa kamenih blokova (udaljenih najviše 8 m) sa znatno različitom veličinom blokova, dopušteno je za neke grupe povećati ovaj simbol za 20 % (duljina stranice 1,44 mm).
-Veličina na terenu: 4,8 m x 4,0 m</translation>
+Otisak simbola na terenu: 4,8 m x 4,0 m</translation>
     </message>
     <message>
         <source>Boulder field</source>
@@ -4200,8 +4200,8 @@ Kako bi se prikazale očite visinske razlike unutar područja kamenih blokova, d
 The dots shall be randomly distributed with density according to the amount of rock but not interfere with the representation of important terrain features or objects. A minimum of three dots shall be used. To avoid confusion with symbol Distinct vegetation boundary (416), the dots shall not be arranged to form a line.
 Density: Minimum 3 dots.</source>
         <comment>Description of symbol 210</comment>
-        <translation type="unfinished">Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
-Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.
+        <translation>Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
+Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.
 Gustoća: najmanje 3 točke.</translation>
     </message>
     <message>
@@ -4214,8 +4214,8 @@ Gustoća: najmanje 3 točke.</translation>
 The dots shall be randomly distributed with density according to the amount of rock but not interfere with the representation of important terrain features or objects. A minimum of three dots shall be used. To avoid confusion with symbol Distinct vegetation boundary (416), the dots shall not be arranged to form a line.
 Density: Minimum 3 dots.</source>
         <comment>Description of symbol 210.1</comment>
-        <translation type="unfinished">Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
-Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.
+        <translation>Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
+Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.
 Gustoća: najmanje 3 točke.</translation>
     </message>
     <message>
@@ -4228,8 +4228,8 @@ Gustoća: najmanje 3 točke.</translation>
 The dots shall be randomly distributed with density according to the amount of rock but not interfere with the representation of important terrain features or objects. A minimum of three dots shall be used. To avoid confusion with symbol Distinct vegetation boundary (416), the dots shall not be arranged to form a line.
 Density: Minimum 3 dots.</source>
         <comment>Description of symbol 210.2</comment>
-        <translation type="unfinished">Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
-Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.
+        <translation>Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
+Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.
 Gustoća: najmanje 3 točke.</translation>
     </message>
     <message>
@@ -4242,14 +4242,14 @@ Gustoća: najmanje 3 točke.</translation>
 The dots shall be randomly distributed with density according to the amount of rock but not interfere with the representation of important terrain features or objects. A minimum of three dots shall be used. To avoid confusion with symbol Distinct vegetation boundary (416), the dots shall not be arranged to form a line.
 Density: Minimum 3 dots.</source>
         <comment>Description of symbol 210.3</comment>
-        <translation type="unfinished">Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
-Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke se ne smiju poredati u liniju.
+        <translation>Područje kamenitog ili stjenovitog tla koje smanjuje prohodnost.
+Točke se raspoređuju nasumično, gustoćom koja odgovara količini kamenja, ali tako da ne ometaju prikaz važnih oblika i objekata na terenu. Moraju se koristiti najmanje tri točke. Kako se ne bi zamijenile sa simbolom Jasna granica vegetacije (416), točke ne bi trebalo poredati u liniju.
 Gustoća: najmanje 3 točke.</translation>
     </message>
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 213</comment>
-        <translation>Otvoreno pjeskovito tlo</translation>
+        <translation>Otvoreno pjeskovito zemljište</translation>
     </message>
     <message>
         <source>An area of sandy ground or soft gravel with no vegetation which reduces runnability.
@@ -4267,7 +4267,7 @@ Najmanja površina: 1 mm² (na terenu 16 m²).</translation>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation type="unfinished">Stijena</translation>
+        <translation>Kamena ploča</translation>
     </message>
     <message>
         <source>An area of runnable rock without earth or vegetation.
@@ -4406,9 +4406,9 @@ Najmanja površina (iznutra): 0,5 mm² (na terenu 8 m²)</translation>
 Location is the centre of gravity of the symbol.
 Footprint: 4.4 m x 5.0 m.</source>
         <comment>Description of symbol 303</comment>
-        <translation type="unfinished">Rupa ispunjena vodom ili vodena površina premala da bi se prikazala u mjerilu.
+        <translation>Rupa ispunjena vodom ili vodena površina premala da bi se prikazala u mjerilu.
 Položaj je težište simbola.
-Veličina na terenu: 4,4 m x 5,0 m.</translation>
+Otisak simbola na terenu: 4,4 m x 5,0 m.</translation>
     </message>
     <message>
         <source> Small crossable watercourse</source>
@@ -4431,8 +4431,8 @@ Najmanja duljina: 1 mm (na terenu 4 m)</translation>
         <source>A natural or man-made minor watercourse which may contain water only intermittently.
 Minimum length (isolated): two dashes (4.11 mm - footprint 16.5 m)</source>
         <comment>Description of symbol 306</comment>
-        <translation type="unfinished">Prirodni ili umjetni manji vodeni tok u kojem voda može teći samo povremeno.
-Najmanja duljina (samostalno): dvije crtice (4,11 mm – na terenu 16,5 m)</translation>
+        <translation>Prirodni ili umjetni manji vodeni tok u kojem voda može teći samo povremeno.
+Najmanja duljina samostalnog simbola: dvije crtice (4,11 mm – na terenu 16,5 m)</translation>
     </message>
     <message>
         <source>Uncrossable marsh</source>
@@ -4513,7 +4513,7 @@ Najmanja širina: 2 linije.</translation>
         <source>A marsh or trickle of water which is too narrow to be shown with symbol Marsh (310).
 Minimum size (isolated): two dots (1 mm - footprint 4 m).</source>
         <comment>Description of symbol 309</comment>
-        <translation type="unfinished">Močvara ili tanak mlaz vode preuzak da bi se prikazao simbolom Močvara (310).
+        <translation>Močvara ili uski tok vode preuzak da bi se prikazao simbolom Močvara (310).
 Najmanja veličina (samostalno): dvije točke (1 mm – na terenu 4 m).</translation>
     </message>
     <message>
@@ -4545,9 +4545,9 @@ Najmanje tri plave linije moraju biti jasno vidljive.</translation>
 Minimum height: 0.5 m.
 Footprint: 3.6 m x 3.6 m.</source>
         <comment>Description of symbol 311</comment>
-        <translation type="unfinished">Mala fontana ili bunar promjera najmanje 1 m.
+        <translation>Mala fontana ili bunar promjera najmanje 1 m.
 Najmanja visina: 0,5 m.
-Veličina na terenu: 3,6 m x 3,6 m.</translation>
+Otisak simbola na terenu: 3,6 m x 3,6 m.</translation>
     </message>
     <message>
         <source>Spring</source>
@@ -4559,23 +4559,23 @@ Veličina na terenu: 3,6 m x 3,6 m.</translation>
 The symbol is orientated to open downstream.
 Footprint: 4.8 m x 2.4 m.</source>
         <comment>Description of symbol 312</comment>
-        <translation type="unfinished">Izvor vode s jasno vidljivim otjecanjem.
+        <translation>Izvor vode s jasno vidljivim otjecanjem.
 Simbol je usmjeren tako da se otvara nizvodno.
-Veličina na terenu: 4,8 m x 2,4 m.</translation>
+Otisak simbola na terenu: 4,8 m x 2,4 m.</translation>
     </message>
     <message>
         <source>Prominent water feature</source>
         <comment>Name of symbol 313</comment>
-        <translation type="unfinished">Istaknuti vodeni detalj</translation>
+        <translation>Istaknuti vodeni detalj</translation>
     </message>
     <message>
         <source>A small water feature which is significant or prominent.
 The definition of the symbol must be given on the map.
 Footprint: 4.8 m in diameter.</source>
         <comment>Description of symbol 313</comment>
-        <translation type="unfinished">Mali vodeni objekt koji je značajan ili istaknut.
+        <translation>Mali vodeni detalj koji je značajan ili istaknut.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: promjer 4,8 m.</translation>
+Otisak simbola na terenu: promjer 4,8 m.</translation>
     </message>
     <message>
         <source>Open land</source>
@@ -4587,14 +4587,14 @@ Veličina na terenu: promjer 4,8 m.</translation>
 Minimum width: 0.3 mm.
 Minimum area: 0.5 mm² (footprint 8 m²).</source>
         <comment>Description of symbol 401</comment>
-        <translation type="unfinished">Područje obrađenog zemljišta, travnjaka, polja, livade, pašnjaka, malča od kore i sl. bez drveća, vrlo dobro prohodno.
+        <translation>Površina bez stabala, primjerice obrađeno zemljište, travnjak, polje, livada, travnata površina ili površina prekrivena malčem od kore, koja omogućuje vrlo dobro trčanje.
 Najmanja širina: 0,3 mm.
 Najmanja površina: 0,5 mm² (na terenu 8 m²).</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>An area of meadows with scattered trees or bushes, with grass or similar ground cover offering very good runnability.
@@ -4603,8 +4603,8 @@ Minimum width: 2.2 mm
 Minimum area: 6.25 mm² (footprint 100 m²)
 Smaller areas must be left out, exaggerated or shown using the symbol Open land (401).</source>
         <comment>Description of symbol 402</comment>
-        <translation type="unfinished">Područje livada s raštrkanim drvećem ili grmljem, s travom ili sličnim pokrovom tla, vrlo dobro prohodno.
-Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Mogu se dodati simboli Istaknuto veliko drvo (417) i Istaknuti grm ili malo drvo (418).
+        <translation>Područje livada s raštrkanim drvećem ili grmljem, s travom ili sličnim pokrovom tla, vrlo dobro prohodno.
+Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Mogu se dodati simboli Istaknuto veliko stablo (417) i Istaknuti grm ili malo stablo (418).
 Najmanja širina: 2,2 mm
 Najmanja površina: 6,25 mm² (na terenu 100 m²)
 Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno zemljište (401).</translation>
@@ -4612,7 +4612,7 @@ Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno z
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402.1</comment>
-        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>An area of meadows with scattered trees or bushes, with grass or similar ground cover offering very good runnability.
@@ -4621,8 +4621,8 @@ Minimum width: 2.2 mm
 Minimum area: 6.25 mm² (footprint 100 m²)
 Smaller areas must be left out, exaggerated or shown using the symbol Open land (401).</source>
         <comment>Description of symbol 402.1</comment>
-        <translation type="unfinished">Područje livada s raštrkanim drvećem ili grmljem, s travom ili sličnim pokrovom tla, vrlo dobro prohodno.
-Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Mogu se dodati simboli Istaknuto veliko drvo (417) i Istaknuti grm ili malo drvo (418).
+        <translation>Područje livada s raštrkanim drvećem ili grmljem, s travom ili sličnim pokrovom tla, vrlo dobro prohodno.
+Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši). Mogu se dodati simboli Istaknuto veliko stablo (417) i Istaknuti grm ili malo stablo (418).
 Najmanja širina: 2,2 mm
 Najmanja površina: 6,25 mm² (na terenu 100 m²)
 Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno zemljište (401).</translation>
@@ -4644,7 +4644,7 @@ Najmanja površina: 1 mm² (na terenu 16 m²).</translation>
     <message>
         <source>Rough open land with scattered trees</source>
         <comment>Name of symbol 404</comment>
-        <translation type="unfinished">Grubo otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Grubo otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>An area of rough open land with scattered trees or bushes. The dots may be white (scattered trees) or green (scattered bushes / thickets).
@@ -4653,8 +4653,8 @@ Minimum width: 2.5 mm.
 Minimum area: 6.25 mm² (footprint 100 m²)
 Smaller areas must be left out, exaggerated or shown using either the symbol Rough open land (403) or Forest (405).</source>
         <comment>Description of symbol 404</comment>
-        <translation type="unfinished">Područje grubog otvorenog zemljišta s raštrkanim drvećem ili grmljem. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši).
-Mogu se dodati simboli Istaknuto veliko drvo (417) i Istaknuti grm ili malo drvo (418). Samo se inačica s bijelim točkama može kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
+        <translation>Područje grubog otvorenog zemljišta s raštrkanim drvećem ili grmljem. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši).
+Mogu se dodati simboli Istaknuto veliko stablo (417) i Istaknuti grm ili malo stablo (418). Samo se inačica s bijelim točkama može kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
 Najmanja širina: 2,5 mm.
 Najmanja površina: 6,25 mm² (na terenu 100 m²)
 Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Grubo otvoreno zemljište (403) ili Šuma (405).</translation>
@@ -4662,7 +4662,7 @@ Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Grubo otvo
     <message>
         <source>Rough open land with scattered trees</source>
         <comment>Name of symbol 404.1</comment>
-        <translation type="unfinished">Grubo otvoreno zemljište s raštrkanim drvećem</translation>
+        <translation>Grubo otvoreno zemljište s raštrkanim stablima</translation>
     </message>
     <message>
         <source>An area of rough open land with scattered trees or bushes. The dots may be white (scattered trees) or green (scattered bushes / thickets).
@@ -4671,8 +4671,8 @@ Minimum width: 2.5 mm.
 Minimum area: 6.25 mm² (footprint 100 m²)
 Smaller areas must be left out, exaggerated or shown using either the symbol Rough open land (403) or Forest (405).</source>
         <comment>Description of symbol 404.1</comment>
-        <translation type="unfinished">Područje grubog otvorenog zemljišta s raštrkanim drvećem ili grmljem. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši).
-Mogu se dodati simboli Istaknuto veliko drvo (417) i Istaknuti grm ili malo drvo (418). Samo se inačica s bijelim točkama može kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
+        <translation>Područje grubog otvorenog zemljišta s raštrkanim drvećem ili grmljem. Točke mogu biti bijele (raštrkano drveće) ili zelene (raštrkano grmlje / gustiši).
+Mogu se dodati simboli Istaknuto veliko stablo (417) i Istaknuti grm ili malo stablo (418). Samo se inačica s bijelim točkama može kombinirati sa simbolom Vegetacija: sporo trčanje, dobra vidljivost (407) ili Vegetacija: hodanje, dobra vidljivost (409) kako bi se prikazala smanjena prohodnost.
 Najmanja širina: 2,5 mm.
 Najmanja površina: 6,25 mm² (na terenu 100 m²)
 Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Grubo otvoreno zemljište (403) ili Šuma (405).</translation>
@@ -4882,10 +4882,10 @@ The dot lines may be orientated to show the direction of planting. At least four
 Minimum width: 2 mm.
 Minimum area: 4 mm² (64 m²)</source>
         <comment>Description of symbol 413</comment>
-        <translation type="unfinished">Zemljište zasađeno voćkama ili grmljem, obično u pravilnom rasporedu.
+        <translation>Zemljište zasađeno voćkama ili grmljem, obično u pravilnom rasporedu.
 Nizovi točaka mogu biti usmjereni tako da prikazuju smjer sadnje. Najmanje četiri točke moraju biti jasno vidljive. Mora se kombinirati sa simbolom Otvoreno zemljište (401) ili Grubo otvoreno zemljište (403).
 Najmanja širina: 2 mm.
-Najmanja površina: 4 mm² (64 m²)</translation>
+Najmanja površina: 4 mm² (na terenu 64 m²)</translation>
     </message>
     <message>
         <source>Orchard, rough open land</source>
@@ -4956,32 +4956,32 @@ Najmanja duljina: 1 mm (na terenu 4 m).</translation>
         <source>A distinct forest edge or very distinct vegetation boundary within the forest. For indistinct boundaries, the area edges are shown only by the change in colour and / or dot screen.
 Minimum length (isolated): five dots (2,65 mm - footprint 10,6 m)</source>
         <comment>Description of symbol 416</comment>
-        <translation type="unfinished">Jasno vidljiv rub šume ili vrlo jasno vidljiva granica vegetacije unutar šume. Kod nejasnih granica rubovi područja prikazuju se samo promjenom boje i/ili točkastog rastera.
-Najmanja duljina (samostalno): pet točaka (2,65 mm – na terenu 10,6 m)</translation>
+        <translation>Jasno vidljiv rub šume ili vrlo jasno vidljiva granica vegetacije unutar šume. Kod nejasnih granica rubovi područja prikazuju se samo promjenom boje i/ili točkastog rastera.
+Najmanja duljina samostalnog simbola: pet točaka (2,65 mm – na terenu 10,6 m)</translation>
     </message>
     <message>
         <source>Prominent large tree</source>
         <comment>Name of symbol 417</comment>
-        <translation type="unfinished">Istaknuto veliko drvo</translation>
+        <translation>Istaknuto veliko stablo</translation>
     </message>
     <message>
         <source>A prominent large single tree.
 Footprint: 4 m in diameter (OM 4.8 m).</source>
         <comment>Description of symbol 417</comment>
-        <translation type="unfinished">Istaknuto veliko pojedinačno drvo.
-Veličina na terenu: promjer 4 m (OM 4,8 m).</translation>
+        <translation>Istaknuto veliko pojedinačno stablo.
+Otisak simbola na terenu: promjer 4 m (OM 4,8 m).</translation>
     </message>
     <message>
         <source>Prominent bush or small tree</source>
         <comment>Name of symbol 418</comment>
-        <translation type="unfinished">Istaknuti grm ili malo drvo</translation>
+        <translation>Istaknuti grm ili malo stablo</translation>
     </message>
     <message>
         <source>A prominent bush or a small single tree.
 Footprint: 3.2 m in diameter.</source>
         <comment>Description of symbol 418</comment>
-        <translation type="unfinished">Istaknuti grm ili malo pojedinačno drvo.
-Veličina na terenu: promjer 3,2 m.</translation>
+        <translation>Istaknuti grm ili malo pojedinačno stablo.
+Otisak simbola na terenu: promjer 3,2 m.</translation>
     </message>
     <message>
         <source>Prominent vegetation feature</source>
@@ -4993,9 +4993,9 @@ Veličina na terenu: promjer 3,2 m.</translation>
 The definition of the symbol must be given on the map.
 Footprint: 4.8 m x 4.8 m (OM 7.1 m x 7.1 m).</source>
         <comment>Description of symbol 419</comment>
-        <translation type="unfinished">Vegetacijski objekt koji je značajan ili istaknut.
+        <translation>Vegetacijsko obilježje koje je značajno ili se jasno ističe.
 Značenje simbola mora biti navedeno na karti.
-Veličina na terenu: 4,8 m x 4,8 m (OM 7,1 m x 7,1 m).</translation>
+Otisak simbola na terenu: 4,8 m x 4,8 m (OM 7,1 m x 7,1 m).</translation>
     </message>
     <message>
         <source>Paved area, light traffic, with border</source>
@@ -5007,9 +5007,9 @@ Veličina na terenu: 4,8 m x 4,8 m (OM 7,1 m x 7,1 m).</translation>
 Distinct differences within the paved area can be represented with the symbol Step or edge of paved area (501.1), if they serve navigation. The black border line can be omitted where it is logical (e.g. indistinct / gradual gravel-to-grass transitions).
 Differences in the brown colour shall be used to show differences in the traffic of vehicles or pedestrians.</source>
         <comment>Description of symbol 501</comment>
-        <translation type="unfinished">Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
+        <translation>Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
 Jasne razlike unutar popločene površine mogu se prikazati simbolom Stepenica ili rub popločene površine (501.1) ako pomažu orijentaciji. Crna rubna linija može se izostaviti ondje gdje je to logično (npr. kod nejasnih / postupnih prijelaza iz šljunka u travu).
-Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješaka.</translation>
+Različite nijanse smeđe boje prikazuju različit intenzitet kolnog ili pješačkog prometa.</translation>
     </message>
     <message>
         <source>Paved area, light traffic</source>
@@ -5021,9 +5021,9 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
 Distinct differences within the paved area can be represented with the symbol Step or edge of paved area (501.1), if they serve navigation. The black border line can be omitted where it is logical (e.g. indistinct / gradual gravel-to-grass transitions).
 Differences in the brown colour shall be used to show differences in the traffic of vehicles or pedestrians.</source>
         <comment>Description of symbol 501.5</comment>
-        <translation type="unfinished">Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
+        <translation>Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
 Jasne razlike unutar popločene površine mogu se prikazati simbolom Stepenica ili rub popločene površine (501.1) ako pomažu orijentaciji. Crna rubna linija može se izostaviti ondje gdje je to logično (npr. kod nejasnih / postupnih prijelaza iz šljunka u travu).
-Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješaka.</translation>
+Različite nijanse smeđe boje prikazuju različit intenzitet kolnog ili pješačkog prometa.</translation>
     </message>
     <message>
         <source> Paved area in multilevel structures, light traffic</source>
@@ -5038,7 +5038,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area with scattered trees</source>
         <comment>Name of symbol 501.3</comment>
-        <translation type="unfinished">Popločena površina s raštrkanim drvećem</translation>
+        <translation>Popločena površina s raštrkanim stablima</translation>
     </message>
     <message>
         <source>Area with scattered trees or bushes in a paved area.</source>
@@ -5060,7 +5060,7 @@ Rubovi unutar popločenih površina uglavnom se ne prikazuju, osim ako pomažu o
     <message>
         <source>Paved area, light traffic, footprint: 1.4 m</source>
         <comment>Name of symbol 501.6</comment>
-        <translation type="unfinished">Popločena površina, slab promet, širina: 1,4 m</translation>
+        <translation>Popločena površina, slab promet, otisak na terenu: 1,4 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5074,7 +5074,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, light traffic, footprint: 2 m</source>
         <comment>Name of symbol 501.7</comment>
-        <translation type="unfinished">Popločena površina, slab promet, širina: 2 m</translation>
+        <translation>Popločena površina, slab promet, otisak na terenu: 2 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5088,7 +5088,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, light traffic, footprint: 3 m</source>
         <comment>Name of symbol 501.8</comment>
-        <translation type="unfinished">Popločena površina, slab promet, širina: 3 m</translation>
+        <translation>Popločena površina, slab promet, otisak na terenu: 3 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5102,7 +5102,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, light traffic, footprint: 4 m</source>
         <comment>Name of symbol 501.9</comment>
-        <translation type="unfinished">Popločena površina, slab promet, širina: 4 m</translation>
+        <translation>Popločena površina, slab promet, otisak na terenu: 4 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5123,9 +5123,9 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
 Distinct differences within the paved area can be represented with the symbol Step or edge of paved area (501.1), if they serve navigation. The black border line can be omitted where it is logical (e.g. indistinct / gradual gravel-to-grass transitions).
 Differences in the brown colour shall be used to show differences in the traffic of vehicles or pedestrians.</source>
         <comment>Description of symbol 501.10</comment>
-        <translation type="unfinished">Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
+        <translation>Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
 Jasne razlike unutar popločene površine mogu se prikazati simbolom Stepenica ili rub popločene površine (501.1) ako pomažu orijentaciji. Crna rubna linija može se izostaviti ondje gdje je to logično (npr. kod nejasnih / postupnih prijelaza iz šljunka u travu).
-Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješaka.</translation>
+Različite nijanse smeđe boje prikazuju različit intenzitet kolnog ili pješačkog prometa.</translation>
     </message>
     <message>
         <source>Paved area, heavy traffic</source>
@@ -5137,9 +5137,9 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
 Distinct differences within the paved area can be represented with the symbol Step or edge of paved area (501.1), if they serve navigation. The black border line can be omitted where it is logical (e.g. indistinct / gradual gravel-to-grass transitions).
 Differences in the brown colour shall be used to show differences in the traffic of vehicles or pedestrians.</source>
         <comment>Description of symbol 501.11</comment>
-        <translation type="unfinished">Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
+        <translation>Popločena površina je područje s tvrdom podlogom kao što su asfalt, tvrdi šljunak, pločice, beton i slično. Treba je omeđiti simbolom Stepenica ili rub popločene površine (501.1).
 Jasne razlike unutar popločene površine mogu se prikazati simbolom Stepenica ili rub popločene površine (501.1) ako pomažu orijentaciji. Crna rubna linija može se izostaviti ondje gdje je to logično (npr. kod nejasnih / postupnih prijelaza iz šljunka u travu).
-Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješaka.</translation>
+Različite nijanse smeđe boje prikazuju različit intenzitet kolnog ili pješačkog prometa.</translation>
     </message>
     <message>
         <source> Paved area in multilevel structures, heavy traffic</source>
@@ -5154,7 +5154,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, heavy traffic, footprint: 1.4 m</source>
         <comment>Name of symbol 501.16</comment>
-        <translation type="unfinished">Popločena površina, jak promet, širina: 1,4 m</translation>
+        <translation>Popločena površina, jak promet, otisak na terenu: 1,4 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5168,7 +5168,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, heavy traffic, footprint: 2 m</source>
         <comment>Name of symbol 501.17</comment>
-        <translation type="unfinished">Popločena površina, jak promet, širina: 2 m</translation>
+        <translation>Popločena površina, jak promet, otisak na terenu: 2 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5182,7 +5182,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, heavy traffic, footprint: 3 m</source>
         <comment>Name of symbol 501.18</comment>
-        <translation type="unfinished">Popločena površina, jak promet, širina: 3 m</translation>
+        <translation>Popločena površina, jak promet, otisak na terenu: 3 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5196,7 +5196,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Paved area, heavy traffic, footprint: 4 m</source>
         <comment>Name of symbol 501.19</comment>
-        <translation type="unfinished">Popločena površina, jak promet, širina: 4 m</translation>
+        <translation>Popločena površina, jak promet, otisak na terenu: 4 m</translation>
     </message>
     <message>
         <source>A paved area is an area with a firm surface such as asphalt, hard gravel, tiles, concrete or the like. It should be bordered (or framed) by the symbol Step or edge of paved area (501.1).
@@ -5210,7 +5210,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Unpaved footpath or track, footprint: 1.4 m</source>
         <comment>Name of symbol 505.1</comment>
-        <translation type="unfinished">Nepopločeni pješački ili kolni put, širina: 1,4 m</translation>
+        <translation>Nepopločeni pješački ili kolni put, otisak na terenu: 1,4 m</translation>
     </message>
     <message>
         <source>An unpaved footpath or rough vehicle track is a way for passing mainly by foot, without a smooth, hard surface.</source>
@@ -5220,7 +5220,7 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
     <message>
         <source>Unpaved footpath or track, footprint: 2 m</source>
         <comment>Name of symbol 505.2</comment>
-        <translation type="unfinished">Nepopločeni pješački ili kolni put, širina: 2 m</translation>
+        <translation>Nepopločeni pješački ili kolni put, otisak na terenu: 2 m</translation>
     </message>
     <message>
         <source>An unpaved footpath or rough vehicle track is a way for passing mainly by foot, without a smooth, hard surface.</source>
@@ -5236,8 +5236,8 @@ Razlike u smeđoj boji koriste se za prikaz razlika u prometu vozila ili pješak
         <source>A small unpaved footpath or track.
 Minimum length (isolated): two dashes (3.4 mm - footprint 13.6 m).</source>
         <comment>Description of symbol 506</comment>
-        <translation type="unfinished">Nepopločeni puteljak.
-Najmanja duljina (samostalno): dvije crtice (3,4 mm – na terenu 13,6 m).</translation>
+        <translation>Nepopločeni puteljak.
+Najmanja duljina samostalnog simbola: dvije crtice (3,4 mm – na terenu 13,6 m).</translation>
     </message>
     <message>
         <source>Less distinct small path</source>
@@ -5273,9 +5273,9 @@ Najmanja duljina: dvije crtice (9,75 mm – na terenu 39 m).</translation>
 If it is forbidden to cross or run along the railroad, the forbidden area around the railway shall be represented with symbol Area that shall not be entered (520).
 Minimum length (isolated): two dashes (4 mm - footprint 16 m).</source>
         <comment>Description of symbol 509.1</comment>
-        <translation type="unfinished">Željeznička pruga je trajna trasa s položenim tračnicama po kojima se mogu kretati lokomotive, putnički ili teretni vagoni.
+        <translation>Željeznička pruga je trajna trasa s položenim tračnicama po kojima se mogu kretati lokomotive, putnički ili teretni vagoni.
 Ako je zabranjeno prijeći prugu ili trčati uz nju, zabranjeno područje oko pruge prikazuje se simbolom Područje u koje je zabranjen ulaz (520).
-Najmanja duljina (samostalno): dvije crtice (4 mm – na terenu 16 m).</translation>
+Najmanja duljina samostalnog simbola: dvije crtice (4 mm – na terenu 16 m).</translation>
     </message>
     <message>
         <source>Tramway</source>
@@ -5292,7 +5292,7 @@ Tramvajske pruge uglavnom se ne prikazuju. Ipak, ako pomažu orijentaciji, mogu 
     <message>
         <source>Power line, cableway or skilift</source>
         <comment>Name of symbol 510</comment>
-        <translation type="unfinished">Dalekovod, žičara ili ski-lift</translation>
+        <translation>Dalekovod, žičara ili skijaška vučnica</translation>
     </message>
     <message>
         <source>Power line, cableway or skilift.
@@ -5383,9 +5383,9 @@ Ako se pothodnici, tuneli i sl. koriste na natjecanju, moraju se istaknuti simbo
 If such a wall is higher than 1.5 m, it shall be represented with the symbol Impassable wall (515). Wide walls shall be drawn in plan shape using a ground symbol delineated by the passable wall symbol. It should be dotted if possible (minimum length around the dot 0.4 mm each side).
 Minimum length (isolated): 1.4 mm (footprint 5.6 m).</source>
         <comment>Description of symbol 513.1</comment>
-        <translation type="unfinished">Prelazni zid je građevina od kamena, opeke, betona i sl. preko koje se može prijeći.
+        <translation>Prelazni zid je građevina od kamena, opeke, betona i sl. preko koje se može prijeći.
 Ako je takav zid viši od 1,5 m, prikazuje se simbolom Neprelazni zid (515). Široki zidovi crtaju se tlocrtnim oblikom pomoću površinskog simbola omeđenog simbolom prelaznog zida. Ako je moguće, treba ga označiti točkom (najmanja duljina oko točke 0,4 mm sa svake strane).
-Najmanja duljina (samostalno): 1,4 mm (na terenu 5,6 m).</translation>
+Najmanja duljina samostalnog simbola: 1,4 mm (na terenu 5,6 m).</translation>
     </message>
     <message>
         <source>Passable retained wall</source>
@@ -5397,9 +5397,9 @@ Najmanja duljina (samostalno): 1,4 mm (na terenu 5,6 m).</translation>
 Height is 0.6 - 1.5 m. If lower, use symbol Step or edge of paved area (501.1).
 Minimum length (isolated): 2.4 mm (footprint 9.6 m).</source>
         <comment>Description of symbol 513.2</comment>
-        <translation type="unfinished">Prelazni zid koji je vidljiv samo s jedne strane. Polutočka mora biti okrenuta prema nižoj razini.
+        <translation>Prelazni zid koji je vidljiv samo s jedne strane. Polutočka mora biti okrenuta prema nižoj razini.
 Visina je 0,6 – 1,5 m. Ako je niži, koristite simbol Stepenica ili rub popločene površine (501.1).
-Najmanja duljina (samostalno): 2,4 mm (na terenu 9,6 m).</translation>
+Najmanja duljina samostalnog simbola: 2,4 mm (na terenu 9,6 m).</translation>
     </message>
     <message>
         <source>Impassable wall</source>
@@ -5410,7 +5410,7 @@ Najmanja duljina (samostalno): 2,4 mm (na terenu 9,6 m).</translation>
         <source>An impassable or uncrossable wall or retaining wall is a wall, which fulfil the function of an enclosure or solid barrier. It shall not be crossed.
 Very wide impassable walls shall be drawn in plan shape and represented with the symbol Building (521).</source>
         <comment>Description of symbol 515</comment>
-        <translation type="unfinished">Neprolazni ili neprelazni zid ili potporni zid je zid koji služi kao ograđenje ili čvrsta prepreka. Ne smije se prelaziti.
+        <translation>Neprelazni zid, uključujući potporni zid, služi kao ograda ili čvrsta prepreka. Ne smije se prelaziti.
 Vrlo široki neprelazni zidovi crtaju se tlocrtnim oblikom i prikazuju simbolom Građevina (521).</translation>
     </message>
     <message>
@@ -5423,9 +5423,9 @@ Vrlo široki neprelazni zidovi crtaju se tlocrtnim oblikom i prikazuju simbolom 
 If a fence or railing is dangerous or very difficult to cross, it shall be represented with the symbol Impassable fence or railing (518).
 Minimum length (isolated): 2.2 mm (footprint 8.8 m).</source>
         <comment>Description of symbol 516</comment>
-        <translation type="unfinished">Prelazna ograda je prepreka koja ograđuje ili omeđuje polje, dvorište i sl., obično od stupova i žice ili drva. Služi za sprječavanje ulaska, ograđivanje ili označavanje granice. Rukohvat je prepreka slična ogradi od jedne ili više vodoravnih prečki na razmaknutim uspravnim stupovima, kroz koju se obično može provući.
+        <translation>Prelazna ograda je prepreka koja ograđuje ili omeđuje polje, dvorište i sl., obično od stupova i žice ili drva. Služi za sprječavanje ulaska, ograđivanje ili označavanje granice. Rukohvat je prepreka slična ogradi od jedne ili više vodoravnih prečki na razmaknutim uspravnim stupovima, kroz koju se obično može provući.
 Ako je ograda ili rukohvat opasan ili ga je vrlo teško prijeći, prikazuje se simbolom Neprelazna ograda ili rukohvat (518).
-Najmanja duljina (samostalno): 2,2 mm (na terenu 8,8 m).</translation>
+Najmanja duljina samostalnog simbola: 2,2 mm (na terenu 8,8 m).</translation>
     </message>
     <message>
         <source>Impassable fence or railing</source>
@@ -5437,9 +5437,9 @@ Najmanja duljina (samostalno): 2,2 mm (na terenu 8,8 m).</translation>
 If the length is shorter than 3 mm, it must be presented with the symbol Impassable wall (515).
 Minimum length (isolated): 3 mm (footprint 12 m).</source>
         <comment>Description of symbol 518</comment>
-        <translation type="unfinished">Neprelazna ograda ili rukohvat ne smije se prelaziti.
+        <translation>Neprelazna ograda ili rukohvat ne smije se prelaziti.
 Ako je duljina kraća od 3 mm, mora se prikazati simbolom Neprelazni zid (515).
-Najmanja duljina (samostalno): 3 mm (na terenu 12 m).</translation>
+Najmanja duljina samostalnog simbola: 3 mm (na terenu 12 m).</translation>
     </message>
     <message>
         <source>Crossing point (optional)</source>
@@ -5466,9 +5466,9 @@ The area shall always be delineated by a boundary line (at least 0.1 mm in width
 Minimum width: 0.25 mm (footprint 1 m).
 Minimum area: 0.25 mm² (footprint 4 m²).</source>
         <comment>Description of symbol 520</comment>
-        <translation type="unfinished">Područje u koje je zabranjen ulaz, npr. privatno područje, cvjetna gredica, područje željezničke pruge i sl.
-Na tom se području ne prikazuju nikakvi objekti osim vrlo istaknutih, kao što su željezničke pruge, velike građevine ili vrlo velika stabla. Ulazi cesta moraju biti jasno prikazani.
-&lt;b&gt;Područja u koja je zabranjen ulaz, a koja su potpuno zatvorena unutar građevina, kartiraju se kao dio građevine.&lt;/b&gt;
+        <translation>Područje u koje je zabranjen ulaz, npr. privatno područje, cvjetna gredica, područje željezničke pruge i sl.
+Na tom se području ne prikazuju nikakvi objekti osim vrlo istaknutih, kao što su željezničke pruge, velike zgrade ili vrlo velika stabla. Ulazi cesta moraju biti jasno prikazani.
+&lt;b&gt;Područja u koja je zabranjen ulaz, a koja su potpuno obuhvaćena zgradama, kartiraju se kao dio zgrade.&lt;/b&gt;
 Područje uvijek mora biti omeđeno graničnom linijom (širine najmanje 0,1 mm).
 Najmanja širina: 0,25 mm (na terenu 1 m).
 Najmanja površina: 0,25 mm² (na terenu 4 m²).</translation>
@@ -5505,9 +5505,9 @@ Buildings within symbol Area that shall not be entered (520) may just be represe
 Minimum width: 0.5 mm.
 Minimum area: 0.25 mm² (footprint 4 m²).</source>
         <comment>Description of symbol 521</comment>
-        <translation type="unfinished">Građevina je razmjerno trajna konstrukcija s krovom.
-Građevine unutar simbola Područje u koje je zabranjen ulaz (520) mogu se prikazati pojednostavljeno. Područja potpuno zatvorena unutar građevine kartiraju se kao dio građevine. U građevinu se ne smije ulaziti.
-&lt;b&gt;Najmanji razmak između građevina i drugih neprelaznih objekata mora biti 0,40 mm. Granice između građevina koje se dodiruju ne prikazuju se.&lt;/b&gt;
+        <translation>Građevina je razmjerno trajna konstrukcija s krovom.
+Zgrade unutar simbola Područje u koje je zabranjen ulaz (520) mogu se prikazati pojednostavljeno. Područja potpuno zatvorena unutar zgrade kartiraju se kao dio zgrade. U zgradu se ne smije ulaziti.
+&lt;b&gt;Najmanji razmak između zgrada i drugih neprelaznih objekata mora biti 0,40 mm. Granice između zgrada koje se dodiruju ne prikazuju se.&lt;/b&gt;
 Najmanja širina: 0,5 mm.
 Najmanja površina: 0,25 mm² (na terenu 4 m²).</translation>
     </message>
