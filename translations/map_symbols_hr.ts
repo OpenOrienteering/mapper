@@ -627,7 +627,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Klipa</translation>
+        <translation>Stjenoviti odron</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -645,7 +645,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Klipa, najmanje veličine</translation>
+        <translation>Stjenoviti odron, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -663,7 +663,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Klipa, s oznakama</translation>
+        <translation>Stjenoviti odron, sa zupcima</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -681,7 +681,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Klipa, s oznakama, najmanje veličine</translation>
+        <translation>Stjenoviti odron, sa zupcima, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -699,7 +699,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
+        <translation>Stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -727,7 +727,7 @@ Veličina na terenu: 10,5 m x 12 m.</translation>
     <message>
         <source>Cave or rocky pit (with a distinct entrance)</source>
         <comment>Name of symbol 203.2</comment>
-        <translation>Špilja ili jama u stijeni (s pravim ulazom)</translation>
+        <translation>Špilja ili kamena jama (s jasno vidljivim ulazom)</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts with a distinct entrance which may constitute a danger to the competitor. Minimum depth: 1 m.
@@ -1179,7 +1179,7 @@ Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
@@ -1381,7 +1381,7 @@ Veličina na terenu: 13,5 m x 13,5 m.</translation>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Open land that has a ground cover (grass, moss or similar) which offers better runnability than typical open forest. If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -1395,7 +1395,7 @@ Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -1415,7 +1415,7 @@ Simbol je usmjeren prema sjeveru.</translation>
     <message>
         <source>Open land with scattered bushes (green dots)</source>
         <comment>Name of symbol 402.1</comment>
-        <translation>Otvoreno polje s razbacanim grmljem (zelene točke)</translation>
+        <translation>Otvoreno zemljište s raštrkanim grmljem (zelene točke)</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -2341,7 +2341,7 @@ Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -2984,12 +2984,12 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Black below light browns</source>
         <comment>Color 6</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation>Crna ispod svijetlosmeđih</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 7</comment>
-        <translation>Neprozirne plava</translation>
+        <translation>Neprozirna plava</translation>
     </message>
     <message>
         <source>Blue</source>
@@ -3069,7 +3069,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Green below light greens</source>
         <comment>Color 23</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation>Zelena ispod svijetlozelenih</translation>
     </message>
     <message>
         <source>Green 50% over Yellow</source>
@@ -3099,7 +3099,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. A contour interval of 2.5 metres may be used for flat terrains. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
         <comment>Description of symbol 101</comment>
-        <translation>Linija koja povezuje točke jednake visine. Uopičajeni vertikalni razmak među slojnicama je 5 metara. Razmak od 2,5 metara može se koristiti za ravne terene. Najmanji zavoj na slojnici je 0,25 mm od centra do sredine linije.</translation>
+        <translation>Linija koja povezuje točke jednake visine. Uobičajena ekvidistanca je 5 metara. Za ravne terene može se koristiti ekvidistanca od 2,5 metra. Najmanji zavoj izohipse iznosi 0,25 mm, mjereno od sredine do sredine linija.</translation>
     </message>
     <message>
         <source>Contour value</source>
@@ -3109,52 +3109,52 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Klipa</translation>
+        <translation>Stjenoviti odron</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Klipa, najmanje veličine</translation>
+        <translation>Stjenoviti odron, najmanje veličine</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Klipa, s oznakama</translation>
+        <translation>Stjenoviti odron, sa zupcima</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Klipa, s oznakama, najmanje veličine</translation>
+        <translation>Stjenoviti odron, sa zupcima, najmanje veličine</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
+        <translation>Stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Vineyard</source>
@@ -3184,12 +3184,12 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
@@ -3217,12 +3217,12 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Black below light browns</source>
         <comment>Color 3</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation>Crna ispod svijetlosmeđih</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 4</comment>
-        <translation>Neprozirne plava</translation>
+        <translation>Neprozirna plava</translation>
     </message>
     <message>
         <source>Blue</source>
@@ -3277,7 +3277,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Green below light greens</source>
         <comment>Color 17</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation>Zelena ispod svijetlozelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
@@ -3312,7 +3312,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cave</source>
@@ -3322,32 +3322,32 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation>Otvoreno pjeskovito tlo</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation>Zdenac</translation>
+        <translation type="unfinished">Zdenac</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Vineyard</source>
@@ -3357,22 +3357,22 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Motorway</source>
         <comment>Name of symbol 501.0</comment>
-        <translation>Autoput</translation>
+        <translation>Autocesta</translation>
     </message>
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autoput, u izgradnji</translation>
+        <translation>Autocesta, u izgradnji</translation>
     </message>
     <message>
         <source>Building</source>
         <comment>Name of symbol 526</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Građevina</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
@@ -3445,7 +3445,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>White over light brown</source>
         <comment>Color 12</comment>
-        <translation>Bijela preko svjetlo smeđe</translation>
+        <translation>Bijela preko svijetlosmeđe</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
@@ -3500,7 +3500,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Black 30% for bare rock</source>
         <comment>Color 23</comment>
-        <translation>Crna 30% za stijenu</translation>
+        <translation type="unfinished">Crna 30% za stijenu</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
@@ -3596,7 +3596,7 @@ Ipak, radi bolje čitljivosti izohipse se prekidaju ako dodiruju sljedeće simbo
     <message>
         <source>Contour values may be included to aid assessment of large height differences. The labels shall be orientated so that the top of the label is on the higher side of the contour. They are inserted in the index contours in positions where other detail is not obscured.</source>
         <comment>Description of symbol 102.2</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Oznake se moraju usmjeriti tako da se vrh oznake nalazi na gornjoj strani izohipse. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -4035,7 +4035,7 @@ Veličina na terenu: 4,4 m x 5,0 m.</translation>
     <message>
         <source>Cave (with a distinct entrance)</source>
         <comment>Name of symbol 203.1</comment>
-        <translation>Špilja (s pravim ulazom)</translation>
+        <translation>Špilja (s jasno vidljivim ulazom)</translation>
     </message>
     <message>
         <source>A cave with distinct entrance which may constitute a danger to the competitor.
@@ -4051,7 +4051,7 @@ Veličina na terenu: 4,4 m x 5,0 m.</translation>
     <message>
         <source>Cave (with a distinct entrance) (from ISSOM)</source>
         <comment>Name of symbol 203.9</comment>
-        <translation>Špilja (s pravim ulazom) (po ISSOM)</translation>
+        <translation>Špilja (s jasno vidljivim ulazom) (po ISSOM)</translation>
     </message>
     <message>
         <source>A cave with distinct entrance which may constitute a danger to the competitor.
@@ -4249,7 +4249,7 @@ Gustoća: najmanje 3 točke.</translation>
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 213</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation>Otvoreno pjeskovito tlo</translation>
     </message>
     <message>
         <source>An area of sandy ground or soft gravel with no vegetation which reduces runnability.
@@ -4267,7 +4267,7 @@ Najmanja površina: 1 mm² (na terenu 16 m²).</translation>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>An area of runnable rock without earth or vegetation.
@@ -4399,7 +4399,7 @@ Najmanja površina (iznutra): 0,5 mm² (na terenu 8 m²)</translation>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale.
@@ -4580,7 +4580,7 @@ Veličina na terenu: promjer 4,8 m.</translation>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>An area of cultivated land, lawn, field, meadow, grassland, bark mulch etc. without trees, offering very good runnability.
@@ -4594,7 +4594,7 @@ Najmanja površina: 0,5 mm² (na terenu 8 m²).</translation>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>An area of meadows with scattered trees or bushes, with grass or similar ground cover offering very good runnability.
@@ -4612,7 +4612,7 @@ Manja područja moraju se izostaviti, uvećati ili prikazati simbolom Otvoreno z
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402.1</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>An area of meadows with scattered trees or bushes, with grass or similar ground cover offering very good runnability.
@@ -5496,7 +5496,7 @@ Najmanja površina: 0,25 mm² (na terenu 4 m²).</translation>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -5514,7 +5514,7 @@ Najmanja površina: 0,25 mm² (na terenu 4 m²).</translation>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -5532,7 +5532,7 @@ Najmanja površina: 0,25 mm² (na terenu 4 m²).</translation>
     <message>
         <source>Building, fill</source>
         <comment>Name of symbol 521.3</comment>
-        <translation>Zgrada, ispuna</translation>
+        <translation type="unfinished">Zgrada, ispuna</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -5550,7 +5550,7 @@ Najmanja površina: 0,25 mm² (na terenu 4 m²).</translation>
     <message>
         <source>Building, outline</source>
         <comment>Name of symbol 521.4</comment>
-        <translation>Zgrada, kontura</translation>
+        <translation type="unfinished">Zgrada, kontura</translation>
     </message>
     <message>
         <source>A building is a relatively permanent construction having a roof.
@@ -6117,12 +6117,12 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Black below light browns</source>
         <comment>Color 15</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation>Crna ispod svijetlosmeđih</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
         <comment>Color 16</comment>
-        <translation>Neprozirne plava</translation>
+        <translation>Neprozirna plava</translation>
     </message>
     <message>
         <source>Blue</source>
@@ -6172,7 +6172,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Green below light greens</source>
         <comment>Color 31</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation>Zelena ispod svijetlozelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
@@ -6207,7 +6207,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Cave</source>
@@ -6217,27 +6217,27 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation>Otvoreno pjeskovito tlo</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Bridge, minimum width</source>
@@ -6285,7 +6285,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Black below light browns</source>
         <comment>Color 5</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation>Crna ispod svijetlosmeđih</translation>
     </message>
     <message>
         <source>Brown</source>
@@ -6300,7 +6300,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Opaque Blue</source>
         <comment>Color 8</comment>
-        <translation>Neprozirne plava</translation>
+        <translation>Neprozirna plava</translation>
     </message>
     <message>
         <source>Blue</source>
@@ -6360,7 +6360,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Green below light greens</source>
         <comment>Color 20</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation>Zelena ispod svijetlozelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
@@ -6420,7 +6420,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Earth bank</source>
@@ -6585,7 +6585,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation>Otvoreno pjeskovito tlo</translation>
     </message>
     <message>
         <source>An area of soft sandy ground or gravel with no vegetation and where running is slow. Where an area of sandy ground is open but running is good, it is shown as open land (401/402).</source>
@@ -6595,7 +6595,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>A runnable area of rock without earth or vegetation is shown as bare rock. An area of rock covered with grass, moss or other low vegetation is shown as open land (401/402).</source>
@@ -6723,7 +6723,7 @@ U ISOM-u je to simbol &quot;302 Bara&quot;, a u ISMTBOM-u je inačica simbola &q
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Cultivated land, fields, meadows, grassland, etc. without trees, offering easy running. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
@@ -6733,7 +6733,7 @@ U ISOM-u je to simbol &quot;302 Bara&quot;, a u ISMTBOM-u je inačica simbola &q
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Meadows with scattered trees or bushes, with grass or similar ground cover offering easy running. Areas smaller than 10 mm at the maps scale are shown as open land (401). Individual trees may be added (418, 419, 420). If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
@@ -6833,7 +6833,7 @@ U ISOM-u je to simbol &quot;302 Bara&quot;, a u ISMTBOM-u je inačica simbola &q
     <message>
         <source>Motorway</source>
         <comment>Name of symbol 501.0</comment>
-        <translation>Autoput</translation>
+        <translation>Autocesta</translation>
     </message>
     <message>
         <source>A road with two carriageways. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
@@ -7033,7 +7033,7 @@ U ISOM-u je to simbol &quot;302 Bara&quot;, a u ISMTBOM-u je inačica simbola &q
     <message>
         <source>Building</source>
         <comment>Name of symbol 526</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.</source>
@@ -7043,7 +7043,7 @@ U ISOM-u je to simbol &quot;302 Bara&quot;, a u ISMTBOM-u je inačica simbola &q
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>Settlement</source>
@@ -7612,7 +7612,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, which is orientated to north.</source>
@@ -7647,7 +7647,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation>Zdenac</translation>
+        <translation type="unfinished">Zdenac</translation>
     </message>
     <message>
         <source>Wells and captive springs, which are clearly visible on the ground.</source>
@@ -7777,7 +7777,7 @@ Purpurna linija malo ulazi u simbol cilja. To je nedostatak ovog jednostavnog pr
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autoput, u izgradnji</translation>
+        <translation>Autocesta, u izgradnji</translation>
     </message>
     <message>
         <source>A road under construction may be shown with broken lines.</source>
@@ -8062,7 +8062,7 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
     <message>
         <source>Black below light browns</source>
         <comment>Color 5</comment>
-        <translation>Crna ispod svjetlo smeđih</translation>
+        <translation>Crna ispod svijetlosmeđih</translation>
     </message>
     <message>
         <source>Brown</source>
@@ -8077,7 +8077,7 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
     <message>
         <source>Opaque Blue</source>
         <comment>Color 8</comment>
-        <translation>Neprozirne plava</translation>
+        <translation>Neprozirna plava</translation>
     </message>
     <message>
         <source>Blue</source>
@@ -8122,7 +8122,7 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
     <message>
         <source>Green below light greens</source>
         <comment>Color 19</comment>
-        <translation>Zelena ispod svijetlo zelenih</translation>
+        <translation>Zelena ispod svijetlozelenih</translation>
     </message>
     <message>
         <source>Yellow</source>
@@ -8157,17 +8157,17 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
         <comment>Description of symbol 105</comment>
-        <translation>Vrijednosti izohipsa mogu se uključiti kao pomoć u procjeni velikih visinskih razlika. Umeću se u indeks izohipsa na pozicijama gdje drugi detalj nije zatamnjen. Brojke se moraju usmjeriti tako da se vrh brojke nalazi na gornjoj strani izohipse.</translation>
+        <translation>Vrijednosti izohipsa mogu se upisati kao pomoć pri procjeni velikih visinskih razlika. Upisuju se u glavne izohipse na mjestima gdje ne prekrivaju druge detalje. Brojke moraju biti usmjerene tako da je vrh brojke na višoj strani izohipse.</translation>
     </message>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Vineyard</source>
@@ -8177,17 +8177,17 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
     <message>
         <source>Motorway</source>
         <comment>Name of symbol 501.0</comment>
-        <translation>Autoput</translation>
+        <translation>Autocesta</translation>
     </message>
     <message>
         <source>Building</source>
         <comment>Name of symbol 526</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>OpenOrienteering Logo</source>
@@ -8202,27 +8202,27 @@ Napomena: ako je potok širi od 0,25 mm, prilagodite ovaj simbol tako da s obje 
     <message>
         <source>Open sandy ground</source>
         <comment>Name of symbol 211</comment>
-        <translation>Otvorena pješčana zemlja</translation>
+        <translation>Otvoreno pjeskovito tlo</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation>Stijena</translation>
+        <translation type="unfinished">Stijena</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation>Bunar</translation>
+        <translation>Vodena rupa</translation>
     </message>
     <message>
         <source>Well</source>
         <comment>Name of symbol 312</comment>
-        <translation>Zdenac</translation>
+        <translation type="unfinished">Zdenac</translation>
     </message>
     <message>
         <source>Motorway, under construction</source>
         <comment>Name of symbol 501.5</comment>
-        <translation>Autoput, u izgradnji</translation>
+        <translation>Autocesta, u izgradnji</translation>
     </message>
 </context>
 <context>
@@ -8710,7 +8710,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation>Klipa</translation>
+        <translation>Stjenoviti odron</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -8728,7 +8728,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation>Klipa, najmanje veličine</translation>
+        <translation>Stjenoviti odron, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -8746,7 +8746,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation>Klipa, s oznakama</translation>
+        <translation>Stjenoviti odron, sa zupcima</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -8764,7 +8764,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation>Klipa, s oznakama, najmanje veličine</translation>
+        <translation>Stjenoviti odron, sa zupcima, najmanje veličine</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -8782,7 +8782,7 @@ Najmanja duljina: 0,6 mm (na terenu 9 m).</translation>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation>Klipa, s oznakama, najmanje veličine (po ISOM2000)</translation>
+        <translation>Stjenoviti odron, sa zupcima, najmanje veličine (po ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -9036,7 +9036,7 @@ Najmanja duljina (samostalno): 1 mm (na terenu 15 m).</translation>
     <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
-        <translation>Otvoreno polje</translation>
+        <translation>Otvoreno zemljište</translation>
     </message>
     <message>
         <source>Open land that has a ground cover (grass, moss or similar) which offers better runnability than typical open forest. If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -9050,7 +9050,7 @@ Najmanja površina: 0,55 mm x 0,55 mm (na terenu 8 m x 8 m).</translation>
     <message>
         <source>Open land with scattered trees</source>
         <comment>Name of symbol 402</comment>
-        <translation>Otvoreno polje s razbacanim stablima</translation>
+        <translation>Otvoreno zemljište s raštrkanim drvećem</translation>
     </message>
     <message>
         <source>Areas with scattered trees or bushes in open land may be generalised by using a regular pattern of large dots in the yellow screen. The dots may be white (scattered trees) or green (scattered bushes / thickets). Prominent individual trees may be added using symbol Prominent large tree (417). If yellow coloured areas become dominant, a screen (75% instead of full yellow) may be used.
@@ -9648,7 +9648,7 @@ Najmanja površina: 1 mm x 1 mm (na terenu 15 m x 15 m).</translation>
     <message>
         <source>Building</source>
         <comment>Name of symbol 521</comment>
-        <translation>Zgrada</translation>
+        <translation type="unfinished">Zgrada</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
@@ -9668,7 +9668,7 @@ Najmanja površina: 0,5 mm x 0,5 mm (na terenu 7,5 m x 7,5 m).</translation>
     <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 521.1</comment>
-        <translation>Zgrada, najmanje veličine</translation>
+        <translation type="unfinished">Zgrada, najmanje veličine</translation>
     </message>
     <message>
         <source>A building is shown with its ground plan so far as the scale permits.
