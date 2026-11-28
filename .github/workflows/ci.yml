@@ -17,8 +17,12 @@ on:
         description: 'Restore vcpkg export from cache'
         type: boolean
         default: true
-  schedule:
-    - cron: '10 21 * * 1,4'
+  workflow_call:
+    inputs:
+      target_pattern:
+        description: 'Build jobs matching this pattern'
+        type: string
+        default: "^"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
