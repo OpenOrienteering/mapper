@@ -169,7 +169,7 @@
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="202"/>
         <source>Fill rotation</source>
-        <translation>Rotação completa</translation>
+        <translation>Rotação de preenchimento</translation>
     </message>
     <message>
         <source>°</source>
@@ -194,22 +194,22 @@
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="231"/>
         <source>Clip elements at the boundary.</source>
-        <translation>Clipe de elementos no limite.</translation>
+        <translation>Recortar elementos na borda.</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="232"/>
         <source>Draw elements if the center is inside the boundary.</source>
-        <translation>Desenhe elementos se o centro está dentro dos limites.</translation>
+        <translation>Desenha elementos se o centro está dentro da área.</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="233"/>
         <source>Draw elements if any point is inside the boundary.</source>
-        <translation>Desenhe elementos se qualquer dos pontos está dentro dos limites.</translation>
+        <translation>Desenha elementos se qualquer dos pontos está dentro da área.</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="234"/>
         <source>Draw elements if all points are inside the boundary.</source>
-        <translation>Desenhe elementos se todos os pontos estão dentro do limite.</translation>
+        <translation>Desenhe os elementos se todos os pontos estiverem dentro da área.</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/area_symbol_settings.cpp" line="249"/>
@@ -304,17 +304,17 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="104"/>
         <source>Spot color printing</source>
-        <translation>Impressão a cores spot</translation>
+        <translation>Impressão em cores diretas</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="109"/>
         <source>Defines a spot color:</source>
-        <translation>Definir como cor especial:</translation>
+        <translation>Definir uma cor direta:</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="118"/>
         <source>Screen frequency:</source>
-        <translation>Freqüência da tela:</translation>
+        <translation>Freqüência da trama:</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="119"/>
@@ -329,7 +329,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="124"/>
         <source>Screen angle:</source>
-        <translation>Ângulo de tela:</translation>
+        <translation>Ângulo de trama:</translation>
     </message>
     <message>
         <source>°</source>
@@ -338,7 +338,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="131"/>
         <source>Mixture of spot colors (screens and overprint):</source>
-        <translation>Mistura de cores especiais (retículas e sobreimpressão):</translation>
+        <translation>Mistura de cores diretas (tramas e sobreimpressão):</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="146"/>
@@ -353,7 +353,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="151"/>
         <source>Knockout: erases lower colors</source>
-        <translation>Nocaute: apaga cores inferiores</translation>
+        <translation>Recorte: apaga as cores inferiores</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="164"/>
@@ -364,12 +364,12 @@
         <location filename="../src/gui/color_dialog.cpp" line="169"/>
         <location filename="../src/gui/color_dialog.cpp" line="226"/>
         <source>Calculate from spot colors</source>
-        <translation>Calcula de cores especiais</translation>
+        <translation>Calcular das cores diretas</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="174"/>
         <source>Calculate from RGB color</source>
-        <translation>Calcula de cor RGB</translation>
+        <translation>Calcular de cor RGB</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="179"/>
@@ -404,7 +404,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="231"/>
         <source>Calculate from CMYK color</source>
-        <translation>Calcula de cor CMYK</translation>
+        <translation>Calcular de cor CMYK</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="236"/>
@@ -490,7 +490,7 @@
     <message>
         <location filename="../src/gui/widgets/color_list_widget.cpp" line="93"/>
         <source>Spot color</source>
-        <translation>Cor especial</translation>
+        <translation>Cor direta</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/color_list_widget.cpp" line="93"/>
@@ -516,7 +516,7 @@
     <message>
         <location filename="../src/gui/widgets/color_list_widget.cpp" line="107"/>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/color_list_widget.cpp" line="100"/>
@@ -626,17 +626,17 @@
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="95"/>
         <source>- Private line symbol -</source>
-        <translation>- Símbolo de linha particular -</translation>
+        <translation>- Símbolo de linha de área privada -</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="96"/>
         <source>- Private area symbol -</source>
-        <translation>- Símbolo de área particular -</translation>
+        <translation>- Símbolo de área privada -</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="99"/>
         <source>Edit private symbol...</source>
-        <translation>Editar símbolo particular...</translation>
+        <translation>Editar símbolo privado...</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="113"/>
@@ -646,12 +646,12 @@
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="227"/>
         <source>Change from public to private symbol</source>
-        <translation>Mudar símbolo de público para particular</translation>
+        <translation>Mudar símbolo de público para privado</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="228"/>
         <source>Take the old symbol as template for the private symbol?</source>
-        <translation>Pegar o símbolo antigo como modelo para símbolo particular?</translation>
+        <translation>Pegar o símbolo antigo como modelo para símbolo privado?</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/combined_symbol_settings.cpp" line="92"/>
@@ -1132,7 +1132,7 @@
         <source>Reset</source>
         <comment>Reset rotation</comment>
         <translatorcomment>Voltar a rotação</translatorcomment>
-        <translation>Desfazer a rotação</translation>
+        <translation>Desfazer</translation>
     </message>
     <message>
         <location filename="../src/tools/draw_point_tool.cpp" line="334"/>
@@ -1301,13 +1301,13 @@
         <location filename="../src/tools/edit_point_tool.cpp" line="754"/>
         <source>&lt;b&gt;%1+Click&lt;/b&gt; on point: Delete it; on path: Add a new dash point; with &lt;b&gt;%2&lt;/b&gt;: Add a normal point. </source>
         <translatorcomment>Para adicionar pontos de traço/canto Clicar+Ctr+espaço. Para retirar ponto de traço/canto Clicar+Ctr. O ponto de traço/canto tem formato de diamante.</translatorcomment>
-        <translation>&lt;b&gt;%1+Clicar&lt;/b&gt; no ponto: Apagar; na linha: Adicionar ponto de traço; com &lt;b&gt;%2&lt;/b&gt;: Adicionar ponto normal. </translation>
+        <translation>&lt;b&gt;%1+Clicar&lt;/b&gt; no ponto: Remover; na linha: Adicionar ponto de traço; com &lt;b&gt;%2&lt;/b&gt;: Adicionar ponto normal. </translation>
     </message>
     <message>
         <location filename="../src/tools/edit_point_tool.cpp" line="757"/>
         <source>&lt;b&gt;%1+Click&lt;/b&gt; on point: Delete it; on path: Add a new point; with &lt;b&gt;%2&lt;/b&gt;: Add a dash point. </source>
         <translatorcomment>Para adicionar pontos de traço/canto Clicar+Ctr+espaço. Para retirar ponto de traço/canto Clicar+Ctr. O ponto de traço/canto tem formato de diamante.</translatorcomment>
-        <translation>&lt;b&gt;%1+Clicar&lt;/b&gt; no ponto: Apagar; na linha: Adicionar un novo ponto; com &lt;b&gt;%2&lt;/b&gt;: Adicionar um ponto de traço. </translation>
+        <translation>&lt;b&gt;%1+Clicar&lt;/b&gt; no ponto: Remover; na linha: Adicionar un novo ponto; com &lt;b&gt;%2&lt;/b&gt;: Adicionar um ponto de traço. </translation>
     </message>
     <message>
         <location filename="../src/tools/edit_point_tool.cpp" line="761"/>
@@ -1346,7 +1346,7 @@
         <location filename="../src/tools/edit_point_tool.cpp" line="746"/>
         <location filename="../src/tools/edit_line_tool.cpp" line="535"/>
         <source>&lt;b&gt;%1&lt;/b&gt;: Delete selected objects. </source>
-        <translation>&lt;b&gt;%1&lt;/b&gt;: Apagar objetos selecionados. </translation>
+        <translation>&lt;b&gt;%1&lt;/b&gt;: Remover objetos selecionados. </translation>
     </message>
 </context>
 <context>
@@ -1504,7 +1504,7 @@
         <source>Cannot save file
 %1:
 %2</source>
-        <translation>Não pode salvar o arquivo:
+        <translation>Não foi possível salvar o arquivo:
 %1:
 %2</translation>
     </message>
@@ -1519,7 +1519,7 @@
     <message>
         <location filename="../src/tools/fill_tool.cpp" line="157"/>
         <source>The map area is large. Use of the fill tool may be very slow. Do you want to use it anyway?</source>
-        <translation>A área do mapa é grade. Usar a ferramenta de preencher pode ser muito lento. Você quer usá-la mesmo assim?</translation>
+        <translation>A área do mapa é grande. Usar a ferramenta de preencher pode ser muito lento. Você quer usá-la mesmo assim?</translation>
     </message>
     <message>
         <location filename="../src/tools/fill_tool.cpp" line="142"/>
@@ -1531,12 +1531,12 @@
     <message>
         <location filename="../src/tools/fill_tool.cpp" line="143"/>
         <source>The clicked area is not bounded by lines or areas, cannot fill this area.</source>
-        <translation>A área selecionada não é limitada por linhas ou áreas, não se pode preencher esta área.</translation>
+        <translation>A área selecionada não é limitada por linhas ou áreas, não foi possível preencher esta área.</translation>
     </message>
     <message>
         <location filename="../src/tools/fill_tool.cpp" line="177"/>
         <source>The clicked position is not free, cannot use the fill tool there.</source>
-        <translation>A posição selecionada não estã livre, não se pode usar a ferramenta de preencher.</translation>
+        <translation>A posição selecionada não está livre, não foi possível usar a ferramenta de preencher.</translation>
     </message>
     <message>
         <location filename="../src/tools/fill_tool.cpp" line="232"/>
@@ -1546,7 +1546,7 @@
     <message>
         <location filename="../src/tools/fill_tool.cpp" line="243"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Fill area with active symbol. The area to be filled must be bounded by lines or areas, other symbols are not taken into account. </source>
-        <translation>&lt;b&gt;Click&lt;/b&gt;: Preencher área com o símbolo ativo. A área a ser preenchida deve ter linhas ou areas na borda, outros símbolos não são levados em conta. </translation>
+        <translation>&lt;b&gt;Clicar&lt;/b&gt;: Preencher área com o símbolo ativo. Para preencher deve usar uma área ou uma linha de borda, outros símbolos não são levados em conta. </translation>
     </message>
 </context>
 <context>
@@ -1877,12 +1877,12 @@
     <message>
         <location filename="../src/core/georeferencing.cpp" line="588"/>
         <source>Invalid grid scale factor: %1</source>
-        <translation>Fator da escala de grade inválido: %1</translation>
+        <translation>Escala de grade inválida: %1</translation>
     </message>
     <message>
         <location filename="../src/core/georeferencing.cpp" line="601"/>
         <source>Invalid auxiliary scale factor: %1</source>
-        <translation>Fator de escala auxiliar inválido: %1</translation>
+        <translation>Escala auxiliar inválida: %1</translation>
     </message>
     <message>
         <location filename="../src/core/georeferencing.cpp" line="633"/>
@@ -2053,7 +2053,7 @@
     <message>
         <location filename="../src/gui/georeferencing_dialog.cpp" line="216"/>
         <source>Show scale factors</source>
-        <translation>Mostrar fatores de escala</translation>
+        <translation>Mostrar escalas</translation>
     </message>
     <message>
         <location filename="../src/gui/georeferencing_dialog.cpp" line="217"/>
@@ -2390,7 +2390,7 @@
 %1
 
 %2</source>
-        <translation>Não pode abrir o arquivo:
+        <translation>Não foi possível abrir o arquivo:
 % 1
 
 % 2</translation>
@@ -2529,7 +2529,7 @@
         <source>Cannot open file
 %1:
 %2</source>
-        <translation>Não pode abrir o arquivo
+        <translation>Não foi possível abrir o arquivo
 % 1:
 % 2</translation>
     </message>
@@ -3006,7 +3006,7 @@
 %1
 
 %2</source>
-        <translation>Não pode abrir arquivo:
+        <translation>Não foi possível abrir arquivo:
 %1
 
 %2</translation>
@@ -3325,7 +3325,7 @@ porque esse formato é desconhecido.</translation>
         <source>Cannot export the map as
 &quot;%1&quot;
 because saving as %2 (.%3) is not supported.</source>
-        <translation>Não é possível exportar o mapa como
+        <translation>Não foi possível exportar o mapa como
 &quot;%1&quot;
 porque salvar como %2 (.%3) não é suportado.</translation>
     </message>
@@ -3814,7 +3814,7 @@ Importar os dados assim mesmo?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="967"/>
         <source>Simple &amp;course</source>
-        <translation>Simples e claro</translation>
+        <translation>Per&amp;curso simples</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1001"/>
@@ -3897,7 +3897,7 @@ Importar os dados assim mesmo?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="992"/>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1057"/>
@@ -3989,7 +3989,7 @@ Importar os dados assim mesmo?</translation>
         <source>Cannot export the map as
 &quot;%1&quot;
 because saving as %2 (.%3) is not supported.</source>
-        <translation>Não é possível exportar o mapa como
+        <translation>Não foi possível exportar o mapa como
 &quot;%1&quot;
 porque salvar como %2 (.%3) não é suportado.</translation>
     </message>
@@ -4000,7 +4000,7 @@ porque salvar como %2 (.%3) não é suportado.</translation>
         <source>Cannot save file
 %1:
 %2</source>
-        <translation>Não é possível salvar o arquivo:
+        <translation>Não foi possível salvar o arquivo:
 %1:
 %2</translation>
     </message>
@@ -4376,12 +4376,12 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2231"/>
         <source>Scale all symbols</source>
-        <translation>Reescalonar todos os símbolos</translation>
+        <translation>Redimensionar todos os símbolos</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2231"/>
         <source>Scale to percentage:</source>
-        <translation>Reescalonar em porcentagem:</translation>
+        <translation>Redimensionar em porcentagem:</translation>
     </message>
     <message>
         <source>Map notes</source>
@@ -4572,7 +4572,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3653"/>
         <source>Are you sure you want to delete all temporary GPS markers? This cannot be undone.</source>
-        <translation>Tem certeza de que deseja excluir todos os marcadores de GPS temporários? Isso não pode ser desfeito.</translation>
+        <translation>Tem certeza de que deseja excluir todos os marcadores de GPS temporários? Isso não poderá ser desfeito.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3768"/>
@@ -4593,7 +4593,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3905"/>
         <source>Switched to map part &apos;%1&apos;.</source>
-        <translation>Mudado para mapa parte &apos;%1&apos;.</translation>
+        <translation>Mudado para mapa parcial &apos;%1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="3933"/>
@@ -4752,7 +4752,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2622"/>
         <source>Cut a hole into the selected area object.</source>
-        <translation>Corta um buraco no objeto de área selecionado. Usa a ferramento de denho de linhas.</translation>
+        <translation>Cortar um buraco no objeto de área selecionado. Usa a ferramento de desenho de linhas.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2622"/>
@@ -4866,7 +4866,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="4160"/>
         <source>Cannot import the selected file because its file format is not supported.</source>
-        <translation>Não é possível importar o arquivo selecionado porque o seu formato de arquivo não é suportado.</translation>
+        <translation>Não foi possível importar o arquivo selecionado porque o seu formato de arquivo não é suportado.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1067"/>
@@ -4876,7 +4876,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="1069"/>
         <source>Scale objects</source>
-        <translation>Redimensione objetos</translation>
+        <translation>Redimensionar objetos</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/gui/map/map_editor.cpp" line="1900"/>
@@ -4906,7 +4906,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2592"/>
         <source>Deletes the selected objects.</source>
-        <translation>Apaga os objetos selecionados.</translation>
+        <translation>Remove os objetos selecionados.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2594"/>
@@ -4921,7 +4921,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2598"/>
         <source>Scale the selected objects.</source>
-        <translation>Redimensiona os objetos selecionados.</translation>
+        <translation>Redimensionar os objetos selecionados.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2613"/>
@@ -4941,7 +4941,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2669"/>
         <source>Fill the selected lines or create a border for the selected areas.</source>
-        <translation>Preenche as linhas selecionadas ou cria um fronteira para as áreas selecionadas.</translation>
+        <translation>Preenche as linhas selecionadas ou cria uma borda para as áreas selecionadas.</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/gui/map/map_editor.cpp" line="2788"/>
@@ -5137,7 +5137,7 @@ selecionados</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="244"/>
         <source>Map parts</source>
-        <translation>Partes do mapa</translation>
+        <translation>Mapa Parcial</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="244"/>
@@ -5619,7 +5619,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="795"/>
         <source>The georeferencing cannot be saved in OCD version 8.</source>
-        <translation>O georreferenciamento não pode ser salvo no OCD versão 8.</translation>
+        <translation>O georreferenciamento não pode ser salvo em OCD versão 8.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="845"/>
@@ -5666,7 +5666,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1733"/>
         <source>In line symbol &quot;%1&quot;, cannot export the borders correctly.</source>
-        <translation>Símbolo de linha &quot;%1&quot;, não pôde exportar as bordas corretamente.</translation>
+        <translation>Símbolo de linha &quot;%1&quot;, não foi possível exportar as bordas corretamente.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1920"/>
@@ -5696,7 +5696,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2542"/>
         <source>Unable to export fill pattern shift for an area object</source>
-        <translation>Não é possível exportar o deslocamento do padrão de preenchimento para um objeto de área</translation>
+        <translation>Não foi possível exportar o deslocamento do padrão de preenchimento de um objeto de área</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2717"/>
@@ -5716,7 +5716,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="2806"/>
         <source>Cannot save custom positioning of template &apos;%1&apos;.</source>
-        <translation>Não é possível salvar o posicionamento personalizado do modelo &apos;% 1&apos;.</translation>
+        <translation>Não foi possível salvar o posicionamento personalizado do modelo &apos;% 1&apos;.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="3141"/>
@@ -6055,7 +6055,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
         <location filename="../src/gdal/ogr_file_format.cpp" line="967"/>
         <source>Cannot use this spatial reference:
 %1</source>
-        <translation>Não é possível usar esta referência espacial:
+        <translation>Não foi possível usar esta referência espacial:
 % 1</translation>
     </message>
     <message>
@@ -6156,7 +6156,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="178"/>
         <source>&lt;b&gt;Click and drag&lt;/b&gt;: Paint. &lt;b&gt;Right click and drag&lt;/b&gt;: Erase. </source>
-        <translation>&lt;b&gt;Clique e arrastar&lt;/b&gt;: Pintar. &lt;b&gt;Clique direito e arrastar&lt;/b&gt;: Apagar. </translation>
+        <translation>&lt;b&gt;Clicar e arrastar&lt;/b&gt;: Pintar. &lt;b&gt;Clique direito e arrastar&lt;/b&gt;: Apagar. </translation>
     </message>
     <message>
         <location filename="../src/templates/paint_on_template_tool.cpp" line="181"/>
@@ -6629,7 +6629,7 @@ aproximar e afastar usando a roda do mouse, se disponível.</translation>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="260"/>
         <source>Tiles:</source>
-        <translation>partes:</translation>
+        <translation>Partes:</translation>
     </message>
     <message>
         <location filename="../src/gui/print_widget.cpp" line="468"/>
@@ -7119,12 +7119,12 @@ de cores</translation>
     <message>
         <location filename="../src/gui/map/map_dialog_scale.cpp" line="83"/>
         <source>Scale symbol sizes</source>
-        <translation>Reescalonar símbolos</translation>
+        <translation>Redimensionar símbolos</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_dialog_scale.cpp" line="90"/>
         <source>Scale map object positions</source>
-        <translation>Reescalonar posições dos objetos do mapa</translation>
+        <translation>Redimensionar posições dos objetos do mapa</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_dialog_scale.cpp" line="97"/>
@@ -7134,7 +7134,7 @@ de cores</translation>
     <message>
         <location filename="../src/gui/map/map_dialog_scale.cpp" line="104"/>
         <source>Scale non-georeferenced templates</source>
-        <translation>Reescalonar Mapas Base não georreferenciados</translation>
+        <translation>Redimensionar mapas base não georreferenciados</translation>
     </message>
 </context>
 <context>
@@ -7142,12 +7142,12 @@ de cores</translation>
     <message>
         <location filename="../src/tools/scale_tool.cpp" line="69"/>
         <source>&lt;b&gt;Scaling:&lt;/b&gt; %1%</source>
-        <translation>&lt;b&gt;Reescalonar:&lt;/b&gt; %1%</translation>
+        <translation>&lt;b&gt;Redimensionar:&lt;/b&gt; %1%</translation>
     </message>
     <message>
         <location filename="../src/tools/scale_tool.cpp" line="75"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Set the scaling center. </source>
-        <translation>&lt;b&gt;Clicar&lt;/b&gt;: Definir centro do reescalonamento. </translation>
+        <translation>&lt;b&gt;Clicar&lt;/b&gt;: Definir centro do redimensionamento. </translation>
     </message>
     <message>
         <location filename="../src/tools/scale_tool.cpp" line="77"/>
@@ -7157,7 +7157,7 @@ de cores</translation>
     <message>
         <location filename="../src/tools/scale_tool.cpp" line="73"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Scale the selected objects. </source>
-        <translation>&lt;b&gt;Arrastar&lt;/b&gt;: Reescalonar os objetos selecionados. </translation>
+        <translation>&lt;b&gt;Arrastar&lt;/b&gt;: Redimensionar os objetos selecionados. </translation>
     </message>
 </context>
 <context>
@@ -7391,7 +7391,7 @@ de cores</translation>
     <message>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="91"/>
         <source>Scale non-georeferenced templates</source>
-        <translation>Reescalonar Mapas Base não georreferenciados</translation>
+        <translation>Redimensionar mapas base não georreferenciados</translation>
     </message>
 </context>
 <context>
@@ -7513,12 +7513,12 @@ de cores</translation>
     <message>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="119"/>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Remover</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="120"/>
         <source>Scale...</source>
-        <translation>Reescalonar...</translation>
+        <translation>Redimensionar...</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="122"/>
@@ -7667,7 +7667,7 @@ de cores</translation>
     <message>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="811"/>
         <source>Scale to percentage:</source>
-        <translation>Reescalonar para porcentagem:</translation>
+        <translation>Redimensionar para porcentagem:</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/symbol_render_widget.cpp" line="840"/>
@@ -8107,7 +8107,7 @@ cegonhas felizes
     <message>
         <location filename="../src/gui/widgets/tags_widget.cpp" line="55"/>
         <source>Key</source>
-        <translation>Tecla</translation>
+        <translation>Chave</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/tags_widget.cpp" line="55"/>
@@ -8122,12 +8122,12 @@ cegonhas felizes
     <message>
         <location filename="../src/gui/widgets/tags_widget.cpp" line="218"/>
         <source>Key exists</source>
-        <translation>A tecla existe</translation>
+        <translation>A chave já existe</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/tags_widget.cpp" line="219"/>
         <source>The key &quot;%1&quot; already exists and must not be used twice.</source>
-        <translation>A tecla &quot;%1&quot; já existe e não pode ser usada duas vezes.</translation>
+        <translation>A chave &quot;%1&quot; já existe e não deve ser usada duas vezes.</translation>
     </message>
 </context>
 <context>
@@ -8187,12 +8187,12 @@ cegonhas felizes
     <message>
         <location filename="../src/templates/template_adjust.cpp" line="593"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Set the template position of the pass point. </source>
-        <translation>&lt;b&gt;Click&lt;/b&gt;: Define a posição do ponto de ajuste no mapa base. </translation>
+        <translation>&lt;b&gt;Clicar&lt;/b&gt;: Define a posição do ponto de ajuste no mapa base. </translation>
     </message>
     <message>
         <location filename="../src/templates/template_adjust.cpp" line="618"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Set the map position of the pass point. </source>
-        <translation>&lt;b&gt;Click&lt;/b&gt;: Define a posição do ponto de ajuste no mapa. </translation>
+        <translation>&lt;b&gt;Clicar&lt;/b&gt;: Define a posição do ponto de ajuste no mapa. </translation>
     </message>
 </context>
 <context>
@@ -8200,7 +8200,7 @@ cegonhas felizes
     <message>
         <location filename="../src/templates/template_adjust.cpp" line="834"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Delete pass points. </source>
-        <translation>&lt;b&gt;Click&lt;/b&gt;: Apaga pontos de ajuste. </translation>
+        <translation>&lt;b&gt;Clicar&lt;/b&gt;: Remove pontos de ajuste. </translation>
     </message>
 </context>
 <context>
@@ -8208,7 +8208,7 @@ cegonhas felizes
     <message>
         <location filename="../src/templates/template_adjust.cpp" line="705"/>
         <source>&lt;b&gt;Drag&lt;/b&gt;: Move pass points. </source>
-        <translation>&lt;b&gt;Drag&lt;/b&gt;: Move pontos de ajuste. </translation>
+        <translation>&lt;b&gt;Arrastar&lt;/b&gt;: Move pontos de ajuste. </translation>
     </message>
 </context>
 <context>
@@ -8231,7 +8231,7 @@ cegonhas felizes
     <message>
         <location filename="../src/templates/template_adjust.cpp" line="213"/>
         <source>Delete</source>
-        <translation>Apagar</translation>
+        <translation>Excluir</translation>
     </message>
     <message>
         <location filename="../src/templates/template_adjust.cpp" line="220"/>
@@ -8538,7 +8538,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
         <source>Cannot open template
 %1:
 %2</source>
-        <translation>Não é possível abrir Mapa Base
+        <translation>Não foi possível abrir Mapa Base
 %1:
 %2</translation>
     </message>
@@ -8587,7 +8587,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
     <message>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="913"/>
         <source>How shall the symbols of the imported template map be scaled?</source>
-        <translation>Como deve ser a escala dos símbolos do Mapa Base importado?</translation>
+        <translation>Como deve ser a escala dos símbolos do mapa base importado?</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="943"/>
@@ -8671,7 +8671,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
     <message>
         <location filename="../src/templates/template_position_dock_widget.cpp" line="61"/>
         <source>Shear:</source>
-        <translation>Inclinar:</translation>
+        <translation>Distorção:</translation>
     </message>
 </context>
 <context>
@@ -9097,7 +9097,7 @@ A versão máxima suportada é %2.</translation>
     <message>
         <location filename="../src/undo/undo_manager.cpp" line="140"/>
         <source>Cannot undo because the last undo step became invalid. This can for example happen if you change the symbol of an object to another and then delete the old symbol.</source>
-        <translation>Não pôde desfazer, porque a última etapa de desfazer tornou-se inválida. Isto pode acontecer, por exemplo, se você alterar o símbolo de um objeto para outro e, em seguida, excluir o símbolo antigo.</translation>
+        <translation>Não foi possível desfazer, porque a última etapa de desfazer tornou-se inválida. Isto pode acontecer, por exemplo, se você alterar o símbolo de um objeto para outro e, em seguida, excluir o símbolo antigo.</translation>
     </message>
     <message>
         <location filename="../src/undo/undo_manager.cpp" line="147"/>
@@ -9112,7 +9112,7 @@ A versão máxima suportada é %2.</translation>
     <message>
         <location filename="../src/undo/undo_manager.cpp" line="185"/>
         <source>Cannot redo because the first redo step became invalid. This can for example happen if you delete the symbol of an object you have drawn.</source>
-        <translation>Não é possível refazer porque o primeiro passo tornou-se inválido. Isto pode acontecer, por exemplo, se você excluir o símbolo de um objeto que você desenhou.</translation>
+        <translation>Não foi possível refazer porque o primeiro passo tornou-se inválido. Isto pode acontecer, por exemplo, se você excluir o símbolo de um objeto que você desenhou.</translation>
     </message>
 </context>
 <context>
@@ -9193,7 +9193,7 @@ Local: %2</translation>
     <message>
         <location filename="../src/fileformats/xml_file_format.cpp" line="244"/>
         <source>Older versions of Mapper do not support multiple map parts. To save the map in compatibility mode, you must first merge all map parts.</source>
-        <translation>Versões mais antigas do Mapper não suportam várias partes do mapa. Para salvar o mapa no modo de compatibilidade, você deve primeiro unir todas as partes do mapa.</translation>
+        <translation>Versões mais antigas do Mapper não suportam vários mapas parciais. Para salvar o mapa no modo de compatibilidade, você deve primeiro unir todas as partes do mapa.</translation>
     </message>
 </context>
 <context>
