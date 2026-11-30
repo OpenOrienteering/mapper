@@ -322,7 +322,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="119"/>
         <source>lpi</source>
-        <translation>LPI</translation>
+        <translation>lpi</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="120"/>
@@ -3194,9 +3194,9 @@ Selecione &quot;Não&quot; para gravar em formato diferente.</translation>
         <source>Cannot export the map as
 &quot;%1&quot;
 because the format is unknown.</source>
-        <translation type="unfinished">Não pode exportar o mapa como
+        <translation>Não foi possível exportar o mapa como
 &quot;%1&quot;
-porque porque o formato é desconhecido.</translation>
+porque o formato é desconhecido.</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window_controller.cpp" line="72"/>
@@ -5641,7 +5641,7 @@ aproximar e afastar a usar a roda do rato, se disponível.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="236"/>
         <source>Color id not found: %1, ignoring this color</source>
-        <translation>ID de cor não encontrado:%1, a ignorar esta cor</translation>
+        <translation>Id de cor não encontrado:%1, a ignorar esta cor</translation>
     </message>
 </context>
 <context>
@@ -8357,7 +8357,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
     <message>
         <location filename="../src/templates/template_track.cpp" line="294"/>
         <source>Opening track ...</source>
-        <translation>A abrir trilha do GPS ...</translation>
+        <translation>A abrir trajeto ...</translation>
     </message>
     <message>
         <location filename="../src/templates/template_track.cpp" line="295"/>
@@ -8407,7 +8407,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
     <message>
         <location filename="../src/templates/template_track.cpp" line="508"/>
         <source>Should the waypoints be imported as a line going through all points?</source>
-        <translation>Podem os pontos do GPS ser importados como uma linha a passar por todos os pontos?</translation>
+        <translation>Os pontos de passagem podem ser importados como uma linha a passar por todos os pontos?</translation>
     </message>
     <message>
         <location filename="../src/templates/template_track.cpp" line="572"/>
