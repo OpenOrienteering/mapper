@@ -1,0 +1,66 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      restore_export:
+        description: 'Restore vcpkg export from cache'
+        type: boolean
+        default: true
+
+jobs:
+  build:
+    permissions: {}
+    uses: $/.github/workflows/ci.yml
+
+  upload-packages:
+    name: Upload Mapper packages
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: Release
+      deployment: false
+    permissions:
+      contents: write
+    steps:
+    - name: checkout
+      uses: actions/checkout@v6.1.0
+      with:
+        persist-credentials: false
+    - name: Restore arm64-android packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.arm64-android }}
+        fail-on-cache-miss: true
+    - name: Restore arm64-macos packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.arm64-macos }}
+        fail-on-cache-miss: true
+    - name: Restore x64-android packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.x64-android }}
+        fail-on-cache-miss: true
+    - name: Restore x64-osx packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.x64-macos }}
+        fail-on-cache-miss: true
+    - name: Restore x64-windows packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.x64-windows }}
+        fail-on-cache-miss: true
+    - name: gh release upload packages
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        set -e
+        gh release create --draft --title packages packages || true
+        gh release upload --clobber packages build/OpenOrienteering-Mapper-*

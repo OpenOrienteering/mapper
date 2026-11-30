@@ -31,15 +31,6 @@ variables:
   ENABLE_PDF_MANUAL: 0
 
 jobs:
-- job: Codespell
-  pool:
-    vmImage: 'ubuntu-22.04'
-  steps:
-    - checkout: self
-      fetchDepth: 1
-    - template: codespell.yml
-
-
 - job: Release_Notes
   displayName: Release Notes
   pool:
@@ -53,6 +44,7 @@ jobs:
 - job: macOS
   displayName: macOS (Release)
   dependsOn: Release_Notes
+  condition: False
   variables:
     IMAGE_NAME: 'macos-14'
     MACOSX_DEPLOYMENT_TARGET: '11.7'
@@ -97,13 +89,13 @@ jobs:
 
 - job: Linux_RelWithDebInfo
   displayName: Linux (RelWithDebInfo)
-  dependsOn: Codespell
-  condition: succeededOrFailed()
+  condition: False
   variables:
     IMAGE_NAME: 'ubuntu-22.04'
     SUPERBUILD_IMAGE_NAME: $(IMAGE_NAME)
     SUPERBUILD_INSTALL_DIR:  $(HOME)/superbuild
     ENABLE_PDF_MANUAL: 1
+    MAPPER_CI_FORCE_UPDATES: 1
   pool:
     vmImage: '$(IMAGE_NAME)'
   steps:
@@ -119,14 +111,13 @@ jobs:
     - template: publish.yml
     - bash: |
         cd ${BUILD_SOURCESDIRECTORY}/build/source/openorienteering-mapper-ci
-        git diff --name-only | sed -e '/CMakeLists.txt/d;s/\(.*\)/##vso[task.logissue type=error;sourcepath=\1;]Source file was modified during build/' 1>&2
+        git diff 1>&2
       failOnStderr: true
+      displayName: 'Check sources for missing updates'
 
 
 - job: Linux_Coverage
   displayName: Linux (Debug, coverage)
-  dependsOn: macOS
-  condition: succeededOrFailed()
   variables:
     IMAGE_NAME: 'ubuntu-22.04'
     SUPERBUILD_IMAGE_NAME: $(IMAGE_NAME)
@@ -194,6 +185,7 @@ jobs:
 - job: Android_arm64
   displayName: Android arm64 (Release)
   #dependsOn: Android_armv7
+  condition: False
   variables:
     IMAGE_NAME: 'macos-14'
     SUPERBUILD_IMAGE_NAME: 'macos-14'
