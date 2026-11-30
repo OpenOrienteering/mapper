@@ -73,8 +73,8 @@ jobs:
           -DANDROID_TARGET_SDK_VERSION=28
           -DANDROID_SDK=/usr/local/lib/android/sdk
           -DANDROID_SDK_BUILD_TOOLS_REVISION=34
+          -DANDROID_SDK_PLATFORM=android-28
           -DCMAKE_SYSTEM_VERSION=24
-          -DANDROIDDEPLOYQT_ARGS=--android-platform;android-28
 
   arm64-macos:
     if: ${{ contains('^arm64-macos$', inputs.target_pattern) }}
@@ -122,8 +122,8 @@ jobs:
           -DANDROID_TARGET_SDK_VERSION=28
           -DANDROID_SDK=/usr/local/lib/android/sdk
           -DANDROID_SDK_BUILD_TOOLS_REVISION=34
+          -DANDROID_SDK_PLATFORM=android-28
           -DCMAKE_SYSTEM_VERSION=24
-          -DANDROIDDEPLOYQT_ARGS=--android-platform;android-28
 
   x64-linux-debug:
     if: ${{ contains('^x64-linux-debug$', inputs.target_pattern) }}

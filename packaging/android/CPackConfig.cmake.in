@@ -17,108 +17,23 @@
 #    along with OpenOrienteering.  If not, see <http://www.gnu.org/licenses/>.
 
 
-execute_process(COMMAND "${CMAKE_COMMAND}" -E echo "Creating APK package")
-
-# For Android, we don't use a CPack generator,
-# but run androiddeployqt from this file.
+# For Android, we don't use a CPack generator.
 set(CPACK_GENERATOR "")
 
-
-if(@RELEASE_APK@)
-	set(config "CONFIG+=release")
-	set(apk "release/android-build-release" )
-else()
-	set(config "CONFIG+=debug")
-	set(apk "debug/android-build-debug" )
-endif()
-
-set(SIGN_APK "@SIGN_APK@")
-if(SIGN_APK AND "@CMAKE_HOST_UNIX@")
-	execute_process(COMMAND "${CMAKE_COMMAND}" -E echo "Checking if we are running in a terminal")
-	execute_process(COMMAND tty RESULT_VARIABLE result)
-	if(result)
-		# APK signing enabled at configuration time, but not possible at build time.
-		message(WARNING "Not running in a terminal, signing disabled.")
-		set(SIGN_APK 0)
-	endif()
-endif()
-
-if(SIGN_APK)
-	set(sign --sign "@KEYSTORE_URL@" "@KEYSTORE_ALIAS@")
-	set(apk "${apk}-signed.apk" )
-else()
-	set(sign )
-	if(@RELEASE_APK@)
-		set(apk "${apk}-unsigned.apk")
-	else()
-		set(apk "${apk}.apk")
-	endif()
-	message(STATUS "The build creates an unsigned APK. To sign the APK, run:
-  apksigner sign --ks <keystore> --ks-key-alias <alias> ${apk}"
-	)
-endif()
-
-
-
-set(staging_dir "@ANDROID_PACKAGE_SOURCE_DIR@")
-
-# Don't always clear the staging dir: It slows down the packaging, and it is
-# rarely needed. We can rely Mapper.pro, and even add extra variables there.
-if(EXISTS "${staging_dir}" AND "@MAPPER_PRO_DIR@/Mapper.pro" IS_NEWER_THAN "${staging_dir}")
-	FILE(REMOVE_RECURSE "${staging_dir}")
-endif()
 execute_process(
   COMMAND "${CMAKE_COMMAND}"
-    "-DCMAKE_INSTALL_PREFIX=${staging_dir}"
-	"-DCMAKE_INSTALL_DO_STRIP=1"
-	-P cmake_install.cmake
+    --build . --target apk
   WORKING_DIRECTORY "@PROJECT_BINARY_DIR@"
   RESULT_VARIABLE result
 )
 if(result)
-	message(FATAL_ERROR "Installation failed: ${result}")
+  message(FATAL_ERROR "Installation failed: ${result}")
 endif()
 
-# Create an androiddeployqt configuration file via qmake project.
-set(deployment_settings "@CMAKE_CURRENT_BINARY_DIR@/Mapper/Mapper-deployment-settings.json")
-execute_process(
-  COMMAND "$<TARGET_FILE:Qt5::qmake>"
-    -spec android-clang
-    "${config}"
-    "ANDROID_ABIS=@ANDROID_ABI@"
-    "ANDROID_DEPLOYMENT_SETTINGS_FILE=${deployment_settings}"
-  WORKING_DIRECTORY "@CMAKE_CURRENT_BINARY_DIR@/Mapper"
-  RESULT_VARIABLE result
+file(INSTALL "@PROJECT_BINARY_DIR@/android-build/@PROJECT_NAME@.apk"
+  DESTINATION "@PROJECT_BINARY_DIR@"
+  RENAME "@CPACK_PACKAGE_FILE_NAME@.apk"
 )
-if(result)
-	message(FATAL_ERROR "Creating APK configuration failed: ${result}")
-endif()
-
-execute_process(
-  COMMAND "@ANDROIDDEPLOYQT_EXECUTABLE@"
-    --input "${deployment_settings}"
-    --output "@MAPPER_PRO_DIR@/android-build"
-    --deployment "bundled"
-    --gradle
-    @ANDROIDDEPLOYQT_ARGS@
-    --verbose
-$<@RELEASE_APK@:
-    --release
->
-$<@SIGN_APK@:
-    ${sign}
->
-  WORKING_DIRECTORY "@CMAKE_CURRENT_BINARY_DIR@/Mapper"
-  RESULT_VARIABLE result
+message(STATUS "To sign the APK, run:
+  apksigner sign --ks <keystore> --ks-key-alias <alias> <apk>"
 )
-if(result)
-	message(FATAL_ERROR "Running androiddeployqt failed: ${result}")
-endif()
-
-configure_file(
-  "@MAPPER_PRO_DIR@/android-build/build/outputs/apk/${apk}"
-  "@PROJECT_BINARY_DIR@/@CPACK_PACKAGE_FILE_NAME@.apk"
-  COPYONLY
-)
-execute_process(COMMAND "${CMAKE_COMMAND}" -E echo "Created @PROJECT_BINARY_DIR@/@CPACK_PACKAGE_FILE_NAME@.apk")
-
