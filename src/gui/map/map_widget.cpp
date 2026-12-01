@@ -461,10 +461,14 @@ void MapWidget::moveSelectedObjects(int dx, int dy)
 		return;
 
 	for (auto* object : map->selectedObjects())
+	{
 		object->move(map_dx, map_dy);
+		object->update();
+	}
 
 	map->setObjectsDirty();
 	keyboard_move_changed = true;
+	map->emitSelectionEdited();
 }
 
 void MapWidget::finishKeyboardMove()
