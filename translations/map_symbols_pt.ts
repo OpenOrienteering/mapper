@@ -6,12 +6,12 @@
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished"></translation>
+        <translation>Magenta para sobreimpressão do percurso</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco para sobreimpressão do percurso</translation>
     </message>
     <message>
         <source>Black 100%</source>
@@ -26,7 +26,7 @@
     <message>
         <source>White for railway</source>
         <comment>Color 4</comment>
-        <translation>Branco para caminhos-de-ferro</translation>
+        <translation>Branco para a via-férrea</translation>
     </message>
     <message>
         <source>Blue 100%</source>
@@ -41,12 +41,12 @@
     <message>
         <source>Purple for track symbols</source>
         <comment>Color 7</comment>
-        <translation>Roxo para símbolos de trajeto</translation>
+        <translation>Magenta para símbolos de percurso</translation>
     </message>
     <message>
         <source>Black below purple for track symbols</source>
         <comment>Color 8</comment>
-        <translation>Preto por baixo do roxo para símbolos de trajeto</translation>
+        <translation>Preto por baixo do magenta para símbolos de percurso</translation>
     </message>
     <message>
         <source>Black 65%</source>
@@ -56,27 +56,27 @@
     <message>
         <source>Black 20%</source>
         <comment>Color 10</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 20%</translation>
     </message>
     <message>
         <source>Upper brown 50%</source>
         <comment>Color 11</comment>
-        <translation type="unfinished"></translation>
+        <translation>Castanho 50% superior</translation>
     </message>
     <message>
         <source>Black below upper brown 50%</source>
         <comment>Color 12</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de castanho 50%</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
         <comment>Color 13</comment>
-        <translation type="unfinished"></translation>
+        <translation>Castanho 50% inferior</translation>
     </message>
     <message>
         <source>Black below lower brown 50%</source>
         <comment>Color 14</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de castanho 50%</translation>
     </message>
     <message>
         <source>Blue 100% for area features</source>
@@ -86,17 +86,17 @@
     <message>
         <source>Blue 70%</source>
         <comment>Color 16</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 70%</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 17</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 50%</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 18</comment>
-        <translation type="unfinished"></translation>
+        <translation>Laranja OpenOrienteering</translation>
     </message>
     <message>
         <source>Yellow 100% for narrow ride</source>
@@ -263,12 +263,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma escarpa de terra é uma alteração abrupta no nível do terreno, claramente distinguível do meio envolvente; por exemplo, escavações de gravilha ou areia, cortes ou aterros de estradas e linhas férreas.
+Altura mínima: 1 m. Um escarpado pode afetar a corrida. Os traços representam a extensão total do muro de terra.
+No caso de escarpados longos, é permitido utilizar traços com comprimento inferior ao mínimo nas extremidades. Se dois escarpados estiverem muito próximos, os traços podem ser omitidos. Escarpados intransponíveis devem ser representados utilizando o símbolo de escarpa intransponível (201).
+Comprimento mínimo: 0,6 mm (pegada de 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, tamanho mínimo</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -276,12 +279,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma escarpa de terra é uma alteração abrupta no nível do terreno, claramente distinguível do meio envolvente; por exemplo, escavações de gravilha ou areia, cortes ou aterros de estradas e linhas férreas.
+Altura mínima: 1 m. Um escarpado pode afetar a corrida. Os traços representam a extensão total do muro de terra.
+No caso de escarpados longos, é permitido utilizar traços com comprimento inferior ao mínimo nas extremidades. Se dois escarpados estiverem muito próximos, os traços podem ser omitidos. Escarpados intransponíveis devem ser representados utilizando o símbolo de escarpa intransponível (201).
+Comprimento mínimo: 0,6 mm (pegada de 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, top line</source>
         <comment>Name of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, linha de crista</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -289,12 +295,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma escarpa de terra é uma alteração abrupta no nível do terreno, claramente distinguível do meio envolvente; por exemplo, escavações de gravilha ou areia, cortes ou aterros de estradas e linhas férreas.
+Altura mínima: 1 m. Um escarpado pode afetar a corrida. Os traços representam a extensão total do muro de terra.
+No caso de escarpados longos, é permitido utilizar traços com comprimento inferior ao mínimo nas extremidades. Se dois escarpados estiverem muito próximos, os traços podem ser omitidos. Escarpados intransponíveis devem ser representados utilizando o símbolo de escarpa intransponível (201).
+Comprimento mínimo: 0,6 mm (pegada de 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
@@ -343,24 +352,28 @@ Minimum length: two dashes (3.65 mm - footprint 55 m). If shorter, the object mu
 Minimum length: 1.15 mm (footprint 17 m).
 Contour lines should not be broken around this symbol.</source>
         <comment>Description of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma ravina de erosão, demasiado pequena para ser representada pelo símbolo «escarpado» (104), é representada por uma linha simples. Profundidade mínima: 1 m.
+Comprimento mínimo: 1,15 mm (pegada: 17 m).
+As curvas de nível podem ser interrompidas em torno deste símbolo para uma melhor legibilidade (ISOM 2017-2).</translation>
     </message>
     <message>
         <source>Small erosion gully</source>
         <comment>Name of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation>Fosso</translation>
     </message>
     <message>
         <source>A small erosion gully, dry ditch or trench. Minimum depth: 0.5 m.
 Minimum length (isolated): three dots (1.15 mm - footprint 17 m).
 Contour lines should be broken around this symbol.</source>
         <comment>Description of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um pequeno fosso de erosão, vala seca ou trincheira. Profundidade mínima: 0,5 m.
+Comprimento mínimo (isolado): três pontos (1,15 mm – pegada de 17 m ).
+As curvas de nível devem ser interrompidas em torno deste símbolo.</translation>
     </message>
     <message>
         <source>Small knoll</source>
         <comment>Name of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cota</translation>
     </message>
     <message>
         <source>An obvious mound or knoll which cannot be drawn to scale with a contour.
@@ -368,12 +381,15 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 7.5 m x 7.5 m.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um pequeno monte ou elevação bem visível que não pode ser representado à escala através de uma curva de nível.
+Altura mínima: 1 m.
+O símbolo não deve tocar nem sobrepor-se às curvas de nível.
+Pegada: 7,5 m x 7,5 m.</translation>
     </message>
     <message>
         <source>Small elongated knoll</source>
         <comment>Name of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cota alongada</translation>
     </message>
     <message>
         <source>An obvious elongated knoll which cannot be drawn to scale with a contour.
