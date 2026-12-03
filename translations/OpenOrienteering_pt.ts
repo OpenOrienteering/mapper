@@ -317,7 +317,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="118"/>
         <source>Screen frequency:</source>
-        <translation>Freqüência do ecrã:</translation>
+        <translation>Freqüência da trama:</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="119"/>
@@ -332,12 +332,12 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="124"/>
         <source>Screen angle:</source>
-        <translation>Ângulo do ecrã:</translation>
+        <translation>Ângulo da trama:</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="131"/>
         <source>Mixture of spot colors (screens and overprint):</source>
-        <translation>Mistura de cores especiais (retículas e sobreimpressão):</translation>
+        <translation>Mistura de cores diretas (retículas e sobreimpressão):</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="146"/>
@@ -352,7 +352,7 @@
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="151"/>
         <source>Knockout: erases lower colors</source>
-        <translation>Nocaute: apaga cores inferiores</translation>
+        <translation>Vazamento: apaga cores inferiores</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="164"/>
@@ -363,7 +363,7 @@
         <location filename="../src/gui/color_dialog.cpp" line="169"/>
         <location filename="../src/gui/color_dialog.cpp" line="226"/>
         <source>Calculate from spot colors</source>
-        <translation>Calcula de cores especiais</translation>
+        <translation>Calcular cores diretas</translation>
     </message>
     <message>
         <location filename="../src/gui/color_dialog.cpp" line="174"/>
@@ -489,7 +489,7 @@
     <message>
         <location filename="../src/gui/widgets/color_list_widget.cpp" line="93"/>
         <source>Spot color</source>
-        <translation>Cor especial</translation>
+        <translation>Cor direta</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/color_list_widget.cpp" line="93"/>
@@ -2015,7 +2015,7 @@
         <location filename="../src/gui/georeferencing_dialog.cpp" line="245"/>
         <location filename="../src/gui/select_crs_dialog.cpp" line="91"/>
         <source>&amp;Coordinate reference system:</source>
-        <translation>Sistema de  referência de &amp;Coordenada:</translation>
+        <translation>Sistema de referência de &amp;Coordenada:</translation>
     </message>
     <message>
         <location filename="../src/gui/georeferencing_dialog.cpp" line="251"/>
@@ -2989,7 +2989,7 @@
     <message>
         <location filename="../src/gui/main_window.cpp" line="474"/>
         <source>Open &amp;Manual</source>
-        <translation>Abrir  &amp;Manual</translation>
+        <translation>Abrir &amp;Manual</translation>
     </message>
     <message>
         <location filename="../src/gui/main_window.cpp" line="476"/>
@@ -3905,7 +3905,7 @@ Importar os dados assim mesmo?</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="947"/>
         <source>X</source>
-        <translation type="unfinished">X</translation>
+        <translation>X</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="948"/>
@@ -4246,7 +4246,7 @@ selecionados</translation>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2513"/>
         <source>Draw polygonal and curved lines.</source>
-        <translation>Desenhar linhas curvas e poligonais.  Clicar e arrastar para desenhar linha reta, mais um clique para confirmar. Clicar e soltar, depois clicar adiante e arrastar para desenhar curva. Duplo clique para finalizar.</translation>
+        <translation>Desenhar linhas curvas e poligonais. Clicar e arrastar para desenhar linha reta, mais um clique para confirmar. Clicar e soltar, depois clicar adiante e arrastar para desenhar curva. Duplo clique para finalizar.</translation>
     </message>
     <message>
         <location filename="../src/gui/map/map_editor.cpp" line="2513"/>
@@ -4418,7 +4418,7 @@ selecionados</translation>
         <source>The scale of the imported data is 1:%1 which is different from this map&apos;s scale of 1:%2.
 
 Rescale the imported data?</source>
-        <translation type="unfinished">A escala dos dados importados é 1:%1 que é diferente da escala do mapa 1:%2.
+        <translation>A escala dos dados importados é 1:%1 que é diferente da escala do mapa 1:%2.
 
 Alterar a escala dos dados importados?</translation>
     </message>
@@ -4814,7 +4814,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="232"/>
         <source>Map</source>
-        <translation type="unfinished">Mapa</translation>
+        <translation>Mapa</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="232"/>
@@ -4859,7 +4859,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="242"/>
         <source>Templates</source>
-        <translation type="unfinished">Mapas Base</translation>
+        <translation>Mapas Base</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="242"/>
@@ -4872,7 +4872,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="244"/>
         <source>Map parts</source>
-        <translation type="unfinished">Mapa parcial</translation>
+        <translation>Mapa parcial</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="244"/>
@@ -4885,7 +4885,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="250"/>
         <source>Symbols</source>
-        <translation type="unfinished">Símbolos</translation>
+        <translation>Símbolos</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="250"/>
@@ -4899,7 +4899,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/core/map_information.cpp" line="266"/>
         <source>Colors</source>
-        <translation type="unfinished">Cores</translation>
+        <translation>Cores</translation>
     </message>
     <message numerus="yes">
         <location filename="../src/core/map_information.cpp" line="266"/>
@@ -4945,7 +4945,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/gui/map/map_information_dialog.cpp" line="131"/>
         <source>Error</source>
-        <translation type="unfinished">Erro</translation>
+        <translation>Erro</translation>
     </message>
 </context>
 <context>
@@ -4953,7 +4953,7 @@ Alterar a escala dos dados importados?</translation>
     <message>
         <location filename="../src/gui/map/map_notes.cpp" line="45"/>
         <source>Map notes</source>
-        <translation type="unfinished">Notas do mapa</translation>
+        <translation>Notas do mapa</translation>
     </message>
 </context>
 <context>
@@ -5365,7 +5365,7 @@ aproximar e afastar a usar a roda do rato, se disponível.</translation>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1433"/>
         <location filename="../src/fileformats/ocd_file_export.cpp" line="1473"/>
         <source>In area symbol &quot;%1&quot;, skipping a fill pattern.</source>
-        <translation type="unfinished">Símbolo de área &quot;%1&quot;, pulou um preenchimento de padronagem.</translation>
+        <translation>Símbolo de área &quot;%1&quot;, pulou um preenchimento de padronagem.</translation>
     </message>
     <message>
         <source>In area symbol &quot;%1&quot;, assuming a &quot;shifted rows&quot; point pattern. This might be correct as well as incorrect.</source>
@@ -5585,7 +5585,7 @@ aproximar e afastar a usar a roda do rato, se disponível.</translation>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="113"/>
         <source>Encoding &apos;%1&apos; is not available. Check the settings.</source>
-        <translation>Codificação &apos;%1&apos; não está disponível.  Verifique as definições.</translation>
+        <translation>Codificação &apos;%1&apos; não está disponível. Verifique as definições.</translation>
     </message>
     <message>
         <location filename="../src/fileformats/ocd_file_import.cpp" line="246"/>
@@ -6995,31 +6995,31 @@ de cores</translation>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="56"/>
         <source>Map coordinate system origin</source>
         <extracomment>Scaling center point</extracomment>
-        <translation type="unfinished">Origem do sistema de coordenadas do mapa</translation>
+        <translation>Origem do sistema de coordenadas do mapa</translation>
     </message>
     <message>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="62"/>
         <source>Georeferencing reference point</source>
         <extracomment>Scaling center point</extracomment>
-        <translation type="unfinished">Ponto de referência do georreferenciamento</translation>
+        <translation>Ponto de referência do georreferenciamento</translation>
     </message>
     <message>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="70"/>
         <source>Other point,</source>
         <extracomment>Scaling center point</extracomment>
-        <translation type="unfinished">Outro ponto,</translation>
+        <translation>Outro ponto,</translation>
     </message>
     <message>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="75"/>
         <source>X:</source>
         <extracomment>x coordinate</extracomment>
-        <translation type="unfinished">X:</translation>
+        <translation>X:</translation>
     </message>
     <message>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="79"/>
         <source>Y:</source>
         <extracomment>y coordinate</extracomment>
-        <translation type="unfinished">Y:</translation>
+        <translation>Y:</translation>
     </message>
     <message>
         <location filename="../src/gui/map/stretch_map_dialog.cpp" line="82"/>
@@ -7371,7 +7371,7 @@ de cores</translation>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement_dialog.cpp" line="143"/>
         <source>Pattern</source>
-        <translation type="unfinished">Padrão</translation>
+        <translation>Padrão</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement_dialog.cpp" line="155"/>
@@ -7405,7 +7405,7 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement_dialog.cpp" line="112"/>
         <source>Keep the symbols&apos; hidden / protected states of the old symbol set</source>
-        <translation>Mantenha os  estados de símbolos ocultos / protegidos do conjunto de símbolo antigo</translation>
+        <translation>Mantenha os estados de símbolos ocultos / protegidos do conjunto de símbolo antigo</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement_dialog.cpp" line="135"/>
@@ -7454,7 +7454,7 @@ Do you want to save your changes?</source>
 %1
 
 %2</source>
-        <translation type="unfinished">Não pode abrir ficheiro:
+        <translation>Não pode abrir ficheiro:
 %1
 
 %2</translation>
@@ -7501,7 +7501,7 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement.cpp" line="268"/>
         <source>The symbol set import generated warnings.</source>
-        <translation type="unfinished">A importação do conjunto de símbolos gerou avisos.</translation>
+        <translation>A importação do conjunto de símbolos gerou avisos.</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/symbol_replacement.cpp" line="276"/>
@@ -7524,12 +7524,12 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/core/symbols/html_symbol_report.cpp" line="164"/>
         <source>Name</source>
-        <translation type="unfinished">Nome</translation>
+        <translation>Nome</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/html_symbol_report.cpp" line="165"/>
         <source>RGB</source>
-        <translation type="unfinished">RGB</translation>
+        <translation>RGB</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/html_symbol_report.cpp" line="166"/>
@@ -7566,7 +7566,7 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/core/symbols/html_symbol_report.cpp" line="249"/>
         <source>Symbols</source>
-        <translation type="unfinished">Símbolos</translation>
+        <translation>Símbolos</translation>
     </message>
     <message>
         <location filename="../src/core/symbols/html_symbol_report.cpp" line="283"/>
@@ -7584,7 +7584,7 @@ Do you want to save your changes?</source>
     <message>
         <location filename="../src/gui/symbols/symbol_report_feature.cpp" line="54"/>
         <source>All files (*.*)</source>
-        <translation type="unfinished">Todos os ficheiros (*.*)</translation>
+        <translation>Todos os ficheiros (*.*)</translation>
     </message>
     <message>
         <location filename="../src/gui/symbols/symbol_report_feature.cpp" line="76"/>
@@ -8174,7 +8174,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="884"/>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="930"/>
         <source>Cannot load map file, aborting.</source>
-        <translation type="unfinished">Não é possível carregar ficheiro de mapa, abortando.</translation>
+        <translation>Não é possível carregar ficheiro de mapa, abortando.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="894"/>
@@ -8184,7 +8184,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
     <message>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="894"/>
         <source>The map import generated warnings.</source>
-        <translation type="unfinished">A importação do mapa gerou avisos.</translation>
+        <translation>A importação do mapa gerou avisos.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/template_list_widget.cpp" line="907"/>
@@ -8230,7 +8230,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
     <message>
         <location filename="../src/templates/template_map.cpp" line="203"/>
         <source>Cannot load map file, aborting.</source>
-        <translation type="unfinished">Não é possível carregar ficheiro de mapa, abortando.</translation>
+        <translation>Não é possível carregar ficheiro de mapa, abortando.</translation>
     </message>
 </context>
 <context>
@@ -8711,7 +8711,7 @@ Se você não pretende desenhar sobre esta imagem no entanto, não há nenhum pr
         <location filename="../src/gui/util_gui.cpp" line="217"/>
         <source>°</source>
         <comment>degrees</comment>
-        <translation type="unfinished">º</translation>
+        <translation>º</translation>
     </message>
 </context>
 <context>
