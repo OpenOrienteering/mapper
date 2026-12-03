@@ -27,6 +27,7 @@
 #include <QtTest>
 #include <QApplication>
 #include <QEvent>
+#include <QKeyEvent>
 #include <QMouseEvent>
 #include <QPoint>
 #include <QPointF>
@@ -206,6 +207,36 @@ void ToolsTest::editTool()
 	QCOMPARE(qMax(qAbs(difference.y()), 0.1), 0.1);
 	
 	// Cleanup
+	editor.editor->setTool(nullptr);
+}
+
+void ToolsTest::keyboardMoveRedraw()
+{
+	TestMap map;
+	TestMapEditor editor(map.map);
+	editor.editor->setTool(new EditPointTool(editor.editor, nullptr));
+	map.map->addObjectToSelection(map.line_object, true);
+
+	QSignalSpy edited(map.map, &Map::selectedObjectEdited);
+	const auto initial_extent = map.line_object->getExtent();
+	const auto initial_position = editor.map_widget->mapToViewport(map.line_object->getCoordinate(0));
+	QKeyEvent press(QEvent::KeyPress, Qt::Key_Right, Qt::NoModifier);
+
+	for (int step = 1; step <= 2; ++step)
+	{
+		QVERIFY(editor.map_widget->keyPressEventFilter(&press));
+		QCOMPARE(edited.count(), step);
+		QVERIFY(!map.line_object->isOutputDirty());
+		const auto position = editor.map_widget->mapToViewport(map.line_object->getCoordinate(0));
+		QVERIFY(qAbs(position.x() - initial_position.x() - 10 * step) < 0.1);
+		QVERIFY(map.line_object->getExtent().left() > initial_extent.left());
+		QRectF selection_extent;
+		map.map->includeSelectionRect(selection_extent);
+		QCOMPARE(selection_extent, map.line_object->getExtent());
+	}
+
+	QKeyEvent finish(QEvent::KeyPress, Qt::Key_Shift, Qt::ShiftModifier);
+	editor.map_widget->keyPressEventFilter(&finish);
 	editor.editor->setTool(nullptr);
 }
 
