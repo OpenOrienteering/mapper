@@ -265,7 +265,7 @@ auxiliar: 1,1mm (dimensão real 16,5m) medido no lado de fora.</translation>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 103.1</comment>
-        <translation>Podem ser traçadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
     </message>
     <message>
         <source>Earth bank</source>
@@ -328,7 +328,7 @@ Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     <message>
         <source>Earth bank, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 104.9</comment>
-        <translation>Esacarpado, tamanho mínimo (da ISOM2000)</translation>
+        <translation>Escarpa de terra, tamanho mínimo (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
@@ -710,7 +710,7 @@ Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     <message>
         <source>Rocky pit or cave (without a distinct entrance)</source>
         <comment>Name of symbol 203.1</comment>
-        <translation>Buraco rochoso ou caverna</translation>
+        <translation>Buraco rochoso ou caverna (sem uma entrada distinta)</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts without a distinct entrance which may constitute a danger to the competitor.
@@ -913,12 +913,18 @@ The minimum centre to centre distance between neighbouring dots is 0.45 mm.
 Density: 3-4 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 210</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso ou rochoso que reduz a capacidade de corrida para cerca de 60- 80% da velocidade normal.
+Os pontos devem ser distribuídos aleatoriamente, mas não interferir com a representação de características importantes do relevo e objetos. A ilustração serve como exemplo de densidade e também o símbolo de ponto pode ser usado para desenhar o terreno pedregoso.
+O número mínimo de pontos são três (dimensão real 10m x 10m).
+A distância máxima centro a centro entre os pontos vizinhos é de 0,6mm.
+A distância mínima entre os pontos vizinhos é de 0,45mm.
+Densidade: 3-4 pontos/mm2. 
+Para evitar a confusão com Limite distinto de vegetação (416), os pontos não devem ser dispostos para formar uma linha.</translation>
     </message>
     <message>
         <source>Stony ground, individual dot</source>
         <comment>Name of symbol 210.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso, ponto individual</translation>
     </message>
     <message>
         <source>Stony or rocky ground which reduces runnability to about 60-80% of normal speed.
@@ -929,12 +935,18 @@ The minimum centre to centre distance between neighbouring dots is 0.45 mm.
 Density: 3-4 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 210.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso ou rochoso que reduz a capacidade de corrida para cerca de 60- 80% da velocidade normal.
+Os pontos devem ser distribuídos aleatoriamente, mas não interferir com a representação de características importantes do relevo e objetos. A ilustração serve como exemplo de densidade e também o símbolo de ponto pode ser usado para desenhar o terreno pedregoso.
+O número mínimo de pontos são três (dimensão real 10m x 10m).
+A distância máxima centro a centro entre os pontos vizinhos é de 0,6mm.
+A distância mínima entre os pontos vizinhos é de 0,45mm.
+Densidade: 3-4 pontos/mm2. 
+Para evitar a confusão com Limite distinto de vegetação (416), os pontos não devem ser dispostos para formar uma linha.</translation>
     </message>
     <message>
         <source>Stony ground, walk</source>
         <comment>Name of symbol 211</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso, possível caminhar</translation>
     </message>
     <message>
         <source>Stony or rocky ground which reduces the runnability significantly (to about 20-60% of normal speed).
@@ -945,12 +957,18 @@ The minimum centre to centre distance between neighbouring dots is 0.32 mm.
 Density: 6-8 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 211</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso ou rochoso que reduz significativamente a capacidade de corrida cerca de 20-60% da velocidade normal. 
+Os pontos devem ser distribuídos aleatoriamente, mas não interferir com a representação de características importantes do relevo e objetos. A ilustração serve como exemplo de densidade e também o símbolo de ponto pode ser usado para desenhar o terreno pedregoso.
+O número mínimo de pontos são três (dimensão real 8m x8 m).
+A distância máxima centro a centro entre os pontos vizinhos é de 0,4mm.
+A distância mínima entre os pontos vizinhos é de 0,32mm.
+Densidade: 6-8 pontos/mm2.
+Para evitar a confusão com Limite distinto de vegetação (416), os pontos não devem ser dispostos para formar uma linha.</translation>
     </message>
     <message>
         <source>Stony ground, fight</source>
         <comment>Name of symbol 212</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso, difícil de caminhar</translation>
     </message>
     <message>
         <source>Stony or rocky ground which is hardly passable (less than 20% of normal speed).
@@ -961,7 +979,13 @@ The minimum centre to centre distance between neighbouring dots is 0.25 mm.
 Density: 10-12 dots / mm².
 To avoid confusion with symbol Distinct vegetation boundary (416), the dots should not be arranged to form a line.</source>
         <comment>Description of symbol 212</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso ou rochoso que é difícil de transpor (menos de 20% da velocidade normal).
+Os pontos devem ser distribuídos aleatoriamente, mas não interferir com a representação de características importantes do relevo e objetos. A ilustração serve como exemplo de densidade e também o símbolo de ponto pode ser usado para desenhar o terreno pedregoso.
+O número mínimo de pontos é três (dimensão real 7m x 7m).
+A distância máxima entre os pontos vizinhos é de 0,32mm.
+A distância mínima entre os pontos vizinhos é de 0,25mm.
+Densidade: 10-12 pontos/mm2.
+Para evitar confundir com Limite distinto de vegetação (416), os pontos não devem ser dispostos para formar uma linha.</translation>
     </message>
     <message>
         <source>Sandy ground</source>
