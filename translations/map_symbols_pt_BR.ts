@@ -6,182 +6,182 @@
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished"></translation>
+        <translation>Roxo para sobreimpressão de percurso</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco para sobreimpressão de percurso</translation>
     </message>
     <message>
         <source>Black 100%</source>
         <comment>Color 2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 100%</translation>
     </message>
     <message>
         <source>Green 100%</source>
         <comment>Color 3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100%</translation>
     </message>
     <message>
         <source>White for railway</source>
         <comment>Color 4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco para via-férrea</translation>
     </message>
     <message>
         <source>Blue 100%</source>
         <comment>Color 5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 100%</translation>
     </message>
     <message>
         <source>Brown 100%</source>
         <comment>Color 6</comment>
-        <translation type="unfinished"></translation>
+        <translation>Marrom 100%</translation>
     </message>
     <message>
         <source>Purple for track symbols</source>
         <comment>Color 7</comment>
-        <translation type="unfinished"></translation>
+        <translation>Roxo para símbolos de percurso</translation>
     </message>
     <message>
         <source>Black below purple for track symbols</source>
         <comment>Color 8</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de roxo para símbolos de percurso</translation>
     </message>
     <message>
         <source>Black 65%</source>
         <comment>Color 9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 65%</translation>
     </message>
     <message>
         <source>Black 20%</source>
         <comment>Color 10</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 20%</translation>
     </message>
     <message>
         <source>Upper brown 50%</source>
         <comment>Color 11</comment>
-        <translation type="unfinished"></translation>
+        <translation>Marrom 50% inferior</translation>
     </message>
     <message>
         <source>Black below upper brown 50%</source>
         <comment>Color 12</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de marrom 50% superior</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
         <comment>Color 13</comment>
-        <translation type="unfinished"></translation>
+        <translation>Marrom 50% inferior</translation>
     </message>
     <message>
         <source>Black below lower brown 50%</source>
         <comment>Color 14</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de marrom 50% inferior</translation>
     </message>
     <message>
         <source>Blue 100% for area features</source>
         <comment>Color 15</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 100% para elemento de área</translation>
     </message>
     <message>
         <source>Blue 70%</source>
         <comment>Color 16</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 70%</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 17</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 50%</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 18</comment>
-        <translation type="unfinished"></translation>
+        <translation>Laranja OpenOrienteering</translation>
     </message>
     <message>
         <source>Yellow 100% for narrow ride</source>
         <comment>Color 19</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 100% para picada</translation>
     </message>
     <message>
         <source>Green 60% for narrow ride</source>
         <comment>Color 20</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 60% para picada</translation>
     </message>
     <message>
         <source>Green 30% for narrow ride</source>
         <comment>Color 21</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 30% para picada</translation>
     </message>
     <message>
         <source>White over green</source>
         <comment>Color 22</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco sobre verde</translation>
     </message>
     <message>
         <source>Yellow 100%/Green 50%</source>
         <comment>Color 23</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 100% / Verde 50%</translation>
     </message>
     <message>
         <source>Black 25% (Grey)</source>
         <comment>Color 24</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 25% (Cinza)</translation>
     </message>
     <message>
         <source>Green 100%/Black 50%</source>
         <comment>Color 25</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% / Preto 50%</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
         <comment>Color 26</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% para objetos de área</translation>
     </message>
     <message>
         <source>Green 60%</source>
         <comment>Color 27</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 60%</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 28</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 30%</translation>
     </message>
     <message>
         <source>Green 100% for undergrowth</source>
         <comment>Color 29</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% para vegetação rasteira</translation>
     </message>
     <message>
         <source>White over yellow</source>
         <comment>Color 30</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco sobre amarelo</translation>
     </message>
     <message>
         <source>Black for open land</source>
         <comment>Color 31</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto para terreno aberto</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 32</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo</translation>
     </message>
     <message>
         <source>Yellow 100% for area features</source>
         <comment>Color 33</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 100% para objetos de área</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 34</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 m. A contour interval of 2.5 m may be used for flat terrains.
@@ -195,67 +195,82 @@ The minimum length of a contour knoll is 0.9 mm (footprint 13.5 m) and the minim
 A depression must accommodate a slope line, so the minimum length is 1.1 mm (footprint 16.5 m) and the minimum width is 0.7 mm (footprint 10.5 m) outside measure. Smaller, prominent depressions can be represented using symbol Small depression (111) or they can be exaggerated to satisfy the minimum dimension.
 Contours should be adapted (not broken) in order not to touch symbol Small knoll (109) or Small elongated knoll (110).</source>
         <comment>Description of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma linha que une pontos com a mesma cota. O intervalo vertical padrão entre curvas de nível é de 5 m. Em terrenos planos, pode ser utilizado um intervalo de 2,5 m.
+Podem ser desenhados traços de declive no lado inferior de uma curva de nível para indicar a direção da inclinação. Quando utilizados, devem ser colocados em reentrâncias.
+Uma curva de nível fechada representa uma elevação ou uma depressão. Uma depressão tem de conter, pelo menos, um traço de declive. A altura ou profundidade mínima deve ser de 1 m.
+As relações entre curvas de nível adjacentes são importantes. As curvas de nível adjacentes revelam a forma e a estrutura do terreno. Devem evitar-se pequenos detalhes nas curvas de nível, uma vez que tendem a ocultar as características principais do terreno.
+Elementos proeminentes, tais como depressões, reentrâncias, esporões, taludes e barrancos, poderão ter de ser exagerados.
+A precisão da altura absoluta tem pouca importância; contudo, a diferença de altura relativa entre elementos vizinhos deve ser representada no mapa com a maior precisão possível. É admissível alterar ligeiramente a altura de uma curva de nível, caso isso melhore a representação de um elemento. Este desvio não deve exceder 25% do intervalo entre curvas de nível, devendo ter-se em conta os elementos vizinhos.
+A curvatura menor numa curva de nível é de 0,25 mm, medida de centro a centro da linha (correspondendo a 4 m no terreno). A abertura de uma reentrância ou de um esporão deve ser superior a 0,5 mm, medida de centro a centro da linha (correspondendo a 8 m no terreno).
+O comprimento mínimo de uma elevação representada por curvas de nível é de 0,9 mm (13,5 m no terreno) e a largura mínima é de 0,6 mm (9 m no terreno), medidas pelo exterior. Elevações proeminentes de menor dimensão podem ser representadas utilizando o símbolo &quot;Montículo&quot; (109) ou &quot;Montículo alongado&quot; (110), ou podem ser exageradas no mapa de modo a cumprir as dimensões mínimas.
+Uma depressão tem de comportar um traço de declive; por conseguinte, o comprimento mínimo é de 1,1 mm (16,5 m no terreno) e a largura mínima é de 0,7 mm (10,5 m no terreno), medidas pelo exterior. Depressões mais pequenas e bem definidas podem ser representadas utilizando o símbolo Depressão pequena (111), ou podem ser exageradas de modo a cumprir a dimensão mínima.
+As curvas de nível devem ser adaptadas (sem interrupções) para não tocarem no símbolo &quot;Montículo&quot; (109) ou &quot;Montículo alongado&quot; (110).</translation>
     </message>
     <message>
         <source>Slope line, contour</source>
         <comment>Name of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Linha de declive, na curva de nível</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.
 A depression has to have at least one slope line.</source>
         <comment>Description of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser desenhados traços de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizados, devem ser colocados em reentrâncias.
+Uma depressão tem de apresentar, pelo menos, um traço de declive.Podem ser desenhados traços de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizados, devem ser colocados em reentrâncias.
+Uma depressão tem de apresentar, pelo menos, um traço de declive.</translation>
     </message>
     <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível mestra</translation>
     </message>
     <message>
         <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface.
 An index contour may be represented as an ordinary contour line in an area with much detail. Small contour knolls and depressions are normally not represented using index contours.
 The index contour level must be carefully selected in flat terrain. The ideal level for the index contour is the central contour in the most prominent slopes.</source>
         <comment>Description of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cada quinta curva de nível deve ser desenhada com uma linha mais espessa. Isto constitui um auxílio para a avaliação rápida da diferença de altura e da forma geral da superfície do terreno.
+Numa zona com muito detalhe, uma curva de nível mestra pode ser representada como uma curva de nível comum. Pequenas elevações e depressões, representadas por curvas de nível, não são, habitualmente, assinaladas através de curvas de nível mestras.
+Em terrenos planos, o nível da curva de nível mestra deve ser selecionado com cuidado. O nível ideal para a curva de nível mestra é a curva de nível central nas vertentes mais acentuadas.</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Valor da curva de nível</translation>
     </message>
     <message>
         <source>An index contour may have a height value assigned. A height value should only be inserted in an index contour in places where other detail is not obscured. It shall be orientated so that the top of the label is on the higher side of the contour. The index value (label) shall be 1.5 mm high and represented in a sans-serif font.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um valor de altitude pode ser atribuído a uma curva de nível mestra. Este valor deve ser inserido na curva de nível mestra apenas em locais onde não oculte outros elementos. Deve ser orientado de modo a que o topo da indicação fique voltado para o lado mais elevado da curva de nível. O valor (indicação) deve ter uma altura de 1,5 mm e ser representado num tipo de letra sem serifas.</translation>
     </message>
     <message>
         <source>Form line</source>
         <comment>Name of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível auxiliar</translation>
     </message>
     <message>
         <source>Form lines are used where more information must be given about the shape of the ground. Form lines are added only where representation would be incomplete with ordinary contours. They shall not be used as intermediate contours. Only one form line should be used between neighbouring contours. It is very important that a form line fits logically into the contour system, so the start and end of a form line should be parallel to the neighbouring contours. The gaps between the form line dashes must be placed on reasonably straight sections of the form line. Form lines can be used to differentiate flat knolls and depressions from more distinct ones (minimum height / depth should be 1 m). Excessive use of form lines must be avoided as this disturbs the three-dimensional picture of the ground shape and will complicate map reading.
 Minimum length (non-closed): two dashes.
 Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</source>
         <comment>Description of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation>As curvas de nível auxiliares são usadas onde mais informação deve ser apresentada sobre a forma do terreno. Elas somente devem ser adicionadas onde a representação seria incompleta somente com as curvas de nível. Não devem ser utilizadas como curvas de nível intermediárias. Apenas uma curva de nível auxiliar deve ser usada entre curvas vizinhas. É muito importante que uma curva de nível auxiliar se encaixa logicamente no sistema de curvas de nível, portanto, o início e o fim devem ser paralelos às curvas vizinhas. Os intervalos entre os traços da linha devem ser colocados em seções razoavelmente retas da curva de nível auxiliar. Podem ser usadas para diferenciar colinas e depressões rasas de outras mais distintas (altura mínima / profundidade deve ser de 1m). O uso excessivo de curva de nível auxiliar deve ser evitado, pois isso distorce a imagem do formato do terreno e irá complicar a leitura do mapa.
+Comprimento mínimo (não fechado): dois traços.
+Comprimento mínimo de uma colina ou de uma depressão com curva de nível auxiliar: 1,1mm (dimensão real 16,5m) medido no lado de fora.</translation>
     </message>
     <message>
         <source>Slope line, formline</source>
         <comment>Name of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Linha de declive, curva de nível auxiliar</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser traçadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
     </message>
     <message>
         <source>Earth bank</source>
         <comment>Name of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation>Barranco</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -263,12 +278,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um barranco de terra é uma mudança abrupta no nível do solo que pode ser claramente distinguida a partir dos seus arredores, por exemplo: escavação de cascalho ou de areia, cortes rodoviários e ferroviários ou taludes. 
+Altura mínima: 1m. Um barranco pode afetar a capacidade de corrida. Os traços devem representar a extensão total do barranco.
+Para barrancos longos é permitido o uso de traços menores nas extremidades. Se dois barrancos estiverem próximos, os traços podem ser omitidos. Quando são intransponíveis os barrancos devem ser representados utilizando Penhasco intransponível (201).
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Barranco, tamanho mínimo</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -276,12 +294,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um barranco de terra é uma mudança abrupta no nível do solo que pode ser claramente distinguida a partir dos seus arredores, por exemplo: escavação de cascalho ou de areia, cortes rodoviários e ferroviários ou taludes. 
+Altura mínima: 1m. Um barranco pode afetar a capacidade de corrida. Os traços devem representar a extensão total do barranco. Para barrancos longos é permitido o uso de traços menores nas extremidades. Se dois barrancos estiverem próximos, os traços podem ser omitidos.
+Quando são intransponíveis os barrancos devem ser representados utilizando Penhasco intransponível (201).
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Earth bank, top line</source>
         <comment>Name of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Barranco, linha principal</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -289,78 +310,87 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um barranco de terra é uma mudança abrupta no nível do solo que pode ser claramente distinguida a partir dos seus arredores, por exemplo: escavação de cascalho ou de areia, cortes rodoviários e ferroviários ou taludes. 
+Altura mínima: 1m. Um barranco pode afetar a capacidade de corrida. Os traços devem representar a extensão total do barranco.
+Para barrancos longos é permitido o uso de traços menores nas extremidades. Se dois barrancos estiverem próximos, os traços podem ser omitidos. Quando são intransponíveis os barrancos devem ser representados utilizando Penhasco intransponível (201).
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Barranco. traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar a extensão total de barrancos largos.</translation>
     </message>
     <message>
         <source>Earth bank, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 104.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Barranco, tamanho mínimo (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 104.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Earth wall</source>
         <comment>Name of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation>Talude de Terra</translation>
     </message>
     <message>
         <source>Distinct earth wall. Minimum height: 1 m.
 Minimum length: 1.4 mm (footprint 21 m).</source>
         <comment>Description of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation>Distinta linha de terra em forma de muro. Altura mínima: 1 m.
+Comprimento mínimo: 1,4 m (dimensão real 21m).</translation>
     </message>
     <message>
         <source>Ruined earth wall</source>
         <comment>Name of symbol 106</comment>
-        <translation type="unfinished"></translation>
+        <translation>Talude em ruína</translation>
     </message>
     <message>
         <source>A ruined or less distinct earth wall. Minimum height: 0.5 m.
 Minimum length: two dashes (3.65 mm - footprint 55 m). If shorter, the object must be exaggerated to the minimum length or changed to symbol Earth wall (105).</source>
         <comment>Description of symbol 106</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um talude de terra em ruínas ou menos nítido. Altura mínima: 0,5 m.
+Comprimento mínimo: dois traços (3,65 mm – dimensão real 55 m). Se for mais curto, o elemento deve ser exagerado até ao comprimento mínimo ou alterado para o símbolo Talude de terra (105).</translation>
     </message>
     <message>
         <source>Erosion gully</source>
         <comment>Name of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ravina</translation>
     </message>
     <message>
         <source>An erosion gully which is too small to be shown using symbol Earth bank (104) is shown by a single line. Minimum depth: 1 m.
 Minimum length: 1.15 mm (footprint 17 m).
 Contour lines should not be broken around this symbol.</source>
         <comment>Description of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma erosão (ravina) que é muito estreita para ser mostrada usando Barranco de terra (104) é desenhada por uma única linha. As curvas de nível podem ser interrompidas ao redor desse símbolo para melhor legibilidade.
+Profundidade mínima: 1m.
+Comprimento mínimo: 1,15 mm (dimensão real 17,25 m).</translation>
     </message>
     <message>
         <source>Small erosion gully</source>
         <comment>Name of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation>Vala seca</translation>
     </message>
     <message>
         <source>A small erosion gully, dry ditch or trench. Minimum depth: 0.5 m.
 Minimum length (isolated): three dots (1.15 mm - footprint 17 m).
 Contour lines should be broken around this symbol.</source>
         <comment>Description of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pequena ravina de erosão ou vala seca. Profundidade mínima: 0,5 m.
+Comprimento mínimo (isolado): dois pontos (0,7 mm - dimensão real 10,5 m).
+As curvas de nível devem ser interrompidas ao redor desse símbolo.</translation>
     </message>
     <message>
         <source>Small knoll</source>
         <comment>Name of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Montículo</translation>
     </message>
     <message>
         <source>An obvious mound or knoll which cannot be drawn to scale with a contour.
@@ -368,12 +398,15 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 7.5 m x 7.5 m.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um montículo distinto ou colina que não possa ser desenhada à escala com uma curva de nível. 
+Altura mínima: 1m
+O símbolo não deve tocar ou sobrepor curvas de nível.
+Dimensão real: 7,5m x 7,5m.</translation>
     </message>
     <message>
         <source>Small elongated knoll</source>
         <comment>Name of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation>Montículo alongado</translation>
     </message>
     <message>
         <source>An obvious elongated knoll which cannot be drawn to scale with a contour.
@@ -381,12 +414,15 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 12 m x 6 m.</source>
         <comment>Description of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma colina alongada distinta que não pode ser desenhada à escala com uma curva de nível.
+Altura mínima: 1m.
+O símbolo não deve tocar ou sobrepor curvas de nível.
+Dimensão real: 12m x 6m.</translation>
     </message>
     <message>
         <source>Small depression</source>
         <comment>Name of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequena depressão</translation>
     </message>
     <message>
         <source>A small depression or hollow without steep sides that is too small to be shown by contours.
@@ -395,12 +431,16 @@ Small depressions with steep sides are represented with symbol Pit (112).
 The symbol shall not touch or overlap other brown symbols. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 12 m x 6 m.</source>
         <comment>Description of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma depressão pequena ou buraco sem lados íngremes que é muito pequeno para ser mostrado por curva de nível.
+Profundidade mínima: 1m. Largura mínima: 2m.
+Pequenas depressões com lados íngremes deverão ser representadas com Buraco (112). 
+O símbolo não deve tocar ou sobrepor outros símbolos marrons. A localização é o centro de gravidade do símbolo e o mesmo deve ser orientado para o norte.
+Dimensão real: 12m x 6m.</translation>
     </message>
     <message>
         <source>Pit</source>
         <comment>Name of symbol 112</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco</translation>
     </message>
     <message>
         <source>Pits and holes with distinct steep sides which cannot be shown to scale using symbol Earth bank (104).
@@ -409,12 +449,16 @@ A pit larger than 5 m x 5 m should normally be exaggerated and drawn using Earth
 The symbol shall not touch or overlap other brown symbols. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 10.5 m x 12 m.</source>
         <comment>Description of symbol 112</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um poço seco ou buraco com lados distintos e íngremes que não podem ser mostrados à escala usando Barranco de terra (104).
+Profundidade mínima: 1m, largura mínima: 1m.
+Um poço maior que 5m x 5m deve ser exagerado e desenhado usando o símbolo Barranco de terra (104). Os buracos sem lados íngremes deverão ser representados com Pequena depressão (111).
+O símbolo não deve tocar ou sobrepor outros símbolos marrons. A localização é o centro de gravidade do símbolo e o mesmo deve ser orientado para o norte.
+Dimensão real: 10,5m x 12m.</translation>
     </message>
     <message>
         <source>Broken ground</source>
         <comment>Name of symbol 113</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno irregular</translation>
     </message>
     <message>
         <source>An area of pits and / or knolls which is too intricate to be shown in detail, or other types of rough and uneven ground that is clearly distinguishable but has little impact on runnability.
@@ -425,12 +469,18 @@ The minimum centre to centre distance between neighbouring dots is 0.5 mm.
 Contours should not be cut in broken ground areas.
 The dots shall not be arranged to form a single point wide line.</source>
         <comment>Description of symbol 113</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área com muitos buracos e/ou montículos que seja muito difícil ser mostrado em detalhes, ou outros tipos de terrenos irregulares e desnivelados, claramente diferenciáveis, mas com pouco impacto na capacidade de corrida.
+Os pontos devem ser distribuídos aleatoriamente, mas não devem interferir na representação de características importantes do terreno, objetos e curvas de nível.
+O número mínimo de pontos é três (dimensão real 10m x 10m).
+A distância máxima centro a centro entre os pontos vizinhos é de 0,6mm.
+A distância mínima entre os pontos vizinhos é de 0,5mm.
+As curvas de nível não devem ser cortadas em áreas de terreno acidentado.
+Os pontos devem ser dispostos para não formar uma linha de pontos.</translation>
     </message>
     <message>
         <source>Broken ground, individual dot</source>
         <comment>Name of symbol 113.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno irregular, ponto individual</translation>
     </message>
     <message>
         <source>An area of pits and / or knolls which is too intricate to be shown in detail, or other types of rough and uneven ground that is clearly distinguishable but has little impact on runnability.
@@ -442,12 +492,19 @@ Contours should not be cut in broken ground areas.
 The dots shall not be arranged to form a single point wide line.
 Density: 3-4 dots / mm².</source>
         <comment>Description of symbol 113.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área com muitos buracos e/ou montículos que seja muito difícil ser mostrado em detalhes, ou outros tipos de terrenos irregulares e desnivelados, claramente diferenciáveis, mas com pouco impacto na capacidade de corrida.
+Os pontos devem ser distribuídos aleatoriamente, mas não devem interferir na representação de características importantes do terreno, objetos e curvas de nível.
+O número mínimo de pontos é três (dimensão real 10m x 10m).
+A distância máxima centro a centro entre os pontos vizinhos é de 0,6mm.
+A distância mínima entre os pontos vizinhos é de 0,5mm.
+As curvas de nível não devem ser cortadas em áreas de terreno acidentado.
+Os pontos devem ser dispostos para não formar uma linha de pontos.
+Densidade: 3-4 pontos/mm2.</translation>
     </message>
     <message>
         <source>Very broken ground</source>
         <comment>Name of symbol 114</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno muito irregular</translation>
     </message>
     <message>
         <source>An area of pits and/or knolls, which is too intricate to be shown in detail, or other types of rough and uneven ground that is clearly distinguishable and affects runnability.
@@ -458,12 +515,18 @@ The minimum centre to centre distance between neighbouring dots is 0.25 mm.
 Contours should not be cut in broken ground areas.
 The dots shall not be arranged to form a single point wide line.</source>
         <comment>Description of symbol 114</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área com muitos buracos e/ou montículos que seja muito difícil ser mostrado em detalhes, ou outros tipos de terrenos irregulares e desnivelados, claramente diferenciáveis, mas com pouco impacto na capacidade de corrida.
+Os pontos devem ser distribuídos aleatoriamente, mas não devem interferir na representação de características importantes do terreno, objetos e curvas de nível.
+O número mínimo de pontos é três (dimensão real 7m x 7m).
+A distância máxima centro a centro entre os pontos vizinhos é de 0,38mm.
+A distância mínima entre os pontos vizinhos é de 0,25mm.
+As curvas de nível não devem ser cortadas em áreas de terreno acidentado.
+Os pontos devem ser dispostos para não formar uma linha de pontos, Densidade: 7-9 pontos/mm2.</translation>
     </message>
     <message>
         <source>Prominent landform feature</source>
         <comment>Name of symbol 115</comment>
-        <translation type="unfinished"></translation>
+        <translation>Objeto especial de relevo</translation>
     </message>
     <message>
         <source>The feature must be very clearly distinguishable from its surroundings.
@@ -472,12 +535,16 @@ The symbol shall not touch or overlap other brown symbols.
 The definition of the symbol must be given on the map.
 Footprint: 13.5 m x 11.5 m.</source>
         <comment>Description of symbol 115</comment>
-        <translation type="unfinished"></translation>
+        <translation>A característica deve ser muito claramente distinguível de seus arredores. 
+A localização é o centro de gravidade do símbolo e o mesmo deve ser orientado para norte.
+O símbolo não deve tocar ou sobrepor outros símbolos marrons.
+A definição do símbolo deve ser colocada na legenda do mapa.
+Dimensão real: 13,5m x 11,5m.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
         <comment>Name of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco intransponível</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -486,12 +553,16 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco, pedreira ou barranco de terra que é tão alto e íngreme que é impossível transpor ou é perigoso.
+Para paredes rochosas verticais, os traços podem ser omitidos se o espaço for pequeno. As extremidades da linha superior podem ser arredondadas ou quadradas. Podem ser usados traços mais curtos nas extremidades.
+A distância entre dois penhascos intransponíveis ou entre penhasco intransponível e outros símbolos intransponíveis deve ser maior que 0,25 mm no mapa.
+Quando um penhasco intransponível cai diretamente sobre a água, tornando impossível passar sob o penhasco ao longo da borda da água, a linha de borda é omitida ou os traços devem claramente estender sobre a linha da borda. O penhasco intransponível deve interagir com as curvas de nível.
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco intransponível. tamanho mínimo</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -500,22 +571,26 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco, pedreira ou barranco de terra que é tão alto e íngreme que é impossível transpor ou é perigoso.
+Para paredes rochosas verticais, os traços podem ser omitidos se o espaço for pequeno. As extremidades da linha superior podem ser arredondadas ou quadradas. Podem ser usados traços mais curtos nas extremidades. A distância entre dois penhascos intransponíveis ou entre penhasco intransponível e outros símbolos intransponíveis deve ser maior que 0,25 mm no mapa.
+Quando um penhasco intransponível cai diretamente sobre a água, tornando impossível passar sob o penhasco ao longo da borda da água, a linha de borda é omitida ou os traços devem claramente estender sobre a linha da borda.
+O penhasco intransponível deve interagir com as curvas de nível.
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Impassable cliff, plan shape representation (from ISOM2000)</source>
         <comment>Name of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco intransponível, representação em escala (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Impassable cliff, top line</source>
         <comment>Name of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco intransponível, linha principal</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -524,32 +599,36 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco, pedreira ou barranco de terra que é tão alto e íngreme que é impossível transpor ou é perigoso.
+Para paredes rochosas verticais, os traços podem ser omitidos se o espaço for pequeno. As extremidades da linha superior podem ser arredondadas ou quadradas. Podem ser usados traços mais curtos nas extremidades. A distância entre dois penhascos intransponíveis ou entre penhasco intransponível e outros símbolos intransponíveis deve ser maior que 0,25 mm no mapa.
+Quando um penhasco intransponível cai diretamente sobre a água, tornando impossível passar sob o penhasco ao longo da borda da água, a linha de borda é omitida ou os traços devem claramente estender sobre a linha da borda.
+O penhasco intransponível deve interagir com as curvas de nível.
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
         <comment>Name of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco intransponível, traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of a wide cliff.</source>
         <comment>Description of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar a extensão total de um penhasco largo.</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 201.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco intransponível, tamanho mínimo (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 201.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -558,12 +637,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco transponível ou uma pedreira. Se a direção do caimento não for aparente por meio de curvas de nível, ou para melhorar a legibilidade, traços curtos podem ser desenhados na direção da descida. 
+Para penhascos não verticais, os traços devem ser desenhados para mostrar a extensão horizontal total. As extremidades da linha superior podem ser arredondadas ou quadradas. Uma passagem entre dois penhascos deve ter pelo menos 0,15mm. O penhasco deve interagir com as curvas de nível.
+A travessia de um penhasco normalmente retardará a progressão.
+Altura mínima: 1m
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco, tamanho mínimo</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -572,12 +655,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco transponível ou uma pedreira. Se a direção do caimento não for aparente por meio de curvas de nível, ou para melhorar a legibilidade, traços curtos podem ser desenhados na direção da descida. 
+Para penhascos não verticais, os traços devem ser desenhados para mostrar a extensão horizontal total. As extremidades da linha superior podem ser arredondadas ou quadradas. Uma passagem entre dois penhascos deve ter pelo menos 0,15mm. O penhasco deve interagir com as curvas de nível.
+A travessia de um penhasco normalmente retardará a progressão.
+Altura mínima: 1m
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco, com traços</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -586,12 +673,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco transponível ou uma pedreira. Se a direção do caimento não for aparente por meio de curvas de nível, ou para melhorar a legibilidade, traços curtos podem ser desenhados na direção da descida. 
+Para penhascos não verticais, os traços devem ser desenhados para mostrar a extensão horizontal total. As extremidades da linha superior podem ser arredondadas ou quadradas. Uma passagem entre dois penhascos deve ter pelo menos 0,15mm. O penhasco deve interagir com as curvas de nível.
+A travessia de um penhasco normalmente retardará a progressão.
+Altura mínima: 1m
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco, com traços, tamanho mínimo</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -600,22 +691,26 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um penhasco transponível ou uma pedreira. Se a direção do caimento não for aparente por meio de curvas de nível, ou para melhorar a legibilidade, traços curtos podem ser desenhados na direção da descida. 
+Para penhascos não verticais, os traços devem ser desenhados para mostrar a extensão horizontal total. As extremidades da linha superior podem ser arredondadas ou quadradas. Uma passagem entre dois penhascos deve ter pelo menos 0,15mm. O penhasco deve interagir com as curvas de nível.
+A travessia de um penhasco normalmente retardará a progressão.
+Altura mínima: 1m
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Penhasco, com traços, tamanho mínimo (ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 202.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Rocky pit or cave (without a distinct entrance)</source>
         <comment>Name of symbol 203.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco rochoso ou caverna</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts without a distinct entrance which may constitute a danger to the competitor.
@@ -624,46 +719,54 @@ Rocky pits larger than 5 m in diameter should be exaggerated and represented usi
 Minimum depth: 1 m.
 Footprint: 10.5 m x 12 m.</source>
         <comment>Description of symbol 203.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Poços rochosos, buracos, cavernas ou mina que possam constituir perigo para o orientista.
+A localização é o centro de gravidade do símbolo e o mesmo deve ser orientado para o norte, exceto para as cavernas com uma entrada distinta, onde o símbolo deve apontar para a direção da caverna.
+Os poços rochosos maiores que 5 m de diâmetro devem ser exagerados e representados usando símbolos de penhasco (201 ou 202).
+Profundidade mínima: 1m.
+Dimensão real: 10,5m x 12m.</translation>
     </message>
     <message>
         <source>Cave or rocky pit (with a distinct entrance)</source>
         <comment>Name of symbol 203.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Caverna (com uma entrada distinta)</translation>
     </message>
     <message>
         <source>Rocky pits, holes, caves or mineshafts with a distinct entrance which may constitute a danger to the competitor. Minimum depth: 1 m.
 Location is the centre of gravity of the symbol, and the symbol should point into the cave.
 Rocky pits larger than 5 m in diameter should be exaggerated and represented using cliff symbols (201, 202).</source>
         <comment>Description of symbol 203.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cavernas rochosas, buracos ou poços de mina com uma entrada bem definida, que possam constituir um perigo para o orientista. Profundidade mínima: 1 m.
+A localização corresponde ao centro de gravidade do símbolo, devendo este estar orientado para o interior da caverna.
+As cavidades rochosas com um diâmetro superior a 5 m devem ser exageradas e representadas utilizando os símbolos de penhasco (201, 202).</translation>
     </message>
     <message>
         <source>Rocky pit or cave with distinct entrance (from ISOM2000)</source>
         <comment>Name of symbol 203.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Caverna com entrada distinta (ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 203.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Boulder</source>
         <comment>Name of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra</translation>
     </message>
     <message>
         <source>A distinct boulder (should be higher than 1 m), which is immediately identifiable on the ground. Groups of boulders are represented using symbol Boulder cluster (207) or a boulder field symbol (208, 209).
 To be able to show the distinction between neighbouring (closer than 30 m apart) boulders with significant difference in size, it is permitted to enlarge the symbol to 0.5 mm for some of the boulders.
 Footprint: 6 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra distinta (deve ser maior que 1m), que é perfeitamente identificável no terreno. Grupos de pedras são representados usando Agrupamento de pedras (207) ou um símbolo de área com pedras (208, 209).
+Para poder mostrar a distinção entre pedras vizinhas (a menos de 30 metros) com diferenças significativas de tamanho, é permitido ampliar o símbolo para 0,5mm para algumas das pedras.
+Dimensão real: 6m de diâmetro (7,5m de diâmetro).</translation>
     </message>
     <message>
         <source>Boulder or large boulder, different size</source>
         <comment>Name of symbol 204.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra, tamanho maior</translation>
     </message>
     <message>
         <source>A boulder which is larger than neighboring boulders (204), or a large boulder which is smaller than neighboring large boulders (205).
@@ -672,24 +775,30 @@ To be able to show the distinction between neighbouring (closer than 30 metres a
 
 To be able to show the distinction between neighbouring (closer than 30 metres apart) large boulders (205) with significant difference in size, it is permitted to use this symbol (0.5 mm) as an as a reduction of symbol 205 for some of the boulders.</source>
         <comment>Description of symbol 204.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra maior do que as pedras vizinhos (204), ou uma pedra grande menor do que as pedras grandes vizinhas (205).
+
+Para permitir distinguir pedras vizinhas (a menos de 30 metros de distância) (204) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma ampliação do símbolo 204 para algumas pedras.
+
+Para permitir distinguir pedras grandes vizinhas (a menos de 30 metros de distância) (205) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma redução do símbolo 205 para algumas pedras.</translation>
     </message>
     <message>
         <source>Large boulder</source>
         <comment>Name of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra grande</translation>
     </message>
     <message>
         <source>A particularly large and distinct boulder. A large boulder should be more than 2 m high.
 To be able to show the distinction between neighbouring (closer than 30 m apart) large boulders with significant difference in size, it is permitted to reduce the size of the symbol to 0.5 mm for some of the boulders.
 Footprint: 9 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra particularmente grande e distinta. Deve ter mais de 2m de altura.
+Para poder mostrar a distinção entre pedras grandes vizinhas (a menos de 30 metros) com diferenças significativas de tamanho, é permitido reduzir o tamanho do símbolo para 0,5 mm para algumas pedras.
+Dimensão real: 9m de diâmetro (7,5m de diâmetro).</translation>
     </message>
     <message>
         <source>Gigantic boulder</source>
         <comment>Name of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra gigante</translation>
     </message>
     <message>
         <source>A gigantic boulder, rock pillar or massive cliff shall be represented in plan shape. The objects can vary in shape and width.
@@ -697,12 +806,15 @@ The gap between gigantic boulders or between gigantic boulders and other impassa
 Minimum width: 0.25 mm (footprint 3.75 m).
 Minimum area: 0.3 mm² (footprint 67 m²).</source>
         <comment>Description of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra gigante, pilar de rocha ou penhasco maciço deve ser representado conforme sua forma plana, sem traços. 
+O intervalo mínimo entre pedras gigantes ou entre pedras gigantes e outros símbolos de objetos intransponíveis deve ser maior que 0,15 mm no mapa.
+Largura mínima: 0,25mm (dimensão real 3,75m).
+Área mínima: 0,3mm (dimensão real 67m).</translation>
     </message>
     <message>
         <source>Boulder cluster</source>
         <comment>Name of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation>Agrupamento de pedras</translation>
     </message>
     <message>
         <source>A distinct group of boulders so closely clustered together that they cannot be marked individually. The boulders in the cluster should be higher than 1 m.
@@ -711,22 +823,26 @@ To be able to show the distinction between neighbouring (maximum 30 m apart) bou
 The symbol is orientated to north.
 Footprint: 12 m x 10 m.</source>
         <comment>Description of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um grupo distinto de pedras tão próximas que não podem ser marcadas individualmente. As pedras no grupo devem ser superiores a 1m. 
+Um agrupamento de pedras deve ser facilmente identificável como um grupo de pedras. 
+Para poder mostrar a distinção entre os agrupamentos vizinhos (máximo de 30m de distância), com diferenças significativas no tamanho das pedras, é permitida a ampliação deste símbolo em 120% (comprimento do lado 0,96mm).
+O símbolo é orientado para o norte.
+Dimensão real: 12m x 10m.</translation>
     </message>
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Agrupamento de pedras, grande</translation>
     </message>
     <message>
         <source>To be able to show the distinction between neighbouring (maximum 30 m apart) boulder clusters with significant difference in boulder size, it is permitted to use this symbol instead of regular Boulder cluster (207) for some of the boulder clusters.</source>
         <comment>Description of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Para permitir evidenciar a distinção entre montes de pedra vizinhos (a uma distância máxima de 30 m) que apresentem uma diferença significativa na dimensão dos montes, é permitido utilizar este símbolo ampliado, em vez do símbolo normal de monte de pedras (207).</translation>
     </message>
     <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually, is shown with randomly placed and orientated solid triangles. A boulder field will generally not impact runnability. If the runnability of the boulder field is reduced, symbol 209 (dense boulder field) should be used or the symbol should be combined with a stony ground symbol.
@@ -735,12 +851,16 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área que é coberta com tantas pedras espalhadas, que não podem ser marcadas individualmente, é mostrada com triângulos sólidos colocados aleatoriamente e orientados com lados de proporção 8:6:5 (ângulos internos: 92.9, 48.5, 38.6). Uma área com pedras geralmente não afeta a capacidade de corrida. Se a velocidade for reduzida, deve-se usar Área de pedras densas (209) ou o símbolo deve ser combinado com um dos símbolos de terreno pedregoso. 
+O mínimo de dois triângulos deve ser usado. Um triângulo pode ser usado se for combinado com outros símbolos de rocha, por exemplo, diretamente abaixo dos símbolos de penhasco (201 e 202), adjacentes aos símbolos de pedras (204 a 206) ou combinados com um dos símbolos de terreno pedregoso (210 a 212).
+A distância máxima centro a centro entre os triângulos vizinhos deve ser de 1,2mm. A distância mínima entre os triângulos vizinhos é de 0,75mm.
+Densidade: 0, 8-1 símbolo/mm2. Para mostrar diferenças de altura óbvias dentro de uma área de pedras, é permitido ampliar alguns dos triângulos para 120%.
+Dimensão real do triângulo individual: 12m x 6m.</translation>
     </message>
     <message>
         <source>Boulder field, single triangle</source>
         <comment>Name of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras, triângulo individual</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually, is shown with randomly placed and orientated solid triangles. A boulder field will generally not impact runnability. If the runnability of the boulder field is reduced, symbol 209 (dense boulder field) should be used or the symbol should be combined with a stony ground symbol.
@@ -749,22 +869,26 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área que é coberta com tantas pedras espalhadas, que não podem ser marcadas individualmente, é mostrada com triângulos sólidos colocados aleatoriamente e orientados com lados de proporção 8:6:5 (ângulos internos: 92.9, 48.5, 38.6). Uma área com pedras geralmente não afeta a capacidade de corrida. Se a velocidade for reduzida, deve-se usar Área de pedras densas (209) ou o símbolo deve ser combinado com um dos símbolos de terreno pedregoso. 
+O mínimo de dois triângulos deve ser usado. Um triângulo pode ser usado se for combinado com outros símbolos de rocha, por exemplo, diretamente abaixo dos símbolos de penhasco (201 e 202), adjacentes aos símbolos de pedras (204 a 206) ou combinados com um dos símbolos de terreno pedregoso (210 a 212).
+A distância máxima centro a centro entre os triângulos vizinhos deve ser de 1,2mm. A distância mínima entre os triângulos vizinhos é de 0,75mm.
+Densidade: 0, 8-1 símbolo/mm2. Para mostrar diferenças de altura óbvias dentro de uma área de pedras, é permitido ampliar alguns dos triângulos para 120%.
+Dimensão real do triângulo individual: 12m x 6m.</translation>
     </message>
     <message>
         <source>Boulder field, single triangle, enlarged</source>
         <comment>Name of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras, triângulo individual, ampliado</translation>
     </message>
     <message>
         <source>To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.</source>
         <comment>Description of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Para permitir evidenciar diferenças de altura notórias numa área de pedras, é permitido ampliar alguns dos triângulos para 120%.</translation>
     </message>
     <message>
         <source>Dense boulder field</source>
         <comment>Name of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras densa</translation>
     </message>
     <message>
         <source>An area which is covered with so many blocks of stone that they cannot be marked individually and the runnability is affected, is shown with randomly placed and orientated solid triangles. A minimum of two triangles must be used.
@@ -772,12 +896,15 @@ The maximum centre to centre distance between neighbouring triangles is 0.6 mm.
 Density: 2-3 symbols / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área que é coberta com tantas pedras que não podem ser marcadas individualmente e a capacidade de corrida é afetada, é mostrada com triângulos sólidos colocados aleatoriamente e orientados com lados de razão 8:6:5 (ângulos internos: 92.9, 48.5, 38.6 ). Mínimo de dois triângulos.
+A distância máxima centro a centro entre os triângulos vizinhos deve ser 0,6mm.
+Densidade: 2-3 símbolos/mm2. Para mostrar diferenças de altura óbvias dentro de uma área de pedras, é permitido ampliar alguns dos triângulos para 120%.
+Dimensão real do triângulo individual: 12m x 6m.</translation>
     </message>
     <message>
         <source>Stony ground, slow running</source>
         <comment>Name of symbol 210</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno pedregoso, corrida lenta</translation>
     </message>
     <message>
         <source>Stony or rocky ground which reduces runnability to about 60-80% of normal speed.
