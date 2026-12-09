@@ -252,10 +252,9 @@ Em terrenos planos, o nível da curva de nível mestra deve ser selecionado com 
 Minimum length (non-closed): two dashes.
 Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</source>
         <comment>Description of symbol 103</comment>
-        <translation>As curvas de nível auxiliares são usadas onde mais informação deve ser apresentada sobre a forma do terreno. Elas somente devem ser adicionadas onde a representação seria incompleta somente com as curvas de nível. Não devem ser utilizadas como curvas de nível intermediárias. Apenas uma curva de nível auxiliar deve ser usada entre curvas vizinhas. É muito importante que uma curva de nível auxiliar se encaixa logicamente no sistema de curvas de nível, portanto, o início e o fim devem ser paralelos às curvas vizinhas. Os intervalos entre os traços da linha devem ser colocados em seções razoavelmente retas da curva de nível auxiliar. Podem ser usadas para diferenciar colinas e depressões rasas de outras mais distintas (altura mínima / profundidade deve ser de 1m). O uso excessivo de curva de nível auxiliar deve ser evitado, pois isso distorce a imagem do formato do terreno e irá complicar a leitura do mapa.
-Comprimento mínimo (não fechado): dois traços.
-Comprimento mínimo de uma colina ou de uma depressão com curva de nível
-auxiliar: 1,1mm (dimensão real 16,5m) medido no lado de fora.</translation>
+        <translation>As curvas auxiliares são utilizadas quando é necessário fornecer mais informações sobre a forma do terreno. Estas curvas são acrescentadas apenas nos locais onde a representação seria incompleta com as curvas de nível normais. Não devem ser utilizadas como curvas de nível intermédias. Deve utilizar-se apenas uma curva auxiliar entre curvas de nível adjacentes. É muito importante que a curva auxiliar se integre logicamente no sistema de curvas de nível; por isso, o início e o fim da curva auxiliar devem ser paralelos às curvas de nível vizinhas. Os intervalos entre os traços da curva auxiliar devem situar-se em secções razoavelmente retilíneas da mesma. As curvas auxiliares podem ser usadas para distinguir elevações e depressões pouco acentuadas de outras mais pronunciadas (a altura ou profundidade mínima deve ser de 1 m). Deve evitar-se o uso excessivo de curvas auxiliares, uma vez que tal perturba a perceção tridimensional da forma do terreno e complica a leitura do mapa.
+Comprimento mínimo (aberta): dois traços.
+Comprimento mínimo de uma curva auxiliar, elevação ou depressão: 1,1 mm (correspondente a 16,5 m no terreno)</translation>
     </message>
     <message>
         <source>Slope line, formline</source>
@@ -776,7 +775,9 @@ To be able to show the distinction between neighbouring (closer than 30 metres a
 To be able to show the distinction between neighbouring (closer than 30 metres apart) large boulders (205) with significant difference in size, it is permitted to use this symbol (0.5 mm) as an as a reduction of symbol 205 for some of the boulders.</source>
         <comment>Description of symbol 204.5</comment>
         <translation>Uma pedra maior do que as pedras vizinhos (204), ou uma pedra grande menor do que as pedras grandes vizinhas (205).
+
 Para permitir distinguir pedras vizinhas (a menos de 30 metros de distância) (204) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma ampliação do símbolo 204 para algumas pedras.
+
 Para permitir distinguir pedras grandes vizinhas (a menos de 30 metros de distância) (205) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma redução do símbolo 205 para algumas pedras.</translation>
     </message>
     <message>
@@ -830,7 +831,7 @@ Dimensão real: 12 m x 10 m.</translation>
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 207.1</comment>
-        <translation>Monte de pedra, grande.</translation>
+        <translation>Monte de pedra, grande</translation>
     </message>
     <message>
         <source>To be able to show the distinction between neighbouring (maximum 30 m apart) boulder clusters with significant difference in boulder size, it is permitted to use this symbol instead of regular Boulder cluster (207) for some of the boulder clusters.</source>
@@ -990,19 +991,21 @@ Para evitar confundir com Limite distinto de vegetação (416), os pontos não d
     <message>
         <source>Sandy ground</source>
         <comment>Name of symbol 213</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno arenoso</translation>
     </message>
     <message>
         <source>An area of soft sandy ground where runnability is reduced to less than 80% of normal speed.
 The symbol is orientated to north.
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 213</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área arenosa e macia onde capacidade de corrida é reduzida a menos de 80% da velocidade normal.
+O símbolo deve ser orientado para o norte.
+Área mínima: 1mm x 1mm (dimensão real 15m x 15m).</translation>
     </message>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation type="unfinished"></translation>
+        <translation>Afloramento rochoso</translation>
     </message>
     <message>
         <source>A runnable area of rock without earth or vegetation should be shown as bare rock.
@@ -1010,12 +1013,15 @@ An area of rock covered with grass, moss or other low vegetation, shall not be s
 An area of less runnable bare rock should be shown using a stony ground symbol (210-212).
 Minimum area: 1 mm x 1 mm (footprint 15 m x 15 m).</source>
         <comment>Description of symbol 214</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área possível de correr com rocha exposta ou sem a terra e vegetação deve ser mostrada como afloramento rochoso.
+Uma área de rocha coberta com grama, musgo ou outra vegetação baixa, não deve ser mostrada usando o símbolo de afloramento rochoso.
+Uma área de afloramento rochoso onde diminui a capacidade de corrida deve ser mostrada usando um símbolo de terreno pedregoso (210 a 212).
+Área mínima: 1mm x 1mm (dimensão real 15m x 15m).</translation>
     </message>
     <message>
         <source>Trench</source>
         <comment>Name of symbol 215</comment>
-        <translation type="unfinished"></translation>
+        <translation>Trincheira</translation>
     </message>
     <message>
         <source>Rocky or artificial trench. Minimum depth should be 1 m.
@@ -1024,12 +1030,16 @@ Shorter trenches may be exaggerated to the minimum graphical dimension.
 Impassable trenches shall be represented using symbol Impassable cliff (201).
 Collapsed and easily crossable trenches should be mapped as erosion gullies.</source>
         <comment>Description of symbol 215</comment>
-        <translation type="unfinished"></translation>
+        <translation>Trincheira rochosa ou artificial. Profundidade mínima deve ser de 1m.
+Comprimento mínimo: 1mm (dimensão real 15 m).
+As trincheiras mais curtas podem ser exageradas para a dimensão gráfica mínima.
+As trincheiras intransponíveis devem ser representadas utilizando Falésia intransponível (201).
+Trincheiras em ruínas e facilmente transponíveis devem ser mapeadas como fossos de erosão.</translation>
     </message>
     <message>
         <source>Uncrossable body of water (full colour), with bank line</source>
         <comment>Name of symbol 301</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível (cor cheia), com linha da margem</translation>
     </message>
     <message>
         <source>The black bank line emphasises that the feature is uncrossable.
@@ -1037,24 +1047,29 @@ Dominant areas of water may be shown with 70% colour. Small areas of water and b
 Minimum width (inside): 0.3 mm.
 Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 301</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área de água profunda, como um lago, lagoa ou rio, que pode representar um perigo para o competidor. A linha preta da margem enfatiza que a característica é intransponível. 
+Áreas dominantes de água podem ser mostradas com 70% da cor. Pequenas áreas de água e corpos d’água que têm partes estreitas devem sempre ser mostrados com a cor total.
+Largura mínima (interior): 0,3 mm.
+Área mínima (interior): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Uncrossable body of water (full colour)</source>
         <comment>Name of symbol 301.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível (cor plena)</translation>
     </message>
     <message>
         <source>Dominant areas of water may be shown with 70% colour. Small areas of water and bodies of water that have narrow parts shall always be shown with full colour.
 Minimum width (inside): 0.3 mm.
 Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 301.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Áreas dominantes de água podem ser mostradas com 70% da cor. Pequenas áreas de água e corpos d’água que têm partes estreitas devem sempre ser mostrados com a cor total.
+Largura mínima (interior): 0,3 mm.
+Área mínima (interior): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Uncrossable body of water (dominant), with bank line</source>
         <comment>Name of symbol 301.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível (cor dominante), com linha da margem</translation>
     </message>
     <message>
         <source>The black bank line emphasises that the feature is uncrossable.
@@ -1062,34 +1077,39 @@ Dominant areas of water may be shown with 70% colour. Small areas of water and b
 Minimum width (inside): 0.3 mm.
 Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 301.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>A linha preta da margem enfatiza que a característica é intransponível. 
+Áreas dominantes de água podem ser mostradas com 70% da cor. Pequenas áreas de água e corpos d’água que têm partes estreitas devem sempre ser mostrados com a cor total.
+Largura mínima (interior): 0,3 mm.
+Área mínima (interior): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Uncrossable body of water (dominant)</source>
         <comment>Name of symbol 301.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível (cor dominante)</translation>
     </message>
     <message>
         <source>Dominant areas of water may be shown with 70% colour. Small areas of water and bodies of water that have narrow parts shall always be shown with full colour.
 Minimum width (inside): 0.3 mm.
 Minimum area (inside): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 301.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Áreas dominantes de água podem ser mostradas com 70% da cor. Pequenas áreas de água e corpos d’água que têm partes estreitas devem sempre ser mostrados com a cor total.
+Largura mínima (interior): 0,3 mm.
+Área mínima (interior): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Uncrossable body of water, bank line</source>
         <comment>Name of symbol 301.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível, linha da margem</translation>
     </message>
     <message>
         <source>A black bank line indicates that the feature cannot be crossed.</source>
         <comment>Description of symbol 301.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>A linha preta da margem enfatiza que a característica é intransponível.</translation>
     </message>
     <message>
         <source>Shallow body of water, with solid outline</source>
         <comment>Name of symbol 302</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago raso, com contorno</translation>
     </message>
     <message>
         <source>A shallow seasonal or periodic body of water may be represented using a dashed outline. Small shallow water bodies may be represented as 100% blue (without an outline).
@@ -1098,12 +1118,16 @@ Minimum area (inside): 0.7 mm x 0.7 mm (footprint 10.5 m x 10.5 m).
 Minimum width (full colour): 0.3 mm.
 Minimum area (full colour): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 302</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área de água rasa, como uma lagoa ou um rio, que pode ser atravessada. O corpo d’água deve ter menos de 0,5 m de profundidade e ser transitável. Um corpo d’água raso sazonal ou periódico pode ser representado com um contorno tracejado. Pequenos corpos d’água rasos podem ser representados com 100% de azul (sem contorno).
+Largura mínima (interior): 0,3 mm.
+Área mínima (interior): 0,7 mm x 0,7 mm (dimensão real 10,5 m x 10,5 m).
+Largura mínima (cor plena): 0,3 mm.
+Área mínima (cor plena): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Shallow body of water</source>
         <comment>Name of symbol 302.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago raso</translation>
     </message>
     <message>
         <source>A shallow seasonal or periodic body of water may be represented using a dashed outline. Small shallow water bodies may be represented as 100% blue (without an outline).
@@ -1112,82 +1136,91 @@ Minimum area (inside): 0.7 mm x 0.7 mm (footprint 10.5 m x 10.5 m).
 Minimum width (full colour): 0.3 mm.
 Minimum area (full colour): 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 302.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área de água rasa, como uma lagoa ou um rio, que pode ser atravessada. O corpo d’água deve ter menos de 0,5 m de profundidade e ser transitável. Um corpo d’água raso sazonal ou periódico pode ser representado com um contorno tracejado. Pequenos corpos d’água rasos podem ser representados com 100% de azul (sem contorno).
+Largura mínima (interior): 0,3 mm.
+Área mínima (interior): 0,7 mm x 0,7 mm (dimensão real 10,5 m x 10,5 m).
+Largura mínima (cor plena): 0,3 mm.
+Área mínima (cor plena): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Shallow body of water, solid outline</source>
         <comment>Name of symbol 302.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago raso, contorno</translation>
     </message>
     <message>
         <source>Use this symbol to represent the outline of a shallow body of water which is not seasonal or periodic.</source>
         <comment>Description of symbol 302.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar o contorno de um lago raso que não é sazonal nem periódico.</translation>
     </message>
     <message>
         <source>Shallow body of water, dashed outline</source>
         <comment>Name of symbol 302.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago raso, contorno tracejado</translation>
     </message>
     <message>
         <source>Use this symbol to represent the outline of a shallow seasonal or periodic body of water.</source>
         <comment>Description of symbol 302.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar o contorno de um lago raso sazonal ou periódico.</translation>
     </message>
     <message>
         <source>Small shallow body of water (full colour)</source>
         <comment>Name of symbol 302.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago raso pequeno (cor plena)</translation>
     </message>
     <message>
         <source>Small shallow water bodies may be represented using this symbol (without an outline).
 Minimum width: 0.3 mm.
 Minimum area: 0.55 mm x 0.55 mm (footprint 8 m x 8 m).</source>
         <comment>Description of symbol 302.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequenos corpos d’água rasos podem ser representados com 100% de azul (sem contorno).
+Largura mínima (cor plena): 0,3 mm.
+Área mínima (cor plena): 0,55 mm x 0,55 mm (dimensão real 8 m x 8 m).</translation>
     </message>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco com água</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 10.5 m x 12 m.</source>
         <comment>Description of symbol 303</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um poço com água ou uma área de água que seja muito pequena para ser representada à escala. A localização é o centro de gravidade do símbolo e o mesmo deve ser orientado para o norte.
+Dimensão real: 10,5m x 12m.</translation>
     </message>
     <message>
         <source>Crossable watercourse</source>
         <comment>Name of symbol 304</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curso de água transponível</translation>
     </message>
     <message>
         <source>Should be at least 2 m wide.
 Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 304</comment>
-        <translation type="unfinished"></translation>
+        <translation>Deve ter pelo menos 2 m de largura.
+Comprimento mínimo (isolado): 1mm (dimensão real 15m).</translation>
     </message>
     <message>
         <source>Small crossable watercourse</source>
         <comment>Name of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequeno curso de água transponível</translation>
     </message>
     <message>
         <source>Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation>Comprimento mínimo (isolado): 1mm (dimensão real 15m).</translation>
     </message>
     <message>
         <source>Minor/seasonal water channel</source>
         <comment>Name of symbol 306</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequeno canal</translation>
     </message>
     <message>
         <source>A natural or man-made minor water channel which may contain water only intermittently.
 Minimum length (isolated): two dashes (2.75 mm - footprint 41 m).</source>
         <comment>Description of symbol 306</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um canal de água natural ou artificial que pode conter água apenas intermitentemente.
+Comprimento mínimo (isolado): dois traços (2,75mm - dimensão real 41m).</translation>
     </message>
     <message>
         <source>Uncrossable marsh, with outline</source>
