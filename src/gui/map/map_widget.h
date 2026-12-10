@@ -23,6 +23,9 @@
 #define OPENORIENTEERING_MAP_WIDGET_H
 
 #include <functional>
+#include <memory>
+#include <set>
+#include <unordered_set>
 
 #include <Qt>
 #include <QtGlobal>
@@ -37,6 +40,7 @@
 #include <QSize>
 #include <QString>
 #include <QTime>
+#include <QTimer>
 #include <QVariant>
 #include <QWidget>
 
@@ -63,6 +67,8 @@ class GPSDisplay;
 class GPSTemporaryMarkers;
 class MapEditorActivity;
 class MapEditorTool;
+class Object;
+class ReplaceObjectsUndoStep;
 class PieMenu;
 class Template;
 class TouchCursor;
@@ -455,6 +461,12 @@ private:
 	
 	/** Moves the map a given number of big "steps" in x and/or y direction. */
 	void moveMap(int steps_x, int steps_y);
+	/** Starts a grouped keyboard movement of the current selection. */
+	void startKeyboardMove();
+	/** Moves the selected objects by the given viewport-pixel offset. */
+	void moveSelectedObjects(int dx, int dy);
+	/** Commits the current grouped keyboard movement to the undo history. */
+	void finishKeyboardMove();
 	
 	/** Draws a help message at the center of the MapWidget. */
 	void showHelpMessage(QPainter* painter, const QString& text) const;
@@ -494,6 +506,13 @@ private:
 	
 	// Panning (operation)
 	QPoint pan_offset;
+
+	// Keyboard movement (operation)
+	std::unique_ptr<ReplaceObjectsUndoStep> keyboard_move_undo_step;
+	std::set<int> keyboard_move_keys;
+	std::unordered_set<Object*> keyboard_move_snapshots;
+	QTimer keyboard_move_timer;
+	bool keyboard_move_changed = false;
 	
 	// Template caches
 	/** Cache for templates below map layer */

@@ -34,6 +34,7 @@ private slots:
 	void initTestCase();
 	
 	void editTool();
+	void keyboardMoveRedraw();
 	
 	void paintOnTemplateFeature();
 	
