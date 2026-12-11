@@ -55,19 +55,18 @@ Q_OBJECT
 private:
 	void handleCascadedDialogs()
 	{
-		QTimer::singleShot(500, this, [this] {
-			QWidget* positioning_dialog = QApplication::activeModalWidget();
-			if (positioning_dialog)
-			{
-				QTimer::singleShot(500, this, [] {
-					QWidget* symbol_assignment_dialog = QApplication::activeModalWidget();
-					if (symbol_assignment_dialog)
-					{
-						QTest::keyPress(symbol_assignment_dialog, Qt::Key_Enter);	// triggers the Ok button
-					}
-				});
-				QTest::keyPress(positioning_dialog, Qt::Key_Enter);		// triggers the Ok button
-			}
+		QTimer::singleShot(0, this, [this] {
+			QWidget* positioning_dialog = nullptr;
+			QTRY_VERIFY_WITH_TIMEOUT((positioning_dialog = QApplication::activeModalWidget()) != nullptr, 2000);
+			
+			QTimer::singleShot(500, this, [] {
+				QWidget* symbol_assignment_dialog = QApplication::activeModalWidget();
+				if (symbol_assignment_dialog)
+				{
+					QTest::keyClick(symbol_assignment_dialog, Qt::Key_Return);	// triggers the Ok button
+				}
+			});
+			QTest::keyClick(positioning_dialog, Qt::Key_Return);	// triggers the Ok button
 		});
 	}
 	
@@ -168,7 +167,7 @@ private slots:
  * We don't need a real GUI window.
  */
 namespace {
-	auto Q_DECL_UNUSED qpa_selected = qputenv("QT_QPA_PLATFORM", "minimal");  // clazy:exclude=non-pod-global-static
+	auto Q_DECL_UNUSED qpa_selected = qputenv("QT_QPA_PLATFORM", "offscreen");  // clazy:exclude=non-pod-global-static
 }
 
 QTEST_MAIN(DxfTest)
