@@ -1951,7 +1951,7 @@ bool OgrFileExport::exportImplementation()
 	// Create output dataset
 	po_ds = ogr::unique_datasource(OGR_Dr_CreateDataSource(
 	                                   po_driver,
-	                                   path.toLatin1(),
+	                                   path.toUtf8().constData(),
 	                                   nullptr));
 	if (!po_ds)
 		throw FileFormatException(tr("Failed to create dataset: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
@@ -2000,7 +2000,7 @@ bool OgrFileExport::exportImplementation()
 	if (export_mode == ExportMode::LayerPerType)
 	{
 		layer = nullptr;
-		layer = createLayer(QString::fromLatin1("%1_points").arg(info.baseName()).toLatin1(), wkbPoint);
+		layer = createLayer(QString::fromLatin1("%1_points").arg(info.baseName()).toUtf8(), wkbPoint);
 	}
 	for (auto symbol : symbols)
 	{
@@ -2033,7 +2033,7 @@ bool OgrFileExport::exportImplementation()
 	if (export_mode == ExportMode::LayerPerType)
 	{
 		layer = nullptr;
-		layer = createLayer(QString::fromLatin1("%1_lines").arg(info.baseName()).toLatin1(), wkbLineString);
+		layer = createLayer(QString::fromLatin1("%1_lines").arg(info.baseName()).toUtf8(), wkbLineString);
 	}
 	for (auto symbol : symbols)
 	{
@@ -2054,7 +2054,7 @@ bool OgrFileExport::exportImplementation()
 	if (export_mode == ExportMode::LayerPerType)
 	{
 		layer = nullptr;
-		layer = createLayer(QString::fromLatin1("%1_areas").arg(info.baseName()).toLatin1(), wkbPolygon);
+		layer = createLayer(QString::fromLatin1("%1_areas").arg(info.baseName()).toUtf8(), wkbPolygon);
 	}
 	for (auto symbol : symbols)
 	{
@@ -2187,7 +2187,7 @@ void OgrFileExport::addPointsToLayer(OGRLayerH layer, const std::function<bool (
 
 		QString sym_name = symbol->getPlainTextName();
 		sym_name.truncate(32);
-		OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toLatin1().constData());
+		OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toUtf8().constData());
 
 		auto pt = ogr::unique_geometry(OGR_G_CreateGeometry(wkbPoint));
 		QPointF proj_cord = georef.toProjectedCoords(object->asPoint()->getCoordF());
@@ -2218,7 +2218,7 @@ void OgrFileExport::addTextToLayer(OGRLayerH layer, const std::function<bool (co
 
 		QString sym_name = symbol->getPlainTextName();
 		sym_name.truncate(32);
-		OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toLatin1().constData());
+		OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toUtf8().constData());
 
 		auto text = object->asText()->getText();
 		if (o_name_field)
@@ -2275,7 +2275,7 @@ void OgrFileExport::addLinesToLayer(OGRLayerH layer, const std::function<bool (c
 		for (const auto& part : parts)
 		{
 			auto po_feature = ogr::unique_feature(OGR_F_Create(OGR_L_GetLayerDefn(layer)));
-			OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toLatin1().constData());
+			OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toUtf8().constData());
 
 			for (const auto& coord : part.path_coords)
 			{
@@ -2312,7 +2312,7 @@ void OgrFileExport::addAreasToLayer(OGRLayerH layer, const std::function<bool (c
 
 		QString sym_name = symbol->getPlainTextName();
 		sym_name.truncate(32);
-		OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toLatin1().constData());
+		OGR_F_SetFieldString(po_feature.get(), OGR_F_GetFieldIndex(po_feature.get(), symbol_field), sym_name.toUtf8().constData());
 
 		auto polygon = ogr::unique_geometry(OGR_G_CreateGeometry(wkbPolygon));
 		auto cur_ring = ogr::unique_geometry(OGR_G_CreateGeometry(wkbLinearRing));
