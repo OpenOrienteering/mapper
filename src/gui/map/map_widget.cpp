@@ -52,11 +52,13 @@
 #include <QTransform>
 #include <QVariant>
 #include <QWheelEvent>
+#include <QtMath>
 
 #include "settings.h"
 #include "core/georeferencing.h"
 #include "core/latlon.h"
 #include "core/map.h"
+#include "core/objects/object.h"
 #include "core/renderables/renderable.h"
 #include "core/symbols/symbol.h"  // IWYU pragma: keep
 #include "gui/touch_cursor.h"
@@ -68,6 +70,7 @@
 #include "sensors/gps_temporary_markers.h"
 #include "templates/template.h"
 #include "tools/tool.h"
+#include "undo/object_undo.h"
 #include "util/backports.h" // IWYU pragma: keep
 #include "util/util.h"
 
@@ -105,6 +108,9 @@ MapWidget::MapWidget(bool show_help, bool force_antialiasing, QWidget* parent)
  , marker_display(nullptr)
 {
 	context_menu = new PieMenu(this);
+	keyboard_move_timer.setSingleShot(true);
+	keyboard_move_timer.setInterval(500);
+	connect(&keyboard_move_timer, &QTimer::timeout, this, &MapWidget::finishKeyboardMove);
 // 	context_menu->setMinimumActionCount(8);
 // 	context_menu->setIconSize(24);
 	
@@ -126,6 +132,7 @@ void MapWidget::setMapView(MapView* view)
 {
 	if (this->view != view)
 	{
+		finishKeyboardMove();
 		if (this->view)
 		{
 			auto* map = view->getMap();
@@ -424,6 +431,57 @@ void MapWidget::moveMap(int steps_x, int steps_y)
 			// Do nothing
 		}
 	}
+}
+
+void MapWidget::startKeyboardMove()
+{
+	keyboard_move_undo_step.reset(new ReplaceObjectsUndoStep(view->getMap()));
+	keyboard_move_snapshots.clear();
+	keyboard_move_changed = false;
+}
+
+void MapWidget::moveSelectedObjects(int dx, int dy)
+{
+	auto* map = view->getMap();
+	for (auto* object : map->selectedObjects())
+	{
+		if (keyboard_move_snapshots.insert(object).second)
+		{
+			auto* duplicate = object->duplicate();
+			duplicate->setMap(map);
+			keyboard_move_undo_step->addObject(object, duplicate);
+		}
+	}
+
+	const auto origin = viewportToMapF(QPointF(0, 0));
+	const auto destination = viewportToMapF(QPointF(dx, dy));
+	const auto map_dx = qRound(1000 * (destination.x() - origin.x()));
+	const auto map_dy = qRound(1000 * (destination.y() - origin.y()));
+	if (map_dx == 0 && map_dy == 0)
+		return;
+
+	for (auto* object : map->selectedObjects())
+	{
+		object->move(map_dx, map_dy);
+		object->update();
+	}
+
+	map->setObjectsDirty();
+	keyboard_move_changed = true;
+	map->emitSelectionEdited();
+}
+
+void MapWidget::finishKeyboardMove()
+{
+	keyboard_move_timer.stop();
+	if (keyboard_move_undo_step && keyboard_move_changed)
+		view->getMap()->push(keyboard_move_undo_step.release());
+	else
+		keyboard_move_undo_step.reset();
+
+	keyboard_move_keys.clear();
+	keyboard_move_snapshots.clear();
+	keyboard_move_changed = false;
 }
 
 void MapWidget::ensureVisibilityOfRect(QRectF map_rect, ZoomOption zoom_option)
@@ -990,6 +1048,7 @@ void MapWidget::resizeEvent(QResizeEvent* event)
 
 void MapWidget::mousePressEvent(QMouseEvent* event)
 {
+	finishKeyboardMove();
 	current_pressed_buttons = event->buttons();
 	if (touch_cursor && tool && tool->usesTouchCursor())
 	{
@@ -1114,6 +1173,7 @@ void MapWidget::_mouseDoubleClickEvent(QMouseEvent* event)
 
 void MapWidget::wheelEvent(QWheelEvent* event)
 {
+	finishKeyboardMove();
 	if (event->orientation() == Qt::Vertical)
 	{
 		if (view)
@@ -1156,8 +1216,52 @@ void MapWidget::leaveEvent(QEvent* event)
 
 bool MapWidget::keyPressEventFilter(QKeyEvent* event)
 {
+	const auto key = event->key();
+	const bool is_arrow = key == Qt::Key_Up || key == Qt::Key_Down
+	                   || key == Qt::Key_Left || key == Qt::Key_Right;
+	if (keyboard_move_undo_step && !is_arrow)
+		finishKeyboardMove();
+
 	if (tool && tool->keyPressEvent(event))
 	{
+		return true;
+	}
+
+	if (is_arrow)
+	{
+		int dx = 0;
+		int dy = 0;
+		switch (key)
+		{
+		case Qt::Key_Up:
+			dy = -1;
+			break;
+		case Qt::Key_Down:
+			dy = 1;
+			break;
+		case Qt::Key_Left:
+			dx = -1;
+			break;
+		case Qt::Key_Right:
+			dx = 1;
+			break;
+		default: Q_UNREACHABLE();
+		}
+
+		if (view && view->getMap()->getNumSelectedObjects() > 0)
+		{
+			keyboard_move_timer.stop();
+			if (!keyboard_move_undo_step)
+				startKeyboardMove();
+			keyboard_move_keys.insert(key);
+			const int step = (event->modifiers() & Qt::AltModifier) ? 1 : 10;
+			moveSelectedObjects(dx * step, dy * step);
+		}
+		else
+		{
+			finishKeyboardMove();
+			moveMap(dx, dy);
+		}
 		return true;
 	}
 	
@@ -1170,22 +1274,6 @@ bool MapWidget::keyPressEventFilter(QKeyEvent* event)
 			startDragging(mapFromGlobal(QCursor::pos()));
 		return true;
 		
-	case Qt::Key_Up:
-		moveMap(0, -1);
-		return true;
-		
-	case Qt::Key_Down:
-		moveMap(0, 1);
-		return true;
-		
-	case Qt::Key_Left:
-		moveMap(-1, 0);
-		return true;
-		
-	case Qt::Key_Right:
-		moveMap(1, 0);
-		return true;
-		
 	default:
 		return false;
 	}
@@ -1193,6 +1281,13 @@ bool MapWidget::keyPressEventFilter(QKeyEvent* event)
 
 bool MapWidget::keyReleaseEventFilter(QKeyEvent* event)
 {
+	if (!event->isAutoRepeat() && keyboard_move_keys.erase(event->key()) > 0)
+	{
+		if (keyboard_move_keys.empty())
+			keyboard_move_timer.start();
+		return true;
+	}
+
 	if (tool && tool->keyReleaseEvent(event))
 	{
 		return true; // NOLINT
@@ -1237,6 +1332,7 @@ void MapWidget::enableTouchCursor(bool enabled)
 
 void MapWidget::focusOutEvent(QFocusEvent* event)
 {
+	finishKeyboardMove();
 	if (tool)
 		tool->focusOutEvent(event);
 	QWidget::focusOutEvent(event);
