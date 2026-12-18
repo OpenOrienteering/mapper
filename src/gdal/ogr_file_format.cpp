@@ -812,7 +812,7 @@ bool OgrFileImport::importImplementation()
 	auto data_source = ogr::unique_datasource(OGROpen(path.toUtf8().constData(), 0, nullptr));
 	if (!data_source)
 	{
-		addWarning(::OpenOrienteering::Importer::tr("Cannot open file\n%1:\n%2").arg(path, QString::fromLatin1(CPLGetLastErrorMsg())));
+		addWarning(::OpenOrienteering::Importer::tr("Cannot open file\n%1:\n%2").arg(path, QString::fromUtf8(CPLGetLastErrorMsg())));
 		return false;
 	}
 	
@@ -1781,7 +1781,7 @@ bool OgrFileImport::checkGeoreferencing(const QString& path, const Georeferencin
 	auto data_source = ogr::unique_datasource(OGROpen(path.toUtf8().constData(), 0, nullptr));
 	if (!data_source)
 	{
-		throw FileFormatException(QString::fromLatin1(CPLGetLastErrorMsg()));
+		throw FileFormatException(QString::fromUtf8(CPLGetLastErrorMsg()));
 	}
 	
 	return checkGeoreferencing(data_source.get(), georef);
@@ -1836,7 +1836,7 @@ LatLon OgrFileImport::calcAverageLatLon(const QString& path)
 	auto data_source = ogr::unique_datasource(OGROpen(path.toUtf8().constData(), 0, nullptr));
 	if (!data_source)
 	{
-		throw FileFormatException(QString::fromLatin1(CPLGetLastErrorMsg()));
+		throw FileFormatException(QString::fromUtf8(CPLGetLastErrorMsg()));
 	}
 	
 	return calcAverageLatLon(data_source.get());
@@ -1954,7 +1954,7 @@ bool OgrFileExport::exportImplementation()
 	                                   path.toUtf8().constData(),
 	                                   nullptr));
 	if (!po_ds)
-		throw FileFormatException(tr("Failed to create dataset: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+		throw FileFormatException(tr("Failed to create dataset: %1").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 
 	// Name field definition
 	if (quirks.testFlag(UseLayerField))
@@ -1988,7 +1988,7 @@ bool OgrFileExport::exportImplementation()
 		export_mode = ExportMode::SingleLayer;
 		layer = createLayer("Layer", wkbUnknown);
 		if (layer == nullptr)
-			throw FileFormatException(tr("Failed to create layer: %2").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+			throw FileFormatException(tr("Failed to create layer: %2").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 	}
 	else if (option(QString::fromLatin1("Per Symbol Layers")).toBool())
 	{
@@ -2202,7 +2202,7 @@ void OgrFileExport::addPointsToLayer(OGRLayerH layer, const std::function<bool (
 		OGR_F_SetStyleString(po_feature.get(), OGR_STBL_Find(table.get(), symbolId(symbol)));
 
 		if (OGR_L_CreateFeature(layer, po_feature.get()) != OGRERR_NONE)
-			throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+			throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 	};
 
 	map->applyOnMatchingObjects(add_feature, condition);
@@ -2251,7 +2251,7 @@ void OgrFileExport::addTextToLayer(OGRLayerH layer, const std::function<bool (co
 		OGR_F_SetStyleString(po_feature.get(), style);
 
 		if (OGR_L_CreateFeature(layer, po_feature.get()) != OGRERR_NONE)
-			throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+			throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 	};
 
 	map->applyOnMatchingObjects(add_feature, condition);
@@ -2291,7 +2291,7 @@ void OgrFileExport::addLinesToLayer(OGRLayerH layer, const std::function<bool (c
 			OGR_F_SetStyleString(po_feature.get(), OGR_STBL_Find(table.get(), symbolId(symbol)));
 
 			if (OGR_L_CreateFeature(layer, po_feature.get()) != OGRERR_NONE)
-				throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+				throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 		}
 	};
 
@@ -2337,7 +2337,7 @@ void OgrFileExport::addAreasToLayer(OGRLayerH layer, const std::function<bool (c
 		OGR_F_SetStyleString(po_feature.get(), OGR_STBL_Find(table.get(), symbolId(symbol)));
 
 		if (OGR_L_CreateFeature(layer, po_feature.get()) != OGRERR_NONE)
-			throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+			throw FileFormatException(tr("Failed to create feature in layer: %1").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 	};
 
 	map->applyOnMatchingObjects(add_feature, condition);
@@ -2347,14 +2347,14 @@ OGRLayerH OgrFileExport::createLayer(const char* layer_name, OGRwkbGeometryType 
 {
 	auto po_layer = GDALDatasetCreateLayer(po_ds.get(), layer_name, map_srs.get(), type, nullptr);
 	if (!po_layer) {
-		addWarning(tr("Failed to create layer %1: %2").arg(QString::fromUtf8(layer_name), QString::fromLatin1(CPLGetLastErrorMsg())));
+		addWarning(tr("Failed to create layer %1: %2").arg(QString::fromUtf8(layer_name), QString::fromUtf8(CPLGetLastErrorMsg())));
 		return nullptr;
 	}
 
 	if (!quirks.testFlag(UseLayerField)
 	    && OGR_L_CreateField(po_layer, o_name_field.get(), 1) != OGRERR_NONE)
 	{
-		addWarning(tr("Failed to create name field: %1").arg(QString::fromLatin1(CPLGetLastErrorMsg())));
+		addWarning(tr("Failed to create name field: %1").arg(QString::fromUtf8(CPLGetLastErrorMsg())));
 	}
 
 	return po_layer;
