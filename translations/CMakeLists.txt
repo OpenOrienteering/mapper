@@ -96,6 +96,7 @@ set(map_symbols_translations_template
   map_symbols_bg.ts
   map_symbols_et.ts
   map_symbols_id.ts
+  map_symbols_pt_BR.ts
   map_symbols_zh_Hant.ts
   map_symbols_template.ts
 )
