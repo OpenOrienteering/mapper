@@ -725,7 +725,10 @@ void MapEditorController::attach(MainWindow* window)
 #endif
 	if (mobile_mode)
 	{
+#if !defined(Q_OS_ANDROID)
+		// Qt 5.15 Android: fullscreen screen sized window drawn with notch-sized offset
 		window->setWindowState(window->windowState() | Qt::WindowFullScreen);
+#endif
 		zoom_display_function = [window](const QString& text) {
 			window->showStatusBarMessage(text, 1000);
 		};
@@ -1711,8 +1714,10 @@ void MapEditorController::detach()
                                        "()V");
 #endif
 	
+#if !defined(Q_OS_ANDROID)
 	if (mobile_mode)
 		window->setWindowState(window->windowState() & ~Qt::WindowFullScreen);
+#endif
 }
 
 
