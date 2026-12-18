@@ -1194,7 +1194,7 @@
     <message>
         <location filename="../src/tools/draw_text_tool.cpp" line="482"/>
         <source>&lt;b&gt;Click&lt;/b&gt;: Create a text object with a single anchor. &lt;b&gt;Drag&lt;/b&gt;: Create a text box. </source>
-        <translation>&lt;b&gt; Tıkla&lt;/b&gt;: Tek bir bağlayıcıya sahip bir metin nesnesi oluştur. &lt;b&gt; Sürükle&lt;/b&gt;: Bir metin kutusu oluştur. </translation>
+        <translation>&lt;b&gt;Tıkla&lt;/b&gt;: Tek bir bağlayıcıya sahip bir metin nesnesi oluştur. &lt;b&gt;Sürükle&lt;/b&gt;: Bir metin kutusu oluştur. </translation>
     </message>
 </context>
 <context>
