@@ -19,6 +19,9 @@ on:
         default: true
   workflow_call:
     inputs:
+      cmake_args:
+        type: string
+        default: ""
       target_pattern:
         description: 'Build jobs matching this pattern'
         type: string
@@ -75,6 +78,7 @@ jobs:
           -DANDROID_SDK_BUILD_TOOLS_REVISION=34
           -DANDROID_SDK_PLATFORM=android-28
           -DCMAKE_SYSTEM_VERSION=24
+          ${{ inputs.cmake_args }}
 
   arm64-macos:
     if: ${{ contains('^arm64-macos$', inputs.target_pattern) }}
@@ -95,6 +99,7 @@ jobs:
         restore_export: ${{ inputs.restore_export }}
         cmake_args: >-
           -DMapper_SYSTEM_NAME=macOS-arm64
+          ${{ inputs.cmake_args }}
 
   x64-android:
     if: ${{ contains('^x64-android$', inputs.target_pattern) }}
@@ -124,6 +129,7 @@ jobs:
           -DANDROID_SDK_BUILD_TOOLS_REVISION=34
           -DANDROID_SDK_PLATFORM=android-28
           -DCMAKE_SYSTEM_VERSION=24
+          ${{ inputs.cmake_args }}
 
   x64-linux-debug:
     if: ${{ contains('^x64-linux-debug$', inputs.target_pattern) }}
@@ -144,6 +150,7 @@ jobs:
         restore_export: ${{ inputs.restore_export }}
         cmake_args: >-
           -DCMAKE_BUILD_TYPE=Debug
+          ${{ inputs.cmake_args }}
 
   x64-macos:
     if: ${{ contains('^x64-macos$', inputs.target_pattern) }}
@@ -164,6 +171,7 @@ jobs:
         restore_export: ${{ inputs.restore_export }}
         cmake_args: >-
           -DMapper_SYSTEM_NAME=macOS-x64
+          ${{ inputs.cmake_args }}
 
   x64-windows:
     if: ${{ contains('^x64-windows$', inputs.target_pattern) }}
@@ -186,3 +194,4 @@ jobs:
           -DVCPKG_CRT_LINKAGE=dynamic
           -DCMAKE_C_COMPILER=cl
           -DCMAKE_CXX_COMPILER=cl
+          ${{ inputs.cmake_args }}
