@@ -339,6 +339,8 @@ set(ci
   ci/openorienteering-mapper-ci.cmake
   .github/workflows/ci.yml
   .github/workflows/codespell.yml
+  .github/workflows/release.yml
+  .github/workflows/scheduled.yml
   .github/workflows/zizmor.yml
   .github/zizmor.yml
 )
