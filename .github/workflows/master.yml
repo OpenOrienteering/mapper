@@ -1,0 +1,93 @@
+name: Pre-Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      restore_export:
+        description: 'Restore vcpkg export from cache'
+        type: boolean
+        default: true
+
+jobs:
+  prebuild:
+    permissions: {}
+    runs-on: ubuntu-24.04
+    outputs:
+      source_date_yyyymmdd: ${{ steps.versioning.outputs.source_date_yyyymmdd }}
+      display_version: ${{ steps.versioning.outputs.display_version }}
+    steps:
+    - name: git checkout
+      uses: actions/checkout@v6.1.0
+      with:
+        persist-credentials: false
+    - name: Process source date
+      id: versioning
+      run: |
+        set -e
+        source_date_yyyymmdd=$(git log -1 --format="%cd" --date="format:%Y%m%d")
+        cat << : | tee -a "${GITHUB_OUTPUT}"
+        source_date_yyyymmdd=${source_date_yyyymmdd}
+        display_version=master 0.9.${source_date_yyyymmdd}
+        :
+
+  build:
+    permissions: {}
+    uses: $/.github/workflows/ci.yml
+    needs: prebuild
+    with:
+      cmake_args: >-
+        "-DMapper_PACKAGE_NAME=openorienteering-mapper-master"
+        "-DMapper_VERSION_DISPLAY=${{ needs.prebuild.outputs.display_version }}"
+        "-DMAPPER_APP_ID=org.openorienteering.mapper.master"
+
+  upload-packages:
+    name: Upload Mapper packages
+    needs: build
+    runs-on: ubuntu-24.04
+    environment:
+      name: Release
+      deployment: false
+    permissions:
+      contents: write
+    steps:
+    - name: checkout
+      uses: actions/checkout@v6.1.0
+      with:
+        persist-credentials: false
+    - name: Restore arm64-android packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.arm64-android }}
+        fail-on-cache-miss: true
+    - name: Restore arm64-macos packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.arm64-macos }}
+        fail-on-cache-miss: true
+    - name: Restore x64-android packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.x64-android }}
+        fail-on-cache-miss: true
+    - name: Restore x64-osx packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.x64-macos }}
+        fail-on-cache-miss: true
+    - name: Restore x64-windows packages
+      uses: actions/cache/restore@v5
+      with:
+        path: build/OpenOrienteering-Mapper-*
+        key: ${{ needs.build.outputs.x64-windows }}
+        fail-on-cache-miss: true
+    - name: gh release upload packages
+      env:
+        GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: |
+        set -e
+        gh release create --draft --prerelease --title packages packages || true
+        gh release upload --clobber packages build/OpenOrienteering-Mapper-*
