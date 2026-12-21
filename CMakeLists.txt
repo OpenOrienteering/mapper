@@ -156,6 +156,9 @@ if(CMAKE_CROSSCOMPILING)
 	message(STATUS "Crosscompiling, host: ${CMAKE_HOST_SYSTEM_NAME}, target: ${CMAKE_SYSTEM_NAME}")
 endif()
 
+if(ANDROID)
+	include("${CMAKE_CURRENT_SOURCE_DIR}/cmake/android-apk-setup.cmake")
+endif()
 
 # Build definitions
 

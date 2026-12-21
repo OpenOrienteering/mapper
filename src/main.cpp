@@ -29,6 +29,8 @@
 #include <QtPlugin>  // IWYU pragma: keep
 #include <QApplication>
 #include <QCoreApplication>
+#include <QEvent>
+#include <QFileOpenEvent>
 #include <QGuiApplication>
 #include <QLatin1String>
 #include <QList>
@@ -94,6 +96,62 @@ QStringList firstRemoved(QStringList&& input)
 		input.removeFirst();
 	return std::move(input);
 }
+
+
+#ifdef Q_OS_MACOS
+
+/**
+ * Receives the file-open requests which macOS sends when a map file is
+ * opened from the Finder or with the `open` command.
+ * 
+ * Requests which arrive before the first main window exists are kept
+ * until takePendingPaths() is called.
+ */
+class FileOpenEventFilter : public QObject
+{
+public:
+	using QObject::QObject;
+	
+	bool eventFilter(QObject* watched, QEvent* event) override
+	{
+		if (event->type() == QEvent::FileOpen)
+		{
+			auto const path = static_cast<QFileOpenEvent*>(event)->file();
+			if (!path.isEmpty())
+			{
+				if (auto* window = mainWindow())
+					window->openPathLater(path);
+				else
+					pending_paths.push_back(path);
+			}
+			return true;
+		}
+		return QObject::eventFilter(watched, event);
+	}
+	
+	QStringList takePendingPaths()
+	{
+		return std::exchange(pending_paths, {});
+	}
+	
+private:
+	static MainWindow* mainWindow()
+	{
+		if (auto* window = qobject_cast<MainWindow*>(QApplication::activeWindow()))
+			return window;
+		const auto top_level_widgets = QApplication::topLevelWidgets();
+		for (auto* widget : top_level_widgets)
+		{
+			if (auto* window = qobject_cast<MainWindow*>(widget))
+				return window;
+		}
+		return nullptr;
+	}
+	
+	QStringList pending_paths;
+};
+
+#endif
 
 
 #ifdef MAPPER_USE_QTSINGLEAPPLICATION
@@ -189,11 +247,17 @@ int main(int argc, char** argv)
 	// Initialize static things like the file format registry.
 	doStaticInitializations();
 	
+#ifdef Q_OS_MACOS
+	// Handle files opened from the Finder or with the `open` command.
+	auto* file_open_filter = new FileOpenEventFilter(&qapp);
+	qapp.installEventFilter(file_open_filter);
+#endif
+	
 	// Some style settings (in particular the menu item font) are not
 	// applied correctly before the app runs. So we postpone these steps
 	// via the event loop.
 	// OTOH the app crashes on Android if we don't set style early enough.
-	QTimer::singleShot(0, qApp, [&qapp]() {
+	QTimer::singleShot(0, qApp, [&]() {
 #ifndef __clang_analyzer__
 		// No leak: QApplication takes ownership.
 		QApplication::setStyle(new MapperProxyStyle());
@@ -212,6 +276,10 @@ int main(int argc, char** argv)
 		auto const arguments = firstRemoved(QCoreApplication::arguments());
 		for (auto const& arg : arguments)
 			first_window->openPathLater(arg);
+#ifdef Q_OS_MACOS
+		for (auto const& path : file_open_filter->takePendingPaths())
+			first_window->openPathLater(path);
+#endif
 		
 		first_window->applicationStateChanged();
 		
