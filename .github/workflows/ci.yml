@@ -142,7 +142,7 @@ jobs:
         target_triplet: x64-linux-dynamic-release
         host_triplet: x64-linux-dynamic-release
         restore_export: ${{ inputs.restore_export }}
-        cmake_args: >+
+        cmake_args: >-
           -DCMAKE_BUILD_TYPE=Debug
 
   x64-macos:
@@ -162,7 +162,7 @@ jobs:
         target_triplet: x64-osx-dynamic-release
         host_triplet: x64-osx-dynamic-release
         restore_export: ${{ inputs.restore_export }}
-        cmake_args:
+        cmake_args: >-
           -DMapper_SYSTEM_NAME=macOS-x64
 
   x64-windows:
@@ -182,7 +182,7 @@ jobs:
         target_triplet: x64-windows-dynamic-release
         host_triplet: x64-windows-dynamic-release
         restore_export: ${{ inputs.restore_export }}
-        cmake_args:
+        cmake_args: >-
           -DVCPKG_CRT_LINKAGE=dynamic
           -DCMAKE_C_COMPILER=cl
           -DCMAKE_CXX_COMPILER=cl
