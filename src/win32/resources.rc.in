@@ -25,21 +25,21 @@
 IDI_ICON1 ICON "Mapper.ico"
 
 1 VERSIONINFO
-FILEVERSION    @Mapper_VERSION_MAJOR@,@Mapper_VERSION_MINOR@,@Mapper_VERSION_PATCH@,0
-PRODUCTVERSION @Mapper_VERSION_MAJOR@,@Mapper_VERSION_MINOR@,@Mapper_VERSION_PATCH@,0
+FILEVERSION    @WIN32_RC_VERSION@
+PRODUCTVERSION @WIN32_RC_VERSION@
 BEGIN
 	BLOCK "StringFileInfo"
 	BEGIN
 		BLOCK "080904E4"
 		BEGIN
 			VALUE "CompanyName", "OpenOrienteering Developers"
-			VALUE "FileDescription", "OpenOrienteering @CMAKE_PROJECT_NAME@ @Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@"
-			VALUE "FileVersion", "@Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@ @CMAKE_BUILD_TYPE@"
+			VALUE "FileDescription", "OpenOrienteering @CMAKE_PROJECT_NAME@ @WIN32_RC_VERSION@"
+			VALUE "FileVersion", "@WIN32_RC_VERSION@ @CMAKE_BUILD_TYPE@"
 			VALUE "InternalName", "@CMAKE_PROJECT_NAME@"
 			VALUE "LegalCopyright", "@Mapper_COPYRIGHT@"
 			VALUE "OriginalFilename", "Mapper.exe"
 			VALUE "ProductName", "OpenOrienteering @CMAKE_PROJECT_NAME@"
-			VALUE "ProductVersion", "@Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@ @CMAKE_BUILD_TYPE@"
+			VALUE "ProductVersion", "@Mapper_VERSION_DISPLAY@"
 		END
 	END
 

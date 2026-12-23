@@ -354,7 +354,12 @@ set(Mapper_SRCS
  
 if(WIN32)
 	enable_language(RC)
-	configure_file(mingw/resources.rc.in ${CMAKE_CURRENT_BINARY_DIR}/resources.rc @ONLY)
+	if("$CACHE{Mapper_VERSION_CODE}" MATCHES "^(20[2-9][0-9])([012][0-9][0123][0-9])\$")
+		set(WIN32_RC_VERSION "${Mapper_VERSION_MAJOR},${Mapper_VERSION_MINOR},${CMAKE_MATCH_1},${CMAKE_MATCH_2}")
+	else()
+		set(WIN32_RC_VERSION "${Mapper_VERSION_MAJOR},${Mapper_VERSION_MINOR},${Mapper_VERSION_PATCH},0")
+	endif()
+	configure_file(win32/resources.rc.in ${CMAKE_CURRENT_BINARY_DIR}/resources.rc @ONLY)
 	configure_file(${PROJECT_SOURCE_DIR}/images/mapper-icon/Mapper.ico ${CMAKE_CURRENT_BINARY_DIR}/Mapper.ico COPYONLY)
 	list(APPEND Mapper_SRCS ${CMAKE_CURRENT_BINARY_DIR}/resources.rc)
 endif()
