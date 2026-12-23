@@ -37,6 +37,7 @@ jobs:
     with:
       cmake_args: >-
         "-DMapper_PACKAGE_NAME=openorienteering-mapper-master"
+        "-DMapper_VERSION_CODE=${{ needs.prebuild.outputs.source_date_yyyymmdd }}"
         "-DMapper_VERSION_DISPLAY=${{ needs.prebuild.outputs.display_version }}"
         "-DMAPPER_APP_ID=org.openorienteering.mapper.master"
 
