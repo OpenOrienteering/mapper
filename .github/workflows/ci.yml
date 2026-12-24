@@ -62,7 +62,7 @@ jobs:
         $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --install "platforms;android-28"
     - name: Build
       id: build
-      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@main
+      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@b5bcd9b0f5f7f57004cfdaf171a65840de4bf5ce
       with:
         target_triplet: arm64-android-dynamic-release
         host_triplet: x64-linux-dynamic-release
@@ -88,7 +88,7 @@ jobs:
         persist-credentials: false
     - name: Build
       id: build
-      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@main
+      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@b5bcd9b0f5f7f57004cfdaf171a65840de4bf5ce
       with:
         target_triplet: arm64-osx-dynamic-release
         host_triplet: arm64-osx-dynamic-release
@@ -111,7 +111,7 @@ jobs:
         $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --install "platforms;android-28"
     - name: Build
       id: build
-      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@main
+      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@b5bcd9b0f5f7f57004cfdaf171a65840de4bf5ce
       with:
         target_triplet: x64-android-dynamic-release
         host_triplet: x64-linux-dynamic-release
@@ -137,7 +137,7 @@ jobs:
         persist-credentials: false
     - name: Build
       id: build
-      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@main
+      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@b5bcd9b0f5f7f57004cfdaf171a65840de4bf5ce
       with:
         target_triplet: x64-linux-dynamic-release
         host_triplet: x64-linux-dynamic-release
@@ -157,7 +157,7 @@ jobs:
         persist-credentials: false
     - name: Build
       id: build
-      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@main
+      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@b5bcd9b0f5f7f57004cfdaf171a65840de4bf5ce
       with:
         target_triplet: x64-osx-dynamic-release
         host_triplet: x64-osx-dynamic-release
@@ -177,7 +177,7 @@ jobs:
         persist-credentials: false
     - name: Build
       id: build
-      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@main
+      uses: OpenOrienteering/mapper-vcpkg/.github/actions/build-mapper@b5bcd9b0f5f7f57004cfdaf171a65840de4bf5ce
       with:
         target_triplet: x64-windows-dynamic-release
         host_triplet: x64-windows-dynamic-release
