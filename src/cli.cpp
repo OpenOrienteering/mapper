@@ -343,7 +343,7 @@ int runSaveAs(const QStringList& sub_args)
 
 int runListFileFormats(const QStringList& sub_args)
 {
-	fprintf(stdout, "The following types are available:\n");
+	fprintf(stdout, "The following file formats are available:\n");
 	for (auto format : FileFormats.formats()) {
 		fprintf(stdout, "  '%s'\t(%s)\n", format->id(), format->description().toLocal8Bit().data());
 	}
@@ -361,7 +361,7 @@ struct SubCommand {
 };
 
 const SubCommand sub_commands[] = {
-	{ "export",          "Export map to printable and image formats", runExport },
+	{ "export",          "Export map to document and image formats",  runExport },
 	{ "save-as",         "Convert between orienteering map formats",  runSaveAs },
 	{ "listFileFormats", "List all available file formats",           runListFileFormats },
 };
