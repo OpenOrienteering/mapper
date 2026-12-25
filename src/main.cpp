@@ -51,10 +51,15 @@
 #include <QFileInfo>
 #endif
 
+#if defined(Q_OS_WIN)
+#include <cstdio>
+#include <windows.h>
+#endif
+
+#include "cli.h"
 #include "global.h"
 #include "mapper_config.h"
 #include "mapper_resource.h"
-#include "cli.h"
 #include "gui/home_screen_controller.h"
 #include "gui/main_window.h"
 #include "gui/widgets/mapper_proxystyle.h"
@@ -199,6 +204,14 @@ int main(int argc, char** argv)
 
 	if (cli_pos > 0)
 	{
+#if defined(Q_OS_WIN)
+		if (GetStdHandle(STD_OUTPUT_HANDLE) == nullptr && AttachConsole(ATTACH_PARENT_PROCESS))
+		{
+			FILE* stream = nullptr;
+			freopen_s(&stream, "CONOUT$", "w", stdout);
+			freopen_s(&stream, "CONOUT$", "w", stderr);
+		}
+#endif
 		doStaticInitializations();
 		// On Linux, the cli may run without a display server (CI, headless).
 		// Default to offscreen rendering when no platform is explicitly set.
