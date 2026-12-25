@@ -156,6 +156,9 @@ if(CMAKE_CROSSCOMPILING)
 	message(STATUS "Crosscompiling, host: ${CMAKE_HOST_SYSTEM_NAME}, target: ${CMAKE_SYSTEM_NAME}")
 endif()
 
+if(ANDROID)
+	include("${CMAKE_CURRENT_SOURCE_DIR}/cmake/android-apk-setup.cmake")
+endif()
 
 # Build definitions
 
@@ -227,12 +230,14 @@ if(Mapper_USE_GDAL)
 	find_package(GDAL MODULE REQUIRED)
 endif()
 
-find_package(Qt5Core 5.5 REQUIRED)
-add_definitions(-DQT_DISABLE_DEPRECATED_BEFORE=0x050500)
-if (ANDROID AND "${Qt5Core_VERSION}" VERSION_LESS 5.12.1)
-	message(FATAL_ERROR "At least Qt 5.12.1 is required to build for Android")
-elseif ("${Qt5Core_VERSION}" VERSION_LESS 5.8.0)
-	add_definitions("-D'Q_FALLTHROUGH()=(void)0'")
+set(Mapper_QT "Qt5" CACHE STRING "Qt version and prefix")
+mark_as_advanced(Mapper_QT)
+find_package("${Mapper_QT}" REQUIRED COMPONENTS Core Widgets)
+add_definitions(-DQT_DISABLE_DEPRECATED_BEFORE=0x050c00)
+
+set(Mapper_QT_VERSION "${${Mapper_QT}_VERSION}")
+if (Mapper_QT_VERSION VERSION_LESS "5.12.1")
+	message(FATAL_ERROR "At least Qt 5.12.1 is required to build")
 endif()
 
 include("TestBigEndian")
@@ -322,7 +327,6 @@ add_subdirectory("packaging/src")
 set(ci
   ci/azure-pipelines.yml
   ci/build.yml
-  ci/codespell.yml
   ci/filter-stderr.sed
   ci/publish.yml
   ci/publish-coverage.yml
@@ -333,6 +337,10 @@ set(ci
   ci/setup-ubuntu.yml
   ci/shell.sh
   ci/openorienteering-mapper-ci.cmake
+  .github/workflows/ci.yml
+  .github/workflows/codespell.yml
+  .github/workflows/zizmor.yml
+  .github/zizmor.yml
 )
 
 add_custom_target(CI SOURCES ${ci})

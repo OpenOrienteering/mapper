@@ -41,7 +41,7 @@
 
 #if defined(Q_OS_ANDROID)
 #  include <QtAndroid>
-#  include <QDesktopWidget>
+#  include <QScreen>
 #  include <QTimer>
 #  include <QUrl>
 #endif
@@ -764,8 +764,8 @@ void MainWindow::saveWindowSettings()
 void MainWindow::loadWindowSettings()
 {
 #if defined(Q_OS_ANDROID)
-	// Always show the window on the whole available area on Android
-	resize(QApplication::desktop()->availableGeometry().size());
+	setWindowState((windowState() & ~(Qt::WindowMinimized | Qt::WindowFullScreen))
+	               | Qt::WindowMaximized);
 #else
 	QSettings settings;
 	

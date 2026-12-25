@@ -725,7 +725,10 @@ void MapEditorController::attach(MainWindow* window)
 #endif
 	if (mobile_mode)
 	{
+#if !defined(Q_OS_ANDROID)
+		// Qt 5.15 Android: fullscreen screen sized window drawn with notch-sized offset
 		window->setWindowState(window->windowState() | Qt::WindowFullScreen);
+#endif
 		zoom_display_function = [window](const QString& text) {
 			window->showStatusBarMessage(text, 1000);
 		};
@@ -1421,6 +1424,24 @@ void MapEditorController::createMenuAndToolbars()
 	context_menu->addAction(switch_dashes_act);
 	context_menu->addAction(connect_paths_act);
 	context_menu->addAction(copy_coords_act);
+	
+	// Show keyboard shortcuts in toolbar tooltips
+	for (auto* toolbar : {main_toolbar, toolbar_view, toolbar_mapparts, toolbar_drawing, toolbar_editing, toolbar_advanced_editing})
+	{
+		for (auto* action : toolbar->actions())
+		{
+			if (action && !action->isSeparator() && !action->shortcut().isEmpty())
+			{
+				auto label = action->text();
+				// Remove unescaped '&', cf. qt_strippedText in qtbase/src/widgets/kernel/qaction.cpp
+				for (int i = 0; i < label.size(); ++i) {
+					if (label.at(i) == QLatin1Char('&'))
+						label.remove(i, 1);
+				}
+				action->setToolTip(tr("%1 (%2)").arg(label, action->shortcut().toString()));
+			}
+		}
+	}
 }
 
 void MapEditorController::createMobileGUI()
@@ -1693,8 +1714,10 @@ void MapEditorController::detach()
                                        "()V");
 #endif
 	
+#if !defined(Q_OS_ANDROID)
 	if (mobile_mode)
 		window->setWindowState(window->windowState() & ~Qt::WindowFullScreen);
+#endif
 }
 
 

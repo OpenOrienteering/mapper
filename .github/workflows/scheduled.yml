@@ -1,0 +1,11 @@
+name: CI (scheduled)
+
+on:
+  schedule:
+    - cron: '10 21 * * 1,4'
+
+permissions: {}
+
+jobs:
+  ci:
+    uses: $/.github/workflows/ci.yml

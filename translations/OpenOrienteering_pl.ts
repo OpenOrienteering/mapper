@@ -288,7 +288,7 @@
         <source>%n bytes</source>
         <translation>
             <numerusform>%n bajt</numerusform>
-            <numerusform>%n bajtów</numerusform>
+            <numerusform>%n bajty</numerusform>
             <numerusform>%n bajtów</numerusform>
         </translation>
     </message>
@@ -2773,7 +2773,7 @@
         <source>Dropped %n irregular object(s).</source>
         <translation>
             <numerusform>Porzucono %n nieregularny obiekt.</numerusform>
-            <numerusform>Porzucono %n nieregularnych obiektów.</numerusform>
+            <numerusform>Porzucono %n nieregularne obiekty.</numerusform>
             <numerusform>Porzucono %n nieregularnych obiektów.</numerusform>
         </translation>
     </message>
@@ -5237,9 +5237,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="258"/>
         <source>%n object(s)</source>
         <translation>
-            <numerusform>obiekt</numerusform>
-            <numerusform>obiekty</numerusform>
-            <numerusform>obiektów</numerusform>
+            <numerusform>%n obiekt</numerusform>
+            <numerusform>%n obiekty</numerusform>
+            <numerusform>%n obiektów</numerusform>
         </translation>
     </message>
     <message>
@@ -5262,9 +5262,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="239"/>
         <source>%n step(s)</source>
         <translation>
-            <numerusform>krok</numerusform>
-            <numerusform>kroki</numerusform>
-            <numerusform>kroków</numerusform>
+            <numerusform>%n krok</numerusform>
+            <numerusform>%n kroki</numerusform>
+            <numerusform>%n kroków</numerusform>
         </translation>
     </message>
     <message>
@@ -5281,9 +5281,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="242"/>
         <source>%n template(s)</source>
         <translation>
-            <numerusform>podkład</numerusform>
-            <numerusform>podkłady</numerusform>
-            <numerusform>podkładów</numerusform>
+            <numerusform>%n podkład</numerusform>
+            <numerusform>%n podkłady</numerusform>
+            <numerusform>%n podkładów</numerusform>
         </translation>
     </message>
     <message>
@@ -5295,9 +5295,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="244"/>
         <source>%n part(s)</source>
         <translation>
-            <numerusform>część</numerusform>
-            <numerusform>części</numerusform>
-            <numerusform>części</numerusform>
+            <numerusform>%n część</numerusform>
+            <numerusform>%n części</numerusform>
+            <numerusform>%n części</numerusform>
         </translation>
     </message>
     <message>
@@ -5310,9 +5310,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="280"/>
         <source>%n symbol(s)</source>
         <translation>
-            <numerusform>symbol</numerusform>
-            <numerusform>symbole</numerusform>
-            <numerusform>symboli</numerusform>
+            <numerusform>%n symbol</numerusform>
+            <numerusform>%n symbole</numerusform>
+            <numerusform>%n symboli</numerusform>
         </translation>
     </message>
     <message>
@@ -5324,9 +5324,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="266"/>
         <source>%n color(s)</source>
         <translation>
-            <numerusform>kolor</numerusform>
-            <numerusform>kolory</numerusform>
-            <numerusform>kolorów</numerusform>
+            <numerusform>%n kolor</numerusform>
+            <numerusform>%n kolory</numerusform>
+            <numerusform>%n kolorów</numerusform>
         </translation>
     </message>
     <message>
@@ -5338,9 +5338,9 @@ Przeskalować importowane dane?</translation>
         <location filename="../src/core/map_information.cpp" line="274"/>
         <source>%n font(s)</source>
         <translation>
-            <numerusform>czcionka</numerusform>
-            <numerusform>czcionki</numerusform>
-            <numerusform>czcionek</numerusform>
+            <numerusform>%n czcionka</numerusform>
+            <numerusform>%n czcionki</numerusform>
+            <numerusform>%n czcionek</numerusform>
         </translation>
     </message>
     <message>
@@ -5587,7 +5587,7 @@ przybliżaj i oddalaj widok mapy, kręcąc pokrętłem myszy.</translation>
     </message>
     <message>
         <location filename="../src/gui/widgets/measure_widget.cpp" line="138"/>
-        <source>The minimimum area is %1 %2.</source>
+        <source>The minimum area is %1 %2.</source>
         <translation>Minimalny obszar to %1 %2.</translation>
     </message>
     <message>
@@ -6171,7 +6171,7 @@ przybliżaj i oddalaj widok mapy, kręcąc pokrętłem myszy.</translation>
         <location filename="../src/gdal/ogr_file_format.cpp" line="921"/>
         <source>Unable to load %n objects, reason: %1</source>
         <translation>
-            <numerusform>Nie można wczytać %n obiektu, powód: %1</numerusform>
+            <numerusform>Nie można wczytać jednego obiektu, powód: %1</numerusform>
             <numerusform>Nie można wczytać %n obiektów, powód: %1</numerusform>
             <numerusform>Nie można wczytać %n obiektów, powód: %1</numerusform>
         </translation>
@@ -8989,8 +8989,8 @@ Maksymalna obsługiwana wersja to %2.</translation>
         <source>%n path object(s) could not be imported (reason: missing coordinates).</source>
         <translation>
             <numerusform>%n obiekt ścieżki nie może być zaimportowany (powód: brakujące koordynaty).</numerusform>
-            <numerusform>%n obiekt(y) ścieżki nie mogą być zaimportowane (powód: brakujące koordynaty).</numerusform>
-            <numerusform>%n obiekt(y) ścieżki nie mogą być zaimportowane (powód: brakujące koordynaty).</numerusform>
+            <numerusform>%n obiekty ścieżki nie mogą być zaimportowane (powód: brakujące koordynaty).</numerusform>
+            <numerusform>%n obiektów ścieżki nie może być zaimportowanych (powód: brakujące koordynaty).</numerusform>
         </translation>
     </message>
     <message>
