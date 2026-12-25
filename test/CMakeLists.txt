@@ -256,3 +256,13 @@ if(IOF_3_XSD_FILE)
 		COMMAND "${XMLLINT}" --schema "${IOF_3_XSD_FILE}" "${CMAKE_CURRENT_SOURCE_DIR}/data/export/iof-3.0-course.xml"
 	)
 endif()
+
+
+# cli_t is an efficient test for the actual subcommands.
+# Mapper-cli-list-file-formats tests that the Mapper binary writes to stdout.
+# '"XML"' represents the capabilty to write Mapper's native format.
+add_test(NAME Mapper-cli-list-file-formats
+	COMMAND "$<TARGET_FILE:Mapper>" --cli listFileFormats
+)
+set_property(TEST Mapper-cli-list-file-formats PROPERTY PASS_REGULAR_EXPRESSION "'XML'")
+set_property(TEST Mapper-cli-list-file-formats PROPERTY TIMEOUT 10)
