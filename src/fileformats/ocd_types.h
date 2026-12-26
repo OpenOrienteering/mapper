@@ -231,7 +231,8 @@ namespace Ocd
 		{
 			FlagCtl1 = 0x01,
 			FlagCtl2 = 0x02,
-			FlagLeft = 0x04
+			FlagLeft = 0x04,  ///< Double lines: no left line until the next point
+			FlagGap  = 0x08   ///< Virtual gap, or gap in an area's border line
 		};
 		
 		// Flags in Y coordinate
@@ -239,7 +240,7 @@ namespace Ocd
 		{
 			FlagCorner = 0x01,
 			FlagHole   = 0x02,
-			FlagRight  = 0x04,
+			FlagRight  = 0x04,  ///< Double lines: no right line until the next point
 			FlagDash   = 0x08
 		};
 	};
