@@ -292,6 +292,236 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 	if (path.size() < 2)
 		return;
 	
+	auto const& flags = path.coords.flags;
+	for (auto i = path.first_index; i < path.last_index; ++i)
+	{
+		if (flags[i].gapFlags())
+		{
+			createGappedPathRenderables(path, path_closed, output);
+			return;
+		}
+	}
+	
+	createPathSectionRenderables(path, path_closed, {}, output);
+}
+
+
+void LineSymbol::createGappedPathRenderables(const VirtualPath& path, bool path_closed, ObjectRenderables& output) const
+{
+	auto const& flags = path.coords.flags;
+	
+	// The regular nodes of the path. Segment k is the edge from nodes[k] to
+	// nodes[k+1]. Its gap flags are found at nodes[k].
+	std::vector<VirtualPath::size_type> nodes;
+	nodes.reserve(path.size());
+	for (auto i = path.first_index; i < path.last_index; )
+	{
+		nodes.push_back(i);
+		i += flags[i].isCurveStart() ? 3 : 1;
+	}
+	nodes.push_back(path.last_index);
+	auto const num_segments = nodes.size() - 1;
+	
+	auto const is_hidden = [&flags, &nodes](std::size_t segment, MapCoord::Flag element) {
+		return flags[nodes[segment]].gapFlags().testFlag(element);
+	};
+	auto const gaps_differ = [&flags, &nodes](std::size_t segment, std::size_t other_segment) {
+		return flags[nodes[segment]].gapFlags() != flags[nodes[other_segment]].gapFlags();
+	};
+	
+	// Creates the renderables for the given elements (cf. options),
+	// for all sections which do not have the given gap flag.
+	// With split_at_all_gaps, a section ends where any element gets hidden or
+	// shown, so that the dash patterns of all elements start at the same
+	// positions.
+	auto const create_sections = [&](MapCoord::Flag element, PathSectionOptions options, bool split_at_all_gaps) {
+		auto const continues_at = [&](std::size_t segment, std::size_t next_segment) {
+			return !is_hidden(next_segment, element)
+			       && !(split_at_all_gaps && gaps_differ(segment, next_segment));
+		};
+		
+		auto const copy_nodes = [&](std::size_t first_segment, std::size_t last_segment, MapCoordVector& out_flags, MapCoordVectorF& out_coords) {
+			auto first = nodes[first_segment];
+			if (!out_coords.empty())
+			{
+				// Continue with the first point (replacing the close point).
+				out_flags.pop_back();
+				out_coords.pop_back();
+			}
+			for (auto i = first; i <= nodes[last_segment + 1]; ++i)
+			{
+				out_flags.push_back(flags[i]);
+				out_coords.push_back(path.coords[i]);
+			}
+			out_flags.back().setCurveStart(false);
+			out_flags.back().setClosePoint(false);
+			out_flags.back().setHolePoint(false);
+		};
+		
+		auto const create_section = [&](const MapCoordVector& section_flags, const MapCoordVectorF& section_coords) {
+			auto section = VirtualPath{section_flags, section_coords};
+			section.path_coords.update(section.first_index);
+			if (section.size() >= 2 && section.path_coords.size() >= 2)
+				createPathSectionRenderables(section, false, options, output);
+		};
+		
+		// Find the first segment where a section ends
+		auto first_hidden = std::size_t(0);
+		while (first_hidden < num_segments
+		       && !is_hidden(first_hidden, element)
+		       && (first_hidden == 0 || continues_at(first_hidden - 1, first_hidden)))
+		{
+			++first_hidden;
+		}
+		if (first_hidden == num_segments)
+		{
+			// No gap in these elements
+			createPathSectionRenderables(path, path_closed, options, output);
+			return;
+		}
+		
+		MapCoordVector section_flags;
+		MapCoordVectorF section_coords;
+		
+		// In a closed path, a section at the end continues at the start.
+		// It is created with the first section.
+		auto last_section_start = num_segments;
+		if (path_closed)
+		{
+			while (last_section_start > 0
+			       && !is_hidden(last_section_start - 1, element)
+			       && (last_section_start == num_segments || continues_at(last_section_start - 1, last_section_start)))
+			{
+				--last_section_start;
+			}
+			if (last_section_start < num_segments)
+			{
+				copy_nodes(last_section_start, num_segments - 1, section_flags, section_coords);
+				if (!continues_at(num_segments - 1, 0))
+				{
+					// The section does not continue at the start, so it ends at the close point.
+					options.at_path_start = false;
+					options.at_path_end   = false;
+					create_section(section_flags, section_coords);
+					section_flags.clear();
+					section_coords.clear();
+				}
+			}
+		}
+		
+		for (auto segment = std::size_t(0); segment < last_section_start; ++segment)
+		{
+			if (is_hidden(segment, element))
+				continue;
+			
+			auto section_end = segment;
+			while (section_end + 1 < last_section_start && continues_at(section_end, section_end + 1))
+				++section_end;
+			
+			options.at_path_start = !path_closed && segment == 0;
+			options.at_path_end   = !path_closed && section_end + 1 == num_segments;
+			copy_nodes(segment, section_end, section_flags, section_coords);
+			create_section(section_flags, section_coords);
+			section_flags.clear();
+			section_coords.clear();
+			
+			segment = section_end;
+		}
+	};
+	
+	struct Element
+	{
+		MapCoord::Flag hide_flag;
+		bool PathSectionOptions::* option;
+		bool needed;
+		bool split_at_all_gaps;
+	};
+	// Dash patterns are fitted to the length of a section. In order to keep
+	// the dashes of all elements aligned, a dashed element starts a new
+	// section wherever any element gets hidden or shown. This applies to all
+	// elements when the main line is dashed, because the borders follow the
+	// dashes of the main line, and other parts of a combined symbol are
+	// expected to do the same.
+	auto const main_dashed = dashed && dash_length > 0;
+	Element elements[] = {
+	    { MapCoord::NoMainLine,    &PathSectionOptions::main_line,    true, main_dashed },
+	    { MapCoord::NoLeftBorder,  &PathSectionOptions::left_border,  have_border_lines && border.isVisible(), main_dashed || border.dashed },
+	    { MapCoord::NoRightBorder, &PathSectionOptions::right_border, have_border_lines && right_border.isVisible(), main_dashed || right_border.dashed },
+	};
+	
+	// Elements which have the same gaps are created together.
+	// This is the regular case for gaps which hide a line completely.
+	for (auto* element = std::begin(elements); element != std::end(elements); ++element)
+	{
+		if (!element->needed)
+			continue;
+		
+		auto options = PathSectionOptions{};
+		options.main_line = options.left_border = options.right_border = false;
+		options.*(element->option) = true;
+		for (auto* other = element + 1; other != std::end(elements); ++other)
+		{
+			if (!other->needed)
+				continue;
+			
+			auto same_gaps = element->split_at_all_gaps == other->split_at_all_gaps;
+			for (auto segment = std::size_t(0); same_gaps && segment < num_segments; ++segment)
+				same_gaps = is_hidden(segment, element->hide_flag) == is_hidden(segment, other->hide_flag);
+			if (same_gaps)
+			{
+				options.*(other->option) = true;
+				other->needed = false;
+			}
+		}
+		create_sections(element->hide_flag, options, element->split_at_all_gaps);
+	}
+}
+
+
+void LineSymbol::createPathSectionRenderables(
+        const VirtualPath& path,
+        bool path_closed,
+        const PathSectionOptions& options,
+        ObjectRenderables& output) const
+{
+	if (path.size() < 2)
+		return;
+	
+	auto const create_left_border = options.left_border && border.isVisible();
+	auto const create_right_border = options.right_border && right_border.isVisible();
+	auto const create_border = have_border_lines && (create_left_border || create_right_border);
+	if (!options.main_line)
+	{
+		// Only borders, next to a gap in the main line or in the other border.
+		if (!create_border)
+			return;
+		
+		auto start = SplitPathCoord::begin(path.path_coords);
+		auto end   = SplitPathCoord::end(path.path_coords);
+		if (dashed && dash_length > 0)
+		{
+			// The borders follow the dashes of the main line.
+			MapCoordVector processed_flags;
+			MapCoordVectorF processed_coords;
+			processDashedLine(path, start, end, path_closed, processed_flags, processed_coords, output, false);
+			if (processed_coords.size() > 1)
+			{
+				VirtualPath processed_path = { processed_flags, processed_coords };
+				processed_path.path_coords.update(processed_path.first_index);
+				const auto processed_start = SplitPathCoord::begin(processed_path.path_coords);
+				const auto processed_end = SplitPathCoord::end(processed_path.path_coords);
+				createBorderLines(processed_path, processed_start, processed_end, output, create_left_border, create_right_border);
+			}
+		}
+		else
+		{
+			// The borders follow the path directly,
+			// even where the main line has got offsets at the ends.
+			createBorderLines(path, start, end, output, create_left_border, create_right_border);
+		}
+		return;
+	}
+	
 	// Dash symbols?
 	if (dash_symbol && !dash_symbol->isEmpty())
 	{
@@ -299,9 +529,10 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 	}
 	
 	auto create_line = color && line_width > 0;
-	auto const create_border = have_border_lines && (border.isVisible() || right_border.isVisible());
 	auto const create_mid_symbols = mid_symbol && !mid_symbol->isEmpty() && segment_length > 0 && mid_symbols_per_spot > 0;
-	auto const use_offset = !path.isClosed() && (start_offset > 0 || end_offset > 0);
+	auto const use_start_offset = options.at_path_start && start_offset > 0;
+	auto const use_end_offset = options.at_path_end && end_offset > 0;
+	auto const use_offset = !path.isClosed() && (use_start_offset || use_end_offset);
 	if (!use_offset && !dashed)
 	{
 		// This is a simple plain line (no pointed line ends, no dashes).
@@ -318,7 +549,7 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 				createMidSymbolRenderables(path, start, end, path_closed, output);
 			
 			if (create_border)
-				createBorderLines(path, start, end, output);
+				createBorderLines(path, start, end, output, create_left_border, create_right_border);
 		}
 		
 		return;
@@ -336,8 +567,8 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 		auto effective_start_len = start.clen;
 		auto effective_end_len = end.clen;
 		{
-			auto effective_start_offset = length_type(0.001) * std::max(0, start_offset);
-			auto effective_end_offset = length_type(0.001) * std::max(0, end_offset);
+			auto effective_start_offset = length_type(0.001) * (use_start_offset ? start_offset : 0);
+			auto effective_end_offset = length_type(0.001) * (use_end_offset ? end_offset : 0);
 			auto total_offset = effective_start_offset + effective_end_offset;
 			auto available_length = std::max(length_type(0), end.clen - start.clen);
 			
@@ -352,7 +583,7 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 			// Safeguard against floating point quirks
 			effective_end_len = std::max(effective_start_len, effective_end_len);
 		}
-		if (start_offset > 0)
+		if (use_start_offset)
 		{
 			auto split = SplitPathCoord::at(effective_start_len, start);
 			if (cap_style == PointedCap)
@@ -361,7 +592,7 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 			}
 			start = split;
 		}
-		if (end_offset > 0)
+		if (use_end_offset)
 		{
 			auto split = SplitPathCoord::at(effective_end_len, start);
 			if (cap_style == PointedCap)
@@ -412,7 +643,7 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 		{
 			const auto processed_start = SplitPathCoord::begin(processed_path.path_coords);
 			const auto processed_end = SplitPathCoord::end(processed_path.path_coords);
-			createBorderLines(processed_path, processed_start, processed_end, output);
+			createBorderLines(processed_path, processed_start, processed_end, output, create_left_border, create_right_border);
 		}
 	}
 }
@@ -422,7 +653,9 @@ void LineSymbol::createBorderLines(
         const VirtualPath& path,
         const SplitPathCoord& start,
         const SplitPathCoord& end,
-        ObjectRenderables& output) const
+        ObjectRenderables& output,
+        bool create_left_border,
+        bool create_right_border) const
 {
 	const auto path_closed = path.isClosed();
 	
@@ -440,7 +673,7 @@ void LineSymbol::createBorderLines(
 	LineSymbol border_symbol;
 	border_symbol.setJoinStyle(join_style == RoundJoin ? RoundJoin : MiterJoin);
 	
-	if (border.isVisible())
+	if (create_left_border && border.isVisible())
 	{
 		border.setupSymbol(border_symbol);
 		border_dashed = border.dashed && border.dash_length > 0 && border.break_length > 0;
@@ -462,15 +695,15 @@ void LineSymbol::createBorderLines(
 		output.insertRenderable(new LineRenderable(&border_symbol, border_path, path_closed));
 	}
 		
-	if (right_border.isVisible())
+	if (create_right_border && right_border.isVisible())
 	{
 		right_border.setupSymbol(border_symbol);
 		auto right_border_dashed = right_border.dashed && right_border.dash_length > 0 && right_border.break_length > 0;
 		if (right_border_dashed)
 		{
-			if (areBordersDifferent()
-			    && (!border_dashed
-			        || (border.dash_length != right_border.dash_length
+			if (!border_dashed
+			    || (areBordersDifferent()
+			        && (border.dash_length != right_border.dash_length
 			            || border.break_length != right_border.break_length)))
 			{
 				// Right border is dashed, but different from left border
@@ -1004,7 +1237,8 @@ void LineSymbol::processDashedLine(
         bool path_closed,
         MapCoordVector& out_flags,
         MapCoordVectorF& out_coords,
-        ObjectRenderables& output ) const
+        ObjectRenderables& output,
+        bool with_mid_symbols ) const
 {
 	auto& path_coords = path.path_coords;
 	Q_ASSERT(!path_coords.empty());
@@ -1024,7 +1258,7 @@ void LineSymbol::processDashedLine(
 		line_start = createDashGroups(path, path_closed,
 		                              line_start, groups_start, groups_end,
 		                              is_part_start, is_part_end,
-		                              out_flags, out_coords, output);
+		                              out_flags, out_coords, output, with_mid_symbols);
 		
 		groups_start = groups_end; // Search then next split (node) after groups_end (current node).
 	}
@@ -1041,7 +1275,8 @@ SplitPathCoord LineSymbol::createDashGroups(
         bool is_part_end,
         MapCoordVector& out_flags,
         MapCoordVectorF& out_coords,
-        ObjectRenderables& output ) const
+        ObjectRenderables& output,
+        bool with_mid_symbols ) const
 {
 	auto& flags = path.coords.flags;
 	auto& path_coords = path.path_coords;
@@ -1049,7 +1284,7 @@ SplitPathCoord LineSymbol::createDashGroups(
 	auto orientation = qreal(0);
 	bool mid_symbol_rotatable = bool(mid_symbol) && mid_symbol->isRotatable();
 	
-	const auto mid_symbols = (mid_symbols_per_spot > 0 && mid_symbol && !mid_symbol->isEmpty()) ? mid_symbol_placement : LineSymbol::NoMidSymbols;
+	const auto mid_symbols = (with_mid_symbols && mid_symbols_per_spot > 0 && mid_symbol && !mid_symbol->isEmpty()) ? mid_symbol_placement : LineSymbol::NoMidSymbols;
 	auto mid_symbol_distance_f = length_type(0.001) * mid_symbol_distance;
 	
 	bool half_first_group = is_part_start ? (half_outer_dashes || path_closed)

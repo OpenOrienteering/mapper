@@ -156,6 +156,45 @@ public:
 	 */
 	void createSinglePathRenderables(const VirtualPath& path, bool path_closed, ObjectRenderables& output) const;
 	
+	/**
+	 * Selects what createPathSectionRenderables() shall create.
+	 * 
+	 * By default, everything is created, as needed for a path without gaps.
+	 */
+	struct PathSectionOptions
+	{
+		/// Main line, mid symbols and dash symbols
+		bool main_line     = true;
+		bool left_border   = true;
+		bool right_border  = true;
+		/// The section starts at the start of an open path.
+		bool at_path_start = true;
+		/// The section ends at the end of an open path.
+		bool at_path_end   = true;
+	};
+	
+	/**
+	 * Creates the renderables for a path, or for a section of a path
+	 * which is visible between user-defined gaps.
+	 * 
+	 * This function does not look at the gap flags of the coordinates.
+	 */
+	void createPathSectionRenderables(
+	        const VirtualPath& path,
+	        bool path_closed,
+	        const PathSectionOptions& options,
+	        ObjectRenderables& output
+	) const;
+	
+	/**
+	 * Creates the renderables for a single path with user-defined gaps.
+	 * 
+	 * The main line, the left border and the right border may have different
+	 * gaps. For each of them, the path is split into the sections which are
+	 * visible, and the renderables are created for each section.
+	 */
+	void createGappedPathRenderables(const VirtualPath& path, bool path_closed, ObjectRenderables& output) const;
+	
 	
 	void colorDeletedEvent(const MapColor* color) override;
 	bool containsColor(const MapColor* color) const override;
@@ -302,7 +341,9 @@ protected:
 	        const VirtualPath& path,
 	        const SplitPathCoord& start,
 	        const SplitPathCoord& end,
-	        ObjectRenderables& output
+	        ObjectRenderables& output,
+	        bool create_left_border = true,
+	        bool create_right_border = true
 	) const;
 	
 public:
@@ -366,7 +407,8 @@ protected:
 	        bool path_closed,
 	        MapCoordVector& out_flags,
 	        MapCoordVectorF& out_coords,
-	        ObjectRenderables& output
+	        ObjectRenderables& output,
+	        bool with_mid_symbols = true
 	) const;
 	
 	/**
@@ -391,7 +433,8 @@ protected:
 	        bool is_part_end,
 	        MapCoordVector& out_flags,
 	        MapCoordVectorF& out_coords,
-	        ObjectRenderables& output
+	        ObjectRenderables& output,
+	        bool with_mid_symbols
 	) const;
 	
 	void createDashSymbolRenderables(
