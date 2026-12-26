@@ -205,10 +205,18 @@ int main(int argc, char** argv)
 	if (cli_pos > 0)
 	{
 #if defined(Q_OS_WIN)
-		if (AttachConsole(ATTACH_PARENT_PROCESS))
+		HANDLE hOut = GetStdHandle(STD_OUTPUT_HANDLE);
+		
+		if (hOut == nullptr || hOut == INVALID_HANDLE_VALUE)
 		{
-			std::freopen("CONOUT$", "w", stdout);
-			std::freopen("CONOUT$", "w", stderr);
+			if (AttachConsole(ATTACH_PARENT_PROCESS))
+			{
+				if (freopen("CONOUT$", "w", stdout))
+					setvbuf(stdout, nullptr, _IONBF, 0);
+		
+				if (freopen("CONOUT$", "w", stderr))
+					setvbuf(stderr, nullptr, _IONBF, 0);
+			}
 		}
 #endif
 		doStaticInitializations();
