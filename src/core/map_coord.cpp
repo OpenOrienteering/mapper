@@ -94,6 +94,15 @@ static_assert(!MapCoord(0.0, 0.0).isDashPoint(),
 static_assert(MapCoord(0.0, 0.0, MapCoord::Flags(MapCoord::DashPoint)).isDashPoint(),
               "MapCoord::DashPoint must result in MapCoord::isDashPoint() returning true.");
 
+static_assert(!MapCoord(0.0, 0.0).gapFlags(),
+              "MapCoord::gapFlags() must return no flags by default.");
+static_assert(MapCoord(0.0, 0.0, MapCoord::Flags(MapCoord::MaskGapFlags) | MapCoord::DashPoint).gapFlags() == MapCoord::Flags(MapCoord::MaskGapFlags),
+              "MapCoord::gapFlags() must return exactly the gap flags.");
+static_assert(MapCoord::reversedGapFlags(MapCoord::Flags(MapCoord::NoMainLine) | MapCoord::NoLeftBorder) == (MapCoord::Flags(MapCoord::NoMainLine) | MapCoord::NoRightBorder),
+              "MapCoord::reversedGapFlags() must exchange left and right border.");
+static_assert(!(MapCoord::MaskGapFlags & (MapCoord::MaskCopiedFlagsAtStart | MapCoord::MaskCopiedFlagsAtEnd)),
+              "Gap flags belong to segments and must not be copied like point flags.");
+
 static_assert(!MapCoord(0.0, 0.0).isGapPoint(),
               "MapCoord::isGapPoint() must return false by default.");
 static_assert(MapCoord(0.0, 0.0, MapCoord::Flags(MapCoord::GapPoint)).isGapPoint(),

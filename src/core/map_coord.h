@@ -64,6 +64,14 @@ namespace OpenOrienteering {
  * <li><b>isGapPoint():</b> This flag is used to indicate the begin and the end
  *     of gaps in a path. This only used internally at the moment (for dealing
  *     with dashed lines.)
+ * <li><b>gapFlags():</b> The flags NoMainLine, NoLeftBorder and NoRightBorder
+ *     mark a user-defined ("virtual") gap. They apply to the segment which
+ *     starts at this point and ends at the next regular point of the path:
+ *     on this segment, the main line, the left border or the right border of
+ *     a line symbol is not drawn. A segment where nothing shall be drawn has
+ *     all three flags set. These flags are set only on regular points, never
+ *     on the control points of a curve, and never on the last point of a
+ *     path part (where no segment starts).</li>
  * </ul>
  * 
  * These coordinates are implemented as 32 bit integers,
@@ -87,7 +95,12 @@ public:
 		//unused     1 << 3,
 		HolePoint  = 1 << 4,
 		DashPoint  = 1 << 5,
+		NoMainLine    = 1 << 6,  ///< Segment gap: main line (and its symbols) hidden
+		NoLeftBorder  = 1 << 7,  ///< Segment gap: left border hidden
+		NoRightBorder = 1 << 8,  ///< Segment gap: right border hidden
 		//...
+		/// All flags which define user-defined gaps on a segment.
+		MaskGapFlags = NoMainLine | NoLeftBorder | NoRightBorder,
 		// Special masks for VirtualPath::copy().
 		// CurveStart is handled explicitly there.
 		MaskCopiedFlagsAtStart = GapPoint | DashPoint,
@@ -349,6 +362,26 @@ public:
 	
 	/** Sets the dash point flag. */
 	void setDashPoint(bool value);
+	
+	
+	/**
+	 * Returns the flags which define a user-defined gap on the segment
+	 * starting at this point (a subset of MaskGapFlags).
+	 */
+	constexpr Flags gapFlags() const;
+	
+	/**
+	 * Replaces the user-defined gap flags of this point.
+	 * 
+	 * Flags outside of MaskGapFlags are ignored.
+	 */
+	void setGapFlags(Flags value);
+	
+	/**
+	 * Returns the given gap flags as they apply when the direction of the
+	 * path is reversed, i.e. with left and right border exchanged.
+	 */
+	static constexpr Flags reversedGapFlags(Flags value);
 	
 	
 	/** Is this coordinate a gap point? */
@@ -907,6 +940,24 @@ void MapCoord::setDashPoint(bool value)
 {
 	if (fp.testFlag(DashPoint) != value)
 		fp ^= DashPoint;
+}
+
+constexpr MapCoord::Flags MapCoord::gapFlags() const
+{
+	return fp & MaskGapFlags;
+}
+
+inline
+void MapCoord::setGapFlags(Flags value)
+{
+	fp = (fp & ~Flags(MaskGapFlags)) | (value & MaskGapFlags);
+}
+
+constexpr MapCoord::Flags MapCoord::reversedGapFlags(Flags value)
+{
+	return (value & NoMainLine)
+	       | (value.testFlag(NoLeftBorder) ? NoRightBorder : Flag(0))
+	       | (value.testFlag(NoRightBorder) ? NoLeftBorder : Flag(0));
 }
 
 constexpr bool MapCoord::isGapPoint() const
