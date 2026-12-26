@@ -205,11 +205,10 @@ int main(int argc, char** argv)
 	if (cli_pos > 0)
 	{
 #if defined(Q_OS_WIN)
-		if (GetStdHandle(STD_OUTPUT_HANDLE) == nullptr && AttachConsole(ATTACH_PARENT_PROCESS))
+		if (AttachConsole(ATTACH_PARENT_PROCESS))
 		{
-			FILE* stream = nullptr;
-			freopen_s(&stream, "CONOUT$", "w", stdout);
-			freopen_s(&stream, "CONOUT$", "w", stderr);
+			std::freopen("CONOUT$", "w", stdout);
+			std::freopen("CONOUT$", "w", stderr);
 		}
 #endif
 		doStaticInitializations();
