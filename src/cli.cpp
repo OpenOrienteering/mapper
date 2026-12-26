@@ -270,7 +270,7 @@ int runExport(const QStringList& sub_args)
 	return 1;
 }
 
-int runConvert(const QStringList& sub_args)
+int runSaveAs(const QStringList& sub_args)
 {
 	QCommandLineParser parser;
 	parser.setApplicationDescription(QStringLiteral("Convert between orienteering map formats"));
@@ -343,7 +343,7 @@ int runConvert(const QStringList& sub_args)
 
 int runListFileFormats(const QStringList& sub_args)
 {
-	fprintf(stdout, "The following types are avaliable:\n");
+	fprintf(stdout, "The following types are available:\n");
 	for (auto format : FileFormats.formats()) {
 		fprintf(stdout, "  '%s'\t(%s)\n", format->id(), format->description().toLocal8Bit().data());
 	}
@@ -362,7 +362,7 @@ struct SubCommand {
 
 const SubCommand sub_commands[] = {
 	{ "export",          "Export map to printable and image formats", runExport },
-	{ "convert",         "Convert between orienteering map formats",  runConvert },
+	{ "save-as",         "Convert between orienteering map formats",  runSaveAs },
 	{ "listFileFormats", "List all available file formats",           runListFileFormats },
 };
 
