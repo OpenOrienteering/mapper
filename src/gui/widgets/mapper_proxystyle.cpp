@@ -23,6 +23,7 @@
 #include <algorithm>
 
 #include <Qt>
+#include <QtMath>
 #include <QAbstractSpinBox>
 #include <QApplication>
 #include <QBrush>
@@ -35,6 +36,7 @@
 #include <QFormLayout>  // IWYU pragma: keep
 #include <QGuiApplication>
 #include <QMetaObject>
+#include <QPaintDevice>
 #include <QPainter>
 #include <QPalette>
 #include <QRect>
@@ -45,6 +47,7 @@
 #include <QStyleOptionComplex>
 #include <QStyleOptionMenuItem>
 #include <QStyleOptionSpinBox>
+#include <QStyleOptionViewItem>
 #include <QVariant>
 #include <QWidget>
 
@@ -291,6 +294,37 @@ void MapperProxyStyle::drawPrimitive(QStyle::PrimitiveElement element, const QSt
 			painter->setOpacity(0.4);
 			QProxyStyle::drawPrimitive(element, &o, painter, widget);
 			painter->setOpacity(opacity);
+			return;
+		}
+		break;
+#endif
+		
+#ifdef Q_OS_MACOS
+	case QStyle::PE_IndicatorItemViewItemCheck:
+		// When built with a recent macOS SDK, QMacStyle (Qt 5.15) ignores the
+		// position of the indicator, and paints at the origin of the paint
+		// device instead. Cf. QTBUG-150017 for a similar issue in Qt 6.
+		// So let it paint to a pixmap, and put the pixmap in the right place.
+		if (auto const* item = qstyleoption_cast<const QStyleOptionViewItem*>(option))
+		{
+			if (item->rect.isEmpty())
+				return;
+			
+			auto const* device = painter->device();
+			auto const pixel_ratio = device ? device->devicePixelRatioF() : qApp->devicePixelRatio();
+			QPixmap pixmap(QSize(qCeil(item->rect.width() * pixel_ratio),
+			                     qCeil(item->rect.height() * pixel_ratio)));
+			pixmap.setDevicePixelRatio(pixel_ratio);
+			pixmap.fill(Qt::transparent);
+			
+			auto o = QStyleOptionViewItem{ *item };
+			o.rect.moveTo(0, 0);
+			
+			QPainter pixmap_painter(&pixmap);
+			QProxyStyle::drawPrimitive(element, &o, &pixmap_painter, widget);
+			pixmap_painter.end();
+			
+			painter->drawPixmap(item->rect.topLeft(), pixmap);
 			return;
 		}
 		break;

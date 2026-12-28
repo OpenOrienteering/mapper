@@ -112,6 +112,9 @@ public:
 	 * 
 	 * On Android:
 	 * - QStyle::PE_IndicatorItemViewItemCheck is modified for disabled and tristate checkboxes.
+	 * 
+	 * On macOS:
+	 * - QStyle::PE_IndicatorItemViewItemCheck is painted via a pixmap, to get the position right.
 	 */
 	void drawPrimitive(PrimitiveElement element, const QStyleOption* option, QPainter* painter, const QWidget* widget = nullptr) const override;
 	
