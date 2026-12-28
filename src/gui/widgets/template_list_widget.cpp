@@ -272,10 +272,8 @@ TemplateListWidget::TemplateListWidget(Map& map, MapView& main_view, MapEditorCo
 	move_by_hand_action->setCheckable(true);
 	move_by_hand_button = createToolButton(move_by_hand_action->icon(), move_by_hand_action->text());
 	move_by_hand_button->setDefaultAction(move_by_hand_action);
-	move_by_hand_button->setVisible(!mobile_mode);
 	adjust_button = createToolButton(QIcon(QString::fromLatin1(":/images/georeferencing.png")), tr("Adjust..."));
 	adjust_button->setCheckable(true);
-	adjust_button->setVisible(!mobile_mode);
 	
 	auto* edit_menu = new QMenu(this);
 	georef_action = edit_menu->addAction(tr("Georeferenced"), this, &TemplateListWidget::changeGeorefClicked);
@@ -296,7 +294,6 @@ TemplateListWidget::TemplateListWidget(Map& map, MapView& main_view, MapEditorCo
 	edit_button->setToolButtonStyle(Qt::ToolButtonTextBesideIcon);
 	edit_button->setPopupMode(QToolButton::InstantPopup);
 	edit_button->setMenu(edit_menu);
-	edit_button->setVisible(!mobile_mode);
 	
 	// The buttons row layout
 	auto* list_buttons_layout = new QHBoxLayout();
@@ -306,6 +303,17 @@ TemplateListWidget::TemplateListWidget(Map& map, MapView& main_view, MapEditorCo
 	list_buttons_layout->addWidget(adjust_button);
 	list_buttons_layout->addWidget(move_by_hand_button);
 	list_buttons_layout->addWidget(edit_button);
+	
+	// Never call setVisible(true) for these buttons here: They have no parent yet,
+	// so they would be shown as top-level windows. On macOS, these short-lived
+	// windows make Qt lose track of the focus window, and keyboard shortcuts
+	// don't work until the application is deactivated and activated again.
+	if (mobile_mode)
+	{
+		adjust_button->setVisible(false);
+		move_by_hand_button->setVisible(false);
+		edit_button->setVisible(false);
+	}
 	
 	list_buttons_group = new QWidget();
 	list_buttons_group->setLayout(list_buttons_layout);
