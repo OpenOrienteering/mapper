@@ -33,6 +33,13 @@ Q_OBJECT
 private slots:
 	void initTestCase();
 	
+	/**
+	 * Creating the map editor must not show widgets as top-level windows.
+	 * 
+	 * On macOS, such windows cause the loss of keyboard shortcuts.
+	 */
+	void noExtraWindows();
+	
 	void editTool();
 	
 	void paintOnTemplateFeature();
