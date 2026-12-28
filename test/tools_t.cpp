@@ -27,10 +27,14 @@
 #include <QtTest>
 #include <QApplication>
 #include <QEvent>
+#include <QMetaObject>
 #include <QMouseEvent>
+#include <QObject>
 #include <QPoint>
 #include <QPointF>
 #include <QString>
+#include <QStringList>
+#include <QWidget>
 
 #include "core/map.h"
 #include "core/map_color.h"
@@ -81,6 +85,27 @@ struct TestMapEditor
 	void simulateClick(const QPointF& pos);
 	void simulateDrag(const QPoint& start_pos, const QPoint& end_pos);
 	void simulateDrag(const QPointF& start_pos, const QPointF& end_pos);
+};
+
+
+/// Records the class names of all widgets which are shown as top-level windows.
+class ShownWindowsRecorder : public QObject
+{
+public:
+	QStringList class_names;
+	
+	ShownWindowsRecorder() { qApp->installEventFilter(this); }
+	
+	bool eventFilter(QObject* watched, QEvent* event) override
+	{
+		if (event->type() == QEvent::Show
+		    && watched->isWidgetType()
+		    && static_cast<QWidget*>(watched)->isWindow())
+		{
+			class_names << QString::fromLatin1(watched->metaObject()->className());
+		}
+		return QObject::eventFilter(watched, event);
+	}
 };
 
 
@@ -171,6 +196,21 @@ void ToolsTest::initTestCase()
 {
 	Q_INIT_RESOURCE(resources);
 	doStaticInitializations();
+}
+
+
+void ToolsTest::noExtraWindows()
+{
+	TestMap map;
+	ShownWindowsRecorder shown_windows;
+	
+	// The main window itself isn't shown by TestMapEditor.
+	TestMapEditor editor(map.map);
+	QCOMPARE(shown_windows.class_names, QStringList{});
+	
+	// Verify that the recorder does work.
+	editor.window->show();
+	QCOMPARE(shown_windows.class_names, QStringList{QString::fromLatin1("OpenOrienteering::MainWindow")});
 }
 
 
