@@ -57,7 +57,7 @@
 #include <QPainter>
 #include <QPixmap>
 #include <QRect>
-#include <QScroller>
+#include <QScroller>  // IWYU pragma: keep
 #include <QSettings>
 #include <QSize>
 #include <QSlider>
@@ -183,7 +183,12 @@ TemplateListWidget::TemplateListWidget(Map& map, MapView& main_view, MapEditorCo
 	template_table = new QTableView();
 	template_table->setModel(template_model);
 	
+#ifndef Q_OS_MACOS
+	// On macOS, trackpads are touch devices, but scrolling with two fingers is
+	// already delivered as wheel events. QScroller would handle the same input
+	// once more. It drops wheel events, and it may leave the viewport displaced.
 	QScroller::grabGesture(template_table->viewport(), QScroller::TouchGesture);
+#endif
 	template_table->installEventFilter(this);
 	template_table->setEditTriggers(QAbstractItemView::AllEditTriggers);
 	template_table->setSelectionBehavior(QAbstractItemView::SelectRows);
