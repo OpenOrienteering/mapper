@@ -43,6 +43,9 @@ private slots:
 	/** Tests spot colors */
 	void spotColorTest();
 	
+	/** Tests custom RGB colors with custom CMYK values */
+	void customRgbTest();
+	
 	/** Tests other feature */
 	void miscTest();
 	

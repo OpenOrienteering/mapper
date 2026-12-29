@@ -63,6 +63,7 @@
 #include "gui/map/map_editor.h"
 #include "gui/map/new_map_dialog.h"
 #include "gui/widgets/toast.h"
+#include "import/raster_import_dialog.h"
 #include "undo/undo_manager.h"
 #include "util/util.h"
 #include "util/backports.h"  // IWYU pragma: keep
@@ -873,6 +874,58 @@ void MainWindow::showNewMapWizard()
 	new_window->raise();
 	new_window->activateWindow();
 	num_open_files++;
+}
+
+void MainWindow::showImportRasterMapWizard()
+{
+	showImportRasterWizard(false);
+}
+
+void MainWindow::showImportRasterUnderlayWizard()
+{
+	showImportRasterWizard(true);
+}
+
+void MainWindow::showImportRasterWizard(bool underlay_only)
+{
+#ifdef WITH_COVE
+	RasterImportDialog dialog(underlay_only ? RasterImportDialog::Mode::UnderlayOnly
+	                                        : RasterImportDialog::Mode::FullImport, this);
+	dialog.setWindowModality(Qt::WindowModal);
+	if (dialog.exec() != QDialog::Accepted)
+		return;
+	
+	auto map = dialog.takeMap();
+	auto const image = dialog.image();
+	auto const dpi = dialog.dpi();
+	if (!map || image.isNull() || dpi <= 0 || map->getNumTemplates() == 0)
+		return;
+	
+	auto* templ = map->getTemplate(0);
+	auto const template_scale = 25.4 / dpi;
+	
+	auto map_view = new MapView { map.get() };
+	map_view->setTemplateVisibility(templ, { 1.0f, true });
+	map_view->setGridVisible(false);
+	auto const physical_width = Util::mmToPixelPhysical(image.width() * template_scale);
+	if (physical_width > 0)
+		map_view->setZoom(qBound(0.25, 700.0 / physical_width, 16.0));
+	map_view->setCenter(MapCoord{});
+	
+	MainWindow* new_window = hasOpenedFile() ? new MainWindow() : this;
+	auto const ignore_touch = Settings::getInstance().getSetting(Settings::MapEditor_IgnoreTouchInput).toBool();
+	new_window->warnAndSetIgnoreTouch(ignore_touch);
+	new_window->setWindowFilePath(tr("Unsaved file"));
+	new_window->setController(new MapEditorController(MapEditorController::MapEditor, map.release(), map_view), QString(), nullptr);
+	
+	new_window->show();
+	new_window->raise();
+	new_window->activateWindow();
+	num_open_files++;
+#else
+	Q_UNUSED(underlay_only)
+	QMessageBox::information(this, tr("Import raster map"), tr("This feature is not available in this build."));
+#endif
 }
 
 void MainWindow::showOpenDialog()

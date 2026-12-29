@@ -45,6 +45,7 @@
 #include <QDialog>
 #include <QDir>
 #include <QDockWidget>
+#include <QDoubleSpinBox>
 #include <QEvent>
 #include <QFileInfo>
 #include <QFlags>
@@ -74,6 +75,7 @@
 #include <QPoint>
 #include <QPointer>
 #include <QPointF>
+#include <QPushButton>
 #include <QRect>
 #include <QRectF>
 #include <QSettings>
@@ -118,6 +120,7 @@
 #include "gui/simple_course_dialog.h"
 #include "gui/text_browser_dialog.h"
 #include "gui/util_gui.h"
+#include "gui/map/map_dialog_calibrate.h"
 #include "gui/map/map_dialog_scale.h"
 #include "gui/map/map_editor_activity.h"
 #include "gui/map/map_find_feature.h"
@@ -132,6 +135,7 @@
 #include "gui/widgets/compass_display.h"
 #include "gui/widgets/key_button_bar.h" // IWYU pragma: keep
 #include "gui/widgets/measure_widget.h"
+#include "gui/widgets/object_properties_widget.h"
 #include "gui/widgets/symbol_widget.h"
 #include "gui/widgets/tags_widget.h"
 #include "gui/widgets/template_list_widget.h"
@@ -158,6 +162,8 @@
 #include "tools/edit_point_tool.h"
 #include "tools/edit_line_tool.h"
 #include "tools/fill_tool.h"
+#include "tools/import_object_tool.h"
+#include "tools/measure_tool.h"
 #include "tools/pan_tool.h"
 #include "tools/rotate_pattern_tool.h"
 #include "tools/rotate_tool.h"
@@ -291,6 +297,10 @@ MapEditorController::MapEditorController(OperatingMode mode, Map* map, MapView* 
 	toolbar_advanced_editing = nullptr;
 	print_dock_widget = nullptr;
 	measure_dock_widget = nullptr;
+	import_objects_dock_widget = nullptr;
+	import_objects_symbol_label = nullptr;
+	import_objects_tolerance_spin = nullptr;
+	import_objects_status_label = nullptr;
 	symbol_dock_widget = nullptr;
 	
 	statusbar_zoom_frame = nullptr;
@@ -320,6 +330,7 @@ MapEditorController::~MapEditorController()
 	delete toolbar_mapparts;
 	delete print_dock_widget;
 	delete measure_dock_widget;
+	delete import_objects_dock_widget;
 	if (color_dock_widget)
 		delete color_dock_widget;
 	delete symbol_dock_widget;
@@ -327,6 +338,8 @@ MapEditorController::~MapEditorController()
 		delete template_dock_widget;
 	if (tags_dock_widget)
 		delete tags_dock_widget;
+	if (object_properties_dock_widget)
+		delete object_properties_dock_widget;
 	delete cut_hole_menu;
 	delete mappart_merge_act;
 	delete mappart_merge_menu;
@@ -361,6 +374,18 @@ void MapEditorController::setTool(MapEditorTool* new_tool)
 		{
 			current_tool->finishEditing();
 		}
+		if (current_tool->toolType() == MapEditorTool::Measure
+		    && (!new_tool || new_tool->toolType() != MapEditorTool::Measure)
+		    && measure_dock_widget)
+		{
+			measure_dock_widget->setVisible(false);
+		}
+		if (current_tool->toolType() == MapEditorTool::ImportObject
+		    && (!new_tool || new_tool->toolType() != MapEditorTool::ImportObject)
+		    && import_objects_dock_widget)
+		{
+			import_objects_dock_widget->setVisible(false);
+		}
 		current_tool->deleteLater();
 	}
 	
@@ -378,6 +403,8 @@ void MapEditorController::setTool(MapEditorTool* new_tool)
 	
 	if (!override_tool)
 		map_widget->setTool(current_tool);
+	
+	updateMeasureLabel();
 }
 
 void MapEditorController::setEditTool()
@@ -707,6 +734,10 @@ void MapEditorController::attach(MainWindow* window)
 {
 	print_dock_widget = nullptr;
 	measure_dock_widget = nullptr;
+	import_objects_dock_widget = nullptr;
+	import_objects_symbol_label = nullptr;
+	import_objects_tolerance_spin = nullptr;
+	import_objects_status_label = nullptr;
 	color_dock_widget = nullptr;
 	symbol_dock_widget = nullptr;
 	std::function<void(const QString&)> zoom_display_function;
@@ -837,6 +868,7 @@ void MapEditorController::attach(MainWindow* window)
 			createColorWindow();
 			createTemplateWindow();
 			createTagEditor();
+			createObjectPropertiesWindow();
 			
 			if (map->getNumColors() == 0)
 				QTimer::singleShot(0, color_dock_widget, &QWidget::show);
@@ -1048,6 +1080,7 @@ void MapEditorController::createActions()
 	reopen_template_act = newAction("reopentemplate", tr("Reopen template..."), this, SLOT(reopenTemplateClicked()), nullptr, QString{}, "templates_menu.html");
 	
 	tags_window_act = newCheckAction("tagswindow", tr("Tag editor"), this, SLOT(showTagsWindow(bool)), "tag-editor.png", tr("Show/Hide the tag editor window"), "tag_editor.html");
+	object_properties_window_act = newCheckAction("objectproperties", tr("Object properties window"), this, SLOT(showObjectPropertiesWindow(bool)), "map-information.png", tr("Show/Hide the object properties window"));
 	
 	edit_tool_act = newToolAction("editobjects", tr("Edit objects"), this, SLOT(editToolClicked()), "tool-edit.png", QString{}, "toolbars.html#tool_edit_point");
 	edit_line_tool_act = newToolAction("editlines", tr("Edit lines"), this, SLOT(editLineToolClicked()), "tool-edit-line.png", QString{}, "toolbars.html#tool_edit_line");
@@ -1079,6 +1112,7 @@ void MapEditorController::createActions()
 	rotate_pattern_act = newToolAction("rotatepatterns", tr("Rotate pattern"), this, SLOT(rotatePatternClicked()), "tool-rotate-pattern.png", QString{}, "toolbars.html#tool_rotate_pattern");
 	scale_act = newToolAction("scaleobjects", tr("Scale objects"), this, SLOT(scaleClicked()), "tool-scale.png", QString{}, "toolbars.html#scale");
 	measure_act = newCheckAction("measure", tr("Measure lengths and areas"), this, SLOT(measureClicked(bool)), "tool-measure.png", QString{}, "toolbars.html#measure");
+	import_objects_act = newCheckAction("importobjects", tr("Import objects"), this, SLOT(importObjectsClicked(bool)), "tool-import-objects.png", tr("Import areas from the underlay image using the selected symbol"), "toolbars.html#import_objects");
 	boolean_union_act = newAction("booleanunion", tr("Unify areas"), this, SLOT(booleanUnionClicked()), "tool-boolean-union.png", QString{}, "toolbars.html#unify_areas");
 	boolean_intersection_act = newAction("booleanintersection", tr("Intersect areas"), this, SLOT(booleanIntersectionClicked()), "tool-boolean-intersection.png", QString{}, "toolbars.html#intersect_areas");
 	boolean_difference_act = newAction("booleandifference", tr("Cut away from area"), this, SLOT(booleanDifferenceClicked()), "tool-boolean-difference.png", QString{}, "toolbars.html#area_difference");
@@ -1157,6 +1191,12 @@ void MapEditorController::createMenuAndToolbars()
 	insertion_act = print_act;
 #endif
 	file_menu->insertAction(insertion_act, import_act);
+#ifdef WITH_COVE
+	auto* import_raster_act = newAction("import-raster", tr("Import raster map..."), window, SLOT(showImportRasterMapWizard()), nullptr, tr("Create a new map from a raster map image"), "file_menu.html");
+	file_menu->insertAction(insertion_act, import_raster_act);
+	auto* import_raster_underlay_act = newAction("import-raster-underlay", tr("Create map from image (underlay only)..."), window, SLOT(showImportRasterUnderlayWizard()), nullptr, tr("Create a new map with a raster image as the template (underlay), without map objects"), "file_menu.html");
+	file_menu->insertAction(insertion_act, import_raster_underlay_act);
+#endif
 #ifdef QT_PRINTSUPPORT_LIB
 	QMenu* export_menu = new QMenu(tr("&Export as..."), file_menu);
 	export_menu->menuAction()->setMenuRole(QAction::NoRole);
@@ -1219,6 +1259,7 @@ void MapEditorController::createMenuAndToolbars()
 	view_menu->addAction(fullscreen_act);
 	view_menu->addSeparator();
 	toolbars_menu = view_menu->addMenu(tr("Toolbars"));
+	view_menu->addAction(object_properties_window_act);
 	view_menu->addAction(tags_window_act);
 	view_menu->addAction(color_window_act);
 	view_menu->addAction(symbol_window_act);
@@ -1252,6 +1293,7 @@ void MapEditorController::createMenuAndToolbars()
 	tools_menu->addAction(rotate_pattern_act);
 	tools_menu->addAction(scale_act);
 	tools_menu->addAction(measure_act);
+	tools_menu->addAction(import_objects_act);
 	tools_menu->addAction(convert_to_curves_act);
 	tools_menu->addAction(simplify_path_act);
 	tools_menu->addAction(clip_area_act);
@@ -1335,6 +1377,7 @@ void MapEditorController::createMenuAndToolbars()
 	toolbar_view->addAction(box_zoom_act);
 	toolbar_view->addAction(show_all_act);
 	toolbar_view->addAction(template_window_act);
+	toolbar_view->addAction(object_properties_window_act);
 	
 	// MapParts toolbar
 	toolbar_mapparts = window->addToolBar(tr("Map parts"));
@@ -1393,6 +1436,7 @@ void MapEditorController::createMenuAndToolbars()
 	toolbar_editing->addAction(rotate_pattern_act);
 	toolbar_editing->addAction(scale_act);
 	toolbar_editing->addAction(measure_act);
+	toolbar_editing->addAction(import_objects_act);
 	
 	// Advanced editing toolbar
 	toolbar_advanced_editing = window->addToolBar(tr("Advanced editing"));
@@ -1414,7 +1458,23 @@ void MapEditorController::createMenuAndToolbars()
 	toolbars_menu->addAction(toolbar_editing->toggleViewAction());
 	toolbars_menu->addAction(toolbar_advanced_editing->toggleViewAction());
 	
-	QWidget* context_menu = map_widget->getContextMenu();
+	QMenu* context_menu = map_widget->getContextMenu();
+	context_menu->addAction(undo_act);
+	context_menu->addAction(redo_act);
+	context_menu->addSeparator();
+	context_menu->addAction(cut_act);
+	context_menu->addAction(copy_act);
+	context_menu->addAction(paste_act);
+	context_menu->addAction(paste_original_act);
+	context_menu->addAction(delete_act);
+	context_menu->addAction(duplicate_act);
+	context_menu->addSeparator();
+	context_menu->addAction(select_all_act);
+	context_menu->addAction(select_nothing_act);
+	context_menu->addAction(invert_selection_act);
+	context_menu->addSeparator();
+	context_menu->addAction(object_properties_window_act);
+	context_menu->addSeparator();
 	context_menu->addAction(edit_tool_act);
 	context_menu->addAction(draw_point_act);
 	context_menu->addAction(draw_path_act);
@@ -1423,6 +1483,7 @@ void MapEditorController::createMenuAndToolbars()
 	context_menu->addAction(cut_hole_act);
 	context_menu->addAction(switch_dashes_act);
 	context_menu->addAction(connect_paths_act);
+	context_menu->addSeparator();
 	context_menu->addAction(copy_coords_act);
 	
 	// Show keyboard shortcuts in toolbar tooltips
@@ -1657,6 +1718,8 @@ void MapEditorController::createMobileGUI()
 	
 	top_action_bar->addActionAtEnd(measure_act, 0, col);
 	top_action_bar->addActionAtEnd(boolean_merge_holes_act, 1, col++);
+	
+	top_action_bar->addActionAtEnd(import_objects_act, 1, col++);
 	
 	top_action_bar->addActionAtEnd(mappart_action, 1, col++);
 	if (auto* mappart_button = top_action_bar->getButtonForAction(mappart_action))
@@ -2412,6 +2475,65 @@ void MapEditorController::showTagsWindow(bool show)
 	tags_dock_widget->setVisible(show);
 }
 
+void MapEditorController::createObjectPropertiesWindow()
+{
+	Q_ASSERT(!object_properties_dock_widget);
+	
+	object_properties_dock_widget = new EditorDockWidget(tr("Object properties"), object_properties_window_act, this, window);
+	auto* widget = new ObjectPropertiesWidget(map, object_properties_dock_widget, this);
+	connect(widget, &ObjectPropertiesWidget::addNodeRequested,
+	        this, &MapEditorController::addNodeToSelectedObject);
+	connect(widget, &ObjectPropertiesWidget::deleteNodeRequested,
+	        this, &MapEditorController::deleteNodeFromSelectedObject);
+	connect(widget, &ObjectPropertiesWidget::borderRequested,
+	        this, &MapEditorController::toggleBorderOfSelectedObject);
+	object_properties_dock_widget->setWidget(widget);
+	object_properties_dock_widget->setObjectName(QString::fromLatin1("Object properties dock widget"));
+	if (!window->restoreDockWidget(object_properties_dock_widget))
+		window->addDockWidget(Qt::RightDockWidgetArea, object_properties_dock_widget, Qt::Vertical);
+	object_properties_dock_widget->setVisible(false);
+}
+
+void MapEditorController::showObjectPropertiesWindow(bool show)
+{
+	if (!object_properties_dock_widget)
+		createObjectPropertiesWindow();
+	
+	object_properties_window_act->setChecked(show);
+	object_properties_dock_widget->setVisible(show);
+}
+
+void MapEditorController::addNodeToSelectedObject()
+{
+	setEditTool();
+	if (auto* tool = qobject_cast<EditPointTool*>(getTool()))
+		tool->beginInsertNode();
+	map_widget->setFocus();
+}
+
+void MapEditorController::deleteNodeFromSelectedObject()
+{
+	setEditTool();
+	if (auto* tool = qobject_cast<EditPointTool*>(getTool()))
+		tool->beginDeleteNode();
+	map_widget->setFocus();
+}
+
+void MapEditorController::toggleBorderOfSelectedObject()
+{
+	auto* line_tool = qobject_cast<EditLineTool*>(getTool());
+	if (line_tool && line_tool->isBorderToggleActive())
+	{
+		line_tool->cancelToggleBorder();
+		map_widget->setFocus();
+		return;
+	}
+	editLineToolClicked();
+	if (auto* tool = qobject_cast<EditLineTool*>(getTool()))
+		tool->beginToggleBorder();
+	map_widget->setFocus();
+}
+
 
 void MapEditorController::editGeoreferencing()
 {
@@ -3147,50 +3269,206 @@ void MapEditorController::switchDashesClicked()
 	map->emitSelectionEdited();
 }
 
+namespace {
+
+/// Visits the open ends of a path object, starting at the given part.
+template<typename Visitor>
+void connectPaths_ForEachOpenEnd(
+        const PathObject* object,
+        PathPartVector::size_type start_part,
+        Visitor&& visit )
+{
+	const auto& parts = object->parts();
+	for (auto part_index = start_part; part_index < parts.size(); ++part_index)
+	{
+		const PathPart& part = parts[part_index];
+		if (part.isClosed())
+			continue;
+		
+		visit(part_index, true, object->getCoordinate(part.first_index));
+		visit(part_index, false, object->getCoordinate(part.last_index));
+	}
+}
+
+/// Finds the closest pair of open ends of two path objects.
+///
+/// Returns the squared distance and fills the end references.
+double connectPaths_FindClosestEndPair(
+        const PathObject* a,
+        const PathObject* b,
+        PathPartVector::size_type& out_part_a,
+        bool& out_begin_a,
+        PathPartVector::size_type& out_part_b,
+        bool& out_begin_b )
+{
+	double best_dist_sq = std::numeric_limits<double>::max();
+	connectPaths_ForEachOpenEnd(a, 0, [&](PathPartVector::size_type part_a, bool begin_a, const MapCoord& coord_a) {
+		connectPaths_ForEachOpenEnd(b, 0, [&](PathPartVector::size_type part_b, bool begin_b, const MapCoord& coord_b) {
+			double const distance_sq = coord_a.distanceSquaredTo(coord_b);
+			if (distance_sq < best_dist_sq)
+			{
+				best_dist_sq = distance_sq;
+				out_part_a = part_a;
+				out_begin_a = begin_a;
+				out_part_b = part_b;
+				out_begin_b = begin_b;
+			}
+		});
+	});
+	return best_dist_sq;
+}
+
+/// Connects the chosen open ends of two path objects in a single part.
+///
+/// The chosen end of a becomes the last one of its part, the chosen end of b
+/// becomes the first one. Coinciding ends are merged if merge_ends is true;
+/// otherwise both end coordinates are kept and joined by a straight segment.
+/// Remaining parts of b are appended to a.
+void connectPaths_ConnectPair(
+        PathObject* a,
+        PathPartVector::size_type part_a,
+        bool begin_a,
+        PathObject* b,
+        PathPartVector::size_type part_b,
+        bool begin_b,
+        bool merge_ends )
+{
+	if (begin_a)
+		a->parts()[part_a].reverse();
+	if (!begin_b)
+		b->parts()[part_b].reverse();
+	
+	a->connectPathParts(part_a, b, part_b, false, merge_ends);
+	
+	// Terminate the joined part so that it is not merged with other parts.
+	auto const joined_last_index = a->parts()[part_a].last_index;
+	a->getCoordinateRef(joined_last_index).setHolePoint(true);
+	a->getCoordinateRef(joined_last_index).setClosePoint(false);
+	
+	for (PathPartVector::size_type i = 0; i < b->parts().size(); ++i)
+	{
+		if (i == part_b)
+			continue;
+		// Separate the current last part from the part which is appended.
+		a->getCoordinateRef(a->getCoordinateCount() - 1).setHolePoint(true);
+		a->appendPathPart(b->parts()[i]);
+	}
+	
+	a->forceUpdate();
+}
+
+/// Connects two path objects by their closest open ends, regardless of distance.
+bool connectPaths_ConnectTwoObjects(Map* map, MapPart* part, PathObject* a, PathObject* b)
+{
+	PathPartVector::size_type part_a = 0;
+	PathPartVector::size_type part_b = 0;
+	bool begin_a = false;
+	bool begin_b = false;
+	double const distance_sq = connectPaths_FindClosestEndPair(a, b, part_a, begin_a, part_b, begin_b);
+	if (distance_sq == std::numeric_limits<double>::max())
+		return false;
+	
+	// Create the undo duplicates and the object indices before changing anything.
+	int const index_a = part->findObjectIndex(a);
+	int const index_b = part->findObjectIndex(b);
+	Object* const undo_a = a->duplicate();
+	Object* const undo_b = b->duplicate();
+	
+	connectPaths_ConnectPair(a, part_a, begin_a, b, part_b, begin_b, distance_sq == 0);
+	
+	map->removeObjectFromSelection(b, false);
+	part->deleteObject(b);
+	
+	auto* replace_step = new ReplaceObjectsUndoStep(map);
+	replace_step->addObject(index_a, undo_a);
+	auto* add_step = new AddObjectsUndoStep(map);
+	add_step->addObject(index_b, undo_b);
+	auto* undo_step = new CombinedUndoStep(map);
+	undo_step->push(replace_step);
+	undo_step->push(add_step);
+	map->push(undo_step);
+	
+	map->setObjectsDirty();
+	map->emitSelectionChanged();
+	map->emitSelectionEdited();
+	return true;
+}
+
+}  // namespace
+
 /// \todo Review use of container API
-float connectPaths_FindClosestEnd(const std::vector<Object*>& objects, const PathObject* a, int a_index, PathPartVector::size_type path_part_a, bool path_part_a_begin, PathObject** out_b, int* out_b_index, int* out_path_part_b, bool* out_path_part_b_begin)
+float connectPaths_FindClosestEnd(const std::vector<Object*>& objects, const PathObject* a, int a_index, PathPartVector::size_type path_part_a, bool path_part_a_begin, PathObject** out_b, int* out_b_index, PathPartVector::size_type* out_path_part_b, bool* out_path_part_b_begin)
 {
 	float best_dist_sq = std::numeric_limits<float>::max();
+	const MapCoord coord_a = a->getCoordinate(path_part_a_begin ? a->parts()[path_part_a].first_index : a->parts()[path_part_a].last_index);
 	for (int i = a_index; i < (int)objects.size(); ++i)
 	{
 		const auto* b = static_cast<const PathObject*>(objects[i]);
 		if (b->getSymbol() != a->getSymbol())
 			continue;
 		
-		auto num_parts = b->parts().size();
-		for (PathPartVector::size_type path_part_b = (a == b) ? path_part_a : 0; path_part_b < num_parts; ++path_part_b)
-		{
-			const PathPart& part = b->parts()[path_part_b];
-			if (!part.isClosed())
+		connectPaths_ForEachOpenEnd(b, (a == b) ? path_part_a : 0, [&](PathPartVector::size_type path_part_b, bool path_part_b_begin, const MapCoord& coord_b) {
+			if (a == b && path_part_a == path_part_b && path_part_a_begin == path_part_b_begin)
+				return;
+			
+			float const distance_sq = coord_a.distanceSquaredTo(coord_b);
+			if (distance_sq < best_dist_sq)
 			{
-				for (int begin = 0; begin < 2; ++begin)
-				{
-					bool path_part_b_begin = (begin == 0);
-					if (a == b && path_part_a == path_part_b && path_part_a_begin == path_part_b_begin)
-						continue;
-					
-					const MapCoord coord_a = a->getCoordinate(path_part_a_begin ? a->parts()[path_part_a].first_index : (a->parts()[path_part_a].last_index));
-					const MapCoord coord_b = b->getCoordinate(path_part_b_begin ? b->parts()[path_part_b].first_index : (b->parts()[path_part_b].last_index));
-					float distance_sq = coord_a.distanceSquaredTo(coord_b);
-					if (distance_sq < best_dist_sq)
-					{
-						best_dist_sq = distance_sq;
-						*out_b = const_cast<PathObject*>(b);  // = /* non-const */ object[i]
-						*out_b_index = i;
-						*out_path_part_b = path_part_b;
-						*out_path_part_b_begin = path_part_b_begin;
-						if (distance_sq == 0)
-							return 0;
-					}
-				}
+				best_dist_sq = distance_sq;
+				*out_b = const_cast<PathObject*>(b);  // = /* non-const */ object[i]
+				*out_b_index = i;
+				*out_path_part_b = path_part_b;
+				*out_path_part_b_begin = path_part_b_begin;
 			}
-		}
+		});
+		if (best_dist_sq == 0)
+			break;
 	}
 	return best_dist_sq;
 }
 
 void MapEditorController::connectPathsClicked()
 {
+	// Special case: connect exactly two linear path objects with the same symbol.
+	// Their closest open ends are connected even if they are far apart.
+	if (map->getNumSelectedObjects() == 2)
+	{
+		Object* const first_object = map->getFirstSelectedObject();
+		Object* second_object = nullptr;
+		for (auto* object : map->selectedObjects())
+		{
+			if (object != first_object)
+			{
+				second_object = object;
+				break;
+			}
+		}
+		
+		auto is_linear_path = [](const Object* object) {
+			return object->getType() == Object::Path
+			       && (object->getSymbol()->getContainedTypes() & Symbol::Line);
+		};
+		if (first_object && second_object
+		    && is_linear_path(first_object)
+		    && is_linear_path(second_object)
+		    && first_object->getSymbol() == second_object->getSymbol())
+		{
+			PathObject* const a = first_object->asPath();
+			PathObject* const b = second_object->asPath();
+			bool const a_has_open_part = std::any_of(begin(a->parts()), end(a->parts()), [](const PathPart& part) {
+				return !part.isClosed();
+			});
+			bool const b_has_open_part = std::any_of(begin(b->parts()), end(b->parts()), [](const PathPart& part) {
+				return !part.isClosed();
+			});
+			if (a_has_open_part && b_has_open_part)
+			{
+				if (connectPaths_ConnectTwoObjects(map, map->getCurrentPart(), a, b))
+					return;
+			}
+		}
+	}
+	
 	std::vector<Object*> objects;
 	std::vector<Object*> undo_objects;
 	std::vector<Object*> deleted_objects;
@@ -3245,7 +3523,7 @@ void MapEditorController::connectPathsClicked()
 				{
 					PathObject* b;
 					int b_index;
-					int path_part_b;
+					PathPartVector::size_type path_part_b;
 					bool path_part_b_begin;
 					float distance_sq;
 					
@@ -3416,13 +3694,191 @@ void MapEditorController::measureClicked(bool checked)
 	{
 		measure_dock_widget = new EditorDockWidget(tr("Measure"), measure_act, this, window);
 		measure_dock_widget->toggleViewAction()->setVisible(false);
+		
+		auto* container = new QWidget();
+		auto* layout = new QVBoxLayout(container);
 		auto* measure_widget = new MeasureWidget(map);
-		measure_dock_widget->setWidget(measure_widget);
+		layout->addWidget(measure_widget);
+		
+		measure_distance_label = new QLabel(container);
+		measure_distance_label->setObjectName(QString::fromLatin1("measureDistanceLabel"));
+		measure_distance_label->setWordWrap(true);
+		layout->addWidget(measure_distance_label);
+		
+		auto* calibrate_button = new QPushButton(tr("Calibrate map scale..."), container);
+		calibrate_button->setObjectName(QString::fromLatin1("calibrateMapScaleButton"));
+		calibrate_button->setToolTip(tr("Enter the actual ground distance to correct the size of map objects and templates"));
+		layout->addWidget(calibrate_button);
+		connect(calibrate_button, &QPushButton::clicked, this, &MapEditorController::calibrateMapScaleClicked);
+		
+		measure_dock_widget->setWidget(container);
 		measure_dock_widget->setObjectName(QString::fromLatin1("Measure dock widget"));
 		addFloatingDockWidget(measure_dock_widget);
 	}
 	
 	measure_dock_widget->setVisible(checked);
+	
+	if (checked)
+	{
+		if (!getTool() || getTool()->toolType() != MapEditorTool::Measure)
+		{
+			auto* tool = new MeasureTool(this, measure_act);
+			connect(tool, &MeasureTool::measurementChanged, this, &MapEditorController::updateMeasureLabel);
+			setTool(tool);
+		}
+	}
+	else if (getTool() && getTool()->toolType() == MapEditorTool::Measure)
+	{
+		setEditTool();
+	}
+	updateMeasureLabel();
+}
+
+void MapEditorController::updateMeasureLabel()
+{
+	if (!measure_distance_label)
+		return;
+	auto* tool = qobject_cast<MeasureTool*>(getTool());
+	if (tool && tool->hasMeasurement())
+		measure_distance_label->setText(tr("Measured distance: %1 m").arg(QLocale().toString(tool->realDistanceMeters(), 'f', 2)));
+	else
+		measure_distance_label->setText(tr("Measured distance: -"));
+}
+
+void MapEditorController::importObjectsClicked(bool checked)
+{
+	if (!import_objects_dock_widget)
+	{
+		import_objects_dock_widget = new EditorDockWidget(tr("Import objects"), import_objects_act, this, window);
+		import_objects_dock_widget->toggleViewAction()->setVisible(false);
+		
+		auto* container = new QWidget();
+		auto* layout = new QVBoxLayout(container);
+		auto* info_label = new QLabel(tr("Select an area or line symbol in the Symbol dock, then click on the underlay "
+		                                  "image to import the area or line under the cursor. Magnetic north lines of the "
+		                                  "underlay image are ignored."), container);
+		info_label->setWordWrap(true);
+		layout->addWidget(info_label);
+		
+		import_objects_symbol_label = new QLabel(container);
+		import_objects_symbol_label->setObjectName(QString::fromLatin1("importObjectsSymbolLabel"));
+		import_objects_symbol_label->setWordWrap(true);
+		layout->addWidget(import_objects_symbol_label);
+		
+		auto* tolerance_row = new QHBoxLayout();
+		auto* tolerance_label = new QLabel(tr("Color tolerance:"), container);
+		import_objects_tolerance_spin = new QDoubleSpinBox(container);
+		import_objects_tolerance_spin->setObjectName(QString::fromLatin1("importObjectsToleranceSpin"));
+		import_objects_tolerance_spin->setDecimals(1);
+		import_objects_tolerance_spin->setSingleStep(0.5);
+		import_objects_tolerance_spin->setRange(0.0, 30.0);
+		import_objects_tolerance_spin->setSpecialValueText(tr("Auto"));
+		import_objects_tolerance_spin->setToolTip(tr("Maximum color difference (in Lab units) from the clicked color for the pixels "
+		                                             "included in the imported area or stroke. \"Auto\" uses half the distance "
+		                                             "between the nearest colors of the symbol set."));
+		tolerance_label->setBuddy(import_objects_tolerance_spin);
+		tolerance_row->addWidget(tolerance_label);
+		tolerance_row->addWidget(import_objects_tolerance_spin);
+		layout->addLayout(tolerance_row);
+		
+		import_objects_status_label = new QLabel(container);
+		import_objects_status_label->setObjectName(QString::fromLatin1("importObjectsStatusLabel"));
+		import_objects_status_label->setWordWrap(true);
+		layout->addWidget(import_objects_status_label);
+		layout->addStretch(1);
+		
+		import_objects_dock_widget->setWidget(container);
+		import_objects_dock_widget->setObjectName(QString::fromLatin1("Import objects dock widget"));
+		addFloatingDockWidget(import_objects_dock_widget);
+		connect(this, &MapEditorController::activeSymbolChanged, this, &MapEditorController::updateImportObjectsLabels);
+		connect(import_objects_tolerance_spin, QOverload<double>::of(&QDoubleSpinBox::valueChanged), this, [this](double value) {
+			if (auto* tool = qobject_cast<ImportObjectTool*>(getTool()))
+				tool->setColorTolerance(value);
+		});
+	}
+	
+	import_objects_dock_widget->setVisible(checked);
+	
+	if (checked)
+	{
+		if (!getTool() || getTool()->toolType() != MapEditorTool::ImportObject)
+		{
+			auto* tool = new ImportObjectTool(this, import_objects_act);
+			tool->setColorTolerance(import_objects_tolerance_spin->value());
+			connect(tool, &ImportObjectTool::statusChanged, this, &MapEditorController::updateImportObjectsStatus);
+			setTool(tool);
+		}
+	}
+	else if (getTool() && getTool()->toolType() == MapEditorTool::ImportObject)
+	{
+		setEditTool();
+	}
+	updateImportObjectsLabels();
+	updateImportObjectsStatus(QString{});
+}
+
+void MapEditorController::updateImportObjectsLabels()
+{
+	if (!import_objects_symbol_label)
+		return;
+	auto const* symbol = activeSymbol();
+	if (!symbol)
+	{
+		import_objects_symbol_label->setText(tr("Symbol: none selected"));
+		return;
+	}
+	QString text = tr("Symbol: %1").arg(symbol->getNumberAndPlainTextName());
+	auto const type = symbol->getType();
+	if (type == Symbol::Area || (type == Symbol::Combined && symbol->getContainedTypes().testFlag(Symbol::Area)))
+		text += tr(" (area)");
+	else if (type == Symbol::Line || (type == Symbol::Combined && symbol->getContainedTypes().testFlag(Symbol::Line)))
+		text += tr(" (line)");
+	else
+		text += tr(" (not an area or line symbol)");
+	import_objects_symbol_label->setText(text);
+}
+
+void MapEditorController::updateImportObjectsStatus(const QString& message)
+{
+	if (!import_objects_status_label)
+		return;
+	auto* tool = qobject_cast<ImportObjectTool*>(getTool());
+	if (message.isEmpty() && tool)
+		import_objects_status_label->setText(tool->lastMessage());
+	else
+		import_objects_status_label->setText(message);
+}
+
+void MapEditorController::calibrateMapScaleClicked()
+{
+	auto* tool = qobject_cast<MeasureTool*>(getTool());
+	if (!tool || !tool->hasMeasurement() || tool->realDistanceMeters() <= 0.0)
+	{
+		QMessageBox::information(window, tr("Calibrate map scale"),
+		                         tr("Measure a distance of known ground length with the measure tool first."));
+		return;
+	}
+	
+	CalibrateMapScaleDialog dialog(window, map, tool->realDistanceMeters());
+	if (dialog.exec() != QDialog::Accepted)
+		return;
+	
+	auto const factor = dialog.correctionFactor();
+	if (!(factor > 0.0) || qFuzzyCompare(factor, 1.0))
+		return;
+	
+	if (dialog.scaleObjects())
+	{
+		auto const answer = QMessageBox::question(window, tr("Calibrate map scale"),
+		                                          tr("Scaling map objects clears the undo history and cannot be undone. Continue?"));
+		if (answer != QMessageBox::Yes)
+			return;
+	}
+	
+	map->changeScale(map->getScaleDenominator(), factor, MapCoord(0, 0),
+	                 dialog.scaleSymbols(), dialog.scaleObjects(), dialog.adjustGeoreferencing(), dialog.scaleTemplates());
+	tool->clearMeasurement();
+	updateMeasureLabel();
 }
 
 void MapEditorController::booleanUnionClicked()

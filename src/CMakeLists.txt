@@ -144,6 +144,13 @@ set(Mapper_Common_SRCS
   fileformats/simple_course_export.cpp
   fileformats/xml_file_format.cpp
   
+  import/raster_analysis.cpp
+  import/raster_import_dialog.cpp
+  import/raster_import_progress.cpp
+  import/raster_map_importer.cpp
+  import/raster_object_extractor.cpp
+  import/raster_reference_dialog.cpp
+  
   gui/about_dialog.cpp
   gui/autosave_dialog.cpp
   gui/color_dialog.cpp
@@ -166,6 +173,7 @@ set(Mapper_Common_SRCS
   gui/util_gui.cpp
   
   gui/map/new_map_dialog.cpp
+  gui/map/map_dialog_calibrate.cpp
   gui/map/map_dialog_scale.cpp
   gui/map/map_editor.cpp
   gui/map/map_editor_activity.cpp
@@ -202,6 +210,7 @@ set(Mapper_Common_SRCS
   gui/widgets/key_button_bar.cpp
   gui/widgets/mapper_proxystyle.cpp
   gui/widgets/measure_widget.cpp
+  gui/widgets/object_properties_widget.cpp
   gui/widgets/paint_on_template_settings_page.cpp
   gui/widgets/pie_menu.cpp
   gui/widgets/segmented_button_layout.cpp
@@ -250,6 +259,8 @@ set(Mapper_Common_SRCS
   tools/edit_point_tool.cpp
   tools/edit_line_tool.cpp
   tools/fill_tool.cpp
+  tools/import_object_tool.cpp
+  tools/measure_tool.cpp
   tools/object_selector.cpp
   tools/pan_tool.cpp
   tools/point_handles.cpp

@@ -344,5 +344,28 @@ void MapColorTest::miscTest()
 	QVERIFY(color.isWhite());
 }
 
+void MapColorTest::customRgbTest()
+{
+	// A custom RGB color defines the screen color while the custom CMYK
+	// values stay in effect for printing.
+	MapColor color;
+	color.setCmyk({1.0, 0.0, 0.0, 0.0});
+	QCOMPARE(static_cast<const QColor&>(color), QColor::fromCmykF(1.0, 0.0, 0.0, 0.0));
+	
+	MapColorRgb const official(0x00 / 255.0f, 0x9f / 255.0f, 0xe3 / 255.0f);
+	color.setRgb(official);
+	QCOMPARE(color.getRgbColorMethod(), MapColor::CustomColor);
+	QCOMPARE(color.getCmykColorMethod(), MapColor::CustomColor);
+	QCOMPARE(static_cast<const QColor&>(color), QColor(official));
+	QCOMPARE(color.getCmyk(), MapColorCmyk(1.0, 0.0, 0.0, 0.0));
+	
+	// Colors whose RGB color is evaluated from CMYK keep following the CMYK
+	// values.
+	color.setRgbFromCmyk();
+	QCOMPARE(static_cast<const QColor&>(color), QColor::fromCmykF(1.0, 0.0, 0.0, 0.0));
+	color.setCmyk({0.0, 0.0, 0.0, 1.0});
+	QCOMPARE(static_cast<const QColor&>(color).rgb(), qRgb(0, 0, 0));
+}
+
 
 QTEST_GUILESS_MAIN(MapColorTest)

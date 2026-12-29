@@ -307,6 +307,28 @@ public slots:
 	void showNewMapWizard();
 	
 	/**
+	 * Show a wizard for creating a new map by importing a raster map image.
+	 * 
+	 * May open a new main window.
+	 */
+	void showImportRasterMapWizard();
+	
+	/**
+	 * Show a wizard for creating a new map with a raster map image as the
+	 * only template (underlay), without importing map objects.
+	 * 
+	 * May open a new main window.
+	 */
+	void showImportRasterUnderlayWizard();
+	
+	/**
+	 * Shared implementation of the raster map import wizards.
+	 * 
+	 * @param underlay_only If true, the wizard only adds the image template.
+	 */
+	void showImportRasterWizard(bool underlay_only);
+	
+	/**
 	 * Show a file-open dialog and load the select file.
 	 * 
 	 * May open a new main window.

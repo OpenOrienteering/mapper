@@ -33,12 +33,13 @@ BEGIN
 		BLOCK "080904E4"
 		BEGIN
 			VALUE "CompanyName", "OpenOrienteering Developers"
-			VALUE "FileDescription", "OpenOrienteering @CMAKE_PROJECT_NAME@ @Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@"
+			VALUE "Comments", "Unofficial fork of OpenOrienteering Mapper"
+			VALUE "FileDescription", "@Mapper_APP_NAME@ @Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@"
 			VALUE "FileVersion", "@Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@ @CMAKE_BUILD_TYPE@"
 			VALUE "InternalName", "@CMAKE_PROJECT_NAME@"
 			VALUE "LegalCopyright", "@Mapper_COPYRIGHT@"
 			VALUE "OriginalFilename", "Mapper.exe"
-			VALUE "ProductName", "OpenOrienteering @CMAKE_PROJECT_NAME@"
+			VALUE "ProductName", "@Mapper_APP_NAME@"
 			VALUE "ProductVersion", "@Mapper_VERSION_MAJOR@.@Mapper_VERSION_MINOR@.@Mapper_VERSION_PATCH@ @CMAKE_BUILD_TYPE@"
 		END
 	END

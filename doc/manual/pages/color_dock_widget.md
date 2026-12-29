@@ -35,6 +35,8 @@ The first page addresses "desktop" printing, i.e. printing maps with cheap home 
  - **Custom RGB color**: you can enter the RGB value directly
 
 
+A custom RGB color defines the color shown on screen; this is also true when the color has custom process (CMYK) values: the CMYK values are used for printing, and they are not applied to the screen color in this case.
+
 Note that while defining RGB colors is enough for normal desktop printing, using the [overprinting simulation](view_menu.md#overprinting) effect requires to define spot color printing options also.
 
 #### Professional printing

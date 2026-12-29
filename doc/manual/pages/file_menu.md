@@ -53,6 +53,16 @@ OCD version 8 .. 12, 2018 (.ocd),
 geospatial vector data (formats supported by [GDAL](gdal.md)).
 
 
+#### Import raster map...
+
+Shows a wizard which creates a new map from a raster map image. The image becomes the map template (underlay), and its colors are converted into area and line objects using a selected symbol set. See [Starting a New Map](new_map.md#importing-from-a-raster-map-image) for details.
+
+
+#### Create map from image (underlay only)...
+
+Shows the same wizard, but only adds the image as the map template (underlay) without creating map objects. The objects can be added later individually with the [Import objects](toolbars.md#import_objects) tool. See [Starting a New Map](new_map.md#importing-from-a-raster-map-image) for details.
+
+
 #### Export as...
 
 Permits the export of the currently opened map or a part of it to another format.

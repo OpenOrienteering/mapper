@@ -113,6 +113,10 @@ Individual nodes can be dragged with the mouse to change their position. To chan
 
 To **add** an extra node to an existing line or curve, Ctrl-click on an empty spot of a path. By moving the mouse, the new node can be positioned in the same action. If a **dash point** is required, hold the space bar down while Ctrl-clicking. To **remove** a node, Ctrl-click an existing node.
 
+The **Add node** and **Delete node** buttons at the bottom of the Object properties window provide the same operations for the currently selected line or area. Click one of the buttons (it is enabled only when a single suitable object is selected), then click on the object to insert a node, or on a node to delete it. Press Esc to cancel the pending operation without changing the selection. Ctrl-click is a quick alternative for both operations. **Delete node** never removes a whole part or the object; if the part is too small, the node is not deleted.
+
+The **Add/remove border** button in the same window toggles the border along a single edge of the selected area; see the [edit lines tool](#tool_edit_line).
+
 To move the selected objects as a whole, click and drag the dashed box which encloses all selected objects. While dragging nodes or objects, there are means for more accurate positioning:
  - Holding **Ctrl** constrains the movement angle. For nodes and regularly shaped objects, these will be the parallel and perpendicular directions to the object.
  - Holding **Shift** makes the cursor snap to other existing objects.
@@ -126,6 +130,8 @@ Using this tool, objects can be selected like with the [edit objects tool](#tool
 If only a few objects are selected, line segments of these objects can be edited by clicking them and dragging the mouse. For straight lines, the angle constraint will be active automatically. This makes it easy to edit e.g. rectangular houses while ensuring that they stay rectangular. To toggle the angle constraint, hold Ctrl.
 
 To switch a line segment between curved and straight, hold Ctrl while clicking the segment.
+
+The **Add/remove border** button at the bottom of the Object properties window toggles the border along a single edge of the currently selected area. Click the button (it is enabled only when a single area object is selected), then click on an edge of that area. If the edge has a border, the border is removed; otherwise a line object is added along the edge. For areas with a combined symbol (fill and outline), the area is converted to its fill-only part and the remaining sides become line objects with the outline part. If there are separate line objects along the edge (for example imported lines), their coverage of this edge is removed while the rest of the line is kept. The mode stays active for multiple clicks; press Esc to cancel it without changing the selection. Each click is a single undo step.
 
 
 #### ![ ](../mapper-images/draw-point.png) Set point objects {#tool_draw_point}
@@ -256,9 +262,11 @@ This tool changes the direction of the selected (line) objects, so e.g. dashes o
 #### ![ ](../mapper-images/tool-connect-paths.png) Connect paths {#connect}
 C
 
-This tool enables two (or more) selected lines to be joined together to create a single line.
+This tool joins selected lines with the same symbol into a single line. Only objects with the same symbol can be joined together.
 
-It is necessary that the selected lines have the same symbol and that the ends to be joined are very close together, otherwise nothing will happen. It may be necessary to adjust the position and direction of the node at the join after connecting the lines.
+When exactly two line objects are selected, the two closest open ends are connected, even if they are far apart: a straight segment is added between them and the result is one line with the same symbol (the remaining parts of multi-part objects are preserved). If the two open ends coincide, the duplicate point is removed instead of adding a segment. Each join is a single Undo step.
+
+For more than two selected objects, or when the ends are very close together, the previous behavior is kept: open ends of lines with the same symbol which are close to each other are connected repeatedly. It may be necessary to adjust the position and direction of the node at the join after connecting the lines.
 
 
 #### ![ ](../mapper-images/tool-boolean-union.png) Unify areas {#unify_areas}
@@ -316,7 +324,36 @@ M
 This tool can be used to measure line lengths and area sizes. It will show both real world length or area in meters and the resulting length or area on the printed map. It will show a
 warning if a line length or area size violates the symbol specific minimum dimensions (if defined for the symbol).
 
-When this tool is activated, a window appears containing the measurements for the selected object. To measure different objects, the selection can be changed using the [edit objects tool](#tool_edit_point) while the window is active. It is also possible to draw new paths and have their length or area shown as they are drawn.
+When this tool is activated, the Measure dock appears and the interactive ruler tool is selected. Drag on the map to draw a straight measurement segment, or click two points to define one. The measured real-world distance is shown next to the segment and in the Measure dock. Drag the segment to move it, or drag one of its end handles to adjust the measured distance. To measure a curved distance, hold **Shift** while dragging to draw a freehand curve; the real distance along the curve is shown. Right-click or press **Esc** to clear the measurement.
+
+The Measure dock also contains measurements for the currently selected object. To measure different objects, the selection can be changed using the [edit objects tool](#tool_edit_point) while the window is active. It is also possible to draw new paths and have their length or area shown as they are drawn.
+
+Use **Calibrate map scale...** in the Measure dock after measuring a distance of known ground length to correct the real-world size of the map. Enter the actual ground distance in the dialog: the map scale itself is kept unchanged, and map objects and non-georeferenced templates (such as an imported raster image) are scaled by the resulting factor. Scaling map objects clears the undo history.
+
+
+#### ![ ](../mapper-images/tool-import-objects.png) Import objects {#import_objects}
+
+This tool imports individual area and line objects from a raster image template (underlay) of the map, by clicking on the corresponding area or stroke in the image. It is intended for maps that were created with a raster image as the underlay only — see [Starting a New Map](new_map.md#importing-from-a-raster-map-image) — so that the wanted objects can be vectorized one by one, in the chosen order and with the chosen symbols.
+
+When the tool is activated, the Import objects dock appears. Select an **area symbol** or a **line symbol** in the [Symbol dock](symbol_dock_widget.md); the dock shows the symbol which will be used for the next click and its type. The type of the selected symbol decides what is imported:
+
+- With an **area symbol** (or a combined symbol with an area part), the tool finds the connected region of the clicked color (for example the fill of a building, bounded by its black outline) and creates one area object with the selected symbol. Holes in the region are taken into account. The region is traced along the pixel boundaries of the image.
+- With a **line symbol** (or a combined symbol with a line part), the tool traces the stroke under the cursor. The connected pixels of the clicked color are thinned to a one-pixel wide skeleton, which is traced into a polyline. The imported line ends where it meets another line (for example a T junction or a crossing): the other branches of the junction belong to other objects (for example the boundary which a path joins) and are not imported; if the imported lines should become one object, join them afterwards with the line joining tools. A stroke which forms a closed ring becomes a closed part. Short branches of the skeleton are removed: the thinning artifacts at the ends of thick strokes, and the periodic decorations of the symbol (for example the ticks of a fence symbol, recognized from the symbol definition), so a fence is imported as one continuous line without its ticks. Long straight sections of the traced lines are replaced by clean straight segments and curved sections are simplified, while the endpoints of the lines stay at the ends of the stroke.
+
+With a dashed line symbol, the strokes of the dashed line are joined across the gaps: the free ends of the clicked stroke are connected to the next strokes of the same color within the break length of the selected symbol, so a single click imports the whole dashed line as a continuous line object (the dashed line symbol draws the dashes). Only strokes which look like a dash (their length is at most 1.5 times the dash length of the selected symbol) are joined; strokes which are longer than a dash, such as other lines or filled areas, and the other branches of a junction are not joined, so unrelated objects are not pulled in.
+
+The coordinates are transformed with the current template transformation, so moved, scaled or rotated templates are supported. If several image templates are visible, the topmost one under the cursor is used. Magnetic north lines and north arrow markers of the underlay are ignored: they are removed from an internal copy of the image (the underlay image itself is not changed), so that areas and strokes crossed by the north lines are imported as a whole.
+
+The color of the clicked image pixel is the reference of the region: the region consists of the connected pixels whose color differs from the clicked color by at most the color tolerance. This keeps neighboring areas of similar colors (for example light and heavy traffic pavement, or the two vegetation symbols) apart even when the raster was rendered with a different color profile than the symbol set. The tolerance is chosen automatically from the distances between the colors of the symbol set; the **Color tolerance** field in the dock (in Lab color units, **Auto** by default) allows to override it: increase it for noisy or scanned rasters, or decrease it for very similar colors. The tolerance which was used is shown in the status message after the import.
+
+Every click creates one object with its own Undo step; the object carries the tag `generator` with value `raster_object_import`. Areas are imported from the solid filled regions only (the area itself, without the outline drawn around it — the area symbol draws its own border). The traced contours and lines are smoothed and simplified: straight edges (for example building walls) become clean straight line segments with sharp corners, and curved sections remain smooth; the same processing is used by the automatic raster map import.
+
+The size limits depend on the symbol type and are derived from the selected symbol and the scale of the template:
+
+- A clicked area must contain at least 16 image pixels and must not cover more than half of the image.
+- For a line, the clicked pixels must not be wider than about 1.6 times the width of the selected line symbol (including its borders); otherwise the click is reported as too wide, for example when a filled area is clicked instead of a stroke. The minimum length of the traced line parts is half of the dash length for a dashed symbol, or twice the line width for a solid symbol (at least 8 image pixels); shorter branches are ignored as strokes ends and thinning artifacts. A joined dash must not be longer than 1.5 times the dash length of the selected symbol, and the clicked stroke network must not exceed 250 000 image pixels.
+
+If a click cannot create an object, no object is created and the reason is shown in the status bar and in the Import objects dock (for example when clicking outside the image, on a region which is too small or covers most of the image, on pixels which are too wide to be a line, or on a stroke network which is too large).
 
 
 ## Advanced drawing toolbar {#advanced-drawing-toolbar}

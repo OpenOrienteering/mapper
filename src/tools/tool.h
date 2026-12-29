@@ -91,6 +91,8 @@ public:
 		Pan           = 9,
 		Scribble      = 10,
 		BoxZoom       = 11,
+		Measure       = 12,
+		ImportObject  = 13,
 		Other         = 0
 	};
 	

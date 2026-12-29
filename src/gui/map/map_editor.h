@@ -40,6 +40,7 @@ class QAction;
 class QByteArray;
 class QComboBox;
 class QDockWidget;
+class QDoubleSpinBox;
 class QFrame;
 class QKeyEvent;
 class QLabel;
@@ -367,6 +368,18 @@ public slots:
 	/** Shows or hides the tags editor dock widget. */
 	void showTagsWindow(bool show);
 	
+	/** Shows or hides the object properties dock widget. */
+	void showObjectPropertiesWindow(bool show);
+	
+	/** Waits for clicking the selected object to insert a node. */
+	void addNodeToSelectedObject();
+	
+	/** Waits for clicking a node of the selected object to delete it. */
+	void deleteNodeFromSelectedObject();
+	
+	/** Toggles the mode for adding or removing the border along an edge of the selected area. */
+	void toggleBorderOfSelectedObject();
+	
 	/** Shows the GeoreferencingDialog. */
 	void editGeoreferencing();
 	
@@ -458,8 +471,18 @@ public slots:
 	void rotatePatternClicked();
 	/** Activates the scale tool */
 	void scaleClicked();
-	/** Shows or hides the MeasureWidget */
+	/** Activates the interactive measure tool and shows the Measure dock */
 	void measureClicked(bool checked);
+	/** Corrects the map's size based on the distance measured by the measure tool */
+	void calibrateMapScaleClicked();
+	/** Updates the measured-distance display in the Measure dock */
+	void updateMeasureLabel();
+	/** Activates the import objects tool and shows the Import objects dock */
+	void importObjectsClicked(bool checked);
+	/** Updates the symbol display in the Import objects dock */
+	void updateImportObjectsLabels();
+	/** Updates the status message in the Import objects dock */
+	void updateImportObjectsStatus(const QString& message);
 	/** Calculates the union of selected same-symbol area objects */
 	void booleanUnionClicked();
 	/** Calculates the intersection of selected same-symbol area objects */
@@ -670,6 +693,8 @@ private:
 	
 	void createTagEditor();
 	
+	void createObjectPropertiesWindow();
+	
 	QAction* newAction(const char* id, const QString& tr_text, QObject* receiver, const char* slot, const char* icon = nullptr, const QString& tr_tip = QString{}, const char* whats_this_link = nullptr);
 	QAction* newCheckAction(const char* id, const QString& tr_text, QObject* receiver, const char* slot, const char* icon = nullptr, const QString& tr_tip = QString{}, const char* whats_this_link = nullptr);
 	QAction* newToolAction(const char* id, const QString& tr_text, QObject* receiver, const char* slot, const char* icon = nullptr, const QString& tr_tip = QString{}, const char* whats_this_link = nullptr);
@@ -775,6 +800,9 @@ private:
 	QAction* tags_window_act = {};
 	QPointer<EditorDockWidget> tags_dock_widget;
 	
+	QAction* object_properties_window_act = {};
+	QPointer<EditorDockWidget> object_properties_dock_widget;
+	
 	QAction* edit_tool_act = {};
 	QAction* edit_line_tool_act = {};
 	QAction* draw_point_act = {};
@@ -799,7 +827,13 @@ private:
 	QAction* rotate_pattern_act = {};
 	QAction* scale_act = {};
 	QAction* measure_act = {};
-	EditorDockWidget* measure_dock_widget;
+	EditorDockWidget* measure_dock_widget = nullptr;
+	QLabel* measure_distance_label = nullptr;
+	QAction* import_objects_act = {};
+	EditorDockWidget* import_objects_dock_widget = nullptr;
+	QLabel* import_objects_symbol_label = nullptr;
+	QDoubleSpinBox* import_objects_tolerance_spin = nullptr;
+	QLabel* import_objects_status_label = nullptr;
 	QAction* boolean_union_act = {};
 	QAction* boolean_intersection_act = {};
 	QAction* boolean_difference_act = {};

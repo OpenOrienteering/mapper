@@ -51,7 +51,10 @@ class MapEditorController;
 class MapWidget;
 class Object;
 class ObjectMover;
+class PathObject;
+class PathPart;
 class TextObjectEditorHelper;
+struct ClosestPathCoord;
 
 
 /**
@@ -65,6 +68,37 @@ Q_OBJECT
 public:
 	EditPointTool(MapEditorController* editor, QAction* tool_action);
 	~EditPointTool() override;
+	
+	/**
+	 * A one-shot node action waiting for a click on the map.
+	 */
+	enum class PendingNodeAction
+	{
+		None,
+		InsertNode,
+		DeleteNode,
+	};
+	
+	/** Arms the one-shot mode for inserting a node on the next click. */
+	void beginInsertNode();
+	
+	/** Arms the one-shot mode for deleting a node on the next click. */
+	void beginDeleteNode();
+	
+	/** Cancels a pending one-shot node action. */
+	void cancelPendingNodeAction();
+	
+	/** Returns the pending one-shot node action. */
+	PendingNodeAction pendingNodeAction() const { return pending_node_action; }
+	
+	/**
+	 * Returns true if a node of the given part can be deleted without
+	 * deleting the part or the whole object.
+	 */
+	static bool canDeleteNodeOnly(const PathObject* path, const PathPart& part);
+	
+	/** Returns true if a node of any part of the given path can be deleted. */
+	static bool canDeleteNode(const PathObject* path);
 	
 	/**
 	 * Returns true if new points shall be added as dash points by default.
@@ -128,6 +162,21 @@ protected:
 	/** Does additional editing setup required after calling startEditing(). */
 	void startEditingSetup();
 	
+	/** Returns the selected path if exactly one path object is selected. */
+	const PathObject* selectedPathObject() const;
+	
+	/** Inserts a node at the given closest point, applying the dash point default. */
+	MapCoordVector::size_type insertNodeAt(PathObject* path, const ClosestPathCoord& closest, bool* out_dash_point_changed = nullptr);
+	
+	/** Deletes the node at the given index without deleting the part. */
+	void deleteNodeAt(PathObject* path, MapCoordVector::size_type index, int delete_bezier_point_action);
+	
+	/** Handles a left click while a one-shot node action is pending. */
+	void handlePendingNodeAction();
+	
+	/** Returns the status bar text for the pending node action. */
+	QString pendingNodeStatusText() const;
+	
 	/**
 	 * Checks if a single text object is the only selected object and the
 	 * cursor hovers over it.
@@ -184,6 +233,9 @@ protected:
 	// Mouse / key handling
 	bool waiting_for_mouse_release = false;
 	bool switch_dash_points = false;
+	
+	/** Pending one-shot node action from the object properties window. */
+	PendingNodeAction pending_node_action = PendingNodeAction::None;
 	
 	/**
 	 * Offset from cursor position to drag handle of moved element.

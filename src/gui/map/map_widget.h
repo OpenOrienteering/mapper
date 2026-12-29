@@ -54,6 +54,7 @@ class QGestureEvent;
 class QInputMethodEvent;
 class QKeyEvent;
 class QLabel;
+class QMenu;
 class QMouseEvent;
 class QPaintEvent;
 class QPainter;
@@ -69,7 +70,6 @@ class MapEditorActivity;
 class MapEditorTool;
 class Object;
 class ReplaceObjectsUndoStep;
-class PieMenu;
 class Template;
 class TouchCursor;
 
@@ -326,7 +326,7 @@ public:
 	void setTemporaryMarkerDisplay(GPSTemporaryMarkers* marker_display);
 	
 	/** Returns the widget's context menu widget. */
-	QWidget* getContextMenu();
+	QMenu* getContextMenu();
 	
 	/** Returns the widget's preferred size. */
 	QSize sizeHint() const override;
@@ -550,7 +550,7 @@ private:
 	QRect cached_update_rect;
 	
 	/** Right-click menu */
-	PieMenu* context_menu;
+	QMenu* context_menu;
 	
 	/** Optional touch cursor for mobile devices */
 	QScopedPointer<TouchCursor> touch_cursor;

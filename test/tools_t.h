@@ -35,8 +35,25 @@ private slots:
 	
 	void editTool();
 	void keyboardMoveRedraw();
+	void contextMenu();
+	void connectPathsTwoObjects();
+	void connectPathsUndoRedo();
+	void connectPathsMultiObjectAndMultipart();
+	void objectProperties();
+	void objectPropertiesNodeButtons();
+	void objectPropertiesBorderButtonState();
+	void objectPropertiesBorderToggle();
+	void objectPropertiesBorderCombined();
+	void objectPropertiesBorderLineCoverage();
+	void objectPropertiesBorderCurve();
 	
 	void paintOnTemplateFeature();
+	
+	void measureTool();
+	void calibrationDialog();
+	void importObjectTool();
+	void importObjectColorTolerance();
+	void importObjectLineTool();
 	
 	void testFindObjects();
 };

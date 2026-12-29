@@ -197,7 +197,7 @@ bool MapEditorToolBase::mousePressEvent(QMouseEvent* event, const MapCoordF& map
 	}
 	else if (event->button() == Qt::RightButton)
 	{
-		// Do not show the ring menu when editing
+		// Do not show the context menu when editing
 		return editingInProgress();
 	}
 	else
@@ -247,7 +247,7 @@ bool MapEditorToolBase::mouseReleaseEvent(QMouseEvent* event, const MapCoordF& m
 	}
 	else if (event->button() == Qt::RightButton)
 	{
-		// Do not show the ring menu when editing
+		// Do not show the context menu when editing
 		return editingInProgress();
 	}
 	else

@@ -164,6 +164,7 @@ QString AboutDialog::about()
 	  "<p>"
 	  "<em>%3</em><br/>"
 	  "<a href=\"%4\">%4</a></p>"
+	  "<p>%12</p>"
 	  "<p>Copyright %2</p>"
 	  "<p>%5</p>"
 	  "<p>%6</p>"
@@ -192,7 +193,9 @@ QString AboutDialog::about()
 	  tr("The OpenOrienteering developers in alphabetical order:"), // %8
 	  formatBlock(developers_list).arg(tr("(project initiator)").replace(QLatin1Char('('), QString{}).replace(QLatin1Char(')'), QString{})), // %9
 	  tr("For contributions, thanks to:"), // %10
-	  formatBlock(contributors_list) // %11
+	  formatBlock(contributors_list), // %11
+	  tr("This is an unofficial fork of OpenOrienteering Mapper: <a href=\"%1\">%1</a>")
+	      .arg(QString::fromLatin1("https://github.com/servolku/mapper")) // %12
 	);
 	
 	return mapper_about;

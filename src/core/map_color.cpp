@@ -345,7 +345,12 @@ void MapColor::updateCalculatedColors()
 	if (rgb_color_method == MapColor::CmykColor)
 		rgb = MapColorRgb(cmyk);
 	
-	if (cmyk_color_method != RgbColor)
+	// A custom RGB color defines the screen color, while the CMYK values are
+	// kept for printing. Otherwise the screen color is derived from the CMYK
+	// values unless those are evaluated from the RGB color.
+	if (rgb_color_method == MapColor::CustomColor)
+		q_color = rgb;
+	else if (cmyk_color_method != RgbColor)
 		q_color = cmyk;
 	else
 		q_color = rgb;

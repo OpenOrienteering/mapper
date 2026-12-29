@@ -822,6 +822,9 @@ void ColorDialog::cmykValueChanged()
 		color.setCmyk( MapColorCmyk(
 		  float(c_edit->value()/100), float(m_edit->value()/100), float(y_edit->value()/100), float(k_edit->value()/100)
 		) );
+		// The CMYK value defines the screen color from now on.
+		if (color.getRgbColorMethod() == MapColor::CustomColor)
+			color.setRgbFromCmyk();
 		updateWidgets();
 		setColorModified(true);
 	}

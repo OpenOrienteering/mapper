@@ -94,6 +94,57 @@ EditPointTool::~EditPointTool()
 	delete text_editor;
 }
 
+void EditPointTool::beginInsertNode()
+{
+	const auto* path = selectedPathObject();
+	if (!path || path->parts().empty())
+		return;
+	
+	pending_node_action = PendingNodeAction::InsertNode;
+	updateStatusText();
+}
+
+void EditPointTool::beginDeleteNode()
+{
+	if (!canDeleteNode(selectedPathObject()))
+		return;
+	
+	pending_node_action = PendingNodeAction::DeleteNode;
+	updateStatusText();
+}
+
+void EditPointTool::cancelPendingNodeAction()
+{
+	if (pending_node_action == PendingNodeAction::None)
+		return;
+	
+	pending_node_action = PendingNodeAction::None;
+	updateStatusText();
+}
+
+bool EditPointTool::canDeleteNodeOnly(const PathObject* path, const PathPart& part)
+{
+	if (!path)
+		return false;
+	
+	const auto* symbol = path->getSymbol();
+	const bool has_line = symbol && (symbol->getContainedTypes() & Symbol::Line);
+	return part.countRegularNodes() > 2 && (has_line || part.size() > 3);
+}
+
+bool EditPointTool::canDeleteNode(const PathObject* path)
+{
+	if (!path)
+		return false;
+	
+	for (const auto& part : path->parts())
+	{
+		if (canDeleteNodeOnly(path, part))
+			return true;
+	}
+	return false;
+}
+
 bool EditPointTool::addDashPointDefault() const
 {
 	// Toggle dash points depending on if the selected symbol has a dash symbol.
@@ -163,6 +214,13 @@ void EditPointTool::clickPress()
 	/// \todo Consider calling updateHoverState from an override of (virtual) mousePositionEvent
 	updateHoverState(click_pos_map);
 	
+	if (pending_node_action != PendingNodeAction::None)
+	{
+		handlePendingNodeAction();
+		click_timer.restart();
+		return;
+	}
+	
 	if (hover_state.testFlag(OverPathEdge) &&
 	    active_modifiers & Qt::ControlModifier)
 	{
@@ -179,14 +237,10 @@ void EditPointTool::clickPress()
 		{
 			startDragging();
 			hover_state = OverObjectNode;
-			hover_point = path->subdivide(closest.path_coord);
-			if (addDashPointDefault() != switch_dash_points)
-			{
-				auto point = path->getCoordinate(hover_point);
-				point.setDashPoint(true);
-				path->setCoordinate(hover_point, point);
+			bool dash_point_changed = false;
+			hover_point = insertNodeAt(path, closest, &dash_point_changed);
+			if (dash_point_changed)
 				map()->emitSelectionEdited();
-			}
 			startEditingSetup();
 			angle_helper->setActive(false);
 			updatePreviewObjects();
@@ -231,9 +285,7 @@ void EditPointTool::clickPress()
 			else
 			{
 				// Delete the point
-				if (hover_point_part.countRegularNodes() <= 2 ||
-				    ( !(hover_object->getSymbol()->getContainedTypes() & Symbol::Line) &&
-				      hover_point_part.size() <= 3 ) )
+				if (!canDeleteNodeOnly(hover_object, hover_point_part))
 				{
 					// Not enough remaining points -> delete the part and maybe object
 					if (hover_object->parts().size() == 1)
@@ -264,15 +316,13 @@ void EditPointTool::clickPress()
 				else
 				{
 					// Delete the point only
-					createReplaceUndoStep(hover_object);
 					int delete_bezier_spline_point_setting;
 					if (active_modifiers & Qt::ShiftModifier)
 						delete_bezier_spline_point_setting = Settings::EditTool_DeleteBezierPointActionAlternative;
 					else
 						delete_bezier_spline_point_setting = Settings::EditTool_DeleteBezierPointAction;
-					hover_object->deleteCoordinate(hover_point, true, Settings::getInstance().getSettingCached((Settings::SettingsEnum)delete_bezier_spline_point_setting).toInt());
-					hover_object->update();
-					map()->emitSelectionEdited();
+					deleteNodeAt(hover_object, hover_point,
+					             Settings::getInstance().getSettingCached((Settings::SettingsEnum)delete_bezier_spline_point_setting).toInt());
 					updateHoverState(cur_pos_map);
 					updateDirtyRect();
 					waiting_for_mouse_release = true;
@@ -324,6 +374,127 @@ void EditPointTool::clickRelease()
 	
 	object_selector->selectAt(cur_pos_map, cur_map_widget->getMapView()->pixelToLength(clickTolerance()), active_modifiers & Qt::ShiftModifier);
 	updateHoverState(cur_pos_map);
+}
+
+const PathObject* EditPointTool::selectedPathObject() const
+{
+	if (map()->getNumSelectedObjects() != 1)
+		return nullptr;
+	
+	const auto* object = map()->getFirstSelectedObject();
+	if (!object || object->getType() != Object::Path)
+		return nullptr;
+	
+	return object->asPath();
+}
+
+MapCoordVector::size_type EditPointTool::insertNodeAt(PathObject* path, const ClosestPathCoord& closest, bool* out_dash_point_changed)
+{
+	const auto index = path->subdivide(closest.path_coord);
+	const bool dash_point_changed = (addDashPointDefault() != switch_dash_points);
+	if (dash_point_changed)
+	{
+		auto point = path->getCoordinate(index);
+		point.setDashPoint(true);
+		path->setCoordinate(index, point);
+	}
+	if (out_dash_point_changed)
+		*out_dash_point_changed = dash_point_changed;
+	return index;
+}
+
+void EditPointTool::deleteNodeAt(PathObject* path, MapCoordVector::size_type index, int delete_bezier_point_action)
+{
+	createReplaceUndoStep(path);
+	path->deleteCoordinate(index, true, delete_bezier_point_action);
+	path->update();
+	map()->emitSelectionEdited();
+}
+
+void EditPointTool::handlePendingNodeAction()
+{
+	const auto* selected_path = selectedPathObject();
+	if (!selected_path)
+	{
+		cancelPendingNodeAction();
+		waiting_for_mouse_release = true;
+		return;
+	}
+	
+	switch (pending_node_action)
+	{
+	case PendingNodeAction::InsertNode:
+		if (hover_state.testFlag(OverPathEdge) &&
+		    hover_object && hover_object->getType() == Object::Path)
+		{
+			auto* path = hover_object->asPath();
+			const auto closest = path->findClosestPointTo(click_pos_map);
+			createReplaceUndoStep(path);
+			insertNodeAt(path, closest);
+			path->update();
+			map()->emitSelectionEdited();
+			pending_node_action = PendingNodeAction::None;
+			updateHoverState(cur_pos_map);
+			updateDirtyRect();
+			updateStatusText();
+		}
+		else
+		{
+			setStatusBarText(pendingNodeStatusText());
+		}
+		break;
+		
+	case PendingNodeAction::DeleteNode:
+	{
+		const PathObject* hover_path = hover_object && hover_object->getType() == Object::Path ? hover_object->asPath() : nullptr;
+		if (hover_state.testFlag(OverObjectNode) &&
+		    hover_path == selected_path &&
+		    hover_point < hover_path->getCoordinateCount() &&
+		    !hover_path->isCurveHandle(hover_point))
+		{
+			auto* path = hover_object->asPath();
+			const auto part_index = path->findPartIndexForIndex(hover_point);
+			const auto& part = path->parts()[part_index];
+			if (canDeleteNodeOnly(path, part))
+			{
+				deleteNodeAt(path, hover_point,
+				             Settings::getInstance().getSettingCached(Settings::EditTool_DeleteBezierPointAction).toInt());
+				pending_node_action = PendingNodeAction::None;
+				updateHoverState(cur_pos_map);
+				updateDirtyRect();
+				updateStatusText();
+			}
+			else
+			{
+				setStatusBarText(tr("The node cannot be deleted: the part is too small."));
+			}
+		}
+		else
+		{
+			setStatusBarText(pendingNodeStatusText());
+		}
+		break;
+	}
+		
+	case PendingNodeAction::None:
+		break;
+	}
+	
+	waiting_for_mouse_release = true;
+}
+
+QString EditPointTool::pendingNodeStatusText() const
+{
+	switch (pending_node_action)
+	{
+	case PendingNodeAction::InsertNode:
+		return tr("Click on the selected object to insert a node. Esc cancels.");
+	case PendingNodeAction::DeleteNode:
+		return tr("Click on a node of the selected object to delete it. Esc cancels.");
+	case PendingNodeAction::None:
+		break;
+	}
+	return QString{};
 }
 
 void EditPointTool::dragStart()
@@ -427,6 +598,8 @@ bool EditPointTool::keyPress(QKeyEvent* event)
 			finishEditing(); 
 		else if (isDragging())
 			cancelDragging();
+		else if (pending_node_action != PendingNodeAction::None)
+			cancelPendingNodeAction();
 		else if (map()->getNumSelectedObjects() > 0 && !waiting_for_mouse_release)
 			map()->clearObjectSelection(true);
 		updateStatusText();
@@ -543,6 +716,12 @@ void EditPointTool::objectSelectionChangedImpl()
 		finishEditing();
 		map()->emitSelectionChanged();
 		return;
+	}
+	
+	if (pending_node_action != PendingNodeAction::None)
+	{
+		pending_node_action = PendingNodeAction::None;
+		updateStatusText();
 	}
 	
 	if (isDragging())
@@ -707,6 +886,12 @@ void EditPointTool::updatePreviewObjects()
 
 void EditPointTool::updateStatusText()
 {
+	if (pending_node_action != PendingNodeAction::None)
+	{
+		setStatusBarText(pendingNodeStatusText());
+		return;
+	}
+	
 	QString text;
 	if (text_editor)
 	{

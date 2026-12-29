@@ -88,8 +88,8 @@ endif()
 
 # cf. http://www.cmake.org/cmake/help/cmake-2-8-docs.html#module:CPack
 # cf. http://www.cmake.org/Wiki/CMake:CPackPackageGenerators
-set(CPACK_PACKAGE_NAME "OpenOrienteering ${CMAKE_PROJECT_NAME}")
-set(CPACK_PACKAGE_VENDOR "OpenOrienteering")
+set(CPACK_PACKAGE_NAME "${Mapper_APP_NAME}")
+set(CPACK_PACKAGE_VENDOR "Cimbor Fork")
 set(CPACK_PACKAGE_VERSION_MAJOR ${Mapper_VERSION_MAJOR})
 set(CPACK_PACKAGE_VERSION_MINOR ${Mapper_VERSION_MINOR})
 set(CPACK_PACKAGE_VERSION_PATCH ${Mapper_VERSION_PATCH})
@@ -120,13 +120,14 @@ else()
 	set(_system_name "${CMAKE_SYSTEM_NAME}-unknown")
 endif()
 set(Mapper_SYSTEM_NAME "${_system_name}" CACHE STRING "System name for package name generation")
+string(REPLACE " " "-" Mapper_APP_NAME_FILESYSTEM "${Mapper_APP_NAME}")
 set(CPACK_PACKAGE_FILE_NAME
-    "OpenOrienteering-Mapper-${Mapper_VERSION_FILESYSTEM}-${Mapper_SYSTEM_NAME}")
+    "${Mapper_APP_NAME_FILESYSTEM}-${Mapper_VERSION_FILESYSTEM}-${Mapper_SYSTEM_NAME}")
 set(CPACK_RESOURCE_FILE_LICENSE "${PROJECT_SOURCE_DIR}/COPYING")
 set(CPACK_STRIP_FILES "TRUE")
 
 set(CPACK_SOURCE_PACKAGE_FILE_NAME
-    "openorienteering-mapper_${Mapper_VERSION_FILESYSTEM}-src")
+    "openorienteering-mapper-cimbor-fork_${Mapper_VERSION_FILESYSTEM}-src")
 set(CPACK_SOURCE_IGNORE_FILES 
   "${PROJECT_BINARY_DIR}"
   "/[.]git/"
@@ -158,7 +159,7 @@ if(WIN32)
 		# A path to the executable that contains the uninstaller icon.
 		set(CPACK_NSIS_INSTALLED_ICON_NAME Mapper.exe)
 		# URL to a web site providing more information about your application.
-		set(CPACK_NSIS_URL_INFO_ABOUT "https://www.openorienteering.org/apps/mapper/")
+		set(CPACK_NSIS_URL_INFO_ABOUT "https://github.com/servolku/mapper")
 		# Extra NSIS include
 		configure_file(windows/custom.nsi.in windows/custom.nsi @ONLY)
 		set(CPACK_NSIS_DEFINES "!include \\\"${CMAKE_CURRENT_BINARY_DIR}\\\\windows\\\\custom.nsi\\\"")

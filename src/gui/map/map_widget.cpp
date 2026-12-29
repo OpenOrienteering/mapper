@@ -36,6 +36,7 @@
 #include <QLatin1String>
 #include <QList>
 #include <QLocale>
+#include <QMenu>
 #include <QMessageBox>
 #include <QMouseEvent>
 #include <QObjectList>
@@ -65,7 +66,6 @@
 #include "gui/map/map_editor_activity.h"
 #include "gui/widgets/action_grid_bar.h"
 #include "gui/widgets/key_button_bar.h"
-#include "gui/widgets/pie_menu.h"
 #include "sensors/gps_display.h"
 #include "sensors/gps_temporary_markers.h"
 #include "templates/template.h"
@@ -107,12 +107,10 @@ MapWidget::MapWidget(bool show_help, bool force_antialiasing, QWidget* parent)
  , gps_display(nullptr)
  , marker_display(nullptr)
 {
-	context_menu = new PieMenu(this);
+	context_menu = new QMenu(this);
 	keyboard_move_timer.setSingleShot(true);
 	keyboard_move_timer.setInterval(500);
 	connect(&keyboard_move_timer, &QTimer::timeout, this, &MapWidget::finishKeyboardMove);
-// 	context_menu->setMinimumActionCount(8);
-// 	context_menu->setIconSize(24);
 	
 	setAttribute(Qt::WA_OpaquePaintEvent);
 	setAttribute(Qt::WA_AcceptTouchEvents, true);
@@ -801,7 +799,7 @@ void MapWidget::setTemporaryMarkerDisplay(GPSTemporaryMarkers* marker_display)
 	this->marker_display = marker_display;
 }
 
-QWidget* MapWidget::getContextMenu()
+QMenu* MapWidget::getContextMenu()
 {
 	return context_menu;
 }

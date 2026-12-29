@@ -148,6 +148,14 @@ QWidget* HomeScreenWidgetDesktop::makeMenuWidget(HomeScreenController* controlle
 	QAbstractButton* button_new_map = makeButton(
 	  tr("Create a new map ..."), QIcon(QString::fromLatin1(":/images/new.png")));
 	menu_layout->addWidget(button_new_map);
+#ifdef WITH_COVE
+	QAbstractButton* button_new_map_from_image = makeButton(
+	  tr("Create from map image ..."), QIcon(QString::fromLatin1(":/images/new.png")));
+	menu_layout->addWidget(button_new_map_from_image);
+	QAbstractButton* button_new_map_from_image_underlay = makeButton(
+	  tr("Create from map image (underlay only) ..."), QIcon(QString::fromLatin1(":/images/new.png")));
+	menu_layout->addWidget(button_new_map_from_image_underlay);
+#endif
 	QAbstractButton* button_open_map = makeButton(
 	  tr("Open map ..."), QIcon(QString::fromLatin1(":/images/open.png")));
 	menu_layout->addWidget(button_open_map);
@@ -172,6 +180,10 @@ QWidget* HomeScreenWidgetDesktop::makeMenuWidget(HomeScreenController* controlle
 	menu_layout->addWidget(button_exit);
 	
 	connect(button_new_map, &QAbstractButton::clicked, window, &MainWindow::showNewMapWizard);
+#ifdef WITH_COVE
+	connect(button_new_map_from_image, &QAbstractButton::clicked, window, &MainWindow::showImportRasterMapWizard);
+	connect(button_new_map_from_image_underlay, &QAbstractButton::clicked, window, &MainWindow::showImportRasterUnderlayWizard);
+#endif
 	connect(button_open_map, &QAbstractButton::clicked, window, &MainWindow::showOpenDialog);
 	connect(button_touch, &QAbstractButton::toggled, this, [](bool enabled) { Settings::getInstance().setTouchModeEnabled(enabled); });
 	connect(button_settings, &QAbstractButton::clicked, window, &MainWindow::showSettings);

@@ -57,6 +57,15 @@ public:
 	EditLineTool(MapEditorController* editor, QAction* tool_action);
 	~EditLineTool() override;
 	
+	/** Arms the repeated mode for adding or removing the border of an area edge. */
+	void beginToggleBorder();
+	
+	/** Cancels the border toggle mode. */
+	void cancelToggleBorder();
+	
+	/** Returns true if the border toggle mode is active. */
+	bool isBorderToggleActive() const { return border_toggle_active; }
+	
 	bool mousePressEvent(QMouseEvent* event, const MapCoordF& map_coord, MapWidget* widget) override;
 	bool mouseMoveEvent(QMouseEvent* event, const MapCoordF& map_coord, MapWidget* widget) override;
 	bool mouseReleaseEvent(QMouseEvent* event, const MapCoordF& map_coord, MapWidget* widget) override;
@@ -94,6 +103,12 @@ protected:
 	
 	bool hoveringOverFrame() const;
 	
+	/** Returns the status bar text for the border toggle mode. */
+	QString borderToggleStatusText() const;
+	
+	/** Handles a left click while the border toggle mode is active. */
+	void toggleBorderAtClick();
+	
 private:
 	/** Measures the time a click takes to decide whether to do selection. */
 	QElapsedTimer click_timer;
@@ -125,6 +140,9 @@ private:
 	
 	/** Is a box selection in progress? */
 	bool box_selection = false;
+	
+	/** Is the border toggle mode active? */
+	bool border_toggle_active = false;
 	
 	bool waiting_for_mouse_release = false;
 	
