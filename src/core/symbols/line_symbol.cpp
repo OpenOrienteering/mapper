@@ -299,8 +299,9 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 	}
 	
 	auto create_line = color && line_width > 0;
-	auto create_border = have_border_lines && (border.isVisible() || right_border.isVisible());
-	auto use_offset = !path.isClosed() && (start_offset > 0 || end_offset > 0);
+	auto const create_border = have_border_lines && (border.isVisible() || right_border.isVisible());
+	auto const create_mid_symbols = mid_symbol && !mid_symbol->isEmpty() && segment_length > 0 && mid_symbols_per_spot > 0;
+	auto const use_offset = !path.isClosed() && (start_offset > 0 || end_offset > 0);
 	if (!use_offset && !dashed)
 	{
 		// This is a simple plain line (no pointed line ends, no dashes).
@@ -308,7 +309,6 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 		if (create_line)
 			output.insertRenderable(new LineRenderable(this, path, path_closed));
 		
-		auto create_mid_symbols = mid_symbol && !mid_symbol->isEmpty() && segment_length > 0 && mid_symbols_per_spot > 0;
 		if (create_mid_symbols || create_border)
 		{
 			auto start = SplitPathCoord::begin(path.path_coords);
@@ -390,7 +390,7 @@ void LineSymbol::createSinglePathRenderables(const VirtualPath& path, bool path_
 	else
 	{
 		// Symbols?
-		if (mid_symbol && !mid_symbol->isEmpty() && segment_length > 0 && mid_symbols_per_spot > 0)
+		if (create_mid_symbols)
 			createMidSymbolRenderables(path, start, end, path_closed, output);
 		
 		if (line_width > 0)
@@ -796,7 +796,7 @@ void LineSymbol::processContinuousLine(
 	processed_flags.back().setGapPoint(true);
 	Q_ASSERT(!processed_flags[processed_flags.size()-2].isCurveStart());
 	
-	set_mid_symbols = set_mid_symbols && mid_symbol && !mid_symbol->isEmpty() && mid_symbols_per_spot;
+	set_mid_symbols = set_mid_symbols && mid_symbol && !mid_symbol->isEmpty() && mid_symbols_per_spot > 0;
 	if (!set_mid_symbols)
 		return;
 	
@@ -1326,8 +1326,8 @@ void LineSymbol::createMidSymbolRenderables(
         ObjectRenderables& output) const
 {
 	Q_ASSERT(mid_symbol);
-	if (mid_symbols_per_spot <= 0)
-		return;
+	Q_ASSERT(mid_symbols_per_spot > 0);
+	
 	auto orientation = qreal(0);
 	bool mid_symbol_rotatable = bool(mid_symbol) && mid_symbol->isRotatable();
 	
