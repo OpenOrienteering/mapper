@@ -337,6 +337,11 @@ int doSaveAs(MapperCommandLineParser& parser, const QStringList& args)
 		QString{});
 	parser.addOption(format_option);
 	
+	QCommandLineOption quiet_option(
+	    { QLatin1String("q"), QLatin1String("quiet") },
+	    QLatin1String("Do not print warnings (unless failing)."));
+	parser.addOption(quiet_option);
+	
 	parser.mandatory_options = { &input_option, &output_option };
 	if (!parser.parseOrReport(args))
 		return parser.cli_error;
@@ -360,9 +365,11 @@ int doSaveAs(MapperCommandLineParser& parser, const QStringList& args)
 	}
 	
 	auto success = exporter->doExport();
-	// TODO: Suppress warnings with -q, --quiet, or --no-warnings
-	for (auto const& message : exporter->warnings())
-		fputs(qPrintable(message), stderr);
+	if (!success || !parser.isSet(quiet_option))
+	{
+		for (auto const& message : exporter->warnings())
+			fputs(qPrintable(message), stderr);
+	}
 	
 	if (!success)
 	{
