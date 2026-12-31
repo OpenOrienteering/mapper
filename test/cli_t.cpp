@@ -19,14 +19,18 @@
  */
 
 
-#include <cstring>
+#include <algorithm>
+#include <clocale>
 #include <initializer_list>
 
 #include <QtGlobal>
 #include <QtTest>
+#include <QByteArray>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QLatin1String>
+#include <QObject>
 #include <QString>
 #include <QTemporaryDir>
 #include <QVarLengthArray>

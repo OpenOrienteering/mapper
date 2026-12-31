@@ -22,15 +22,25 @@
 
 #include <cstdio>
 #include <memory>
+// IWYU pragma: no_include <vector>
 
+#include <Qt>
+#include <QtGlobal>
 #include <QByteArray>
+#include <QCommandLineOption>
 #include <QCommandLineParser>
+#include <QCoreApplication>
 #include <QFileInfo>
 #include <QGuiApplication>
 #include <QImage>
 #include <QImageWriter>
 #include <QLatin1String>
+#include <QList>
+#include <QMarginsF>
 #include <QPainter>
+#include <QRectF>  // IWYU pragma: no_forward_declare QRectF
+#include <QSizeF>
+#include <QString>
 #include <QStringList>
 #include <QVarLengthArray>
 
@@ -40,9 +50,8 @@
 #include "fileformats/file_import_export.h"
 
 #ifdef QT_PRINTSUPPORT_LIB
-#include <QPageSize>
+#include <QPageLayout>
 #include <QPrinter>
-#include <QPrinterInfo>
 
 #include "core/map_printer.h"
 #endif

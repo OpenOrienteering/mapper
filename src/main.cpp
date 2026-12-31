@@ -20,7 +20,6 @@
 
 
 #include <clocale>
-#include <cstring>
 #include <memory>
 #include <utility>
 // IWYU pragma: no_include <type_traits>
@@ -30,8 +29,6 @@
 #include <QtPlugin>  // IWYU pragma: keep
 #include <QApplication>
 #include <QCoreApplication>
-#include <QEvent>
-#include <QFileOpenEvent>
 #include <QGuiApplication>
 #include <QLatin1String>
 #include <QList>
@@ -45,6 +42,11 @@
 #include <QTimer>
 #include <QTranslator>
 #include <QWidget>
+
+#ifdef Q_OS_MAC
+#include <QEvent>
+#include <QFileOpenEvent>
+#endif
 
 #ifdef MAPPER_USE_QTSINGLEAPPLICATION
 #include <QtSingleApplication>
