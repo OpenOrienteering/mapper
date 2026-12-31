@@ -3187,6 +3187,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Toprak duvar</translation>
     </message>
     <message>
+        <source>Distinct earth wall. Minimum height is 1 m.</source>
+        <comment>Description of symbol 105</comment>
+        <translation>Belirgin toprak duvar. Minimum yükseklik 1 m&apos;dir.</translation>
+    </message>
+    <message>
         <source>Ruined earth wall</source>
         <comment>Name of symbol 106</comment>
         <translation>Yıkık toprak duvar</translation>
@@ -3232,6 +3237,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Bozuk zemin, tek nokta</translation>
     </message>
     <message>
+        <source>An area of pits or knolls which is too intricate to be shown in detail. The density of randomly placed dots may vary according to the detail on the ground.</source>
+        <comment>Description of symbol 113.1</comment>
+        <translation>Detaylı olarak gösterilemeyecek kadar karmaşık çukurlar veya tepeciklerden oluşan bir alan. Rastgele yerleştirilmiş noktaların yoğunluğu, arazideki detaya göre değişebilir.</translation>
+    </message>
+    <message>
         <source>Very broken ground</source>
         <comment>Name of symbol 114</comment>
         <translation>Çok bozuk zemin</translation>
@@ -3255,6 +3265,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Impassable cliff, top line</source>
         <comment>Name of symbol 201.3</comment>
         <translation>Geçilemez yar/uçurum, üst çizgi</translation>
+    </message>
+    <message>
+        <source>For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm).</source>
+        <comment>Description of symbol 201.3</comment>
+        <translation>Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
@@ -3373,9 +3388,19 @@ Komşu (30 metreden daha yakın mesafedeki) büyük kayalar (205) arasında boyu
         <translation>Kayalık alan, tek üçgen</translation>
     </message>
     <message>
+        <source>An area which is covered with so many blocks of stone that they cannot be marked individually is shown with randomly orientated solid triangles with sides of ratio 8:6:5. A minimum of two triangles should be used. The going is indicated by the density of the triangles. To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
+        <comment>Description of symbol 208.1</comment>
+        <translation>Ayrı ayrı işaretlenemeyecek kadar çok taş bloğuyla kaplı bir alan, kenar oranları 8:6:5 olan, rastgele yönlendirilmiş içi dolu üçgenlerle gösterilir. En az iki üçgen kullanılmalıdır. Geçilebilirlik üçgenlerin yoğunluğu ile belirtilir. Kaya boyutunda belirgin fark bulunan kayalık alanlar arasındaki ayrımı gösterebilmek için üçgenlerin %20 büyütülmesine izin verilir.</translation>
+    </message>
+    <message>
         <source>Boulder field, single triangle, enlarged</source>
         <comment>Name of symbol 208.2</comment>
         <translation>Kayalık alan, tek üçgen, büyütülmüş</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
+        <comment>Description of symbol 208.2</comment>
+        <translation>Kaya boyutunda belirgin fark bulunan kayalık alanlar arasındaki ayrımı gösterebilmek için üçgenlerin %20 büyütülmesine izin verilir.</translation>
     </message>
     <message>
         <source>Dense boulder field</source>
@@ -3463,9 +3488,24 @@ Komşu (30 metreden daha yakın mesafedeki) büyük kayalar (205) arasında boyu
         <translation>Küçük/mevsimsel su yolu</translation>
     </message>
     <message>
+        <source>A natural or man-made minor water channel which may contain water only intermittently.</source>
+        <comment>Description of symbol 306</comment>
+        <translation>Sadece aralıklı olarak su bulunduran doğal veya insan yapımı küçük bir su yolu.</translation>
+    </message>
+    <message>
+        <source>Uncrossable marsh, with border line</source>
+        <comment>Name of symbol 307</comment>
+        <translation>Geçilemez bataklık, sınır çizgisi ile</translation>
+    </message>
+    <message>
         <source>Uncrossable marsh</source>
         <comment>Name of symbol 307.1</comment>
         <translation>Geçilemez bataklık</translation>
+    </message>
+    <message>
+        <source>Uncrossable marsh, border line</source>
+        <comment>Name of symbol 307.2</comment>
+        <translation>Geçilemez bataklık, sınır çizgisi</translation>
     </message>
     <message>
         <source>Marsh</source>
@@ -3533,6 +3573,36 @@ Komşu (30 metreden daha yakın mesafedeki) büyük kayalar (205) arasında boyu
         <translation>Orman</translation>
     </message>
     <message>
+        <source>An area with dense vegetation (low visibility) which reduces running to about 60-80% of normal speed.</source>
+        <comment>Description of symbol 406</comment>
+        <translation>Koşuyu normal hızın yaklaşık %60-80&apos;ine düşüren yoğun bitki örtüsüne (düşük görünürlük) sahip bir alan.</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 406.1</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
+        <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 60-80% of normal speed. This symbol may not be combined with 406 or 408.</source>
+        <comment>Description of symbol 407</comment>
+        <translation>Görünürlüğün iyi olduğu ancak koşuyu normal hızın yaklaşık %60-80&apos;ine düşüren yoğun alt bitki örtüsüne (böğürtlen, funda, alçak çalılar, kesilmiş dallar dahil) sahip bir alan. Bu sembol 406 veya 408 ile birleştirilemez.</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 408.1</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 3</source>
+        <comment>Name of symbol 410.1</comment>
+        <translation>Tek yönde koşulabilir orman, 3</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 410.1</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
         <source>An area of dense vegetation (trees or undergrowth) which is effectively impassable.
 Minimum width: 0.35 mm</source>
         <comment>Description of symbol 411.2</comment>
@@ -3548,6 +3618,11 @@ Minimum genişlik: 0.35 mm</translation>
         <source>Orchard</source>
         <comment>Name of symbol 413</comment>
         <translation>Meyve bahçesi</translation>
+    </message>
+    <message>
+        <source>Vineyard</source>
+        <comment>Name of symbol 414</comment>
+        <translation>Bağ</translation>
     </message>
     <message>
         <source>Distinct cultivation boundary</source>
@@ -3817,9 +3892,19 @@ Geçilemez özellikler için, çizgi geçiş noktasında kesilir. Geçilebilir �
         <translation>Belirgin insan yapımı nesne - daire</translation>
     </message>
     <message>
+        <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
+        <comment>Description of symbol 530</comment>
+        <translation>Özel insan yapımı nesneler bu sembollerle gösterilir. Sembollerin tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
         <source>Prominent man-made feature – x</source>
         <comment>Name of symbol 531</comment>
         <translation>Belirgin insan yapımı nesne - x</translation>
+    </message>
+    <message>
+        <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
+        <comment>Description of symbol 531</comment>
+        <translation>Özel insan yapımı nesneler bu sembollerle gösterilir. Sembollerin tanımı her durumda harita lejantında verilmelidir.</translation>
     </message>
     <message>
         <source>Magnetic north line</source>
@@ -3885,6 +3970,11 @@ Geçilemez özellikler için, çizgi geçiş noktasında kesilir. Geçilebilir �
         <source>Control number</source>
         <comment>Name of symbol 704</comment>
         <translation>Kontrol numarası</translation>
+    </message>
+    <message>
+        <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
+        <comment>Description of symbol 704</comment>
+        <translation>Kontrol numarası, önemli detayları örtmeyecek şekilde kontrol noktası dairesinin yakınına yerleştirilir. Numaralar kuzeye yönlendirilir.</translation>
     </message>
     <message>
         <source>Course line</source>
@@ -4054,9 +4144,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Açık orienteering Turuncu</translation>
     </message>
     <message>
+        <source>Black 30%</source>
+        <comment>Color 9</comment>
+        <translation>%30 Siyah</translation>
+    </message>
+    <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 10</comment>
         <translation>Yeşil %50, Sarı</translation>
+    </message>
+    <message>
+        <source>Green over White over Green</source>
+        <comment>Color 11</comment>
+        <translation>Yeşil üzerinde Beyaz üzerinde Yeşil</translation>
     </message>
     <message>
         <source>Opaque White over Green</source>
@@ -4099,14 +4199,34 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Sarı %50</translation>
     </message>
     <message>
+        <source>White over Yellow 70%</source>
+        <comment>Color 20</comment>
+        <translation>%70 Sarı üzerinde Beyaz</translation>
+    </message>
+    <message>
+        <source>Yellow 70%</source>
+        <comment>Color 21</comment>
+        <translation>%70 Sarı</translation>
+    </message>
+    <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
         <translation>Eşyükselti</translation>
     </message>
     <message>
+        <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
+        <comment>Description of symbol 101</comment>
+        <translation>Eşit yükseklikteki noktaları birleştiren bir çizgi. Eşyükselti eğrileri arasındaki standart düşey aralık 5 metredir. Bir eşyükselti eğrisindeki en küçük kıvrım, çizgilerin merkezinden merkezine 0.25 mm&apos;dir.</translation>
+    </message>
+    <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
         <translation>İndeks eşyükselti</translation>
+    </message>
+    <message>
+        <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface. Where an index contour coincides with an area of much detail, it may be shown with a normal contour line.</source>
+        <comment>Description of symbol 102</comment>
+        <translation>Her beşinci eşyükselti eğrisi, daha kalın bir çizgi ile çizilmelidir. Bu, yükseklik farkının ve arazi yüzeyinin genel şeklinin hızlı bir şekilde değerlendirilmesine yardımcı olur. Bir indeks eşyükselti eğrisi çok detaylı bir alana denk geldiğinde, normal bir eşyükselti eğrisi olarak gösterilebilir.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -4117,6 +4237,16 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>An intermediate contour line. Form lines are used where more information can be given about the shape of the ground. They are used only where representation is not possible with ordinary contours. Only one form line may be used between neighbouring contours.</source>
         <comment>Description of symbol 103</comment>
         <translation>Bir ara eş yükselti çizgisidir. Arazinin şekli hakkında daha fazla bilgi vermek için yardımcı eş yükselti eğrisi çizgileri kullanılır. Sadece eş yükselti çizgileriyle göstermenin mümkün olmadığı yerlerde kullanılırlar. Komşu iki eş yükselti eğrisi arasında sadece bir yardımcı eş yükselti eğrisi çizgisi kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Slope line</source>
+        <comment>Name of symbol 104</comment>
+        <translation>Eğim çizgisi</translation>
+    </message>
+    <message>
+        <source>Slope lines may be drawn on the lower side of a contour line, e.g. along the line of a re-entrant or in a depression. They are used only where it is necessary to clarify the direction of slope.</source>
+        <comment>Description of symbol 104</comment>
+        <translation>Eğim çizgileri, bir eşyükselti eğrisinin alt tarafına, örneğin bir girinti boyunca veya bir çukurun içinde çizilebilir. Yalnızca eğim yönünü netleştirmek gerektiğinde kullanılırlar.</translation>
     </message>
     <message>
         <source>Contour value</source>
@@ -4134,9 +4264,39 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Toprak set</translation>
     </message>
     <message>
+        <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106</comment>
+        <translation>Dik bir toprak set, çevresinden net bir şekilde ayırt edilebilen, zemin seviyesinde ani bir değişikliktir, örn. çakıl veya kum ocakları, yol ve demiryolu yarmaları veya dolguları. Saçaklar eğimin tam kapsamını göstermelidir, ancak iki set birbirine yakınsa çıkarılabilir. Geçilemez setler 201 sembolü (geçilemez yar/uçurum) ile çizilmelidir. Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
+    </message>
+    <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 106.0.1</comment>
         <translation>Toprak set, minimum boy</translation>
+    </message>
+    <message>
+        <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106.0.1</comment>
+        <translation>Dik bir toprak set, çevresinden net bir şekilde ayırt edilebilen, zemin seviyesinde ani bir değişikliktir, örn. çakıl veya kum ocakları, yol ve demiryolu yarmaları veya dolguları. Saçaklar eğimin tam kapsamını göstermelidir, ancak iki set birbirine yakınsa çıkarılabilir. Geçilemez setler 201 sembolü (geçilemez yar/uçurum) ile çizilmelidir. Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
+    </message>
+    <message>
+        <source>Earth bank, very high</source>
+        <comment>Name of symbol 106.1</comment>
+        <translation>Toprak set, çok yüksek</translation>
+    </message>
+    <message>
+        <source>The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106.1</comment>
+        <translation>Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
+    </message>
+    <message>
+        <source>Earth bank, very high, minimum size</source>
+        <comment>Name of symbol 106.1.1</comment>
+        <translation>Toprak set, çok yüksek, minimum boyut</translation>
+    </message>
+    <message>
+        <source>The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106.1.1</comment>
+        <translation>Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
@@ -4154,9 +4314,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Toprak duvar</translation>
     </message>
     <message>
+        <source>Distinct earth wall. Minimum height is 1 m.</source>
+        <comment>Description of symbol 107</comment>
+        <translation>Belirgin toprak duvar. Minimum yükseklik 1 m&apos;dir.</translation>
+    </message>
+    <message>
+        <source>Small earth wall</source>
+        <comment>Name of symbol 108</comment>
+        <translation>Küçük toprak duvar</translation>
+    </message>
+    <message>
+        <source>A small or partly ruined earth wall shall be shown with a dashed line. Minimum height is 0.5 m.</source>
+        <comment>Description of symbol 108</comment>
+        <translation>Küçük veya kısmen yıkılmış bir toprak duvar kesikli bir çizgi ile gösterilmelidir. Minimum yükseklik 0.5 m&apos;dir.</translation>
+    </message>
+    <message>
         <source>Erosion gully</source>
         <comment>Name of symbol 109</comment>
         <translation>Erozyon kanalı</translation>
+    </message>
+    <message>
+        <source>An erosion gully or trench which is too small to be shown by symbol 106 is shown by a single line. The line width reflects the size of the gully. Minimum depth 1 m. The end of the line is pointed.</source>
+        <comment>Description of symbol 109</comment>
+        <translation>106 sembolü ile gösterilemeyecek kadar küçük bir erozyon oyuğu veya hendek, tek bir çizgi ile gösterilir. Çizgi genişliği oyuğun büyüklüğünü yansıtır. Minimum derinlik 1 m. Çizginin ucu sivridir.</translation>
     </message>
     <message>
         <source>Small erosion gully</source>
@@ -4164,9 +4344,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Küçük erozyon kanalı</translation>
     </message>
     <message>
+        <source>A small erosion gully or trench. Minimum depth 0.5 m.</source>
+        <comment>Description of symbol 110</comment>
+        <translation>Küçük bir erozyon oyuğu veya hendek. Minimum derinlik 0.5 m.</translation>
+    </message>
+    <message>
         <source>Small knoll</source>
         <comment>Name of symbol 112</comment>
         <translation>Küçük tepecik</translation>
+    </message>
+    <message>
+        <source>A small obvious mound or rocky knoll which cannot be drawn to scale with a contour (diameter of mound less than ca. 5 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. The symbol may not touch a contour line.</source>
+        <comment>Description of symbol 112</comment>
+        <translation>Bir eşyükselti eğrisi ile ölçeğe uygun çizilemeyen küçük, belirgin bir höyük veya kayalık tepecik (höyüğün çapı yaklaşık 5 m&apos;den az). Tepeciğin yüksekliği çevredeki zeminden en az 1 m olmalıdır. Sembol bir eşyükselti eğrisine dokunmamalıdır.</translation>
+    </message>
+    <message>
+        <source>Elongated knoll</source>
+        <comment>Name of symbol 113</comment>
+        <translation>Uzun tepecik</translation>
+    </message>
+    <message>
+        <source>A small obvious elongated knoll which cannot be drawn to scale with a contour (length less than 12 m and width less than 4 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. Knolls larger than this must be shown by contours. The symbol may not be drawn in free form or such that two elongated knoll symbols overlap. The symbol may not touch a contour line.</source>
+        <comment>Description of symbol 113</comment>
+        <translation>Bir eşyükselti eğrisi ile ölçeğe uygun çizilemeyen küçük, belirgin, uzun bir tepecik (uzunluğu 12 m&apos;den, genişliği 4 m&apos;den az). Tepeciğin yüksekliği çevredeki zeminden en az 1 m olmalıdır. Bundan büyük tepecikler eşyükselti eğrileriyle gösterilmelidir. Sembol serbest biçimde veya iki uzun tepecik sembolü üst üste binecek şekilde çizilemez. Sembol bir eşyükselti eğrisine dokunmamalıdır.</translation>
     </message>
     <message>
         <source>Small depression</source>
@@ -4174,9 +4374,49 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Küçük çöküntü</translation>
     </message>
     <message>
+        <source>Small shallow natural depressions and hollows (minimum diameter 2 m) which cannot be shown to scale by contours are represented by a semicircle. Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol, which is orientated to north. Symbol 116 is used for man-made pits.</source>
+        <comment>Description of symbol 115</comment>
+        <translation>Eşyükselti eğrileriyle ölçeğe uygun gösterilemeyen küçük, sığ doğal çöküntüler ve oyuklar (minimum çap 2 m) bir yarım daire ile gösterilir. Çevredeki zeminden minimum derinlik 1 m olmalıdır. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir. İnsan yapımı çukurlar için 116 sembolü kullanılır.</translation>
+    </message>
+    <message>
         <source>Pit</source>
         <comment>Name of symbol 116</comment>
         <translation>Çukur</translation>
+    </message>
+    <message>
+        <source>Pits and holes with distinct steep sides which cannot be shown to scale by symbol 106 (minimum diameter 2 m). Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol which is orientated to north.</source>
+        <comment>Description of symbol 116</comment>
+        <translation>106 sembolü ile ölçeğe uygun gösterilemeyen, belirgin dik kenarlara sahip çukurlar ve delikler (minimum çap 2 m). Çevredeki zeminden minimum derinlik 1 m olmalıdır. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
+        <source>Broken ground, small</source>
+        <comment>Name of symbol 117.1</comment>
+        <translation>Bozuk zemin, küçük</translation>
+    </message>
+    <message>
+        <source>An area of pits or knolls which is too intricate to be shown in detail. The density of randomly placed dots may vary according to the detail on the ground.</source>
+        <comment>Description of symbol 117.1</comment>
+        <translation>Detaylı olarak gösterilemeyecek kadar karmaşık çukurlar veya tepeciklerden oluşan bir alan. Rastgele yerleştirilmiş noktaların yoğunluğu, arazideki detaya göre değişebilir.</translation>
+    </message>
+    <message>
+        <source>Broken ground, big</source>
+        <comment>Name of symbol 117.2</comment>
+        <translation>Bozuk zemin, büyük</translation>
+    </message>
+    <message>
+        <source>The size of the dots may vary.</source>
+        <comment>Description of symbol 117.2</comment>
+        <translation>Noktaların boyutu değişebilir.</translation>
+    </message>
+    <message>
+        <source>Special land form feature</source>
+        <comment>Name of symbol 118</comment>
+        <translation>Özel yeryüzü şekli nesnesi</translation>
+    </message>
+    <message>
+        <source>This symbol can be used for a special small land form feature. The definition of the symbol must be given in the map legend.</source>
+        <comment>Description of symbol 118</comment>
+        <translation>Bu sembol, özel küçük bir yeryüzü şekli nesnesi için kullanılabilir. Sembolün tanımı harita lejantında verilmelidir.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
@@ -4184,9 +4424,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Aşılmaz taş set</translation>
     </message>
     <message>
+        <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
+        <comment>Description of symbol 201</comment>
+        <translation>Geçilemez bir uçurum, taş ocağı veya toprak set (bkz. 106), 0.35 mm&apos;lik bir çizgi ve üst çizgiden eteğe kadar tam kapsamını gösteren aşağı doğru saçaklarla gösterilir. Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir). Saçaklar, kaya yüzeyinin hemen altındaki detayı temsil eden bir alan sembolünün üzerine uzanabilir. Bir kaya yüzeyi doğrudan suya inip su kenarı boyunca uçurumun altından geçişi imkansız kıldığında, kıyı çizgisi çizilmez veya saçaklar kıyı çizgisi üzerinden açıkça uzatılmalıdır.</translation>
+    </message>
+    <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.0.1</comment>
         <translation>Aşılmaz taş set, minimum boy</translation>
+    </message>
+    <message>
+        <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
+        <comment>Description of symbol 201.0.1</comment>
+        <translation>Geçilemez bir uçurum, taş ocağı veya toprak set (bkz. 106), 0.35 mm&apos;lik bir çizgi ve üst çizgiden eteğe kadar tam kapsamını gösteren aşağı doğru saçaklarla gösterilir. Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir). Saçaklar, kaya yüzeyinin hemen altındaki detayı temsil eden bir alan sembolünün üzerine uzanabilir. Bir kaya yüzeyi doğrudan suya inip su kenarı boyunca uçurumun altından geçişi imkansız kıldığında, kıyı çizgisi çizilmez veya saçaklar kıyı çizgisi üzerinden açıkça uzatılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, no tags</source>
+        <comment>Name of symbol 201.1</comment>
+        <translation>Geçilemez yar/uçurum, saçaksız</translation>
+    </message>
+    <message>
+        <source>For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm).</source>
+        <comment>Description of symbol 201.1</comment>
+        <translation>Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
@@ -4199,9 +4459,114 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Geniş bir uçurumun tam boyutunu göstermek için bu sembol kullanılır.</translation>
     </message>
     <message>
+        <source>Rock pillars/cliffs</source>
+        <comment>Name of symbol 202</comment>
+        <translation>Kaya sütunları/uçurumlar</translation>
+    </message>
+    <message>
+        <source>In the case of unusual features such as rock pillars or massive cliffs or gigantic boulders, the rocks shall be shown in plan shape without tags.</source>
+        <comment>Description of symbol 202</comment>
+        <translation>Kaya sütunları, geniş uçurumlar veya devasa kayalar gibi olağandışı nesneler söz konusu olduğunda, kayalar saçaksız olarak plan şeklinde gösterilmelidir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face</source>
+        <comment>Name of symbol 203</comment>
+        <translation>Geçilebilir kaya yüzü</translation>
+    </message>
+    <message>
+        <source>A small vertical rock face (minimum height 1 m) may be shown without tags. If the direction of fall of the rock face is not apparent from the contours or to improve legibility, short tags should be drawn in the direction of the fall. For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203</comment>
+        <translation>Küçük dikey bir kaya yüzeyi (minimum yükseklik 1 m) saçaksız gösterilebilir. Kaya yüzeyinin iniş yönü eşyükselti eğrilerinden anlaşılamıyorsa veya okunabilirliği artırmak için, iniş yönünde kısa saçaklar çizilmelidir. Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, minimum size</source>
+        <comment>Name of symbol 203.0.1</comment>
+        <translation>Geçilebilir kaya yüzü, minimum boyut</translation>
+    </message>
+    <message>
+        <source>A small vertical rock face (minimum height 1 m) may be shown without tags. If the direction of fall of the rock face is not apparent from the contours or to improve legibility, short tags should be drawn in the direction of the fall. For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203.0.1</comment>
+        <translation>Küçük dikey bir kaya yüzeyi (minimum yükseklik 1 m) saçaksız gösterilebilir. Kaya yüzeyinin iniş yönü eşyükselti eğrilerinden anlaşılamıyorsa veya okunabilirliği artırmak için, iniş yönünde kısa saçaklar çizilmelidir. Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags</source>
+        <comment>Name of symbol 203.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız</translation>
+    </message>
+    <message>
+        <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
+        <comment>Description of symbol 203.1</comment>
+        <translation>Kaya yüzünün eğim yönü eşyükselti eğrilerinden anlaşılıyorsa ve okunabilirlik iyiyse kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, minimum size</source>
+        <comment>Name of symbol 203.1.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
+        <comment>Description of symbol 203.1.1</comment>
+        <translation>Kaya yüzünün eğim yönü eşyükselti eğrilerinden anlaşılıyorsa ve okunabilirlik iyiyse kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, rounded</source>
+        <comment>Name of symbol 203.2</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, yuvarlatılmış</translation>
+    </message>
+    <message>
+        <source>For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203.2</comment>
+        <translation>Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, rounded, minimum size</source>
+        <comment>Name of symbol 203.2.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, yuvarlatılmış, minimum boyut</translation>
+    </message>
+    <message>
+        <source>For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203.2.1</comment>
+        <translation>Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Rocky pit</source>
+        <comment>Name of symbol 204</comment>
+        <translation>Kayalık çukur</translation>
+    </message>
+    <message>
+        <source>Rocky pits, holes or mineshafts which may constitute a danger to the runner. Location is the centre of gravity of the symbol, which is orientated to north.</source>
+        <comment>Description of symbol 204</comment>
+        <translation>Yarışmacı için tehlike oluşturabilecek kayalık çukurlar, delikler veya maden kuyuları. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
+        <source>Cave</source>
+        <comment>Name of symbol 205</comment>
+        <translation>Mağara</translation>
+    </message>
+    <message>
+        <source>A cave is represented by the same symbol as a rocky pit. In this case the symbol should be orientated to point up the slope as indicated opposite. The centre of gravity of the symbol marks the opening.</source>
+        <comment>Description of symbol 205</comment>
+        <translation>Mağara, kayalık çukur ile aynı sembolle gösterilir. Bu durumda sembol, karşıda gösterildiği gibi yokuş yukarıyı işaret edecek şekilde yönlendirilmelidir. Sembolün ağırlık merkezi girişi gösterir.</translation>
+    </message>
+    <message>
         <source>Boulder</source>
         <comment>Name of symbol 206</comment>
         <translation>Kaya</translation>
+    </message>
+    <message>
+        <source>A small distinct boulder (minimum height 1 m). Every boulder marked on the map should be immediately identifiable on the ground. To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
+        <comment>Description of symbol 206</comment>
+        <translation>Küçük, belirgin bir kaya (minimum yükseklik 1 m). Haritada işaretlenen her kaya arazide hemen tanınabilir olmalıdır. Boyut açısından belirgin fark bulunan kayalar arasındaki ayrımı gösterebilmek için bu sembolün %20 büyütülmesine (çap 0.5 mm) izin verilir.</translation>
+    </message>
+    <message>
+        <source>Boulder, enlarged</source>
+        <comment>Name of symbol 206.1</comment>
+        <translation>Kaya, büyütülmüş</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
+        <comment>Description of symbol 206.1</comment>
+        <translation>Boyut açısından belirgin fark bulunan kayalar arasındaki ayrımı gösterebilmek için bu sembolün %20 büyütülmesine (çap 0.5 mm) izin verilir.</translation>
     </message>
     <message>
         <source>Large boulder</source>
@@ -4209,9 +4574,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Büyük kaya</translation>
     </message>
     <message>
+        <source>A particularly large and distinct boulder. For gigantic boulders symbol 202 should be used.</source>
+        <comment>Description of symbol 207</comment>
+        <translation>Özellikle büyük ve belirgin bir kaya. Devasa kayalar için 202 sembolü kullanılmalıdır.</translation>
+    </message>
+    <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
         <translation>Kayalık alan</translation>
+    </message>
+    <message>
+        <source>An area which is covered with so many blocks of stone that they cannot be marked individually is shown with randomly orientated solid triangles with sides of ratio 8:6:5. A minimum of two triangles should be used. The going is indicated by the density of the triangles. To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
+        <comment>Description of symbol 208</comment>
+        <translation>Ayrı ayrı işaretlenemeyecek kadar çok taş bloğuyla kaplı bir alan, kenar oranları 8:6:5 olan, rastgele yönlendirilmiş içi dolu üçgenlerle gösterilir. En az iki üçgen kullanılmalıdır. Geçilebilirlik üçgenlerin yoğunluğu ile belirtilir. Kaya boyutunda belirgin fark bulunan kayalık alanlar arasındaki ayrımı gösterebilmek için üçgenlerin %20 büyütülmesine izin verilir.</translation>
+    </message>
+    <message>
+        <source>Boulder field, large</source>
+        <comment>Name of symbol 208.1</comment>
+        <translation>Kayalık alan, büyük</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
+        <comment>Description of symbol 208.1</comment>
+        <translation>Kaya boyutunda belirgin fark bulunan kayalık alanlar arasındaki ayrımı gösterebilmek için üçgenlerin %20 büyütülmesine izin verilir.</translation>
     </message>
     <message>
         <source>Boulder cluster</source>
@@ -4219,9 +4604,44 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kaya kümesi</translation>
     </message>
     <message>
+        <source>A small distinct group of boulders so closely clustered together that they cannot be marked individually. The symbol is an equilateral triangle orientated to the north. To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
+        <comment>Description of symbol 209</comment>
+        <translation>Ayrı ayrı işaretlenemeyecek kadar birbirine yakın kümelenmiş küçük, belirgin bir kaya grubu. Sembol, kuzeye yönlendirilmiş bir eşkenar üçgendir. Boyut açısından belirgin fark bulunan kaya kümeleri arasındaki ayrımı gösterebilmek için bu sembolün %25 büyütülmesine (1.0 mm) izin verilir.</translation>
+    </message>
+    <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 209.1</comment>
         <translation>Kaya kümesi, büyük</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
+        <comment>Description of symbol 209.1</comment>
+        <translation>Boyut açısından belirgin fark bulunan kaya kümeleri arasındaki ayrımı gösterebilmek için bu sembolün %25 büyütülmesine (1.0 mm) izin verilir.</translation>
+    </message>
+    <message>
+        <source>Stony or rocky ground which affects going should be shown on the map. The dots should be randomly distributed with density according to the amount of rock. A minimum of three dots should be used.</source>
+        <comment>Description of symbol 210</comment>
+        <translation>İlerlemeyi etkileyen taşlı veya kayalık zemin haritada gösterilmelidir. Noktalar, kaya miktarına göre değişen yoğunlukta rastgele dağıtılmalıdır. En az üç nokta kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Stony ground</source>
+        <comment>Name of symbol 210.1</comment>
+        <translation>Taşlı zemin</translation>
+    </message>
+    <message>
+        <source>Stony or rocky ground which affects going should be shown on the map. The dots should be randomly distributed with density according to the amount of rock. A minimum of three dots should be used.</source>
+        <comment>Description of symbol 210.1</comment>
+        <translation>İlerlemeyi etkileyen taşlı veya kayalık zemin haritada gösterilmelidir. Noktalar, kaya miktarına göre değişen yoğunlukta rastgele dağıtılmalıdır. En az üç nokta kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Open sandy ground</source>
+        <comment>Name of symbol 211</comment>
+        <translation>Açık kumlu zemin</translation>
+    </message>
+    <message>
+        <source>An area of soft sandy ground or gravel with no vegetation and where running is slow. Where an area of sandy ground is open but running is good, it is shown as open land (401/402).</source>
+        <comment>Description of symbol 211</comment>
+        <translation>Bitki örtüsü olmayan ve koşunun yavaş olduğu yumuşak kumlu zemin veya çakıllı alan. Kumlu bir alan açık ancak koşu iyi ise açık alan (401/402) olarak gösterilir.</translation>
     </message>
     <message>
         <source>Bare rock</source>
@@ -4229,9 +4649,34 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Çıplak kaya</translation>
     </message>
     <message>
+        <source>A runnable area of rock without earth or vegetation is shown as bare rock. An area of rock covered with grass, moss or other low vegetation is shown as open land (401/402).</source>
+        <comment>Description of symbol 212</comment>
+        <translation>Toprak veya bitki örtüsü olmayan, koşulabilir bir kayalık alan çıplak kaya olarak gösterilir. Ot, yosun veya diğer alçak bitki örtüsü ile kaplı bir kaya alanı açık alan (401/402) olarak gösterilir.</translation>
+    </message>
+    <message>
+        <source>Lake</source>
+        <comment>Name of symbol 301</comment>
+        <translation>Göl</translation>
+    </message>
+    <message>
+        <source>Lake, bank line</source>
+        <comment>Name of symbol 301.1</comment>
+        <translation>Göl, kıyı çizgisi</translation>
+    </message>
+    <message>
         <source>A black bank line indicates that the feature cannot be crossed.</source>
         <comment>Description of symbol 301.1</comment>
         <translation>Siyah bir kıyı çizgisi, özelliğin geçilemez olduğunu belirtir.</translation>
+    </message>
+    <message>
+        <source>Lake, with bank line</source>
+        <comment>Name of symbol 301.2</comment>
+        <translation>Göl, kıyı çizgisi ile</translation>
+    </message>
+    <message>
+        <source>Pond</source>
+        <comment>Name of symbol 302</comment>
+        <translation>Gölet</translation>
     </message>
     <message>
         <source>Waterhole</source>
@@ -4239,9 +4684,39 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Su çukuru</translation>
     </message>
     <message>
+        <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, which is orientated to north.</source>
+        <comment>Description of symbol 303</comment>
+        <translation>Su dolu bir çukur veya ölçeğe uygun gösterilemeyecek kadar küçük bir su alanı. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
         <source>Crossable watercourse</source>
         <comment>Name of symbol 305</comment>
         <translation>Geçilebilir su yolu</translation>
+    </message>
+    <message>
+        <source>A crossable watercourse, minimum 2 m wide. The width of watercourses over 5 m wide should be shown to scale.</source>
+        <comment>Description of symbol 305</comment>
+        <translation>En az 2 m genişliğinde geçilebilir bir su yolu. 5 m&apos;den geniş su yollarının genişliği ölçeğe uygun gösterilmelidir.</translation>
+    </message>
+    <message>
+        <source>Crossable small watercourse</source>
+        <comment>Name of symbol 306</comment>
+        <translation>Geçilebilir küçük su yolu</translation>
+    </message>
+    <message>
+        <source>A crossable watercourse (including a major drainage ditch) less than 2 m wide. For better legibility a ditch in a marsh should be drawn as a crossable watercourse (305).</source>
+        <comment>Description of symbol 306</comment>
+        <translation>2 m&apos;den dar geçilebilir bir su yolu (büyük bir drenaj kanalı dahil). Daha iyi okunabilirlik için bataklıktaki bir hendek, geçilebilir su yolu (305) olarak çizilmelidir.</translation>
+    </message>
+    <message>
+        <source>Minor water channel</source>
+        <comment>Name of symbol 307</comment>
+        <translation>Küçük su yolu</translation>
+    </message>
+    <message>
+        <source>A natural or man-made minor water channel which may contain water only intermittently.</source>
+        <comment>Description of symbol 307</comment>
+        <translation>Sadece aralıklı olarak su bulunduran doğal veya insan yapımı küçük bir su yolu.</translation>
     </message>
     <message>
         <source>Narrow marsh</source>
@@ -4249,14 +4724,34 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Dar bataklık</translation>
     </message>
     <message>
+        <source>A marsh or trickle of water which is too narrow to be shown with symbol 310 (less than ca. 5 m wide).</source>
+        <comment>Description of symbol 308</comment>
+        <translation>310 sembolü ile gösterilemeyecek kadar dar (yaklaşık 5 m&apos;den dar) bir bataklık veya su akıntısı.</translation>
+    </message>
+    <message>
         <source>Uncrossable marsh</source>
         <comment>Name of symbol 309</comment>
         <translation>Geçilemez bataklık</translation>
     </message>
     <message>
+        <source>Uncrossable marsh, border line</source>
+        <comment>Name of symbol 309.1</comment>
+        <translation>Geçilemez bataklık, sınır çizgisi</translation>
+    </message>
+    <message>
+        <source>Uncrossable marsh, with border line</source>
+        <comment>Name of symbol 309.2</comment>
+        <translation>Geçilemez bataklık, sınır çizgisi ile</translation>
+    </message>
+    <message>
         <source>Marsh</source>
         <comment>Name of symbol 310</comment>
         <translation>Bataklık</translation>
+    </message>
+    <message>
+        <source>A crossable marsh, usually with a distinct edge. The symbol should be combined with vegetation symbols to show runnability and openness. Where a small marsh area should be combined with either 403/404 it is permitted to use 401/402 to improve legibility.</source>
+        <comment>Description of symbol 310</comment>
+        <translation>Genellikle belirgin bir kenarı olan geçilebilir bir bataklık. Sembol, koşulabilirliği ve açıklığı göstermek için bitki örtüsü sembolleriyle birleştirilmelidir. Küçük bir bataklık alanının 403/404 ile birleştirilmesi gereken yerlerde, okunabilirliği artırmak için 401/402 kullanılmasına izin verilir.</translation>
     </message>
     <message>
         <source>Marsh, minimum size</source>
@@ -4269,9 +4764,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Belirsiz bataklık</translation>
     </message>
     <message>
+        <source>An indistinct or seasonal marsh or area of gradual transition from marsh to firm ground, which is crossable. The edge is generally indistinct and the vegetation similar to that of the surrounding ground. The symbol should be combined with vegetation symbols to show runnability and openness.</source>
+        <comment>Description of symbol 311</comment>
+        <translation>Geçilebilir, belirsiz veya mevsimsel bir bataklık ya da bataklıktan sert zemine aşamalı geçiş alanı. Kenarı genellikle belirsizdir ve bitki örtüsü çevredeki zeminle benzerdir. Sembol, koşulabilirliği ve açıklığı göstermek için bitki örtüsü sembolleriyle birleştirilmelidir.</translation>
+    </message>
+    <message>
         <source>Indistinct marsh, minimum size</source>
         <comment>Name of symbol 311.1</comment>
         <translation>Belirsiz bataklık, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Well</source>
+        <comment>Name of symbol 312</comment>
+        <translation>Kuyu</translation>
+    </message>
+    <message>
+        <source>Wells and captive springs, which are clearly visible on the ground.</source>
+        <comment>Description of symbol 312</comment>
+        <translation>Arazide açıkça görülebilen kuyular ve kaynak kuyuları.</translation>
     </message>
     <message>
         <source>Spring</source>
@@ -4279,9 +4789,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Pınar</translation>
     </message>
     <message>
+        <source>The source of a stream with a distinct outflow. The symbol is orientated to open downstream.</source>
+        <comment>Description of symbol 313</comment>
+        <translation>Belirgin bir çıkışı olan bir derenin kaynağı. Sembol, açık ucu akış yönüne bakacak şekilde yönlendirilir.</translation>
+    </message>
+    <message>
+        <source>Special water feature</source>
+        <comment>Name of symbol 314</comment>
+        <translation>Özel su nesnesi</translation>
+    </message>
+    <message>
+        <source>A special small water feature. The definition of the symbol must always be given in the map legend.</source>
+        <comment>Description of symbol 314</comment>
+        <translation>Özel, küçük bir su nesnesi. Sembolün tanımı her zaman harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
         <translation>Açık alan</translation>
+    </message>
+    <message>
+        <source>Cultivated land, fields, meadows, grassland, etc. without trees, offering easy running. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 401</comment>
+        <translation>Ağaçsız, kolay koşu sunan ekili araziler, tarlalar, çayırlar, otlaklar vb. Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
@@ -4289,9 +4819,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Dağınık ağaçlı açık alan</translation>
     </message>
     <message>
+        <source>Meadows with scattered trees or bushes, with grass or similar ground cover offering easy running. Areas smaller than 10 mm at the maps scale are shown as open land (401). Individual trees may be added (418, 419, 420). If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 402</comment>
+        <translation>Dağınık ağaçlı veya çalılı, kolay koşu sunan çim veya benzeri zemin örtüsüne sahip çayırlar. Harita ölçeğinde 10 mm&apos;den küçük alanlar açık alan (401) olarak gösterilir. Tek tek ağaçlar eklenebilir (418, 419, 420). Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
+    </message>
+    <message>
         <source>Rough open land</source>
         <comment>Name of symbol 403</comment>
         <translation>Engebeli açık alan</translation>
+    </message>
+    <message>
+        <source>Heath, moorland, felled areas, newly planted areas (trees lower than ca. 1 m) or other generally open land with rough ground vegetation, heather or tall grass. Symbol 403 may be combined with symbols 407 and 409 to show reduced runnability.</source>
+        <comment>Description of symbol 403</comment>
+        <translation>Fundalık, bozkır, ağaçları kesilmiş alanlar, yeni ağaçlandırılmış alanlar (ağaçlar yaklaşık 1 m&apos;den kısa) veya engebeli zemin bitki örtüsü, funda ya da uzun otlarla kaplı, genel olarak açık diğer araziler. 403 sembolü, azalmış koşulabilirliği göstermek için 407 ve 409 sembolleriyle birleştirilebilir.</translation>
     </message>
     <message>
         <source>Rough open land with scattered trees</source>
@@ -4299,9 +4839,109 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Dağınık ağaçlı engebeli açık alan</translation>
     </message>
     <message>
+        <source>Where there are scattered trees in rough open land, areas of white (or green) should appear in the tone. Such an area may be generalised by using a regular pattern of large white dots in the yellow screen. Areas smaller than 16 mm in the maps scale are shown as rough open land (403). Individual trees may be added (418, 419, 420).</source>
+        <comment>Description of symbol 404</comment>
+        <translation>Engebeli açık arazide dağınık ağaçlar bulunduğunda, tram içinde beyaz (veya yeşil) alanlar görünmelidir. Böyle bir alan, sarı tram içinde düzenli bir desende büyük beyaz noktalar kullanılarak genelleştirilebilir. Harita ölçeğinde 16 mm&apos;den küçük alanlar engebeli açık alan (403) olarak gösterilir. Tek tek ağaçlar eklenebilir (418, 419, 420).</translation>
+    </message>
+    <message>
+        <source>Undergrowth: slow running</source>
+        <comment>Name of symbol 407</comment>
+        <translation>Alt bitki örtüsü: yavaş koşu</translation>
+    </message>
+    <message>
+        <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 60-80% of normal speed. This symbol may not be combined with 406 or 408.</source>
+        <comment>Description of symbol 407</comment>
+        <translation>Görünürlüğün iyi olduğu ancak koşuyu normal hızın yaklaşık %60-80&apos;ine düşüren yoğun alt bitki örtüsüne (böğürtlen, funda, alçak çalılar, kesilmiş dallar dahil) sahip bir alan. Bu sembol 406 veya 408 ile birleştirilemez.</translation>
+    </message>
+    <message>
+        <source>Forest: difficult to run</source>
+        <comment>Name of symbol 408</comment>
+        <translation>Orman: zor koşu</translation>
+    </message>
+    <message>
+        <source>An area with dense trees or thicket (low visibility) which reduce running to ca. 20-60% of normal speed.</source>
+        <comment>Description of symbol 408</comment>
+        <translation>Koşuyu normal hızın yaklaşık %20-60&apos;ına düşüren sık ağaçlı veya çalılıklı (düşük görünürlüklü) bir alan.</translation>
+    </message>
+    <message>
+        <source>Undergrowth: difficult to run</source>
+        <comment>Name of symbol 409</comment>
+        <translation>Alt bitki örtüsü: zor koşu</translation>
+    </message>
+    <message>
+        <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 20-60% of normal speed. This symbol may not be combined with 406 or 408.</source>
+        <comment>Description of symbol 409</comment>
+        <translation>Görünürlüğün iyi olduğu ancak koşuyu normal hızın yaklaşık %20-60&apos;ına düşüren yoğun alt bitki örtüsüne (böğürtlen, funda, alçak çalılar, kesilmiş dallar dahil) sahip bir alan. Bu sembol 406 veya 408 ile birleştirilemez.</translation>
+    </message>
+    <message>
+        <source>Vegetation: very difficult to run, impassable</source>
+        <comment>Name of symbol 410</comment>
+        <translation>Bitki örtüsü: çok zor koşu, geçilemez</translation>
+    </message>
+    <message>
+        <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to ca. 0-20% of normal speed.</source>
+        <comment>Description of symbol 410</comment>
+        <translation>Neredeyse geçilemeyen yoğun bitki örtüsüne (ağaçlar veya alt bitki örtüsü) sahip bir alan. Koşu, normal hızın yaklaşık %0-20&apos;sine düşer.</translation>
+    </message>
+    <message>
+        <source>Vegetation: very difficult to run, impassable, line</source>
+        <comment>Name of symbol 410.1</comment>
+        <translation>Bitki örtüsü: çok zor koşu, geçilemez, çizgi</translation>
+    </message>
+    <message>
+        <source>Line of minimum width for symbol 410.</source>
+        <comment>Description of symbol 410.1</comment>
+        <translation>410 sembolü için minimum genişlikteki çizgi.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 1</source>
+        <comment>Name of symbol 411.0</comment>
+        <translation>Tek yönde koşulabilir orman, 1</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 411.0</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 2</source>
+        <comment>Name of symbol 411.1</comment>
+        <translation>Tek yönde koşulabilir orman, 2</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 411.1</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 3</source>
+        <comment>Name of symbol 411.2</comment>
+        <translation>Tek yönde koşulabilir orman, 3</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 411.2</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
         <source>Orchard</source>
         <comment>Name of symbol 412</comment>
         <translation>Meyve bahçesi</translation>
+    </message>
+    <message>
+        <source>Land planted with fruit trees or bushes. The dot lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 412</comment>
+        <translation>Meyve ağaçları veya çalıları dikilmiş arazi. Noktalı çizgiler, dikim yönünü göstermek için yönlendirilebilir. Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Vineyard</source>
+        <comment>Name of symbol 413</comment>
+        <translation>Bağ</translation>
+    </message>
+    <message>
+        <source>The green lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 413</comment>
+        <translation>Yeşil çizgiler, dikim yönünü göstermek için yönlendirilebilir. Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
     </message>
     <message>
         <source>Distinct cultivation boundary</source>
@@ -4309,9 +4949,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Farklı ekim sınırı</translation>
     </message>
     <message>
+        <source>The boundary of cultivated land when not shown with other symbols (fence, wall, path, etc.) is shown with a black line. A permanent boundary between different types of cultivated land is also shown with this symbol.</source>
+        <comment>Description of symbol 414</comment>
+        <translation>Diğer sembollerle (çit, duvar, patika vb.) gösterilmediğinde ekili arazinin sınırı siyah bir çizgi ile gösterilir. Farklı türdeki ekili araziler arasındaki kalıcı bir sınır da bu sembolle gösterilir.</translation>
+    </message>
+    <message>
         <source>Cultivated land</source>
         <comment>Name of symbol 415</comment>
         <translation>Ekili arazi</translation>
+    </message>
+    <message>
+        <source>Cultivated land which is seasonally out-of-bounds due to growing crops may be shown with a black dot screen.</source>
+        <comment>Description of symbol 415</comment>
+        <translation>Yetişen mahsuller nedeniyle mevsimsel olarak girilmesi yasak olan ekili arazi, siyah nokta tramı ile gösterilebilir.</translation>
     </message>
     <message>
         <source>Distinct vegetation boundary</source>
@@ -4319,9 +4969,109 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Farklı bitki örtüsü sınırı</translation>
     </message>
     <message>
+        <source>A distinct forest edge or very distinct vegetation boundary within the forest.</source>
+        <comment>Description of symbol 416</comment>
+        <translation>Ormanın içinde belirgin bir orman kenarı veya çok belirgin bir bitki örtüsü sınırı.</translation>
+    </message>
+    <message>
+        <source>Special vegetation feature</source>
+        <comment>Name of symbol 418</comment>
+        <translation>Özel bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
+        <comment>Description of symbol 418</comment>
+        <translation>418, 419 ve 420 sembolleri özel, küçük bitki örtüsü nesneleri için kullanılabilir. Sembolün tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Special vegetation feature</source>
+        <comment>Name of symbol 419</comment>
+        <translation>Özel bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
+        <comment>Description of symbol 419</comment>
+        <translation>418, 419 ve 420 sembolleri özel, küçük bitki örtüsü nesneleri için kullanılabilir. Sembolün tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Special vegetation feature</source>
+        <comment>Name of symbol 420</comment>
+        <translation>Özel bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
+        <comment>Description of symbol 420</comment>
+        <translation>418, 419 ve 420 sembolleri özel, küçük bitki örtüsü nesneleri için kullanılabilir. Sembolün tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Motorway</source>
+        <comment>Name of symbol 501.0</comment>
+        <translation>Otoyol</translation>
+    </message>
+    <message>
+        <source>A road with two carriageways. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 501.0</comment>
+        <translation>İki şeritli bir yol. Sembolün genişliği ölçeğe uygun çizilmeli, ancak minimum genişlikten küçük olmamalıdır. Bir çit veya duvar otoyol kenarına ayrı bir sembol olarak pratikte gösterilemeyecek kadar yakınsa, dış sınır çizgileri 519, 521, 522 veya 524 sembolleriyle değiştirilebilir. Siyah çizgiler arasındaki boşluk kahverengi (%50) ile doldurulmalıdır. Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Motorway, under construction</source>
+        <comment>Name of symbol 501.5</comment>
+        <translation>Otoyol, yapım aşamasında</translation>
+    </message>
+    <message>
+        <source>A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 501.5</comment>
+        <translation>Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Major road, minimum width</source>
+        <comment>Name of symbol 502</comment>
+        <translation>Ana yol, minimum genişlik</translation>
+    </message>
+    <message>
+        <source>Road wider than 5m. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 502</comment>
+        <translation>5 m&apos;den geniş yol. Sembolün genişliği ölçeğe uygun çizilmeli, ancak minimum genişlikten küçük olmamalıdır. Bir çit veya duvar yol kenarına ayrı bir sembol olarak pratikte gösterilemeyecek kadar yakınsa, dış sınır çizgileri 519, 521, 522 veya 524 sembolleriyle değiştirilebilir. Siyah çizgiler arasındaki boşluk kahverengi (%50) ile doldurulmalıdır. Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Major road, minimum width, under construction</source>
+        <comment>Name of symbol 502.1</comment>
+        <translation>Ana yol, minimum genişlik, yapım aşamasında</translation>
+    </message>
+    <message>
+        <source>A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 502.1</comment>
+        <translation>Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Minor road</source>
+        <comment>Name of symbol 503</comment>
+        <translation>Tali yol</translation>
+    </message>
+    <message>
+        <source>Road 3-5 m wide. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 503</comment>
+        <translation>3-5 m genişliğinde yol. Siyah çizgiler arasındaki boşluk kahverengi (%50) ile doldurulmalıdır. Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Minor road, under construction</source>
+        <comment>Name of symbol 503.1</comment>
+        <translation>Tali yol, yapım aşamasında</translation>
+    </message>
+    <message>
+        <source>A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 503.1</comment>
+        <translation>Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
         <source>Road</source>
         <comment>Name of symbol 504</comment>
         <translation>Yol</translation>
+    </message>
+    <message>
+        <source>A maintained road suitable for motor vehicles in all weather. Width less than 3 m.</source>
+        <comment>Description of symbol 504</comment>
+        <translation>Her türlü hava koşulunda motorlu taşıtlar için uygun, bakımlı bir yol. Genişliği 3 m&apos;den az.</translation>
     </message>
     <message>
         <source>Vehicle track</source>
@@ -4329,9 +5079,39 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Araç yolu</translation>
     </message>
     <message>
+        <source>A track or poorly maintained road suitable for vehicles only when travelling slowly. Width less than 3 m.</source>
+        <comment>Description of symbol 505</comment>
+        <translation>Yalnızca yavaş seyahat edildiğinde araçlar için uygun olan bir toprak yol veya bakımsız bir yol. Genişliği 3 m&apos;den az.</translation>
+    </message>
+    <message>
         <source>Footpath</source>
         <comment>Name of symbol 506</comment>
         <translation>Kaplanmamış patika veya yol</translation>
+    </message>
+    <message>
+        <source>A large path, or old vehicle track, which is distinct on the ground.</source>
+        <comment>Description of symbol 506</comment>
+        <translation>Arazide belirgin olan geniş bir patika veya eski araç yolu.</translation>
+    </message>
+    <message>
+        <source>Small path</source>
+        <comment>Name of symbol 507</comment>
+        <translation>Küçük patika</translation>
+    </message>
+    <message>
+        <source>A small path or (temporary) forest extraction track which can be followed at competition speed.</source>
+        <comment>Description of symbol 507</comment>
+        <translation>Yarışma hızında takip edilebilen küçük bir patika veya (geçici) orman çıkış yolu.</translation>
+    </message>
+    <message>
+        <source>Less distinct small path</source>
+        <comment>Name of symbol 508</comment>
+        <translation>Az belirgin küçük patika</translation>
+    </message>
+    <message>
+        <source>A less distinct small path or forestry extraction track.</source>
+        <comment>Description of symbol 508</comment>
+        <translation>Daha az belirgin küçük bir patika veya ormancılık çıkış yolu.</translation>
     </message>
     <message>
         <source>Narrow ride</source>
@@ -4339,9 +5119,21 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Dar gezinti yolu</translation>
     </message>
     <message>
+        <source>A distinct ride, less than ca. 5 m wide. A ride is a linear break in the forest (usually plantation) which does not have a distinct path along it. Where there is a path along a ride, symbols 507 or 508 should be used in place of symbol 509.</source>
+        <comment>Description of symbol 509</comment>
+        <translation>Yaklaşık 5 m&apos;den dar, belirgin bir orman içi gezinti yolu. Gezinti yolu, ormanda (genellikle ağaçlandırma alanında) boyunca belirgin bir patika bulunmayan çizgisel bir açıklıktır. Gezinti yolu boyunca bir patika varsa, 509 sembolü yerine 507 veya 508 sembolleri kullanılmalıdır.</translation>
+    </message>
+    <message>
         <source>Footbridge</source>
         <comment>Name of symbol 512</comment>
         <translation>Yaya köprüsü</translation>
+    </message>
+    <message>
+        <source>A footbridge with no path leading to it.
+Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm over both sides of the stream!</source>
+        <comment>Description of symbol 512</comment>
+        <translation>Kendisine giden bir patikası olmayan bir yaya köprüsü.
+Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki tarafına 0.5mm uzanacak şekilde ayarlayın!</translation>
     </message>
     <message>
         <source>Railway</source>
@@ -4349,9 +5141,69 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Demiryolu</translation>
     </message>
     <message>
+        <source>A railway or other kind of railed track (tramway, truckway, etc.).</source>
+        <comment>Description of symbol 515</comment>
+        <translation>Demiryolu veya diğer raylı hatlar (tramvay, dekovil hattı vb.).</translation>
+    </message>
+    <message>
+        <source>Power line</source>
+        <comment>Name of symbol 516</comment>
+        <translation>Elektrik hattı</translation>
+    </message>
+    <message>
+        <source>Power line, cableway or skilift. The bars indicate the exact location of the pylons.</source>
+        <comment>Description of symbol 516</comment>
+        <translation>Elektrik hattı, teleferik veya telesiyej. Çubuklar direklerin tam konumunu gösterir.</translation>
+    </message>
+    <message>
         <source>Major power line</source>
         <comment>Name of symbol 517</comment>
         <translation>Yüksek gerilim hattı</translation>
+    </message>
+    <message>
+        <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the powerline.</source>
+        <comment>Description of symbol 517</comment>
+        <translation>Yüksek gerilim hatları çift çizgi ile çizilmelidir. Çizgiler arasındaki boşluk enerji hattının kapsamını gösterebilir.</translation>
+    </message>
+    <message>
+        <source>Tunnel</source>
+        <comment>Name of symbol 518</comment>
+        <translation>Tünel</translation>
+    </message>
+    <message>
+        <source>A way under roads, railways, etc. which may be used by the runner. This symbol is used whether or not the tunnel has a track leading to it.</source>
+        <comment>Description of symbol 518</comment>
+        <translation>Yarışmacının kullanabileceği, karayollarının, demiryollarının vb. altından geçen bir geçit. Bu sembol, tünele giden bir yol olsun ya da olmasın kullanılır.</translation>
+    </message>
+    <message>
+        <source>Tunnel, minimum size</source>
+        <comment>Name of symbol 518.1</comment>
+        <translation>Tünel, minimum boyut</translation>
+    </message>
+    <message>
+        <source>A way under roads, railways, etc. which may be used by the runner. This symbol is used whether or not the tunnel has a track leading to it.</source>
+        <comment>Description of symbol 518.1</comment>
+        <translation>Yarışmacının kullanabileceği, karayollarının, demiryollarının vb. altından geçen bir geçit. Bu sembol, tünele giden bir yol olsun ya da olmasın kullanılır.</translation>
+    </message>
+    <message>
+        <source>Stone wall</source>
+        <comment>Name of symbol 519</comment>
+        <translation>Taş duvar</translation>
+    </message>
+    <message>
+        <source>A stone wall or stone-faced bank.</source>
+        <comment>Description of symbol 519</comment>
+        <translation>Bir taş duvar veya taş kaplı set.</translation>
+    </message>
+    <message>
+        <source>Ruined stone wall</source>
+        <comment>Name of symbol 520</comment>
+        <translation>Yıkık taş duvar</translation>
+    </message>
+    <message>
+        <source>A ruined stone wall may be shown by a dashed line.</source>
+        <comment>Description of symbol 520</comment>
+        <translation>Yıkık bir taş duvar kesikli bir çizgi ile gösterilebilir.</translation>
     </message>
     <message>
         <source>Fence</source>
@@ -4359,9 +5211,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Çit</translation>
     </message>
     <message>
+        <source>A wooden or wire fence less than ca. 1.5 m high.</source>
+        <comment>Description of symbol 522</comment>
+        <translation>Yaklaşık 1.5 m&apos;den alçak tahta veya tel çit.</translation>
+    </message>
+    <message>
         <source>Ruined fence</source>
         <comment>Name of symbol 523</comment>
         <translation>Yıkık çit</translation>
+    </message>
+    <message>
+        <source>A ruined fence may be shown with a dashed line.</source>
+        <comment>Description of symbol 523</comment>
+        <translation>Yıkık bir çit kesikli bir çizgi ile gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>High fence</source>
+        <comment>Name of symbol 524</comment>
+        <translation>Yüksek çit</translation>
+    </message>
+    <message>
+        <source>A boarded or wire fence higher than ca 1.5 m, not crossable to the average orienteer, eg. deer fence.</source>
+        <comment>Description of symbol 524</comment>
+        <translation>Ortalama bir oryantiringci için geçilemez, yaklaşık 1.5 m&apos;den yüksek tahta veya tel çit, örn. geyik çiti.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -4374,14 +5246,64 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Bina</translation>
     </message>
     <message>
+        <source>A building is shown with its ground plan so far as the scale permits.</source>
+        <comment>Description of symbol 526</comment>
+        <translation>Bina, ölçeğin izin verdiği ölçüde zemin planına göre gösterilir.</translation>
+    </message>
+    <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
         <translation>Bina, minimum boyut</translation>
     </message>
     <message>
+        <source>Settlement</source>
+        <comment>Name of symbol 527</comment>
+        <translation>Yerleşim alanı</translation>
+    </message>
+    <message>
+        <source>Houses and gardens and other built up areas. Roads, buildings and other significant features within a settlement must be shown. If all buildings cannot be shown, an alternative symbol (black line screen) may be used.</source>
+        <comment>Description of symbol 527</comment>
+        <translation>Evler, bahçeler ve diğer yapılaşmış alanlar. Bir yerleşim alanı içindeki yollar, binalar ve diğer önemli nesneler gösterilmelidir. Tüm binalar gösterilemiyorsa, alternatif bir sembol (siyah çizgi tramı) kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Settlement</source>
+        <comment>Name of symbol 527.1</comment>
+        <translation>Yerleşim alanı</translation>
+    </message>
+    <message>
+        <source>Houses and gardens and other built up areas. Roads, buildings and other significant features within a settlement must be shown. If all buildings cannot be shown, an alternative symbol (black line screen) may be used.</source>
+        <comment>Description of symbol 527.1</comment>
+        <translation>Evler, bahçeler ve diğer yapılaşmış alanlar. Bir yerleşim alanı içindeki yollar, binalar ve diğer önemli nesneler gösterilmelidir. Tüm binalar gösterilemiyorsa, alternatif bir sembol (siyah çizgi tramı) kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Permanently out of bounds</source>
+        <comment>Name of symbol 528</comment>
+        <translation>Kalıcı yasak bölge</translation>
+    </message>
+    <message>
+        <source>Areas which are permanently forbidden to the runner are shown as out of bounds. The screen is superimposed on the normal map detail. A bounding line may be drawn if there is no natural boundary (see 709).</source>
+        <comment>Description of symbol 528</comment>
+        <translation>Yarışmacıya kalıcı olarak yasak olan alanlar yasak bölge olarak gösterilir. Tram, normal harita detayının üzerine bindirilir. Doğal bir sınır yoksa bir sınır çizgisi çizilebilir (bkz. 709).</translation>
+    </message>
+    <message>
+        <source>Permanently out of bounds, bounding line</source>
+        <comment>Name of symbol 528.1</comment>
+        <translation>Kalıcı yasak bölge, sınır çizgisi</translation>
+    </message>
+    <message>
+        <source>A bounding line may be drawn if there is no natural boundary (see 709).</source>
+        <comment>Description of symbol 528.1</comment>
+        <translation>Doğal bir sınır yoksa bir sınır çizgisi çizilebilir (bkz. 709).</translation>
+    </message>
+    <message>
         <source>Paved area</source>
         <comment>Name of symbol 529</comment>
         <translation>Kaldırım veya kaplamalı alan kenarı</translation>
+    </message>
+    <message>
+        <source>An area of hard standing used for parking or other purposes.</source>
+        <comment>Description of symbol 529</comment>
+        <translation>Otopark veya başka amaçlar için kullanılan sert zeminli alan.</translation>
     </message>
     <message>
         <source>Paved area, bounding line</source>
@@ -4399,9 +5321,64 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Harabe</translation>
     </message>
     <message>
+        <source>The ground plan of a ruin is shown to scale, down to the minimum size shown opposite. Very small ruins may be drawn with a solid line.</source>
+        <comment>Description of symbol 530</comment>
+        <translation>Bir harabenin zemin planı, karşıda gösterilen minimum boyuta kadar ölçeğe uygun gösterilir. Çok küçük harabeler düz bir çizgi ile çizilebilir.</translation>
+    </message>
+    <message>
+        <source>Ruin, no dashes</source>
+        <comment>Name of symbol 530.1</comment>
+        <translation>Harabe, kesiksiz</translation>
+    </message>
+    <message>
+        <source>Very small ruins may be drawn with a solid line.</source>
+        <comment>Description of symbol 530.1</comment>
+        <translation>Çok küçük harabeler düz bir çizgi ile çizilebilir.</translation>
+    </message>
+    <message>
         <source>Ruin, minimum size</source>
         <comment>Name of symbol 530.2</comment>
         <translation>Harabe, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Very small ruins may be drawn with a solid line.</source>
+        <comment>Description of symbol 530.2</comment>
+        <translation>Çok küçük harabeler düz bir çizgi ile çizilebilir.</translation>
+    </message>
+    <message>
+        <source>Firing range</source>
+        <comment>Name of symbol 531</comment>
+        <translation>Atış alanı</translation>
+    </message>
+    <message>
+        <source>A firing range is shown with a special symbol to indicate the need for caution. Associated buildings are individually marked.</source>
+        <comment>Description of symbol 531</comment>
+        <translation>Atış alanı, dikkatli olunması gerektiğini belirtmek için özel bir sembolle gösterilir. İlgili binalar ayrı ayrı işaretlenir.</translation>
+    </message>
+    <message>
+        <source>Grave</source>
+        <comment>Name of symbol 532</comment>
+        <translation>Mezar</translation>
+    </message>
+    <message>
+        <source>A distinct grave marked by a stone or shrine. Location is at the centre of gravity of the symbol, which is orientated to north. A cemetery is shown by using grave symbols as space permits.</source>
+        <comment>Description of symbol 532</comment>
+        <translation>Bir taş veya türbe ile işaretlenmiş belirgin bir mezar. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir. Bir mezarlık, yer elverdiğince mezar sembolleri kullanılarak gösterilir.</translation>
+    </message>
+    <message>
+        <source>Crossable pipeline</source>
+        <comment>Name of symbol 533</comment>
+        <translation>Geçilebilir boru hattı</translation>
+    </message>
+    <message>
+        <source>A pipeline (gas, water, oil, etc.) above ground level which can be crossed over or under.</source>
+        <comment>Description of symbol 533</comment>
+        <translation>Üzerinden veya altından geçilebilen, zemin seviyesinin üzerindeki bir boru hattı (gaz, su, petrol vb.).</translation>
+    </message>
+    <message>
+        <source>Uncrossable pipeline</source>
+        <comment>Name of symbol 534</comment>
+        <translation>Geçilemez boru hattı</translation>
     </message>
     <message>
         <source>High tower</source>
@@ -4409,9 +5386,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Yüksek kule</translation>
     </message>
     <message>
+        <source>A high tower or large pylon, standing above the level of the surrounding forest. Location is at the centre of gravity of the symbol.</source>
+        <comment>Description of symbol 535</comment>
+        <translation>Çevredeki orman seviyesinin üzerinde yükselen yüksek bir kule veya büyük bir direk. Konum, sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
         <source>Small tower</source>
         <comment>Name of symbol 536</comment>
         <translation>Küçük kule</translation>
+    </message>
+    <message>
+        <source>An obvious shooting platform or seat, or small tower. Location is at the centre of gravity of the symbol.</source>
+        <comment>Description of symbol 536</comment>
+        <translation>Belirgin bir atış (av) platformu veya oturağı ya da küçük bir kule. Konum, sembolün ağırlık merkezidir.</translation>
     </message>
     <message>
         <source>Cairn</source>
@@ -4419,14 +5406,49 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Taş yığını, anıt, heykel veya sınır taşı</translation>
     </message>
     <message>
+        <source>Cairn, memorial stone or boundary stone (or a trigonometric point in some countries) more than 0.5 m high.</source>
+        <comment>Description of symbol 537</comment>
+        <translation>0.5 m&apos;den yüksek taş yığını, anıt taşı veya sınır taşı (ya da bazı ülkelerde nirengi noktası).</translation>
+    </message>
+    <message>
         <source>Fodder rack</source>
         <comment>Name of symbol 538</comment>
         <translation>Yemlik</translation>
     </message>
     <message>
+        <source>A fodder rack which is free standing or built on to a tree. Location is at the centre of gravity of the symbol. For land access reasons these may be omitted.</source>
+        <comment>Description of symbol 538</comment>
+        <translation>Bağımsız duran veya bir ağaca bağlı bir yemlik. Konum, sembolün ağırlık merkezidir. Arazi erişimiyle ilgili nedenlerle bunlar gösterilmeyebilir.</translation>
+    </message>
+    <message>
+        <source>Special man-made feature</source>
+        <comment>Name of symbol 539</comment>
+        <translation>Özel insan yapımı nesne</translation>
+    </message>
+    <message>
+        <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
+        <comment>Description of symbol 539</comment>
+        <translation>Özel insan yapımı nesneler bu sembollerle gösterilir. Sembollerin tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Special man-made feature</source>
+        <comment>Name of symbol 540</comment>
+        <translation>Özel insan yapımı nesne</translation>
+    </message>
+    <message>
+        <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
+        <comment>Description of symbol 540</comment>
+        <translation>Özel insan yapımı nesneler bu sembollerle gösterilir. Sembollerin tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
         <source>Magnetic north line</source>
         <comment>Name of symbol 601</comment>
         <translation>Manyetik kuzey çizgisi</translation>
+    </message>
+    <message>
+        <source>Magnetic north lines are lines placed on the map pointing to magnetic north. Their spacing on the map should be 33.33 mm which represents 500 m on the ground at the scale of 1:15 000. For maps with other scales lines placing should be at intervals which represents a round number of meters (e.g. 50 m, 100 m, 250 m, 500 m) and the spacing should be between 20 mm and 40 mm on the map. North lines may be broken where they obscure small features such as boulders, knolls, cliffs, stream junctions, path ends, etc. In areas with very few water features, blue lines may be used.</source>
+        <comment>Description of symbol 601</comment>
+        <translation>Manyetik kuzey çizgileri, haritaya manyetik kuzeyi gösterecek şekilde yerleştirilen çizgilerdir. Haritadaki aralıkları, 1:15 000 ölçeğinde arazide 500 m&apos;yi temsil eden 33.33 mm olmalıdır. Başka ölçekteki haritalarda çizgiler, yuvarlak bir metre değerini (örn. 50 m, 100 m, 250 m, 500 m) temsil eden aralıklarla yerleştirilmeli ve haritadaki aralık 20 mm ile 40 mm arasında olmalıdır. Kuzey çizgileri; kayalar, tepecikler, uçurumlar, dere kavşakları, patika uçları vb. küçük nesneleri örttükleri yerlerde kesilebilir. Çok az su nesnesi bulunan alanlarda mavi çizgiler kullanılabilir.</translation>
     </message>
     <message>
         <source>North lines pattern</source>
@@ -4439,6 +5461,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Manyetik kuzey çizgisi, mavi</translation>
     </message>
     <message>
+        <source>Magnetic north lines are lines placed on the map pointing to magnetic north. Their spacing on the map should be 33.33 mm which represents 500 m on the ground at the scale of 1:15 000. For maps with other scales lines placing should be at intervals which represents a round number of meters (e.g. 50 m, 100 m, 250 m, 500 m) and the spacing should be between 20 mm and 40 mm on the map. North lines may be broken where they obscure small features such as boulders, knolls, cliffs, stream junctions, path ends, etc. In areas with very few water features, blue lines may be used.</source>
+        <comment>Description of symbol 601.2</comment>
+        <translation>Manyetik kuzey çizgileri, haritaya manyetik kuzeyi gösterecek şekilde yerleştirilen çizgilerdir. Haritadaki aralıkları, 1:15 000 ölçeğinde arazide 500 m&apos;yi temsil eden 33.33 mm olmalıdır. Başka ölçekteki haritalarda çizgiler, yuvarlak bir metre değerini (örn. 50 m, 100 m, 250 m, 500 m) temsil eden aralıklarla yerleştirilmeli ve haritadaki aralık 20 mm ile 40 mm arasında olmalıdır. Kuzey çizgileri; kayalar, tepecikler, uçurumlar, dere kavşakları, patika uçları vb. küçük nesneleri örttükleri yerlerde kesilebilir. Çok az su nesnesi bulunan alanlarda mavi çizgiler kullanılabilir.</translation>
+    </message>
+    <message>
         <source>North lines pattern, blue</source>
         <comment>Name of symbol 601.3</comment>
         <translation>Kuzey çizgileri deseni, mavi</translation>
@@ -4449,9 +5476,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kayıt işareti</translation>
     </message>
     <message>
+        <source>At least three registration marks must be placed within the frame of a map in a non-symmetrical position. In addition, a colour check should also be possible.</source>
+        <comment>Description of symbol 602</comment>
+        <translation>Haritanın çerçevesi içine, simetrik olmayan konumlarda en az üç kayıt işareti yerleştirilmelidir. Ayrıca renk kontrolü de mümkün olmalıdır.</translation>
+    </message>
+    <message>
         <source>Spot height, dot</source>
         <comment>Name of symbol 603.0</comment>
         <translation>Kot noktası, nokta</translation>
+    </message>
+    <message>
+        <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
+        <comment>Description of symbol 603.0</comment>
+        <translation>Kot noktaları, yükseklik farklarının kabaca değerlendirilmesi için kullanılır. Yükseklik en yakın metreye yuvarlanarak verilir. Rakamlar kuzeye yönlendirilir. Su seviyeleri noktasız verilir.</translation>
     </message>
     <message>
         <source>Spot height, text</source>
@@ -4459,9 +5496,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kot noktası, metin</translation>
     </message>
     <message>
+        <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
+        <comment>Description of symbol 603.1</comment>
+        <translation>Kot noktaları, yükseklik farklarının kabaca değerlendirilmesi için kullanılır. Yükseklik en yakın metreye yuvarlanarak verilir. Rakamlar kuzeye yönlendirilir. Su seviyeleri noktasız verilir.</translation>
+    </message>
+    <message>
         <source>Start</source>
         <comment>Name of symbol 701</comment>
         <translation>Başlangıç</translation>
+    </message>
+    <message>
+        <source>The start or map issue point (if not at the start) is shown by an equilateral triangle which points in the direction of the first control. The centre of the triangle shows the precise position of the start point.</source>
+        <comment>Description of symbol 701</comment>
+        <translation>Başlangıç veya (başlangıçta değilse) harita dağıtım noktası, ilk kontrole doğru işaret eden bir eşkenar üçgen ile gösterilir. Üçgenin merkezi, başlangıç noktasının kesin konumunu gösterir.</translation>
     </message>
     <message>
         <source>Control point</source>
@@ -4469,9 +5516,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kontrol noktası</translation>
     </message>
     <message>
+        <source>The control points are shown with circles. The centre of the circle shows the precise position of the feature. Sections of circles should be omitted to leave important detail showing.</source>
+        <comment>Description of symbol 702</comment>
+        <translation>Kontrol noktaları dairelerle gösterilir. Dairenin merkezi, nesnenin kesin konumunu gösterir. Önemli detayların görünmesi için dairenin bazı bölümleri çıkarılmalıdır.</translation>
+    </message>
+    <message>
         <source>Control number</source>
         <comment>Name of symbol 703</comment>
         <translation>Kontrol numarası</translation>
+    </message>
+    <message>
+        <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
+        <comment>Description of symbol 703</comment>
+        <translation>Kontrol numarası, önemli detayları örtmeyecek şekilde kontrol noktası dairesinin yakınına yerleştirilir. Numaralar kuzeye yönlendirilir.</translation>
+    </message>
+    <message>
+        <source>Line</source>
+        <comment>Name of symbol 704</comment>
+        <translation>Çizgi</translation>
+    </message>
+    <message>
+        <source>Where controls are to be visited in order, the start, control points and finish are joined together by straight lines. Sections of lines should be omitted to leave important detail showing.</source>
+        <comment>Description of symbol 704</comment>
+        <translation>Kontrol noktalarına sırayla gidilecek yerlerde başlangıç, kontrol noktaları ve bitiş düz çizgilerle birleştirilir. Önemli detayların görünmesi için çizgilerin bazı bölümleri çıkarılmalıdır.</translation>
     </message>
     <message>
         <source>Marked route</source>
@@ -4479,9 +5546,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>İşaretli rota</translation>
     </message>
     <message>
+        <source>A marked route is shown on the map with a dashed line.</source>
+        <comment>Description of symbol 705</comment>
+        <translation>İşaretli rota haritada kesikli bir çizgi ile gösterilir.</translation>
+    </message>
+    <message>
         <source>Finish</source>
         <comment>Name of symbol 706</comment>
         <translation>Bitiş</translation>
+    </message>
+    <message>
+        <source>The finish is shown by two concentric circles.</source>
+        <comment>Description of symbol 706</comment>
+        <translation>Bitiş, iç içe iki daire ile gösterilir.</translation>
+    </message>
+    <message>
+        <source>Uncrossable boundary</source>
+        <comment>Name of symbol 707</comment>
+        <translation>Geçilemez sınır</translation>
+    </message>
+    <message>
+        <source>A boundary which it is not permitted to cross.</source>
+        <comment>Description of symbol 707</comment>
+        <translation>Geçilmesine izin verilmeyen bir sınır.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -4489,9 +5576,27 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Geçiş noktası</translation>
     </message>
     <message>
+        <source>A crossing point through or over a wall or fence, or across a road or railway or through a tunnel or an out-of-bounds area is drawn on the map with two lines curving outwards.</source>
+        <comment>Description of symbol 708</comment>
+        <translation>Bir duvar veya çitin içinden/üzerinden, bir karayolu veya demiryolunun karşısına, bir tünelden veya yasak bölgeden geçen bir geçiş noktası, haritada dışa doğru kıvrılan iki çizgi ile gösterilir.</translation>
+    </message>
+    <message>
         <source>Out-of-bounds area</source>
         <comment>Name of symbol 709</comment>
         <translation>Yasak bölge</translation>
+    </message>
+    <message>
+        <source>An out-of-bounds area, see also symbol 528, is shown with vertical stripes.
+A bounding line may be drawn if there is no natural boundary, as follows:
+- a solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground,
+- a dashed line indicates intermittent marking on the ground,
+- no line indicates no marking on the ground.</source>
+        <comment>Description of symbol 709</comment>
+        <translation>Yasak bölge (ayrıca bkz. sembol 528) dikey çizgilerle gösterilir.
+Doğal bir sınır yoksa aşağıdaki gibi bir sınır çizgisi çizilebilir:
+- düz bir çizgi, sınırın arazide sürekli olarak işaretlendiğini (bantlar vb.) gösterir,
+- kesikli bir çizgi, arazide aralıklı işaretleme olduğunu gösterir,
+- çizgi olmaması, arazide işaretleme olmadığını gösterir.</translation>
     </message>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
@@ -4512,6 +5617,26 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>A dashed line indicates intermittent marking on the ground.</source>
         <comment>Description of symbol 709.2</comment>
         <translation>Kesikli bir çizgi, arazide aralıklı işaretleme olduğunu gösterir.</translation>
+    </message>
+    <message>
+        <source>Dangerous area</source>
+        <comment>Name of symbol 710</comment>
+        <translation>Tehlikeli alan</translation>
+    </message>
+    <message>
+        <source>An area presenting danger to the competitor is shown with cross-hatched diagonal lines.</source>
+        <comment>Description of symbol 710</comment>
+        <translation>Yarışmacı için tehlike oluşturan bir alan, çapraz kesişen eğik çizgilerle (tarama) gösterilir.</translation>
+    </message>
+    <message>
+        <source>Forbidden route</source>
+        <comment>Name of symbol 711</comment>
+        <translation>Yasak rota</translation>
+    </message>
+    <message>
+        <source>A route which is out-of-bounds is shown with crosses.</source>
+        <comment>Description of symbol 711</comment>
+        <translation>Yasak bir rota çarpı işaretleriyle gösterilir.</translation>
     </message>
     <message>
         <source>First aid post</source>
@@ -7288,6 +8413,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>%50 Siyah</translation>
     </message>
     <message>
+        <source>Black 30%</source>
+        <comment>Color 7</comment>
+        <translation>%30 Siyah</translation>
+    </message>
+    <message>
         <source>Black 20%</source>
         <comment>Color 8</comment>
         <translation>Siyah %20</translation>
@@ -7368,6 +8498,16 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Sarı %50</translation>
     </message>
     <message>
+        <source>White over Yellow 70%</source>
+        <comment>Color 34</comment>
+        <translation>%70 Sarı üzerinde Beyaz</translation>
+    </message>
+    <message>
+        <source>Yellow 70%</source>
+        <comment>Color 35</comment>
+        <translation>%70 Sarı</translation>
+    </message>
+    <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
         <translation>Eşyükselti</translation>
@@ -7388,6 +8528,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Bir ara eş yükselti çizgisidir. Arazinin şekli hakkında daha fazla bilgi vermek için yardımcı eş yükselti eğrisi çizgileri kullanılır. Sadece eş yükselti çizgileriyle göstermenin mümkün olmadığı yerlerde kullanılırlar. Komşu iki eş yükselti eğrisi arasında sadece bir yardımcı eş yükselti eğrisi çizgisi kullanılabilir.</translation>
     </message>
     <message>
+        <source>Slope line</source>
+        <comment>Name of symbol 104</comment>
+        <translation>Eğim çizgisi</translation>
+    </message>
+    <message>
         <source>Contour value</source>
         <comment>Name of symbol 105</comment>
         <translation>Eşyükselti değeri</translation>
@@ -7403,6 +8548,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Toprak set</translation>
     </message>
     <message>
+        <source>Earth bank, very high</source>
+        <comment>Name of symbol 106.1</comment>
+        <translation>Toprak set, çok yüksek</translation>
+    </message>
+    <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 106.2</comment>
         <translation>Toprak set, saçak çizgisi</translation>
@@ -7411,6 +8561,16 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 106.2</comment>
         <translation>Geniş toprak setlerinin tam kapsamını göstermek için bu sembolü kullanın.</translation>
+    </message>
+    <message>
+        <source>Small earth wall</source>
+        <comment>Name of symbol 108.1</comment>
+        <translation>Küçük toprak duvar</translation>
+    </message>
+    <message>
+        <source>Erosion gully or trench</source>
+        <comment>Name of symbol 109</comment>
+        <translation>Erozyon oyuğu veya hendek</translation>
     </message>
     <message>
         <source>Small erosion gully</source>
@@ -7423,6 +8583,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Küçük tepecik</translation>
     </message>
     <message>
+        <source>Elongated knoll</source>
+        <comment>Name of symbol 113</comment>
+        <translation>Uzun tepecik</translation>
+    </message>
+    <message>
         <source>Small depression</source>
         <comment>Name of symbol 115</comment>
         <translation>Küçük çöküntü</translation>
@@ -7431,6 +8596,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Pit</source>
         <comment>Name of symbol 116</comment>
         <translation>Çukur</translation>
+    </message>
+    <message>
+        <source>Broken ground, small</source>
+        <comment>Name of symbol 117.1</comment>
+        <translation>Bozuk zemin, küçük</translation>
     </message>
     <message>
         <source>Broken ground</source>
@@ -7443,6 +8613,16 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Belirgin yeryüzü şekli özelliği</translation>
     </message>
     <message>
+        <source>For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm).</source>
+        <comment>Description of symbol 201.1</comment>
+        <translation>Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir).</translation>
+    </message>
+    <message>
+        <source>For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm).</source>
+        <comment>Description of symbol 201.1.1</comment>
+        <translation>Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir).</translation>
+    </message>
+    <message>
         <source>Impassable cliff, tag line</source>
         <comment>Name of symbol 201.2</comment>
         <translation>Geçilemez yar/uçurum, saçak çizgisi</translation>
@@ -7451,6 +8631,61 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Use this symbol to display the full extent of a wide cliff.</source>
         <comment>Description of symbol 201.2</comment>
         <translation>Geniş bir uçurumun tam boyutunu göstermek için bu sembol kullanılır.</translation>
+    </message>
+    <message>
+        <source>Gigantic boulder or rock pillar</source>
+        <comment>Name of symbol 202</comment>
+        <translation>Devasa kaya veya kaya sütunu</translation>
+    </message>
+    <message>
+        <source>Passable rock face</source>
+        <comment>Name of symbol 203</comment>
+        <translation>Geçilebilir kaya yüzü</translation>
+    </message>
+    <message>
+        <source>Passable rock face, minimum size</source>
+        <comment>Name of symbol 203.0.1</comment>
+        <translation>Geçilebilir kaya yüzü, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags</source>
+        <comment>Name of symbol 203.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız</translation>
+    </message>
+    <message>
+        <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
+        <comment>Description of symbol 203.1</comment>
+        <translation>Kaya yüzünün eğim yönü eşyükselti eğrilerinden anlaşılıyorsa ve okunabilirlik iyiyse kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, minimum size</source>
+        <comment>Name of symbol 203.1.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
+        <comment>Description of symbol 203.1.1</comment>
+        <translation>Kaya yüzünün eğim yönü eşyükselti eğrilerinden anlaşılıyorsa ve okunabilirlik iyiyse kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, rounded</source>
+        <comment>Name of symbol 203.2</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, yuvarlatılmış</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, rounded, minimum size</source>
+        <comment>Name of symbol 203.2.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, yuvarlatılmış, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Rocky pit</source>
+        <comment>Name of symbol 204</comment>
+        <translation>Kayalık çukur</translation>
+    </message>
+    <message>
+        <source>Cave</source>
+        <comment>Name of symbol 205</comment>
+        <translation>Mağara</translation>
     </message>
     <message>
         <source>Boulder</source>
@@ -7468,6 +8703,21 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kayalık alan</translation>
     </message>
     <message>
+        <source>Boulder field, large</source>
+        <comment>Name of symbol 208.1</comment>
+        <translation>Kayalık alan, büyük</translation>
+    </message>
+    <message>
+        <source>Stony ground</source>
+        <comment>Name of symbol 210.1</comment>
+        <translation>Taşlı zemin</translation>
+    </message>
+    <message>
+        <source>Open sandy ground</source>
+        <comment>Name of symbol 211</comment>
+        <translation>Açık kumlu zemin</translation>
+    </message>
+    <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
         <translation>Çıplak kaya</translation>
@@ -7476,6 +8726,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
         <translation>Su çukuru</translation>
+    </message>
+    <message>
+        <source>A natural or man-made minor water channel which may contain water only intermittently.</source>
+        <comment>Description of symbol 307</comment>
+        <translation>Sadece aralıklı olarak su bulunduran doğal veya insan yapımı küçük bir su yolu.</translation>
     </message>
     <message>
         <source>Narrow marsh</source>
@@ -7501,6 +8756,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Indistinct marsh, minimum size</source>
         <comment>Name of symbol 311.1</comment>
         <translation>Belirsiz bataklık, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Small fountain or well</source>
+        <comment>Name of symbol 312</comment>
+        <translation>Küçük çeşme veya kuyu</translation>
     </message>
     <message>
         <source>Spring</source>
@@ -7533,6 +8793,26 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Dağınık ağaçlı engebeli açık alan</translation>
     </message>
     <message>
+        <source>Undergrowth: slow running</source>
+        <comment>Name of symbol 407</comment>
+        <translation>Alt bitki örtüsü: yavaş koşu</translation>
+    </message>
+    <message>
+        <source>Forest: difficult to run</source>
+        <comment>Name of symbol 408</comment>
+        <translation>Orman: zor koşu</translation>
+    </message>
+    <message>
+        <source>Undergrowth: difficult to run</source>
+        <comment>Name of symbol 409</comment>
+        <translation>Alt bitki örtüsü: zor koşu</translation>
+    </message>
+    <message>
+        <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 20-60% of normal speed. This symbol may not be combined with 406 or 408.</source>
+        <comment>Description of symbol 409</comment>
+        <translation>Görünürlüğün iyi olduğu ancak koşuyu normal hızın yaklaşık %20-60&apos;ına düşüren yoğun alt bitki örtüsüne (böğürtlen, funda, alçak çalılar, kesilmiş dallar dahil) sahip bir alan. Bu sembol 406 veya 408 ile birleştirilemez.</translation>
+    </message>
+    <message>
         <source>Orchard</source>
         <comment>Name of symbol 412</comment>
         <translation>Meyve bahçesi</translation>
@@ -7541,6 +8821,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Distinct cultivation boundary</source>
         <comment>Name of symbol 414</comment>
         <translation>Farklı ekim sınırı</translation>
+    </message>
+    <message>
+        <source>Cultivated land which is seasonally out-of-bounds due to growing crops may be shown with a black dot screen.</source>
+        <comment>Description of symbol 415</comment>
+        <translation>Yetişen mahsuller nedeniyle mevsimsel olarak girilmesi yasak olan ekili arazi, siyah nokta tramı ile gösterilebilir.</translation>
     </message>
     <message>
         <source>Distinct vegetation boundary</source>
@@ -7553,9 +8838,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Belirgin büyük ağaç</translation>
     </message>
     <message>
+        <source>Prominent bush or small tree</source>
+        <comment>Name of symbol 419</comment>
+        <translation>Belirgin çalı veya küçük ağaç</translation>
+    </message>
+    <message>
         <source>Prominent vegetation feature</source>
         <comment>Name of symbol 420</comment>
         <translation>Belirgin bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Small unpaved footpath or track</source>
+        <comment>Name of symbol 507</comment>
+        <translation>Küçük kaplanmamış patika veya yol</translation>
+    </message>
+    <message>
+        <source>Less distinct small path</source>
+        <comment>Name of symbol 508</comment>
+        <translation>Az belirgin küçük patika</translation>
     </message>
     <message>
         <source>Narrow ride</source>
@@ -7563,9 +8863,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Dar gezinti yolu</translation>
     </message>
     <message>
+        <source>Bridge, minimum width</source>
+        <comment>Name of symbol 512.1.1</comment>
+        <translation>Köprü, minimum genişlik</translation>
+    </message>
+    <message>
+        <source>Bridge, one side</source>
+        <comment>Name of symbol 512.1.2</comment>
+        <translation>Köprü, tek taraf</translation>
+    </message>
+    <message>
         <source>Railway</source>
         <comment>Name of symbol 515.1</comment>
         <translation>Demiryolu</translation>
+    </message>
+    <message>
+        <source>Tramway</source>
+        <comment>Name of symbol 515.2</comment>
+        <translation>Tramvay hattı</translation>
     </message>
     <message>
         <source>Power line, cableway or skilift</source>
@@ -7578,6 +8893,21 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Yüksek gerilim hattı</translation>
     </message>
     <message>
+        <source>Underpass or tunnel</source>
+        <comment>Name of symbol 518.1</comment>
+        <translation>Alt geçit veya tünel</translation>
+    </message>
+    <message>
+        <source>Passable wall</source>
+        <comment>Name of symbol 519.1.1</comment>
+        <translation>Geçilebilir duvar</translation>
+    </message>
+    <message>
+        <source>Passable fence or railing</source>
+        <comment>Name of symbol 522</comment>
+        <translation>Geçilebilir çit veya korkuluk</translation>
+    </message>
+    <message>
         <source>Crossing point</source>
         <comment>Name of symbol 525</comment>
         <translation>Geçiş noktası</translation>
@@ -7586,6 +8916,16 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Canopy</source>
         <comment>Name of symbol 526.2</comment>
         <translation>Gölgelik</translation>
+    </message>
+    <message>
+        <source>Pillar</source>
+        <comment>Name of symbol 526.3</comment>
+        <translation>Sütun</translation>
+    </message>
+    <message>
+        <source>A pipeline (gas, water, oil, etc.) above ground level which can be crossed over or under.</source>
+        <comment>Description of symbol 533</comment>
+        <translation>Üzerinden veya altından geçilebilen, zemin seviyesinin üzerindeki bir boru hattı (gaz, su, petrol vb.).</translation>
     </message>
     <message>
         <source>High tower</source>
@@ -7598,6 +8938,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Küçük kule</translation>
     </message>
     <message>
+        <source>Cairn, memorial, small monument or boundary stone</source>
+        <comment>Name of symbol 537</comment>
+        <translation>Taş yığını, anıt, küçük abide veya sınır taşı</translation>
+    </message>
+    <message>
         <source>Fodder rack</source>
         <comment>Name of symbol 538</comment>
         <translation>Yemlik</translation>
@@ -7606,6 +8951,11 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <source>Magnetic north line, blue</source>
         <comment>Name of symbol 601.0.4</comment>
         <translation>Manyetik kuzey çizgisi, mavi</translation>
+    </message>
+    <message>
+        <source>Magnetic north line, blue, with arrow</source>
+        <comment>Name of symbol 601.0.5</comment>
+        <translation>Manyetik kuzey çizgisi, mavi, oklu</translation>
     </message>
     <message>
         <source>North lines pattern, blue</source>
@@ -7623,9 +8973,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kot noktası, nokta</translation>
     </message>
     <message>
+        <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
+        <comment>Description of symbol 603.0.1</comment>
+        <translation>Kot noktaları, yükseklik farklarının kabaca değerlendirilmesi için kullanılır. Yükseklik en yakın metreye yuvarlanarak verilir. Rakamlar kuzeye yönlendirilir. Su seviyeleri noktasız verilir.</translation>
+    </message>
+    <message>
+        <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
+        <comment>Description of symbol 603.0.2</comment>
+        <translation>Kot noktaları, yükseklik farklarının kabaca değerlendirilmesi için kullanılır. Yükseklik en yakın metreye yuvarlanarak verilir. Rakamlar kuzeye yönlendirilir. Su seviyeleri noktasız verilir.</translation>
+    </message>
+    <message>
         <source>Start</source>
         <comment>Name of symbol 701</comment>
         <translation>Başlangıç</translation>
+    </message>
+    <message>
+        <source>The start or map issue point (if not at the start) is shown by an equilateral triangle which points in the direction of the first control. The centre of the triangle shows the precise position of the start point.</source>
+        <comment>Description of symbol 701</comment>
+        <translation>Başlangıç veya (başlangıçta değilse) harita dağıtım noktası, ilk kontrole doğru işaret eden bir eşkenar üçgen ile gösterilir. Üçgenin merkezi, başlangıç noktasının kesin konumunu gösterir.</translation>
     </message>
     <message>
         <source>Control point</source>
@@ -7633,9 +8998,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Kontrol noktası</translation>
     </message>
     <message>
+        <source>The control points are shown with circles. The centre of the circle shows the precise position of the feature. Sections of circles should be omitted to leave important detail showing.</source>
+        <comment>Description of symbol 702</comment>
+        <translation>Kontrol noktaları dairelerle gösterilir. Dairenin merkezi, nesnenin kesin konumunu gösterir. Önemli detayların görünmesi için dairenin bazı bölümleri çıkarılmalıdır.</translation>
+    </message>
+    <message>
         <source>Control number</source>
         <comment>Name of symbol 703</comment>
         <translation>Kontrol numarası</translation>
+    </message>
+    <message>
+        <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
+        <comment>Description of symbol 703</comment>
+        <translation>Kontrol numarası, önemli detayları örtmeyecek şekilde kontrol noktası dairesinin yakınına yerleştirilir. Numaralar kuzeye yönlendirilir.</translation>
+    </message>
+    <message>
+        <source>Line</source>
+        <comment>Name of symbol 704</comment>
+        <translation>Çizgi</translation>
+    </message>
+    <message>
+        <source>Where controls are to be visited in order, the start, control points and finish are joined together by straight lines. Sections of lines should be omitted to leave important detail showing.</source>
+        <comment>Description of symbol 704</comment>
+        <translation>Kontrol noktalarına sırayla gidilecek yerlerde başlangıç, kontrol noktaları ve bitiş düz çizgilerle birleştirilir. Önemli detayların görünmesi için çizgilerin bazı bölümleri çıkarılmalıdır.</translation>
     </message>
     <message>
         <source>Marked route</source>
@@ -7643,14 +9028,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>İşaretli rota</translation>
     </message>
     <message>
+        <source>A marked route is shown on the map with a dashed line.</source>
+        <comment>Description of symbol 705</comment>
+        <translation>İşaretli rota haritada kesikli bir çizgi ile gösterilir.</translation>
+    </message>
+    <message>
         <source>Finish</source>
         <comment>Name of symbol 706</comment>
         <translation>Bitiş</translation>
     </message>
     <message>
+        <source>The finish is shown by two concentric circles.</source>
+        <comment>Description of symbol 706</comment>
+        <translation>Bitiş, iç içe iki daire ile gösterilir.</translation>
+    </message>
+    <message>
         <source>Crossing point</source>
         <comment>Name of symbol 708</comment>
         <translation>Geçiş noktası</translation>
+    </message>
+    <message>
+        <source>Crossing section, one side</source>
+        <comment>Name of symbol 708.1</comment>
+        <translation>Geçiş bölümü, tek taraf</translation>
     </message>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
@@ -9547,9 +10947,19 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Mavi %50</translation>
     </message>
     <message>
+        <source>Black 30%</source>
+        <comment>Color 11</comment>
+        <translation>%30 Siyah</translation>
+    </message>
+    <message>
         <source>Green 50%, Yellow</source>
         <comment>Color 12</comment>
         <translation>Yeşil %50, Sarı</translation>
+    </message>
+    <message>
+        <source>Green over White over Green</source>
+        <comment>Color 13</comment>
+        <translation>Yeşil üzerinde Beyaz üzerinde Yeşil</translation>
     </message>
     <message>
         <source>Opaque White over Green</source>
@@ -9592,14 +11002,39 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Sarı %50</translation>
     </message>
     <message>
+        <source>White over Yellow 70%</source>
+        <comment>Color 22</comment>
+        <translation>%70 Sarı üzerinde Beyaz</translation>
+    </message>
+    <message>
+        <source>Yellow 70%</source>
+        <comment>Color 23</comment>
+        <translation>%70 Sarı</translation>
+    </message>
+    <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
         <translation>Eşyükselti</translation>
     </message>
     <message>
+        <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
+        <comment>Description of symbol 101</comment>
+        <translation>Eşit yükseklikteki noktaları birleştiren bir çizgi. Eşyükselti eğrileri arasındaki standart düşey aralık 5 metredir. Bir eşyükselti eğrisindeki en küçük kıvrım, çizgilerin merkezinden merkezine 0.25 mm&apos;dir.</translation>
+    </message>
+    <message>
+        <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
+        <comment>Description of symbol 101.1</comment>
+        <translation>Eşit yükseklikteki noktaları birleştiren bir çizgi. Eşyükselti eğrileri arasındaki standart düşey aralık 5 metredir. Bir eşyükselti eğrisindeki en küçük kıvrım, çizgilerin merkezinden merkezine 0.25 mm&apos;dir.</translation>
+    </message>
+    <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
         <translation>İndeks eşyükselti</translation>
+    </message>
+    <message>
+        <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface. Where an index contour coincides with an area of much detail, it may be shown with a normal contour line.</source>
+        <comment>Description of symbol 102</comment>
+        <translation>Her beşinci eşyükselti eğrisi, daha kalın bir çizgi ile çizilmelidir. Bu, yükseklik farkının ve arazi yüzeyinin genel şeklinin hızlı bir şekilde değerlendirilmesine yardımcı olur. Bir indeks eşyükselti eğrisi çok detaylı bir alana denk geldiğinde, normal bir eşyükselti eğrisi olarak gösterilebilir.</translation>
     </message>
     <message>
         <source>Form line</source>
@@ -9610,6 +11045,16 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <source>An intermediate contour line. Form lines are used where more information can be given about the shape of the ground. They are used only where representation is not possible with ordinary contours. Only one form line may be used between neighbouring contours.</source>
         <comment>Description of symbol 103</comment>
         <translation>Bir ara eş yükselti çizgisidir. Arazinin şekli hakkında daha fazla bilgi vermek için yardımcı eş yükselti eğrisi çizgileri kullanılır. Sadece eş yükselti çizgileriyle göstermenin mümkün olmadığı yerlerde kullanılırlar. Komşu iki eş yükselti eğrisi arasında sadece bir yardımcı eş yükselti eğrisi çizgisi kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Slope line</source>
+        <comment>Name of symbol 104</comment>
+        <translation>Eğim çizgisi</translation>
+    </message>
+    <message>
+        <source>Slope lines may be drawn on the lower side of a contour line, e.g. along the line of a re-entrant or in a depression. They are used only where it is necessary to clarify the direction of slope.</source>
+        <comment>Description of symbol 104</comment>
+        <translation>Eğim çizgileri, bir eşyükselti eğrisinin alt tarafına, örneğin bir girinti boyunca veya bir çukurun içinde çizilebilir. Yalnızca eğim yönünü netleştirmek gerektiğinde kullanılırlar.</translation>
     </message>
     <message>
         <source>Contour value</source>
@@ -9627,9 +11072,39 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Toprak set</translation>
     </message>
     <message>
+        <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106</comment>
+        <translation>Dik bir toprak set, çevresinden net bir şekilde ayırt edilebilen, zemin seviyesinde ani bir değişikliktir, örn. çakıl veya kum ocakları, yol ve demiryolu yarmaları veya dolguları. Saçaklar eğimin tam kapsamını göstermelidir, ancak iki set birbirine yakınsa çıkarılabilir. Geçilemez setler 201 sembolü (geçilemez yar/uçurum) ile çizilmelidir. Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
+    </message>
+    <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 106.0.1</comment>
         <translation>Toprak set, minimum boy</translation>
+    </message>
+    <message>
+        <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106.0.1</comment>
+        <translation>Dik bir toprak set, çevresinden net bir şekilde ayırt edilebilen, zemin seviyesinde ani bir değişikliktir, örn. çakıl veya kum ocakları, yol ve demiryolu yarmaları veya dolguları. Saçaklar eğimin tam kapsamını göstermelidir, ancak iki set birbirine yakınsa çıkarılabilir. Geçilemez setler 201 sembolü (geçilemez yar/uçurum) ile çizilmelidir. Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
+    </message>
+    <message>
+        <source>Earth bank, very high</source>
+        <comment>Name of symbol 106.1</comment>
+        <translation>Toprak set, çok yüksek</translation>
+    </message>
+    <message>
+        <source>The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106.1</comment>
+        <translation>Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
+    </message>
+    <message>
+        <source>Earth bank, very high, minimum size</source>
+        <comment>Name of symbol 106.1.1</comment>
+        <translation>Toprak set, çok yüksek, minimum boyut</translation>
+    </message>
+    <message>
+        <source>The line width of very high earth banks may be 0.25 mm.</source>
+        <comment>Description of symbol 106.1.1</comment>
+        <translation>Çok yüksek toprak setlerin çizgi genişliği 0.25 mm olabilir.</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
@@ -9647,9 +11122,19 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Toprak duvar</translation>
     </message>
     <message>
+        <source>Distinct earth wall. Minimum height is 1 m.</source>
+        <comment>Description of symbol 107</comment>
+        <translation>Belirgin toprak duvar. Minimum yükseklik 1 m&apos;dir.</translation>
+    </message>
+    <message>
         <source>Erosion gully</source>
         <comment>Name of symbol 109</comment>
         <translation>Erozyon kanalı</translation>
+    </message>
+    <message>
+        <source>An erosion gully or trench which is too small to be shown by symbol 106 is shown by a single line. The line width reflects the size of the gully. Minimum depth 1 m. The end of the line is pointed.</source>
+        <comment>Description of symbol 109</comment>
+        <translation>106 sembolü ile gösterilemeyecek kadar küçük bir erozyon oyuğu veya hendek, tek bir çizgi ile gösterilir. Çizgi genişliği oyuğun büyüklüğünü yansıtır. Minimum derinlik 1 m. Çizginin ucu sivridir.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
@@ -9657,9 +11142,29 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Aşılmaz taş set</translation>
     </message>
     <message>
+        <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
+        <comment>Description of symbol 201</comment>
+        <translation>Geçilemez bir uçurum, taş ocağı veya toprak set (bkz. 106), 0.35 mm&apos;lik bir çizgi ve üst çizgiden eteğe kadar tam kapsamını gösteren aşağı doğru saçaklarla gösterilir. Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir). Saçaklar, kaya yüzeyinin hemen altındaki detayı temsil eden bir alan sembolünün üzerine uzanabilir. Bir kaya yüzeyi doğrudan suya inip su kenarı boyunca uçurumun altından geçişi imkansız kıldığında, kıyı çizgisi çizilmez veya saçaklar kıyı çizgisi üzerinden açıkça uzatılmalıdır.</translation>
+    </message>
+    <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.0.1</comment>
         <translation>Aşılmaz taş set, minimum boy</translation>
+    </message>
+    <message>
+        <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
+        <comment>Description of symbol 201.0.1</comment>
+        <translation>Geçilemez bir uçurum, taş ocağı veya toprak set (bkz. 106), 0.35 mm&apos;lik bir çizgi ve üst çizgiden eteğe kadar tam kapsamını gösteren aşağı doğru saçaklarla gösterilir. Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir). Saçaklar, kaya yüzeyinin hemen altındaki detayı temsil eden bir alan sembolünün üzerine uzanabilir. Bir kaya yüzeyi doğrudan suya inip su kenarı boyunca uçurumun altından geçişi imkansız kıldığında, kıyı çizgisi çizilmez veya saçaklar kıyı çizgisi üzerinden açıkça uzatılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, no tags</source>
+        <comment>Name of symbol 201.1</comment>
+        <translation>Geçilemez yar/uçurum, saçaksız</translation>
+    </message>
+    <message>
+        <source>For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm).</source>
+        <comment>Description of symbol 201.1</comment>
+        <translation>Dikey kaya yüzeyleri için yer darsa saçaklar çıkarılabilir, örn. uçurumlar arasındaki dar geçitler (geçit en az 0.3 mm genişliğinde çizilmelidir).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
@@ -9672,9 +11177,94 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Geniş bir uçurumun tam boyutunu göstermek için bu sembol kullanılır.</translation>
     </message>
     <message>
+        <source>Rock pillars/cliffs</source>
+        <comment>Name of symbol 202</comment>
+        <translation>Kaya sütunları/uçurumlar</translation>
+    </message>
+    <message>
+        <source>In the case of unusual features such as rock pillars or massive cliffs or gigantic boulders, the rocks shall be shown in plan shape without tags.</source>
+        <comment>Description of symbol 202</comment>
+        <translation>Kaya sütunları, geniş uçurumlar veya devasa kayalar gibi olağandışı nesneler söz konusu olduğunda, kayalar saçaksız olarak plan şeklinde gösterilmelidir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face</source>
+        <comment>Name of symbol 203</comment>
+        <translation>Geçilebilir kaya yüzü</translation>
+    </message>
+    <message>
+        <source>A small vertical rock face (minimum height 1 m) may be shown without tags. If the direction of fall of the rock face is not apparent from the contours or to improve legibility, short tags should be drawn in the direction of the fall. For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203</comment>
+        <translation>Küçük dikey bir kaya yüzeyi (minimum yükseklik 1 m) saçaksız gösterilebilir. Kaya yüzeyinin iniş yönü eşyükselti eğrilerinden anlaşılamıyorsa veya okunabilirliği artırmak için, iniş yönünde kısa saçaklar çizilmelidir. Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, minimum size</source>
+        <comment>Name of symbol 203.0.1</comment>
+        <translation>Geçilebilir kaya yüzü, minimum boyut</translation>
+    </message>
+    <message>
+        <source>A small vertical rock face (minimum height 1 m) may be shown without tags. If the direction of fall of the rock face is not apparent from the contours or to improve legibility, short tags should be drawn in the direction of the fall. For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203.0.1</comment>
+        <translation>Küçük dikey bir kaya yüzeyi (minimum yükseklik 1 m) saçaksız gösterilebilir. Kaya yüzeyinin iniş yönü eşyükselti eğrilerinden anlaşılamıyorsa veya okunabilirliği artırmak için, iniş yönünde kısa saçaklar çizilmelidir. Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags</source>
+        <comment>Name of symbol 203.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız</translation>
+    </message>
+    <message>
+        <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
+        <comment>Description of symbol 203.1</comment>
+        <translation>Kaya yüzünün eğim yönü eşyükselti eğrilerinden anlaşılıyorsa ve okunabilirlik iyiyse kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, minimum size</source>
+        <comment>Name of symbol 203.1.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Should be used if the direction of fall of the rock face is apparent from the contours and the legibility is good.</source>
+        <comment>Description of symbol 203.1.1</comment>
+        <translation>Kaya yüzünün eğim yönü eşyükselti eğrilerinden anlaşılıyorsa ve okunabilirlik iyiyse kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, rounded</source>
+        <comment>Name of symbol 203.2</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, yuvarlatılmış</translation>
+    </message>
+    <message>
+        <source>For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203.2</comment>
+        <translation>Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
+        <source>Passable rock face, no tags, rounded, minimum size</source>
+        <comment>Name of symbol 203.2.1</comment>
+        <translation>Geçilebilir kaya yüzeyi, saçaksız, yuvarlatılmış, minimum boyut</translation>
+    </message>
+    <message>
+        <source>For passable rock faces shown without tags the ends of the line may be rounded to improve legibility.</source>
+        <comment>Description of symbol 203.2.1</comment>
+        <translation>Saçaksız gösterilen geçilebilir kaya yüzeylerinde, okunabilirliği artırmak için çizginin uçları yuvarlatılabilir.</translation>
+    </message>
+    <message>
         <source>Boulder</source>
         <comment>Name of symbol 206</comment>
         <translation>Kaya</translation>
+    </message>
+    <message>
+        <source>A small distinct boulder (minimum height 1 m). Every boulder marked on the map should be immediately identifiable on the ground. To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
+        <comment>Description of symbol 206</comment>
+        <translation>Küçük, belirgin bir kaya (minimum yükseklik 1 m). Haritada işaretlenen her kaya arazide hemen tanınabilir olmalıdır. Boyut açısından belirgin fark bulunan kayalar arasındaki ayrımı gösterebilmek için bu sembolün %20 büyütülmesine (çap 0.5 mm) izin verilir.</translation>
+    </message>
+    <message>
+        <source>Boulder, enlarged</source>
+        <comment>Name of symbol 206.1</comment>
+        <translation>Kaya, büyütülmüş</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
+        <comment>Description of symbol 206.1</comment>
+        <translation>Boyut açısından belirgin fark bulunan kayalar arasındaki ayrımı gösterebilmek için bu sembolün %20 büyütülmesine (çap 0.5 mm) izin verilir.</translation>
     </message>
     <message>
         <source>Large boulder</source>
@@ -9682,9 +11272,29 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Büyük kaya</translation>
     </message>
     <message>
+        <source>A particularly large and distinct boulder. For gigantic boulders symbol 202 should be used.</source>
+        <comment>Description of symbol 207</comment>
+        <translation>Özellikle büyük ve belirgin bir kaya. Devasa kayalar için 202 sembolü kullanılmalıdır.</translation>
+    </message>
+    <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
         <translation>Kayalık alan</translation>
+    </message>
+    <message>
+        <source>An area which is covered with so many blocks of stone that they cannot be marked individually is shown with randomly orientated solid triangles with sides of ratio 8:6:5. A minimum of two triangles should be used. The going is indicated by the density of the triangles. To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
+        <comment>Description of symbol 208</comment>
+        <translation>Ayrı ayrı işaretlenemeyecek kadar çok taş bloğuyla kaplı bir alan, kenar oranları 8:6:5 olan, rastgele yönlendirilmiş içi dolu üçgenlerle gösterilir. En az iki üçgen kullanılmalıdır. Geçilebilirlik üçgenlerin yoğunluğu ile belirtilir. Kaya boyutunda belirgin fark bulunan kayalık alanlar arasındaki ayrımı gösterebilmek için üçgenlerin %20 büyütülmesine izin verilir.</translation>
+    </message>
+    <message>
+        <source>Boulder field, large</source>
+        <comment>Name of symbol 208.1</comment>
+        <translation>Kayalık alan, büyük</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
+        <comment>Description of symbol 208.1</comment>
+        <translation>Kaya boyutunda belirgin fark bulunan kayalık alanlar arasındaki ayrımı gösterebilmek için üçgenlerin %20 büyütülmesine izin verilir.</translation>
     </message>
     <message>
         <source>Boulder cluster</source>
@@ -9692,9 +11302,19 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Kaya kümesi</translation>
     </message>
     <message>
+        <source>A small distinct group of boulders so closely clustered together that they cannot be marked individually. The symbol is an equilateral triangle orientated to the north. To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
+        <comment>Description of symbol 209</comment>
+        <translation>Ayrı ayrı işaretlenemeyecek kadar birbirine yakın kümelenmiş küçük, belirgin bir kaya grubu. Sembol, kuzeye yönlendirilmiş bir eşkenar üçgendir. Boyut açısından belirgin fark bulunan kaya kümeleri arasındaki ayrımı gösterebilmek için bu sembolün %25 büyütülmesine (1.0 mm) izin verilir.</translation>
+    </message>
+    <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 209.1</comment>
         <translation>Kaya kümesi, büyük</translation>
+    </message>
+    <message>
+        <source>To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
+        <comment>Description of symbol 209.1</comment>
+        <translation>Boyut açısından belirgin fark bulunan kaya kümeleri arasındaki ayrımı gösterebilmek için bu sembolün %25 büyütülmesine (1.0 mm) izin verilir.</translation>
     </message>
     <message>
         <source>A black bank line indicates that the feature cannot be crossed.</source>
@@ -9707,9 +11327,34 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Geçilebilir su yolu</translation>
     </message>
     <message>
+        <source>A crossable watercourse, minimum 2 m wide. The width of watercourses over 5 m wide should be shown to scale.</source>
+        <comment>Description of symbol 305</comment>
+        <translation>En az 2 m genişliğinde geçilebilir bir su yolu. 5 m&apos;den geniş su yollarının genişliği ölçeğe uygun gösterilmelidir.</translation>
+    </message>
+    <message>
+        <source>Crossable small watercourse</source>
+        <comment>Name of symbol 306</comment>
+        <translation>Geçilebilir küçük su yolu</translation>
+    </message>
+    <message>
+        <source>A crossable watercourse (including a major drainage ditch) less than 2 m wide. For better legibility a ditch in a marsh should be drawn as a crossable watercourse (305).</source>
+        <comment>Description of symbol 306</comment>
+        <translation>2 m&apos;den dar geçilebilir bir su yolu (büyük bir drenaj kanalı dahil). Daha iyi okunabilirlik için bataklıktaki bir hendek, geçilebilir su yolu (305) olarak çizilmelidir.</translation>
+    </message>
+    <message>
+        <source>Marsh (in ski orienteering map)</source>
+        <comment>Name of symbol 310.0.1</comment>
+        <translation>Bataklık (kayak oryantiringi haritasında)</translation>
+    </message>
+    <message>
         <source>Open land</source>
         <comment>Name of symbol 401</comment>
         <translation>Açık alan</translation>
+    </message>
+    <message>
+        <source>Cultivated land, fields, meadows, grassland, etc. without trees, offering easy running. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 401</comment>
+        <translation>Ağaçsız, kolay koşu sunan ekili araziler, tarlalar, çayırlar, otlaklar vb. Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
     </message>
     <message>
         <source>Open land with scattered trees</source>
@@ -9717,9 +11362,19 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Dağınık ağaçlı açık alan</translation>
     </message>
     <message>
+        <source>Meadows with scattered trees or bushes, with grass or similar ground cover offering easy running. Areas smaller than 10 mm at the maps scale are shown as open land (401). Individual trees may be added (418, 419, 420). If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 402</comment>
+        <translation>Dağınık ağaçlı veya çalılı, kolay koşu sunan çim veya benzeri zemin örtüsüne sahip çayırlar. Harita ölçeğinde 10 mm&apos;den küçük alanlar açık alan (401) olarak gösterilir. Tek tek ağaçlar eklenebilir (418, 419, 420). Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
+    </message>
+    <message>
         <source>Rough open land</source>
         <comment>Name of symbol 403</comment>
         <translation>Engebeli açık alan</translation>
+    </message>
+    <message>
+        <source>Heath, moorland, felled areas, newly planted areas (trees lower than ca. 1 m) or other generally open land with rough ground vegetation, heather or tall grass. Symbol 403 may be combined with symbols 407 and 409 to show reduced runnability.</source>
+        <comment>Description of symbol 403</comment>
+        <translation>Fundalık, bozkır, ağaçları kesilmiş alanlar, yeni ağaçlandırılmış alanlar (ağaçlar yaklaşık 1 m&apos;den kısa) veya engebeli zemin bitki örtüsü, funda ya da uzun otlarla kaplı, genel olarak açık diğer araziler. 403 sembolü, azalmış koşulabilirliği göstermek için 407 ve 409 sembolleriyle birleştirilebilir.</translation>
     </message>
     <message>
         <source>Rough open land with scattered trees</source>
@@ -9727,9 +11382,29 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Dağınık ağaçlı engebeli açık alan</translation>
     </message>
     <message>
+        <source>Where there are scattered trees in rough open land, areas of white (or green) should appear in the tone. Such an area may be generalised by using a regular pattern of large white dots in the yellow screen. Areas smaller than 16 mm in the maps scale are shown as rough open land (403). Individual trees may be added (418, 419, 420).</source>
+        <comment>Description of symbol 404</comment>
+        <translation>Engebeli açık arazide dağınık ağaçlar bulunduğunda, tram içinde beyaz (veya yeşil) alanlar görünmelidir. Böyle bir alan, sarı tram içinde düzenli bir desende büyük beyaz noktalar kullanılarak genelleştirilebilir. Harita ölçeğinde 16 mm&apos;den küçük alanlar engebeli açık alan (403) olarak gösterilir. Tek tek ağaçlar eklenebilir (418, 419, 420).</translation>
+    </message>
+    <message>
         <source>Orchard</source>
         <comment>Name of symbol 412</comment>
         <translation>Meyve bahçesi</translation>
+    </message>
+    <message>
+        <source>Land planted with fruit trees or bushes. The dot lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 412</comment>
+        <translation>Meyve ağaçları veya çalıları dikilmiş arazi. Noktalı çizgiler, dikim yönünü göstermek için yönlendirilebilir. Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Vineyard</source>
+        <comment>Name of symbol 413</comment>
+        <translation>Bağ</translation>
+    </message>
+    <message>
+        <source>The green lines may be orientated to show the direction of planting. If yellow coloured areas becomes dominant, a screen (75%) instead of full yellow may be used.</source>
+        <comment>Description of symbol 413</comment>
+        <translation>Yeşil çizgiler, dikim yönünü göstermek için yönlendirilebilir. Sarı renkli alanlar hakim hale gelirse, tam sarı yerine bir tram (%75) kullanılabilir.</translation>
     </message>
     <message>
         <source>Distinct cultivation boundary</source>
@@ -9737,9 +11412,59 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Farklı ekim sınırı</translation>
     </message>
     <message>
+        <source>The boundary of cultivated land when not shown with other symbols (fence, wall, path, etc.) is shown with a black line. A permanent boundary between different types of cultivated land is also shown with this symbol.</source>
+        <comment>Description of symbol 414</comment>
+        <translation>Diğer sembollerle (çit, duvar, patika vb.) gösterilmediğinde ekili arazinin sınırı siyah bir çizgi ile gösterilir. Farklı türdeki ekili araziler arasındaki kalıcı bir sınır da bu sembolle gösterilir.</translation>
+    </message>
+    <message>
         <source>Distinct vegetation boundary</source>
         <comment>Name of symbol 416</comment>
         <translation>Farklı bitki örtüsü sınırı</translation>
+    </message>
+    <message>
+        <source>A distinct forest edge or very distinct vegetation boundary within the forest.</source>
+        <comment>Description of symbol 416</comment>
+        <translation>Ormanın içinde belirgin bir orman kenarı veya çok belirgin bir bitki örtüsü sınırı.</translation>
+    </message>
+    <message>
+        <source>Special vegetation feature</source>
+        <comment>Name of symbol 418</comment>
+        <translation>Özel bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
+        <comment>Description of symbol 418</comment>
+        <translation>418, 419 ve 420 sembolleri özel, küçük bitki örtüsü nesneleri için kullanılabilir. Sembolün tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Motorway</source>
+        <comment>Name of symbol 501.0</comment>
+        <translation>Otoyol</translation>
+    </message>
+    <message>
+        <source>A road with two carriageways. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 501.0</comment>
+        <translation>İki şeritli bir yol. Sembolün genişliği ölçeğe uygun çizilmeli, ancak minimum genişlikten küçük olmamalıdır. Bir çit veya duvar otoyol kenarına ayrı bir sembol olarak pratikte gösterilemeyecek kadar yakınsa, dış sınır çizgileri 519, 521, 522 veya 524 sembolleriyle değiştirilebilir. Siyah çizgiler arasındaki boşluk kahverengi (%50) ile doldurulmalıdır. Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Major road, minimum width</source>
+        <comment>Name of symbol 502</comment>
+        <translation>Ana yol, minimum genişlik</translation>
+    </message>
+    <message>
+        <source>Road wider than 5m. The width of the symbol should be drawn to scale but not smaller than the minimum width. The outer boundary lines may be replaced with symbols 519, 521, 522 or 524 if a fence or wall is so close to the motorway edge that it cannot practically be shown as a separate symbol. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 502</comment>
+        <translation>5 m&apos;den geniş yol. Sembolün genişliği ölçeğe uygun çizilmeli, ancak minimum genişlikten küçük olmamalıdır. Bir çit veya duvar yol kenarına ayrı bir sembol olarak pratikte gösterilemeyecek kadar yakınsa, dış sınır çizgileri 519, 521, 522 veya 524 sembolleriyle değiştirilebilir. Siyah çizgiler arasındaki boşluk kahverengi (%50) ile doldurulmalıdır. Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Minor road</source>
+        <comment>Name of symbol 503</comment>
+        <translation>Tali yol</translation>
+    </message>
+    <message>
+        <source>Road 3-5 m wide. The space between the black lines must be filled with brown (50%). A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 503</comment>
+        <translation>3-5 m genişliğinde yol. Siyah çizgiler arasındaki boşluk kahverengi (%50) ile doldurulmalıdır. Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
     </message>
     <message>
         <source>Road</source>
@@ -9747,9 +11472,19 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Yol</translation>
     </message>
     <message>
+        <source>A maintained road suitable for motor vehicles in all weather. Width less than 3 m.</source>
+        <comment>Description of symbol 504</comment>
+        <translation>Her türlü hava koşulunda motorlu taşıtlar için uygun, bakımlı bir yol. Genişliği 3 m&apos;den az.</translation>
+    </message>
+    <message>
         <source>Narrow ride</source>
         <comment>Name of symbol 509</comment>
         <translation>Dar gezinti yolu</translation>
+    </message>
+    <message>
+        <source>A distinct ride, less than ca. 5 m wide. A ride is a linear break in the forest (usually plantation) which does not have a distinct path along it. Where there is a path along a ride, symbols 507 or 508 should be used in place of symbol 509.</source>
+        <comment>Description of symbol 509</comment>
+        <translation>Yaklaşık 5 m&apos;den dar, belirgin bir orman içi gezinti yolu. Gezinti yolu, ormanda (genellikle ağaçlandırma alanında) boyunca belirgin bir patika bulunmayan çizgisel bir açıklıktır. Gezinti yolu boyunca bir patika varsa, 509 sembolü yerine 507 veya 508 sembolleri kullanılmalıdır.</translation>
     </message>
     <message>
         <source>Railway</source>
@@ -9757,14 +11492,79 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Demiryolu</translation>
     </message>
     <message>
+        <source>A railway or other kind of railed track (tramway, truckway, etc.).</source>
+        <comment>Description of symbol 515</comment>
+        <translation>Demiryolu veya diğer raylı hatlar (tramvay, dekovil hattı vb.).</translation>
+    </message>
+    <message>
+        <source>Power line</source>
+        <comment>Name of symbol 516</comment>
+        <translation>Elektrik hattı</translation>
+    </message>
+    <message>
+        <source>Power line, cableway or skilift. The bars indicate the exact location of the pylons.</source>
+        <comment>Description of symbol 516</comment>
+        <translation>Elektrik hattı, teleferik veya telesiyej. Çubuklar direklerin tam konumunu gösterir.</translation>
+    </message>
+    <message>
         <source>Major power line</source>
         <comment>Name of symbol 517</comment>
         <translation>Yüksek gerilim hattı</translation>
     </message>
     <message>
+        <source>Major power lines should be drawn with a double line. The gap between the lines may indicate the extent of the powerline.</source>
+        <comment>Description of symbol 517</comment>
+        <translation>Yüksek gerilim hatları çift çizgi ile çizilmelidir. Çizgiler arasındaki boşluk enerji hattının kapsamını gösterebilir.</translation>
+    </message>
+    <message>
+        <source>Tunnel</source>
+        <comment>Name of symbol 518</comment>
+        <translation>Tünel</translation>
+    </message>
+    <message>
+        <source>A way under roads, railways, etc. which may be used by the runner. This symbol is used whether or not the tunnel has a track leading to it.</source>
+        <comment>Description of symbol 518</comment>
+        <translation>Yarışmacının kullanabileceği, karayollarının, demiryollarının vb. altından geçen bir geçit. Bu sembol, tünele giden bir yol olsun ya da olmasın kullanılır.</translation>
+    </message>
+    <message>
+        <source>Tunnel, minimum size</source>
+        <comment>Name of symbol 518.1</comment>
+        <translation>Tünel, minimum boyut</translation>
+    </message>
+    <message>
+        <source>A way under roads, railways, etc. which may be used by the runner. This symbol is used whether or not the tunnel has a track leading to it.</source>
+        <comment>Description of symbol 518.1</comment>
+        <translation>Yarışmacının kullanabileceği, karayollarının, demiryollarının vb. altından geçen bir geçit. Bu sembol, tünele giden bir yol olsun ya da olmasın kullanılır.</translation>
+    </message>
+    <message>
+        <source>Stone wall</source>
+        <comment>Name of symbol 519</comment>
+        <translation>Taş duvar</translation>
+    </message>
+    <message>
+        <source>A stone wall or stone-faced bank.</source>
+        <comment>Description of symbol 519</comment>
+        <translation>Bir taş duvar veya taş kaplı set.</translation>
+    </message>
+    <message>
         <source>Fence</source>
         <comment>Name of symbol 522</comment>
         <translation>Çit</translation>
+    </message>
+    <message>
+        <source>A wooden or wire fence less than ca. 1.5 m high.</source>
+        <comment>Description of symbol 522</comment>
+        <translation>Yaklaşık 1.5 m&apos;den alçak tahta veya tel çit.</translation>
+    </message>
+    <message>
+        <source>High fence</source>
+        <comment>Name of symbol 524</comment>
+        <translation>Yüksek çit</translation>
+    </message>
+    <message>
+        <source>A boarded or wire fence higher than ca 1.5 m, not crossable to the average orienteer, eg. deer fence.</source>
+        <comment>Description of symbol 524</comment>
+        <translation>Ortalama bir oryantiringci için geçilemez, yaklaşık 1.5 m&apos;den yüksek tahta veya tel çit, örn. geyik çiti.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -9777,14 +11577,64 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Bina</translation>
     </message>
     <message>
+        <source>A building is shown with its ground plan so far as the scale permits.</source>
+        <comment>Description of symbol 526</comment>
+        <translation>Bina, ölçeğin izin verdiği ölçüde zemin planına göre gösterilir.</translation>
+    </message>
+    <message>
         <source>Building, minimum size</source>
         <comment>Name of symbol 526.1</comment>
         <translation>Bina, minimum boyut</translation>
     </message>
     <message>
+        <source>Settlement</source>
+        <comment>Name of symbol 527</comment>
+        <translation>Yerleşim alanı</translation>
+    </message>
+    <message>
+        <source>Houses and gardens and other built up areas. Roads, buildings and other significant features within a settlement must be shown. If all buildings cannot be shown, an alternative symbol (black line screen) may be used.</source>
+        <comment>Description of symbol 527</comment>
+        <translation>Evler, bahçeler ve diğer yapılaşmış alanlar. Bir yerleşim alanı içindeki yollar, binalar ve diğer önemli nesneler gösterilmelidir. Tüm binalar gösterilemiyorsa, alternatif bir sembol (siyah çizgi tramı) kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Settlement</source>
+        <comment>Name of symbol 527.1</comment>
+        <translation>Yerleşim alanı</translation>
+    </message>
+    <message>
+        <source>Houses and gardens and other built up areas. Roads, buildings and other significant features within a settlement must be shown. If all buildings cannot be shown, an alternative symbol (black line screen) may be used.</source>
+        <comment>Description of symbol 527.1</comment>
+        <translation>Evler, bahçeler ve diğer yapılaşmış alanlar. Bir yerleşim alanı içindeki yollar, binalar ve diğer önemli nesneler gösterilmelidir. Tüm binalar gösterilemiyorsa, alternatif bir sembol (siyah çizgi tramı) kullanılabilir.</translation>
+    </message>
+    <message>
+        <source>Permanently out of bounds</source>
+        <comment>Name of symbol 528</comment>
+        <translation>Kalıcı yasak bölge</translation>
+    </message>
+    <message>
+        <source>Areas which are permanently forbidden to the runner are shown as out of bounds. The screen is superimposed on the normal map detail. A bounding line may be drawn if there is no natural boundary (see 709).</source>
+        <comment>Description of symbol 528</comment>
+        <translation>Yarışmacıya kalıcı olarak yasak olan alanlar yasak bölge olarak gösterilir. Tram, normal harita detayının üzerine bindirilir. Doğal bir sınır yoksa bir sınır çizgisi çizilebilir (bkz. 709).</translation>
+    </message>
+    <message>
+        <source>Permanently out of bounds, bounding line</source>
+        <comment>Name of symbol 528.1</comment>
+        <translation>Kalıcı yasak bölge, sınır çizgisi</translation>
+    </message>
+    <message>
+        <source>A bounding line may be drawn if there is no natural boundary (see 709).</source>
+        <comment>Description of symbol 528.1</comment>
+        <translation>Doğal bir sınır yoksa bir sınır çizgisi çizilebilir (bkz. 709).</translation>
+    </message>
+    <message>
         <source>Paved area</source>
         <comment>Name of symbol 529</comment>
         <translation>Kaldırım veya kaplamalı alan kenarı</translation>
+    </message>
+    <message>
+        <source>An area of hard standing used for parking or other purposes.</source>
+        <comment>Description of symbol 529</comment>
+        <translation>Otopark veya başka amaçlar için kullanılan sert zeminli alan.</translation>
     </message>
     <message>
         <source>Paved area, bounding line</source>
@@ -9797,9 +11647,29 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Kaplamalı alan, sınır çizgisi ile</translation>
     </message>
     <message>
+        <source>Firing range</source>
+        <comment>Name of symbol 531</comment>
+        <translation>Atış alanı</translation>
+    </message>
+    <message>
+        <source>A firing range is shown with a special symbol to indicate the need for caution. Associated buildings are individually marked.</source>
+        <comment>Description of symbol 531</comment>
+        <translation>Atış alanı, dikkatli olunması gerektiğini belirtmek için özel bir sembolle gösterilir. İlgili binalar ayrı ayrı işaretlenir.</translation>
+    </message>
+    <message>
+        <source>Uncrossable pipeline</source>
+        <comment>Name of symbol 534</comment>
+        <translation>Geçilemez boru hattı</translation>
+    </message>
+    <message>
         <source>High tower</source>
         <comment>Name of symbol 535</comment>
         <translation>Yüksek kule</translation>
+    </message>
+    <message>
+        <source>A high tower or large pylon, standing above the level of the surrounding forest. Location is at the centre of gravity of the symbol.</source>
+        <comment>Description of symbol 535</comment>
+        <translation>Çevredeki orman seviyesinin üzerinde yükselen yüksek bir kule veya büyük bir direk. Konum, sembolün ağırlık merkezidir.</translation>
     </message>
     <message>
         <source>Small tower</source>
@@ -9807,9 +11677,39 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Küçük kule</translation>
     </message>
     <message>
+        <source>An obvious shooting platform or seat, or small tower. Location is at the centre of gravity of the symbol.</source>
+        <comment>Description of symbol 536</comment>
+        <translation>Belirgin bir atış (av) platformu veya oturağı ya da küçük bir kule. Konum, sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
+        <source>Special man-made feature</source>
+        <comment>Name of symbol 539</comment>
+        <translation>Özel insan yapımı nesne</translation>
+    </message>
+    <message>
+        <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
+        <comment>Description of symbol 539</comment>
+        <translation>Özel insan yapımı nesneler bu sembollerle gösterilir. Sembollerin tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Special man-made feature</source>
+        <comment>Name of symbol 540</comment>
+        <translation>Özel insan yapımı nesne</translation>
+    </message>
+    <message>
+        <source>Special man-made features are shown with these symbols. The definition of the symbols must be given in each case in the map legend.</source>
+        <comment>Description of symbol 540</comment>
+        <translation>Özel insan yapımı nesneler bu sembollerle gösterilir. Sembollerin tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
         <source>Magnetic north line</source>
         <comment>Name of symbol 601</comment>
         <translation>Manyetik kuzey çizgisi</translation>
+    </message>
+    <message>
+        <source>Magnetic north lines are lines placed on the map pointing to magnetic north. Their spacing on the map should be 33.33 mm which represents 500 m on the ground at the scale of 1:15 000. For maps with other scales lines placing should be at intervals which represents a round number of meters (e.g. 50 m, 100 m, 250 m, 500 m) and the spacing should be between 20 mm and 40 mm on the map. North lines may be broken where they obscure small features such as boulders, knolls, cliffs, stream junctions, path ends, etc. In areas with very few water features, blue lines may be used.</source>
+        <comment>Description of symbol 601</comment>
+        <translation>Manyetik kuzey çizgileri, haritaya manyetik kuzeyi gösterecek şekilde yerleştirilen çizgilerdir. Haritadaki aralıkları, 1:15 000 ölçeğinde arazide 500 m&apos;yi temsil eden 33.33 mm olmalıdır. Başka ölçekteki haritalarda çizgiler, yuvarlak bir metre değerini (örn. 50 m, 100 m, 250 m, 500 m) temsil eden aralıklarla yerleştirilmeli ve haritadaki aralık 20 mm ile 40 mm arasında olmalıdır. Kuzey çizgileri; kayalar, tepecikler, uçurumlar, dere kavşakları, patika uçları vb. küçük nesneleri örttükleri yerlerde kesilebilir. Çok az su nesnesi bulunan alanlarda mavi çizgiler kullanılabilir.</translation>
     </message>
     <message>
         <source>North lines pattern</source>
@@ -9822,6 +11722,11 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Manyetik kuzey çizgisi, mavi</translation>
     </message>
     <message>
+        <source>Magnetic north lines are lines placed on the map pointing to magnetic north. Their spacing on the map should be 33.33 mm which represents 500 m on the ground at the scale of 1:15 000. For maps with other scales lines placing should be at intervals which represents a round number of meters (e.g. 50 m, 100 m, 250 m, 500 m) and the spacing should be between 20 mm and 40 mm on the map. North lines may be broken where they obscure small features such as boulders, knolls, cliffs, stream junctions, path ends, etc. In areas with very few water features, blue lines may be used.</source>
+        <comment>Description of symbol 601.2</comment>
+        <translation>Manyetik kuzey çizgileri, haritaya manyetik kuzeyi gösterecek şekilde yerleştirilen çizgilerdir. Haritadaki aralıkları, 1:15 000 ölçeğinde arazide 500 m&apos;yi temsil eden 33.33 mm olmalıdır. Başka ölçekteki haritalarda çizgiler, yuvarlak bir metre değerini (örn. 50 m, 100 m, 250 m, 500 m) temsil eden aralıklarla yerleştirilmeli ve haritadaki aralık 20 mm ile 40 mm arasında olmalıdır. Kuzey çizgileri; kayalar, tepecikler, uçurumlar, dere kavşakları, patika uçları vb. küçük nesneleri örttükleri yerlerde kesilebilir. Çok az su nesnesi bulunan alanlarda mavi çizgiler kullanılabilir.</translation>
+    </message>
+    <message>
         <source>North lines pattern, blue</source>
         <comment>Name of symbol 601.3</comment>
         <translation>Kuzey çizgileri deseni, mavi</translation>
@@ -9832,9 +11737,19 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Kayıt işareti</translation>
     </message>
     <message>
+        <source>At least three registration marks must be placed within the frame of a map in a non-symmetrical position. In addition, a colour check should also be possible.</source>
+        <comment>Description of symbol 602</comment>
+        <translation>Haritanın çerçevesi içine, simetrik olmayan konumlarda en az üç kayıt işareti yerleştirilmelidir. Ayrıca renk kontrolü de mümkün olmalıdır.</translation>
+    </message>
+    <message>
         <source>Spot height, dot</source>
         <comment>Name of symbol 603.0</comment>
         <translation>Kot noktası, nokta</translation>
+    </message>
+    <message>
+        <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
+        <comment>Description of symbol 603.0</comment>
+        <translation>Kot noktaları, yükseklik farklarının kabaca değerlendirilmesi için kullanılır. Yükseklik en yakın metreye yuvarlanarak verilir. Rakamlar kuzeye yönlendirilir. Su seviyeleri noktasız verilir.</translation>
     </message>
     <message>
         <source>Spot height, text</source>
@@ -9842,9 +11757,147 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Kot noktası, metin</translation>
     </message>
     <message>
+        <source>Spot heights are used for the rough assessment of height differences. The height is given to the nearest metre. The figures are orientated to the north. Water levels are given without the dot.</source>
+        <comment>Description of symbol 603.1</comment>
+        <translation>Kot noktaları, yükseklik farklarının kabaca değerlendirilmesi için kullanılır. Yükseklik en yakın metreye yuvarlanarak verilir. Rakamlar kuzeye yönlendirilir. Su seviyeleri noktasız verilir.</translation>
+    </message>
+    <message>
+        <source>Very fast, wide ski tracks in ski centres, made with a ski trail groomer or a track leveller.</source>
+        <comment>Description of symbol 801</comment>
+        <translation>Kayak merkezlerinde pist hazırlama aracı veya iz düzleyici ile açılmış çok hızlı, geniş kayak izleri.</translation>
+    </message>
+    <message>
+        <source>A rough, slow track with little snow or some brushwood. This symbol is not used in steep slopes, if the width of the track allows using herringbone steps for uphill, or snow plowing technique for slowing and stopping.
+
+In order to clarify a junction, the beginning of a slow track is drawn with a short line.</source>
+        <comment>Description of symbol 804</comment>
+        <translation>Az karlı veya biraz çalı çırpılı, engebeli ve yavaş bir iz. İzin genişliği, yokuş yukarı balık sırtı adımı veya yavaşlamak ve durmak için kar sabanı tekniği kullanmaya izin veriyorsa, bu sembol dik yamaçlarda kullanılmaz.
+
+Bir kavşağı netleştirmek için, yavaş izin başlangıcı kısa bir çizgiyle çizilir.</translation>
+    </message>
+    <message>
+        <source>Road covered with snow</source>
+        <comment>Name of symbol 805</comment>
+        <translation>Karla kaplı yol</translation>
+    </message>
+    <message>
+        <source>Snowploughed, skiable roads are drawn with a normal road symbol but wider.</source>
+        <comment>Description of symbol 805</comment>
+        <translation>Karı küreme ile temizlenmiş, kayakla geçilebilir yollar normal yol sembolüyle ancak daha geniş çizilir.</translation>
+    </message>
+    <message>
+        <source>Sanded or snowless road, line symbol</source>
+        <comment>Name of symbol 806</comment>
+        <translation>Kumlanmış veya karsız yol, çizgi sembolü</translation>
+    </message>
+    <message>
+        <source>A road on the map which is sanded or snowless during the competition. A chain of V-marks across the road symbol show that the road is not skiable. Snowless roads and heavily sanded roads should normally be marked as forbidden routes.</source>
+        <comment>Description of symbol 806</comment>
+        <translation>Haritada yarışma sırasında kumlanmış veya karsız olan bir yol. Yol sembolü boyunca dizilen V işaretleri, yolun kayakla geçilemediğini gösterir. Karsız yollar ve yoğun şekilde kumlanmış yollar normalde yasak rota olarak işaretlenmelidir.</translation>
+    </message>
+    <message>
+        <source>Sanded or snowless road, single symbol</source>
+        <comment>Name of symbol 806.1</comment>
+        <translation>Kumlanmış veya karsız yol, tekli sembol</translation>
+    </message>
+    <message>
+        <source>A road on the map which is sanded or snowless during the competition. A chain of V-marks across the road symbol show that the road is not skiable. Snowless roads and heavily sanded roads should normally be marked as forbidden routes.</source>
+        <comment>Description of symbol 806.1</comment>
+        <translation>Haritada yarışma sırasında kumlanmış veya karsız olan bir yol. Yol sembolü boyunca dizilen V işaretleri, yolun kayakla geçilemediğini gösterir. Karsız yollar ve yoğun şekilde kumlanmış yollar normalde yasak rota olarak işaretlenmelidir.</translation>
+    </message>
+    <message>
+        <source>Unploughed road</source>
+        <comment>Name of symbol 807</comment>
+        <translation>Kar küremesi yapılmamış yol</translation>
+    </message>
+    <message>
+        <source>A road which is not opened for traffic, no skiable track.</source>
+        <comment>Description of symbol 807</comment>
+        <translation>Trafiğe açık olmayan, kayak izi bulunmayan bir yol.</translation>
+    </message>
+    <message>
+        <source>Prepared area</source>
+        <comment>Name of symbol 808</comment>
+        <translation>Hazırlanmış alan</translation>
+    </message>
+    <message>
+        <source>Slalom slopes (alpine skiing slopes) and other areas which are wide, skiable and hard.
+The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so every edge can be read clearly.</source>
+        <comment>Description of symbol 808</comment>
+        <translation>Slalom pistleri (alp disiplini kayak pistleri) ve geniş, kayakla geçilebilir ve sert diğer alanlar.
+Hazırlanmış alanların sınırları, her kenarın net okunabilmesi için ince yeşil bir çizgiyle (0.13 mm) gösterilir.</translation>
+    </message>
+    <message>
+        <source>Prepared area, fill pattern</source>
+        <comment>Name of symbol 808.0.1</comment>
+        <translation>Hazırlanmış alan, dolgu deseni</translation>
+    </message>
+    <message>
+        <source>Slalom slopes (alpine skiing slopes) and other areas which are wide, skiable and hard.
+The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so every edge can be read clearly.</source>
+        <comment>Description of symbol 808.0.1</comment>
+        <translation>Slalom pistleri (alp disiplini kayak pistleri) ve geniş, kayakla geçilebilir ve sert diğer alanlar.
+Hazırlanmış alanların sınırları, her kenarın net okunabilmesi için ince yeşil bir çizgiyle (0.13 mm) gösterilir.</translation>
+    </message>
+    <message>
+        <source>Prepared area, boundary</source>
+        <comment>Name of symbol 801.0.2</comment>
+        <translation>Hazırlanmış alan, sınır</translation>
+    </message>
+    <message>
+        <source>The boundaries of prepared areas are shown with a narrow green line (0.13 mm) so every edge can be read clearly.</source>
+        <comment>Description of symbol 801.0.2</comment>
+        <translation>Hazırlanmış alanların sınırları, her kenarın net okunabilmesi için ince yeşil bir çizgiyle (0.13 mm) gösterilir.</translation>
+    </message>
+    <message>
+        <source>Public snow mobile route</source>
+        <comment>Name of symbol 813</comment>
+        <translation>Halka açık kar motosikleti rotası</translation>
+    </message>
+    <message>
+        <source>A public and marked route for snow mobiles that may be in use during the ski orienteering competition. These routes are often uneven and of varying width and quality. The organizers must inform competitors in the competition instructions about the quality of such routes (e.g. with photographs) and ensure the safety of the competitors by temporarily closing the route, manning the route or by other means informing any snow mobile drivers about the possibility of encountering ski orienteers on the route. If the safety of the competitors can not be guaranteed, the route must be marked as forbidden and safe passages must be ensured.</source>
+        <comment>Description of symbol 813</comment>
+        <translation>Kayak oryantiringi yarışması sırasında kullanımda olabilecek, kar motosikletleri için halka açık ve işaretli bir rota. Bu rotalar çoğu zaman engebeli olup genişlik ve kalite bakımından değişkenlik gösterir. Organizatörler, yarışma talimatlarında bu tür rotaların kalitesi hakkında yarışmacıları bilgilendirmeli (örn. fotoğraflarla) ve rotayı geçici olarak kapatarak, rotaya görevli yerleştirerek veya başka yollarla kar motosikleti sürücülerini rotada kayak oryantiringcileriyle karşılaşma olasılığı konusunda bilgilendirerek yarışmacıların güvenliğini sağlamalıdır. Yarışmacıların güvenliği garanti edilemiyorsa, rota yasak olarak işaretlenmeli ve güvenli geçişler sağlanmalıdır.</translation>
+    </message>
+    <message>
+        <source>Forbidden route, forbidden to cross</source>
+        <comment>Name of symbol 814</comment>
+        <translation>Yasak rota, geçilmesi yasak</translation>
+    </message>
+    <message>
+        <source>A route which is out-of-bounds and forbidden to cross is shown with a zigzag. The zigzag line should be as continuous as possible. If there is a crossing point over the forbidden route, it shall be presented like a gate by two perpendicular lines over the forbidden route. Also a longer crossing section shall be presented clearly on the map by using the perpendicular lines at the end of the zigzag lines.</source>
+        <comment>Description of symbol 814</comment>
+        <translation>Yasak olan ve geçilmesi yasaklanan bir rota zikzak ile gösterilir. Zikzak çizgi mümkün olduğunca kesintisiz olmalıdır. Yasak rota üzerinde bir geçiş noktası varsa, yasak rotanın üzerinde iki dik çizgi ile bir kapı gibi gösterilmelidir. Daha uzun bir geçiş bölümü de zikzak çizgilerin uçlarında dik çizgiler kullanılarak haritada açıkça gösterilmelidir.</translation>
+    </message>
+    <message>
+        <source>Forbidden route, crossable, line symbol</source>
+        <comment>Name of symbol 809</comment>
+        <translation>Yasak rota, geçilebilir, çizgi sembolü</translation>
+    </message>
+    <message>
+        <source>Forbidden route, crossable, single symbol</source>
+        <comment>Name of symbol 809.0.1</comment>
+        <translation>Yasak rota, geçilebilir, tekli sembol</translation>
+    </message>
+    <message>
+        <source>Equipment deposit</source>
+        <comment>Name of symbol 812</comment>
+        <translation>Ekipman deposu</translation>
+    </message>
+    <message>
+        <source>A deposit for spare equipment in the terrain.</source>
+        <comment>Description of symbol 812</comment>
+        <translation>Arazide yedek ekipman için bir depo.</translation>
+    </message>
+    <message>
         <source>Start</source>
         <comment>Name of symbol 701</comment>
         <translation>Başlangıç</translation>
+    </message>
+    <message>
+        <source>The start or map issue point (if not at the start) is shown by an equilateral triangle which points in the direction of the first control. The centre of the triangle shows the precise position of the start point.</source>
+        <comment>Description of symbol 701</comment>
+        <translation>Başlangıç veya (başlangıçta değilse) harita dağıtım noktası, ilk kontrole doğru işaret eden bir eşkenar üçgen ile gösterilir. Üçgenin merkezi, başlangıç noktasının kesin konumunu gösterir.</translation>
     </message>
     <message>
         <source>Control point</source>
@@ -9852,9 +11905,34 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Kontrol noktası</translation>
     </message>
     <message>
+        <source>The control points are shown with circles. The centre of the circle shows the precise position of the feature. Sections of circles should be omitted to leave important detail showing.</source>
+        <comment>Description of symbol 702</comment>
+        <translation>Kontrol noktaları dairelerle gösterilir. Dairenin merkezi, nesnenin kesin konumunu gösterir. Önemli detayların görünmesi için dairenin bazı bölümleri çıkarılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Control point and focus point</source>
+        <comment>Name of symbol 810</comment>
+        <translation>Kontrol noktası ve odak noktası</translation>
+    </message>
+    <message>
         <source>Control number</source>
         <comment>Name of symbol 703</comment>
         <translation>Kontrol numarası</translation>
+    </message>
+    <message>
+        <source>The number of the control is placed close to the control point circle in such a way that it does not obscure important detail. The numbers are orientated to north.</source>
+        <comment>Description of symbol 703</comment>
+        <translation>Kontrol numarası, önemli detayları örtmeyecek şekilde kontrol noktası dairesinin yakınına yerleştirilir. Numaralar kuzeye yönlendirilir.</translation>
+    </message>
+    <message>
+        <source>Line</source>
+        <comment>Name of symbol 704</comment>
+        <translation>Çizgi</translation>
+    </message>
+    <message>
+        <source>Where controls are to be visited in order, the start, control points and finish are joined together by straight lines. Sections of lines should be omitted to leave important detail showing.</source>
+        <comment>Description of symbol 704</comment>
+        <translation>Kontrol noktalarına sırayla gidilecek yerlerde başlangıç, kontrol noktaları ve bitiş düz çizgilerle birleştirilir. Önemli detayların görünmesi için çizgilerin bazı bölümleri çıkarılmalıdır.</translation>
     </message>
     <message>
         <source>Marked route</source>
@@ -9862,9 +11940,29 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>İşaretli rota</translation>
     </message>
     <message>
+        <source>A marked route is shown on the map with a dashed line.</source>
+        <comment>Description of symbol 705</comment>
+        <translation>İşaretli rota haritada kesikli bir çizgi ile gösterilir.</translation>
+    </message>
+    <message>
         <source>Finish</source>
         <comment>Name of symbol 706</comment>
         <translation>Bitiş</translation>
+    </message>
+    <message>
+        <source>The finish is shown by two concentric circles.</source>
+        <comment>Description of symbol 706</comment>
+        <translation>Bitiş, iç içe iki daire ile gösterilir.</translation>
+    </message>
+    <message>
+        <source>Uncrossable boundary</source>
+        <comment>Name of symbol 707</comment>
+        <translation>Geçilemez sınır</translation>
+    </message>
+    <message>
+        <source>A boundary which it is not permitted to cross.</source>
+        <comment>Description of symbol 707</comment>
+        <translation>Geçilmesine izin verilmeyen bir sınır.</translation>
     </message>
     <message>
         <source>Crossing point</source>
@@ -9872,9 +11970,27 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <translation>Geçiş noktası</translation>
     </message>
     <message>
+        <source>A crossing point through or over a wall or fence, or across a road or railway or through a tunnel or an out-of-bounds area is drawn on the map with two lines curving outwards.</source>
+        <comment>Description of symbol 708</comment>
+        <translation>Bir duvar veya çitin içinden/üzerinden, bir karayolu veya demiryolunun karşısına, bir tünelden veya yasak bölgeden geçen bir geçiş noktası, haritada dışa doğru kıvrılan iki çizgi ile gösterilir.</translation>
+    </message>
+    <message>
         <source>Out-of-bounds area</source>
         <comment>Name of symbol 709</comment>
         <translation>Yasak bölge</translation>
+    </message>
+    <message>
+        <source>An out-of-bounds area, see also symbol 528, is shown with vertical stripes.
+A bounding line may be drawn if there is no natural boundary, as follows:
+- a solid line indicates that the boundary is marked continuously (tapes, etc.) on the ground,
+- a dashed line indicates intermittent marking on the ground,
+- no line indicates no marking on the ground.</source>
+        <comment>Description of symbol 709</comment>
+        <translation>Yasak bölge (ayrıca bkz. sembol 528) dikey çizgilerle gösterilir.
+Doğal bir sınır yoksa aşağıdaki gibi bir sınır çizgisi çizilebilir:
+- düz bir çizgi, sınırın arazide sürekli olarak işaretlendiğini (bantlar vb.) gösterir,
+- kesikli bir çizgi, arazide aralıklı işaretleme olduğunu gösterir,
+- çizgi olmaması, arazide işaretleme olmadığını gösterir.</translation>
     </message>
     <message>
         <source>Out-of-bounds area, solid boundary</source>
@@ -9895,6 +12011,26 @@ Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki t
         <source>A dashed line indicates intermittent marking on the ground.</source>
         <comment>Description of symbol 709.2</comment>
         <translation>Kesikli bir çizgi, arazide aralıklı işaretleme olduğunu gösterir.</translation>
+    </message>
+    <message>
+        <source>Dangerous area</source>
+        <comment>Name of symbol 710</comment>
+        <translation>Tehlikeli alan</translation>
+    </message>
+    <message>
+        <source>An area presenting danger to the competitor is shown with cross-hatched diagonal lines.</source>
+        <comment>Description of symbol 710</comment>
+        <translation>Yarışmacı için tehlike oluşturan bir alan, çapraz kesişen eğik çizgilerle (tarama) gösterilir.</translation>
+    </message>
+    <message>
+        <source>Forbidden route</source>
+        <comment>Name of symbol 711</comment>
+        <translation>Yasak rota</translation>
+    </message>
+    <message>
+        <source>A route which is out-of-bounds is shown with crosses.</source>
+        <comment>Description of symbol 711</comment>
+        <translation>Yasak bir rota çarpı işaretleriyle gösterilir.</translation>
     </message>
     <message>
         <source>First aid post</source>
@@ -9941,9 +12077,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>OpenOrienteering Logosu.</translation>
     </message>
     <message>
+        <source>Small earth wall</source>
+        <comment>Name of symbol 108</comment>
+        <translation>Küçük toprak duvar</translation>
+    </message>
+    <message>
+        <source>A small or partly ruined earth wall shall be shown with a dashed line. Minimum height is 0.5 m.</source>
+        <comment>Description of symbol 108</comment>
+        <translation>Küçük veya kısmen yıkılmış bir toprak duvar kesikli bir çizgi ile gösterilmelidir. Minimum yükseklik 0.5 m&apos;dir.</translation>
+    </message>
+    <message>
         <source>Small erosion gully</source>
         <comment>Name of symbol 110</comment>
         <translation>Küçük erozyon kanalı</translation>
+    </message>
+    <message>
+        <source>A small erosion gully or trench. Minimum depth 0.5 m.</source>
+        <comment>Description of symbol 110</comment>
+        <translation>Küçük bir erozyon oyuğu veya hendek. Minimum derinlik 0.5 m.</translation>
     </message>
     <message>
         <source>Small knoll</source>
@@ -9951,9 +12102,29 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Küçük tepecik</translation>
     </message>
     <message>
+        <source>A small obvious mound or rocky knoll which cannot be drawn to scale with a contour (diameter of mound less than ca. 5 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. The symbol may not touch a contour line.</source>
+        <comment>Description of symbol 112</comment>
+        <translation>Bir eşyükselti eğrisi ile ölçeğe uygun çizilemeyen küçük, belirgin bir höyük veya kayalık tepecik (höyüğün çapı yaklaşık 5 m&apos;den az). Tepeciğin yüksekliği çevredeki zeminden en az 1 m olmalıdır. Sembol bir eşyükselti eğrisine dokunmamalıdır.</translation>
+    </message>
+    <message>
+        <source>Elongated knoll</source>
+        <comment>Name of symbol 113</comment>
+        <translation>Uzun tepecik</translation>
+    </message>
+    <message>
+        <source>A small obvious elongated knoll which cannot be drawn to scale with a contour (length less than 12 m and width less than 4 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. Knolls larger than this must be shown by contours. The symbol may not be drawn in free form or such that two elongated knoll symbols overlap. The symbol may not touch a contour line.</source>
+        <comment>Description of symbol 113</comment>
+        <translation>Bir eşyükselti eğrisi ile ölçeğe uygun çizilemeyen küçük, belirgin, uzun bir tepecik (uzunluğu 12 m&apos;den, genişliği 4 m&apos;den az). Tepeciğin yüksekliği çevredeki zeminden en az 1 m olmalıdır. Bundan büyük tepecikler eşyükselti eğrileriyle gösterilmelidir. Sembol serbest biçimde veya iki uzun tepecik sembolü üst üste binecek şekilde çizilemez. Sembol bir eşyükselti eğrisine dokunmamalıdır.</translation>
+    </message>
+    <message>
         <source>Small depression</source>
         <comment>Name of symbol 115</comment>
         <translation>Küçük çöküntü</translation>
+    </message>
+    <message>
+        <source>Small shallow natural depressions and hollows (minimum diameter 2 m) which cannot be shown to scale by contours are represented by a semicircle. Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol, which is orientated to north. Symbol 116 is used for man-made pits.</source>
+        <comment>Description of symbol 115</comment>
+        <translation>Eşyükselti eğrileriyle ölçeğe uygun gösterilemeyen küçük, sığ doğal çöküntüler ve oyuklar (minimum çap 2 m) bir yarım daire ile gösterilir. Çevredeki zeminden minimum derinlik 1 m olmalıdır. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir. İnsan yapımı çukurlar için 116 sembolü kullanılır.</translation>
     </message>
     <message>
         <source>Pit</source>
@@ -9961,9 +12132,99 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Çukur</translation>
     </message>
     <message>
+        <source>Pits and holes with distinct steep sides which cannot be shown to scale by symbol 106 (minimum diameter 2 m). Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol which is orientated to north.</source>
+        <comment>Description of symbol 116</comment>
+        <translation>106 sembolü ile ölçeğe uygun gösterilemeyen, belirgin dik kenarlara sahip çukurlar ve delikler (minimum çap 2 m). Çevredeki zeminden minimum derinlik 1 m olmalıdır. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
+        <source>Broken ground, small</source>
+        <comment>Name of symbol 117.1</comment>
+        <translation>Bozuk zemin, küçük</translation>
+    </message>
+    <message>
+        <source>An area of pits or knolls which is too intricate to be shown in detail. The density of randomly placed dots may vary according to the detail on the ground.</source>
+        <comment>Description of symbol 117.1</comment>
+        <translation>Detaylı olarak gösterilemeyecek kadar karmaşık çukurlar veya tepeciklerden oluşan bir alan. Rastgele yerleştirilmiş noktaların yoğunluğu, arazideki detaya göre değişebilir.</translation>
+    </message>
+    <message>
+        <source>Broken ground, big</source>
+        <comment>Name of symbol 117.2</comment>
+        <translation>Bozuk zemin, büyük</translation>
+    </message>
+    <message>
+        <source>The size of the dots may vary.</source>
+        <comment>Description of symbol 117.2</comment>
+        <translation>Noktaların boyutu değişebilir.</translation>
+    </message>
+    <message>
+        <source>Special land form feature</source>
+        <comment>Name of symbol 118</comment>
+        <translation>Özel yeryüzü şekli nesnesi</translation>
+    </message>
+    <message>
+        <source>This symbol can be used for a special small land form feature. The definition of the symbol must be given in the map legend.</source>
+        <comment>Description of symbol 118</comment>
+        <translation>Bu sembol, özel küçük bir yeryüzü şekli nesnesi için kullanılabilir. Sembolün tanımı harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Rocky pit</source>
+        <comment>Name of symbol 204</comment>
+        <translation>Kayalık çukur</translation>
+    </message>
+    <message>
+        <source>Rocky pits, holes or mineshafts which may constitute a danger to the runner. Location is the centre of gravity of the symbol, which is orientated to north.</source>
+        <comment>Description of symbol 204</comment>
+        <translation>Yarışmacı için tehlike oluşturabilecek kayalık çukurlar, delikler veya maden kuyuları. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
+        <source>Cave</source>
+        <comment>Name of symbol 205</comment>
+        <translation>Mağara</translation>
+    </message>
+    <message>
+        <source>A cave is represented by the same symbol as a rocky pit. In this case the symbol should be orientated to point up the slope as indicated opposite. The centre of gravity of the symbol marks the opening.</source>
+        <comment>Description of symbol 205</comment>
+        <translation>Mağara, kayalık çukur ile aynı sembolle gösterilir. Bu durumda sembol, karşıda gösterildiği gibi yokuş yukarıyı işaret edecek şekilde yönlendirilmelidir. Sembolün ağırlık merkezi girişi gösterir.</translation>
+    </message>
+    <message>
+        <source>Stony or rocky ground which affects going should be shown on the map. The dots should be randomly distributed with density according to the amount of rock. A minimum of three dots should be used.</source>
+        <comment>Description of symbol 210</comment>
+        <translation>İlerlemeyi etkileyen taşlı veya kayalık zemin haritada gösterilmelidir. Noktalar, kaya miktarına göre değişen yoğunlukta rastgele dağıtılmalıdır. En az üç nokta kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Stony ground</source>
+        <comment>Name of symbol 210.1</comment>
+        <translation>Taşlı zemin</translation>
+    </message>
+    <message>
+        <source>Stony or rocky ground which affects going should be shown on the map. The dots should be randomly distributed with density according to the amount of rock. A minimum of three dots should be used.</source>
+        <comment>Description of symbol 210.1</comment>
+        <translation>İlerlemeyi etkileyen taşlı veya kayalık zemin haritada gösterilmelidir. Noktalar, kaya miktarına göre değişen yoğunlukta rastgele dağıtılmalıdır. En az üç nokta kullanılmalıdır.</translation>
+    </message>
+    <message>
+        <source>Open sandy ground</source>
+        <comment>Name of symbol 211</comment>
+        <translation>Açık kumlu zemin</translation>
+    </message>
+    <message>
+        <source>An area of soft sandy ground or gravel with no vegetation and where running is slow. Where an area of sandy ground is open but running is good, it is shown as open land (401/402).</source>
+        <comment>Description of symbol 211</comment>
+        <translation>Bitki örtüsü olmayan ve koşunun yavaş olduğu yumuşak kumlu zemin veya çakıllı alan. Kumlu bir alan açık ancak koşu iyi ise açık alan (401/402) olarak gösterilir.</translation>
+    </message>
+    <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
         <translation>Çıplak kaya</translation>
+    </message>
+    <message>
+        <source>A runnable area of rock without earth or vegetation is shown as bare rock. An area of rock covered with grass, moss or other low vegetation is shown as open land (401/402).</source>
+        <comment>Description of symbol 212</comment>
+        <translation>Toprak veya bitki örtüsü olmayan, koşulabilir bir kayalık alan çıplak kaya olarak gösterilir. Ot, yosun veya diğer alçak bitki örtüsü ile kaplı bir kaya alanı açık alan (401/402) olarak gösterilir.</translation>
+    </message>
+    <message>
+        <source>Pond</source>
+        <comment>Name of symbol 302</comment>
+        <translation>Gölet</translation>
     </message>
     <message>
         <source>Waterhole</source>
@@ -9971,9 +12232,39 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Su çukuru</translation>
     </message>
     <message>
+        <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, which is orientated to north.</source>
+        <comment>Description of symbol 303</comment>
+        <translation>Su dolu bir çukur veya ölçeğe uygun gösterilemeyecek kadar küçük bir su alanı. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir.</translation>
+    </message>
+    <message>
+        <source>Minor water channel</source>
+        <comment>Name of symbol 307</comment>
+        <translation>Küçük su yolu</translation>
+    </message>
+    <message>
+        <source>A natural or man-made minor water channel which may contain water only intermittently.</source>
+        <comment>Description of symbol 307</comment>
+        <translation>Sadece aralıklı olarak su bulunduran doğal veya insan yapımı küçük bir su yolu.</translation>
+    </message>
+    <message>
+        <source>Forest: difficult to run</source>
+        <comment>Name of symbol 408</comment>
+        <translation>Orman: zor koşu</translation>
+    </message>
+    <message>
+        <source>An area with dense trees or thicket (low visibility) which reduce running to ca. 20-60% of normal speed.</source>
+        <comment>Description of symbol 408</comment>
+        <translation>Koşuyu normal hızın yaklaşık %20-60&apos;ına düşüren sık ağaçlı veya çalılıklı (düşük görünürlüklü) bir alan.</translation>
+    </message>
+    <message>
         <source>Narrow marsh</source>
         <comment>Name of symbol 308</comment>
         <translation>Dar bataklık</translation>
+    </message>
+    <message>
+        <source>A marsh or trickle of water which is too narrow to be shown with symbol 310 (less than ca. 5 m wide).</source>
+        <comment>Description of symbol 308</comment>
+        <translation>310 sembolü ile gösterilemeyecek kadar dar (yaklaşık 5 m&apos;den dar) bir bataklık veya su akıntısı.</translation>
     </message>
     <message>
         <source>Uncrossable marsh</source>
@@ -9981,9 +12272,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Geçilemez bataklık</translation>
     </message>
     <message>
+        <source>Uncrossable marsh, border line</source>
+        <comment>Name of symbol 309.1</comment>
+        <translation>Geçilemez bataklık, sınır çizgisi</translation>
+    </message>
+    <message>
+        <source>Uncrossable marsh, with border line</source>
+        <comment>Name of symbol 309.2</comment>
+        <translation>Geçilemez bataklık, sınır çizgisi ile</translation>
+    </message>
+    <message>
         <source>Marsh</source>
         <comment>Name of symbol 310</comment>
         <translation>Bataklık</translation>
+    </message>
+    <message>
+        <source>A crossable marsh, usually with a distinct edge. The symbol should be combined with vegetation symbols to show runnability and openness. Where a small marsh area should be combined with either 403/404 it is permitted to use 401/402 to improve legibility.</source>
+        <comment>Description of symbol 310</comment>
+        <translation>Genellikle belirgin bir kenarı olan geçilebilir bir bataklık. Sembol, koşulabilirliği ve açıklığı göstermek için bitki örtüsü sembolleriyle birleştirilmelidir. Küçük bir bataklık alanının 403/404 ile birleştirilmesi gereken yerlerde, okunabilirliği artırmak için 401/402 kullanılmasına izin verilir.</translation>
     </message>
     <message>
         <source>Marsh, minimum size</source>
@@ -9996,9 +12302,24 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Belirsiz bataklık</translation>
     </message>
     <message>
+        <source>An indistinct or seasonal marsh or area of gradual transition from marsh to firm ground, which is crossable. The edge is generally indistinct and the vegetation similar to that of the surrounding ground. The symbol should be combined with vegetation symbols to show runnability and openness.</source>
+        <comment>Description of symbol 311</comment>
+        <translation>Geçilebilir, belirsiz veya mevsimsel bir bataklık ya da bataklıktan sert zemine aşamalı geçiş alanı. Kenarı genellikle belirsizdir ve bitki örtüsü çevredeki zeminle benzerdir. Sembol, koşulabilirliği ve açıklığı göstermek için bitki örtüsü sembolleriyle birleştirilmelidir.</translation>
+    </message>
+    <message>
         <source>Indistinct marsh, minimum size</source>
         <comment>Name of symbol 311.1</comment>
         <translation>Belirsiz bataklık, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Well</source>
+        <comment>Name of symbol 312</comment>
+        <translation>Kuyu</translation>
+    </message>
+    <message>
+        <source>Wells and captive springs, which are clearly visible on the ground.</source>
+        <comment>Description of symbol 312</comment>
+        <translation>Arazide açıkça görülebilen kuyular ve kaynak kuyuları.</translation>
     </message>
     <message>
         <source>Spring</source>
@@ -10006,9 +12327,149 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Pınar</translation>
     </message>
     <message>
+        <source>The source of a stream with a distinct outflow. The symbol is orientated to open downstream.</source>
+        <comment>Description of symbol 313</comment>
+        <translation>Belirgin bir çıkışı olan bir derenin kaynağı. Sembol, açık ucu akış yönüne bakacak şekilde yönlendirilir.</translation>
+    </message>
+    <message>
+        <source>Special water feature</source>
+        <comment>Name of symbol 314</comment>
+        <translation>Özel su nesnesi</translation>
+    </message>
+    <message>
+        <source>A special small water feature. The definition of the symbol must always be given in the map legend.</source>
+        <comment>Description of symbol 314</comment>
+        <translation>Özel, küçük bir su nesnesi. Sembolün tanımı her zaman harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Undergrowth: slow running</source>
+        <comment>Name of symbol 407</comment>
+        <translation>Alt bitki örtüsü: yavaş koşu</translation>
+    </message>
+    <message>
+        <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 60-80% of normal speed. This symbol may not be combined with 406 or 408.</source>
+        <comment>Description of symbol 407</comment>
+        <translation>Görünürlüğün iyi olduğu ancak koşuyu normal hızın yaklaşık %60-80&apos;ine düşüren yoğun alt bitki örtüsüne (böğürtlen, funda, alçak çalılar, kesilmiş dallar dahil) sahip bir alan. Bu sembol 406 veya 408 ile birleştirilemez.</translation>
+    </message>
+    <message>
+        <source>Undergrowth: difficult to run</source>
+        <comment>Name of symbol 409</comment>
+        <translation>Alt bitki örtüsü: zor koşu</translation>
+    </message>
+    <message>
+        <source>An area of dense undergrowth but otherwise good visibility (brambles, heather, low bushes, and including cut branches) which reduces running to ca. 20-60% of normal speed. This symbol may not be combined with 406 or 408.</source>
+        <comment>Description of symbol 409</comment>
+        <translation>Görünürlüğün iyi olduğu ancak koşuyu normal hızın yaklaşık %20-60&apos;ına düşüren yoğun alt bitki örtüsüne (böğürtlen, funda, alçak çalılar, kesilmiş dallar dahil) sahip bir alan. Bu sembol 406 veya 408 ile birleştirilemez.</translation>
+    </message>
+    <message>
+        <source>Vegetation: very difficult to run, impassable</source>
+        <comment>Name of symbol 410</comment>
+        <translation>Bitki örtüsü: çok zor koşu, geçilemez</translation>
+    </message>
+    <message>
+        <source>An area of dense vegetation (trees or undergrowth) which is barely passable. Running reduced to ca. 0-20% of normal speed.</source>
+        <comment>Description of symbol 410</comment>
+        <translation>Neredeyse geçilemeyen yoğun bitki örtüsüne (ağaçlar veya alt bitki örtüsü) sahip bir alan. Koşu, normal hızın yaklaşık %0-20&apos;sine düşer.</translation>
+    </message>
+    <message>
+        <source>Vegetation: very difficult to run, impassable, line</source>
+        <comment>Name of symbol 410.1</comment>
+        <translation>Bitki örtüsü: çok zor koşu, geçilemez, çizgi</translation>
+    </message>
+    <message>
+        <source>Line of minimum width for symbol 410.</source>
+        <comment>Description of symbol 410.1</comment>
+        <translation>410 sembolü için minimum genişlikteki çizgi.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 1</source>
+        <comment>Name of symbol 411.0</comment>
+        <translation>Tek yönde koşulabilir orman, 1</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 411.0</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 2</source>
+        <comment>Name of symbol 411.1</comment>
+        <translation>Tek yönde koşulabilir orman, 2</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 411.1</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
+        <source>Forest runnable in one direction, 3</source>
+        <comment>Name of symbol 411.2</comment>
+        <translation>Tek yönde koşulabilir orman, 3</translation>
+    </message>
+    <message>
+        <source>When an area of forest provides good running in one direction but less good in others, white stripes are left in the screen symbol to show the direction of good running.</source>
+        <comment>Description of symbol 411.2</comment>
+        <translation>Bir orman alanı bir yönde iyi, diğer yönlerde daha az iyi koşu imkanı sunduğunda, iyi koşu yönünü göstermek için tram sembolünde beyaz şeritler bırakılır.</translation>
+    </message>
+    <message>
         <source>Cultivated land</source>
         <comment>Name of symbol 415</comment>
         <translation>Ekili arazi</translation>
+    </message>
+    <message>
+        <source>Cultivated land which is seasonally out-of-bounds due to growing crops may be shown with a black dot screen.</source>
+        <comment>Description of symbol 415</comment>
+        <translation>Yetişen mahsuller nedeniyle mevsimsel olarak girilmesi yasak olan ekili arazi, siyah nokta tramı ile gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Special vegetation feature</source>
+        <comment>Name of symbol 419</comment>
+        <translation>Özel bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
+        <comment>Description of symbol 419</comment>
+        <translation>418, 419 ve 420 sembolleri özel, küçük bitki örtüsü nesneleri için kullanılabilir. Sembolün tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Special vegetation feature</source>
+        <comment>Name of symbol 420</comment>
+        <translation>Özel bitki örtüsü nesnesi</translation>
+    </message>
+    <message>
+        <source>Symbols 418, 419 and 420 can be used for special small vegetation features. The definition of the symbol must be given in each case in the map legend.</source>
+        <comment>Description of symbol 420</comment>
+        <translation>418, 419 ve 420 sembolleri özel, küçük bitki örtüsü nesneleri için kullanılabilir. Sembolün tanımı her durumda harita lejantında verilmelidir.</translation>
+    </message>
+    <message>
+        <source>Motorway, under construction</source>
+        <comment>Name of symbol 501.5</comment>
+        <translation>Otoyol, yapım aşamasında</translation>
+    </message>
+    <message>
+        <source>A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 501.5</comment>
+        <translation>Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Major road, minimum width, under construction</source>
+        <comment>Name of symbol 502.1</comment>
+        <translation>Ana yol, minimum genişlik, yapım aşamasında</translation>
+    </message>
+    <message>
+        <source>A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 502.1</comment>
+        <translation>Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
+    </message>
+    <message>
+        <source>Minor road, under construction</source>
+        <comment>Name of symbol 503.1</comment>
+        <translation>Tali yol, yapım aşamasında</translation>
+    </message>
+    <message>
+        <source>A road under construction may be shown with broken lines.</source>
+        <comment>Description of symbol 503.1</comment>
+        <translation>Yapım aşamasındaki bir yol kesikli çizgilerle gösterilebilir.</translation>
     </message>
     <message>
         <source>Vehicle track</source>
@@ -10016,9 +12477,39 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Araç yolu</translation>
     </message>
     <message>
+        <source>A track or poorly maintained road suitable for vehicles only when travelling slowly. Width less than 3 m.</source>
+        <comment>Description of symbol 505</comment>
+        <translation>Yalnızca yavaş seyahat edildiğinde araçlar için uygun olan bir toprak yol veya bakımsız bir yol. Genişliği 3 m&apos;den az.</translation>
+    </message>
+    <message>
         <source>Footpath</source>
         <comment>Name of symbol 506</comment>
         <translation>Kaplanmamış patika veya yol</translation>
+    </message>
+    <message>
+        <source>A large path, or old vehicle track, which is distinct on the ground.</source>
+        <comment>Description of symbol 506</comment>
+        <translation>Arazide belirgin olan geniş bir patika veya eski araç yolu.</translation>
+    </message>
+    <message>
+        <source>Small path</source>
+        <comment>Name of symbol 507</comment>
+        <translation>Küçük patika</translation>
+    </message>
+    <message>
+        <source>A small path or (temporary) forest extraction track which can be followed at competition speed.</source>
+        <comment>Description of symbol 507</comment>
+        <translation>Yarışma hızında takip edilebilen küçük bir patika veya (geçici) orman çıkış yolu.</translation>
+    </message>
+    <message>
+        <source>Less distinct small path</source>
+        <comment>Name of symbol 508</comment>
+        <translation>Az belirgin küçük patika</translation>
+    </message>
+    <message>
+        <source>A less distinct small path or forestry extraction track.</source>
+        <comment>Description of symbol 508</comment>
+        <translation>Daha az belirgin küçük bir patika veya ormancılık çıkış yolu.</translation>
     </message>
     <message>
         <source>Footbridge</source>
@@ -10026,9 +12517,31 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Yaya köprüsü</translation>
     </message>
     <message>
+        <source>A footbridge with no path leading to it.
+Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm over both sides of the stream!</source>
+        <comment>Description of symbol 512</comment>
+        <translation>Kendisine giden bir patikası olmayan bir yaya köprüsü.
+Not: Eğer akarsu 0.25mm&apos;den daha genişse, bu sembolü akarsuyun her iki tarafına 0.5mm uzanacak şekilde ayarlayın!</translation>
+    </message>
+    <message>
+        <source>Ruined stone wall</source>
+        <comment>Name of symbol 520</comment>
+        <translation>Yıkık taş duvar</translation>
+    </message>
+    <message>
+        <source>A ruined stone wall may be shown by a dashed line.</source>
+        <comment>Description of symbol 520</comment>
+        <translation>Yıkık bir taş duvar kesikli bir çizgi ile gösterilebilir.</translation>
+    </message>
+    <message>
         <source>Ruined fence</source>
         <comment>Name of symbol 523</comment>
         <translation>Yıkık çit</translation>
+    </message>
+    <message>
+        <source>A ruined fence may be shown with a dashed line.</source>
+        <comment>Description of symbol 523</comment>
+        <translation>Yıkık bir çit kesikli bir çizgi ile gösterilebilir.</translation>
     </message>
     <message>
         <source>Ruin</source>
@@ -10036,9 +12549,49 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Harabe</translation>
     </message>
     <message>
+        <source>The ground plan of a ruin is shown to scale, down to the minimum size shown opposite. Very small ruins may be drawn with a solid line.</source>
+        <comment>Description of symbol 530</comment>
+        <translation>Bir harabenin zemin planı, karşıda gösterilen minimum boyuta kadar ölçeğe uygun gösterilir. Çok küçük harabeler düz bir çizgi ile çizilebilir.</translation>
+    </message>
+    <message>
+        <source>Ruin, no dashes</source>
+        <comment>Name of symbol 530.1</comment>
+        <translation>Harabe, kesiksiz</translation>
+    </message>
+    <message>
+        <source>Very small ruins may be drawn with a solid line.</source>
+        <comment>Description of symbol 530.1</comment>
+        <translation>Çok küçük harabeler düz bir çizgi ile çizilebilir.</translation>
+    </message>
+    <message>
         <source>Ruin, minimum size</source>
         <comment>Name of symbol 530.2</comment>
         <translation>Harabe, minimum boyut</translation>
+    </message>
+    <message>
+        <source>Very small ruins may be drawn with a solid line.</source>
+        <comment>Description of symbol 530.2</comment>
+        <translation>Çok küçük harabeler düz bir çizgi ile çizilebilir.</translation>
+    </message>
+    <message>
+        <source>Grave</source>
+        <comment>Name of symbol 532</comment>
+        <translation>Mezar</translation>
+    </message>
+    <message>
+        <source>A distinct grave marked by a stone or shrine. Location is at the centre of gravity of the symbol, which is orientated to north. A cemetery is shown by using grave symbols as space permits.</source>
+        <comment>Description of symbol 532</comment>
+        <translation>Bir taş veya türbe ile işaretlenmiş belirgin bir mezar. Konum, kuzeye yönlendirilmiş sembolün ağırlık merkezidir. Bir mezarlık, yer elverdiğince mezar sembolleri kullanılarak gösterilir.</translation>
+    </message>
+    <message>
+        <source>Crossable pipeline</source>
+        <comment>Name of symbol 533</comment>
+        <translation>Geçilebilir boru hattı</translation>
+    </message>
+    <message>
+        <source>A pipeline (gas, water, oil, etc.) above ground level which can be crossed over or under.</source>
+        <comment>Description of symbol 533</comment>
+        <translation>Üzerinden veya altından geçilebilen, zemin seviyesinin üzerindeki bir boru hattı (gaz, su, petrol vb.).</translation>
     </message>
     <message>
         <source>Cairn</source>
@@ -10046,9 +12599,19 @@ Mor çizgi, bitiş sembolünün içine biraz uzanacaktır. Bu, bu basit yaklaş�
         <translation>Taş yığını, anıt, heykel veya sınır taşı</translation>
     </message>
     <message>
+        <source>Cairn, memorial stone or boundary stone (or a trigonometric point in some countries) more than 0.5 m high.</source>
+        <comment>Description of symbol 537</comment>
+        <translation>0.5 m&apos;den yüksek taş yığını, anıt taşı veya sınır taşı (ya da bazı ülkelerde nirengi noktası).</translation>
+    </message>
+    <message>
         <source>Fodder rack</source>
         <comment>Name of symbol 538</comment>
         <translation>Yemlik</translation>
+    </message>
+    <message>
+        <source>A fodder rack which is free standing or built on to a tree. Location is at the centre of gravity of the symbol. For land access reasons these may be omitted.</source>
+        <comment>Description of symbol 538</comment>
+        <translation>Bağımsız duran veya bir ağaca bağlı bir yemlik. Konum, sembolün ağırlık merkezidir. Arazi erişimiyle ilgili nedenlerle bunlar gösterilmeyebilir.</translation>
     </message>
 </context>
 <context>
