@@ -261,33 +261,6 @@ else()
 endif()
 
 
-# Build-time code checks
-
-if(NOT CMAKE_HOST_WIN32)
-	find_program(SH_EXECUTABLE NAMES sh PATHS ENV PATH NO_DEFAULT_PATH)
-endif()
-
-if(NOT CMAKE_CXX_CLANG_TIDY AND Mapper_DEVELOPMENT_BUILD AND SH_EXECUTABLE)
-	set(min_version 8)
-	find_package(ClangTidy ${min_version})
-	if(ClangTidy_FOUND)
-		set(CMAKE_CXX_CLANG_TIDY "${SH_EXECUTABLE};-e;${PROJECT_SOURCE_DIR}/code-check-wrapper.sh;${ClangTidy_EXECUTABLE}")
-	else()
-		message(AUTHOR_WARNING "Install clang-tidy >= ${min_version} for code checks during build")
-	endif()
-endif()
-
-if(NOT CMAKE_CXX_INCLUDE_WHAT_YOU_USE AND Mapper_DEVELOPMENT_BUILD AND SH_EXECUTABLE)
-	set(min_version 0.12)
-	find_package(IWYU ${min_version})
-	if(IWYU_FOUND)
-		set(CMAKE_CXX_INCLUDE_WHAT_YOU_USE "${SH_EXECUTABLE};-e;${PROJECT_SOURCE_DIR}/code-check-wrapper.sh;${IWYU_EXECUTABLE}")
-	else()
-		message(AUTHOR_WARNING "Install include-what-you-use >= ${min_version} for code checks during build")
-	endif()
-endif()
-
-
 # Subdirectories
 
 add_subdirectory("doc/manual")
@@ -324,6 +297,12 @@ endif()
 add_subdirectory("doc/api")
 add_subdirectory("packaging/src")
 
+
+# Build-time code checks
+
+include("${CMAKE_CURRENT_SOURCE_DIR}/linting.cmake")
+
+
 # Auxiliary targets
 
 set(ci
@@ -349,6 +328,7 @@ set(ci
 )
 
 add_custom_target(CI SOURCES ${ci})
+
 
 # Configuration report
 

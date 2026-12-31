@@ -63,6 +63,7 @@ function(add_test_helper testname autorun)
 			list(APPEND TEST_${testname}_SRCS ${arg}.cpp)
 		endif()
 	endforeach()
+	set_source_files_properties(${TEST_${testname}_SRCS} PROPERTIES SKIP_LINTING ON)
 	add_executable(${testname} ${testname}.cpp ${TEST_${testname}_SRCS})
 	target_link_libraries(${testname} PRIVATE
 	  ${PROJ_LIBRARIES}
