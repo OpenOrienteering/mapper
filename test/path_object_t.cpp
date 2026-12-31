@@ -20,6 +20,7 @@
 
 #include "path_object_t.h"
 
+#include <QtNumeric>
 #include <QtTest>
 
 #include "core/map.h"
@@ -1209,42 +1210,62 @@ void PathObjectTest::recalculatePartsTest()
 
 
 
-void PathObjectTest::lineSymbolWithZeroMidSymbolsPerSpotDoesNotRenderMidSymbolsTest_data()
+void PathObjectTest::lineSymbolWithMidSymbolsTest_data()
 {
-	QTest::addColumn<int>("start_offset");
-	QTest::newRow("Line without start offset") << 0;
-	QTest::newRow("Line with start offset") << 100;
+	QTest::addColumn<double>("line_width");
+	QTest::addColumn<double>("symbol_width");
+	QTest::newRow("Thin line, wide mid symbol") << 0.5 << 1.0;
+	QTest::newRow("Wide line, thin mid symbol") << 2.0 << 0.5;
 }
 
-void PathObjectTest::lineSymbolWithZeroMidSymbolsPerSpotDoesNotRenderMidSymbolsTest()
+void PathObjectTest::lineSymbolWithMidSymbolsTest()
 {
-	QFETCH(int, start_offset);
+	QFETCH(double, line_width);
+	QFETCH(double, symbol_width);
 	
-	// A thin vertical line
+	// A long vertical line
 	auto coords = MapCoordVector{
 		MapCoord{0.0, 0.0}, MapCoord{0.0, 10000.0}
 	};
 	
 	Map map;
-	MapColor color;
-	auto line_symbol = new LineSymbol();
-	map.addSymbol(line_symbol, 0);
-	line_symbol->setColor(&color);
-	line_symbol->setLineWidth(1.0);
+	
+	auto* line_symbol = new LineSymbol();
+	line_symbol->setColor(Map::getUndefinedColor());
+	line_symbol->setLineWidth(line_width);
 	line_symbol->setSegmentLength(2500);
 	line_symbol->setEndLength(0);
 	line_symbol->setMidSymbolDistance(600);
-	line_symbol->setMidSymbolsPerSpot(0); // Setting 0 mid symbols per spot is the actual tested feature here
-	line_symbol->setStartOffset(start_offset);
-	auto mid_symbol = new PointSymbol();
-	mid_symbol->setInnerColor(&color);
-	mid_symbol->setInnerRadius(100);
-	line_symbol->setMidSymbol(mid_symbol);
+	line_symbol->setMidSymbolsPerSpot(0);
+	map.addSymbol(line_symbol, 0);
 	
 	PathObject obj{line_symbol, coords, &map};
 	obj.forceUpdate();
 	
-	QVERIFY(obj.getExtent().width() < 0.01);
+	// 1. width without line_symbol. NB: This is not the line width.
+	auto const expected_width = obj.getExtent().width();
+	
+	// 2. empty point symbol, no change
+	auto* mid_symbol = new PointSymbol();
+	line_symbol->setMidSymbol(mid_symbol);
+	obj.forceUpdate();
+	QCOMPARE(obj.getExtent().width(), expected_width);
+	
+	// 3. non-empty point symbol, no change
+	mid_symbol->setInnerColor(Map::getUndefinedColor());
+	mid_symbol->setInnerRadius(qRound(symbol_width * 500));
+	obj.forceUpdate();
+	QCOMPARE(obj.getExtent().width(), expected_width);
+	
+	// 4. one mid symbol, determining width
+	line_symbol->setMidSymbolsPerSpot(1);
+	obj.forceUpdate();
+	QCOMPARE(obj.getExtent().width(), symbol_width);
+	
+	// 5. with start offset
+	line_symbol->setStartOffset(600);
+	obj.forceUpdate();
+	QCOMPARE(obj.getExtent().width(), symbol_width);
 }
 
 /*

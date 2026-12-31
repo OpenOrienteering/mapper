@@ -79,12 +79,9 @@ private slots:
 	void recalculatePartsTest();
 	void recalculatePartsTest_data();
 	
-	/**
-	 * A line symbol that has a mid symbol, but zero mid
-	 * symbols per spot. Such a case was seen in an OCAD file.
-	 */
-	void lineSymbolWithZeroMidSymbolsPerSpotDoesNotRenderMidSymbolsTest();
-	void lineSymbolWithZeroMidSymbolsPerSpotDoesNotRenderMidSymbolsTest_data();
+	/** Tests expected behavior for mid symbols configurations (GH-2561). */
+	void lineSymbolWithMidSymbolsTest();
+	void lineSymbolWithMidSymbolsTest_data();
 };
 
 #endif
