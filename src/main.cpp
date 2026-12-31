@@ -1,6 +1,6 @@
 /*
  *    Copyright 2012, 2013 Thomas Schöps
- *    Copyright 2012-2020 Kai Pastor
+ *    Copyright 2012-2020, 2026 Kai Pastor
  *
  *    This file is part of OpenOrienteering.
  *
@@ -185,31 +185,22 @@ void resetActivationWindow(QtSingleApplication& app)
 
 int main(int argc, char** argv)
 {
+	// Avoid numeric issues in libraries such as GDAL
+	setlocale(LC_NUMERIC, "C");
+	
+	// Initialize static things like the file format registry.
+	doStaticInitializations();
+	
 	// Detect cli arg early, before creating any QApplication,
 	// so that cli works even when oom is already running.
-	int cli_pos = -1;
-	for (int i = 1; i < argc; ++i)
+	if (cli::isRequested(argc, argv))
 	{
-		if (std::strcmp(argv[i], "--cli") == 0)
-		{
-			cli_pos = i;
-			break;
-		}
+		return cli::main(argc, argv);
 	}
-
-	if (cli_pos > 0)
-	{
-		doStaticInitializations();
-		// On Linux, the cli may run without a display server (CI, headless).
-		// Default to offscreen rendering when no platform is explicitly set.
-		// A QGuiApplication is needed for pdf/image export.
-#if defined(Q_OS_LINUX)
-		if (qEnvironmentVariableIsEmpty("QT_QPA_PLATFORM"))
-			qputenv("QT_QPA_PLATFORM", "offscreen");
+	
+#ifdef Q_OS_ANDROID
+	qputenv("QT_USE_ANDROID_NATIVE_STYLE", "1");
 #endif
-		QGuiApplication cli_app(argc, argv);
-		return OpenOrienteering::execCli(argc, argv);
-	}
 	
 #ifdef MAPPER_USE_QTSINGLEAPPLICATION
 	// Create single-instance application.
@@ -224,10 +215,6 @@ int main(int argc, char** argv)
 	}
 #else
 	QApplication qapp(argc, argv);
-#endif
-	
-#ifdef Q_OS_ANDROID
-	qputenv("QT_USE_ANDROID_NATIVE_STYLE", "1");
 #endif
 	
 	// Load resources
@@ -268,12 +255,6 @@ int main(int argc, char** argv)
 	map_symbol_translator = translation.load(QString::fromLatin1("map_symbols")).release();
 	if (map_symbol_translator)
 		map_symbol_translator->setParent(&qapp);
-	
-	// Avoid numeric issues in libraries such as GDAL
-	setlocale(LC_NUMERIC, "C");
-	
-	// Initialize static things like the file format registry.
-	doStaticInitializations();
 	
 #ifdef Q_OS_MACOS
 	// Handle files opened from the Finder or with the `open` command.

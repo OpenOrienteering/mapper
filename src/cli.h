@@ -1,5 +1,6 @@
 /*
  *    Copyright 2026 Michael Behrens
+ *    Copyright 2026 Kai Pastor
  *
  *    This file is part of OpenOrienteering.
  *
@@ -22,7 +23,23 @@
 
 namespace OpenOrienteering {
 
-int execCli(int argc, char** argv);
+namespace cli {
+
+enum CliError : int {
+	NoError        = 0,
+	WrongPosition  = 1,
+	NoCommand      = 2,
+	InvalidOption  = 3,
+	UnknownOption  = 4,
+	MissingOptions = 5,
+	OtherError     = 99
+};
+
+bool isRequested(int argc, char** argv);
+
+int main(int argc, char** argv);
+
+}  // namespace cli
 
 }  // namespace OpenOrienteering
 
