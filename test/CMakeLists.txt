@@ -259,10 +259,10 @@ endif()
 
 
 # cli_t is an efficient test for the actual subcommands.
-# Mapper-cli-list-file-formats tests that the Mapper binary writes to stdout.
+# Mapper-cli-list-file-formats tests end-to-end that the Mapper binary writes to stdout.
 # '"XML"' represents the capabilty to write Mapper's native format.
 add_test(NAME Mapper-cli-list-file-formats
-	COMMAND "$<TARGET_FILE:Mapper>" --cli listFileFormats
+	COMMAND "$<TARGET_FILE:Mapper>" --cli list-file-formats
 )
-set_property(TEST Mapper-cli-list-file-formats PROPERTY PASS_REGULAR_EXPRESSION "'XML'")
+set_property(TEST Mapper-cli-list-file-formats PROPERTY PASS_REGULAR_EXPRESSION "XML *OpenOrienteering Mapper")
 set_property(TEST Mapper-cli-list-file-formats PROPERTY TIMEOUT 10)

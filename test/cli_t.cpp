@@ -1,5 +1,6 @@
 /*
  *    Copyright 2026 Michael Behrens
+ *    Copyright 2026 Kai Pastor
  *
  *    This file is part of OpenOrienteering.
  *
@@ -18,19 +19,17 @@
  */
 
 
-#include "cli_t.h"
-
 #include <cstring>
-#include <vector>
+#include <initializer_list>
 
 #include <QtGlobal>
 #include <QtTest>
-#include <QApplication>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
 #include <QString>
 #include <QTemporaryDir>
+#include <QVarLengthArray>
 
 #include "cli.h"
 #include "global.h"
@@ -42,355 +41,373 @@ using namespace OpenOrienteering;
 namespace {
 
 /**
- * Builds a mutable argv array from string literals and calls execCli.
- * 
- * The caller must ensure the arguments remain valid for the duration of
- * the call (they do when using string literals).
+ * Transform input to an array of mutable C strings and call cli.
  */
-int execCliFrom(std::initializer_list<const char*> args)
+int execCli(std::initializer_list<const char*> args)
 {
-	std::vector<char*> argv;
-	argv.reserve(args.size());
-	for (auto a : args)
-		argv.push_back(const_cast<char*>(a));
-	return execCli(int(argv.size()), argv.data());
+	// assuming serial execution
+	static QVarLengthArray<QByteArray, 10> storage;
+	static QVarLengthArray<char*, 10> argv;
+	storage.resize(args.size());
+	std::copy(begin(args), end(args), storage.begin());
+	argv.resize(storage.size());
+	std::transform(storage.begin(), storage.end(), argv.begin(), [](auto &arg) {
+		return arg.data();
+	});
+	return cli::main(int(argv.size()), argv.data());
 }
 
 }  // namespace
 
 
-void CliTest::initTestCase()
-{
-	doStaticInitializations();
 
-	// Register a Qt search path for test data
-	QDir::addSearchPath(QStringLiteral("testdata"),
-		QDir(QString::fromUtf8(MAPPER_TEST_SOURCE_DIR))
-			.absoluteFilePath(QStringLiteral("data")));
+class CliTest : public QObject
+{
+	Q_OBJECT
+	
+private slots:
+	void initTestCase()
+	{
+		setlocale(LC_NUMERIC, "C");
+		doStaticInitializations();
+		
+		// Register a Qt search path for test data
+		QDir::addSearchPath(QLatin1String("testdata"),
+		                    QDir(QString::fromUtf8(MAPPER_TEST_SOURCE_DIR))
+		                        .absoluteFilePath(QLatin1String("data")));
+	}
+	
+	
+	void testNoSubcommand()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli"}),
+		    cli::NoCommand
+		);
+	}
+	
+	
+	void testNonexistingSubcommand()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "nonexistingsubcommand"}),
+		    cli::InvalidOption
+		);
+	}
+	
+	
+	void testExportMissingInput()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "export", "-o", "out.pdf"}),
+		    cli::MissingOptions
+		);
+	}
+	
+	
+	void testExportMissingOutput()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "export", "-i", "in.omap"}),
+		    cli::MissingOptions
+		);
+	}
+	
+	
+	void testExportInvalidInput()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "export", "-i", "nonexistent.omap", "-o", "out.pdf"}),
+		    cli::OtherError
+		);
+	}
+	
+	
+	void testExportPdf()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.pdf");
+		
+		int result = execCli({
+		    "mapper", "--cli", "export",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--full-map"
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testExportPng()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.png");
+		
+		int result = execCli({
+		    "mapper", "--cli", "export",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--full-map"
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testExportFullMapFlag()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QString output = temp_dir.path() + QLatin1String("/output.pdf");
+		
+		int result = execCli({
+		    "mapper", "--cli", "export",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--full-map"
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testSaveAsMissingInput()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "save-as", "-o", "out.omap"}),
+		    cli::MissingOptions
+		);
+	}
+	
+	
+	void testSaveAsMissingOutput()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "save-as", "-i", "in.omap"}),
+		    cli::MissingOptions
+		);
+	}
+	
+	
+	void testSaveAsInvalidInput()
+	{
+		QCOMPARE(
+		    execCli({"mapper", "--cli", "save-as", "-i", "nonexistent.omap", "-o", "out.omap"}),
+		    cli::OtherError
+		);
+	}
+	
+	
+	void testSaveAsOmapToXmap()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.xmap");
+		
+		int result = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit()
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testSaveAsXmapToOmap()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString xmap = temp_dir.path() + QLatin1String("/intermediate.xmap");
+		QString omap = temp_dir.path() + QLatin1String("/output.omap");
+		
+		int r1 = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", input.data(),
+		    "-o", xmap.toLocal8Bit()
+		});
+		QCOMPARE(r1, cli::NoError);
+		QVERIFY(QFile::exists(xmap));
+		
+		int r2 = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", xmap.toLocal8Bit(),
+		    "-o", omap.toLocal8Bit()
+		});
+		QCOMPARE(r2, cli::NoError);
+		QVERIFY(QFile::exists(omap));
+		QVERIFY(QFileInfo(omap).size() > 0);
+	}
+	
+	
+	void testSaveAsOmapToOcd()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.ocd");
+		
+		int result = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit()
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testSaveAsWithFormatId()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.xmap");
+		
+		int result = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--output-format", "XML"
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testExportFormatIdOverridesExtension()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		// Write a PNG to a file named .pdf
+		QString output = temp_dir.path() + QLatin1String("/output.pdf");
+		
+		int result = execCli({
+		    "mapper", "--cli", "export",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--output-format", "png",
+		    "--full-map"
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testSaveAsFormatIdOverridesExtension()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		// Write XML format to a non-native file extension
+		QString output = temp_dir.path() + QLatin1String("/output.foo");
+		
+		int result = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--output-format", "XML"
+		});
+		QCOMPARE(result, cli::NoError);
+		QVERIFY(QFile::exists(output));
+		QVERIFY(QFileInfo(output).size() > 0);
+	}
+	
+	
+	void testExportRejectsNativeFormatId()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.foo");
+		
+		int result = execCli({
+		    "mapper", "--cli", "export",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--output-format", "XML"
+		});
+		QCOMPARE(result, cli::OtherError);
+	}
+	
+	
+	void testSaveAsRejectsUnknownFormatId()
+	{
+		QTemporaryDir temp_dir;
+		QVERIFY(temp_dir.isValid());
+		
+		auto input = QLatin1String("testdata:/barrier.omap");
+		QVERIFY(QFileInfo::exists(input));
+		
+		QString output = temp_dir.path() + QLatin1String("/output.omap");
+		
+		int result = execCli({
+		    "mapper", "--cli", "save-as",
+		    "-i", input.data(),
+		    "-o", output.toLocal8Bit(),
+		    "--output-format", "nonexistingformat"
+		});
+		QCOMPARE(result, cli::OtherError);
+	}
+};
+
+
+/*
+ * We don't need a real GUI window.
+ * 
+ * But we discovered QTBUG-58768 macOS: Crash when using QPrinter
+ * while running with "minimal" platform plugin.
+ */
+#ifndef Q_OS_MACOS
+namespace  {
+auto Q_DECL_UNUSED qpa_selected = qputenv("QT_QPA_PLATFORM", "offscreen");  // clazy:exclude=non-pod-global-static
 }
-
-
-void CliTest::testNoSubcommand()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli"}), 1);
-}
-
-
-void CliTest::testNonexistingSubcommand()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "nonexistingsubcommand"}), 1);
-}
-
-
-void CliTest::testExportMissingInput()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "export", "-o", "out.pdf"}), 1);
-}
-
-
-void CliTest::testExportMissingOutput()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "export", "-i", "in.omap"}), 1);
-}
-
-
-void CliTest::testExportInvalidInput()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "export", "-i", "nonexistent.omap", "-o", "out.pdf"}), 1);
-}
-
-
-void CliTest::testExportPdf()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.pdf");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "export",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--full-map"
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testExportPng()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.png");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "export",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--full-map"
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testExportFullMapFlag()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QString output = temp_dir.path() + QStringLiteral("/output.pdf");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "export",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--full-map"
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testSaveAsMissingInput()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "save-as", "-o", "out.omap"}), 1);
-}
-
-
-void CliTest::testSaveAsMissingOutput()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "save-as", "-i", "in.omap"}), 1);
-}
-
-
-void CliTest::testSaveAsInvalidInput()
-{
-	QCOMPARE(execCliFrom({"mapper", "--cli", "save-as", "-i", "nonexistent.omap", "-o", "out.omap"}), 1);
-}
-
-
-void CliTest::testSaveAsOmapToXmap()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.xmap");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData()
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testSaveAsXmapToOmap()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString xmap = temp_dir.path() + QStringLiteral("/intermediate.xmap");
-	QString omap = temp_dir.path() + QStringLiteral("/output.omap");
-	auto input_bytes = input.toLocal8Bit();
-	auto xmap_bytes = xmap.toLocal8Bit();
-	auto omap_bytes = omap.toLocal8Bit();
-
-	int r1 = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", input_bytes.constData(),
-		"-o", xmap_bytes.constData()
-	});
-	QCOMPARE(r1, 0);
-	QVERIFY(QFile::exists(xmap));
-
-	int r2 = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", xmap_bytes.constData(),
-		"-o", omap_bytes.constData()
-	});
-	QCOMPARE(r2, 0);
-	QVERIFY(QFile::exists(omap));
-	QVERIFY(QFileInfo(omap).size() > 0);
-}
-
-
-void CliTest::testSaveAsOmapToOcd()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.ocd");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData()
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testSaveAsWithFormatId()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.xmap");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--output-format", "XML"
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testExportFormatIdOverridesExtension()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	// Write a PNG to a file named .pdf
-	QString output = temp_dir.path() + QStringLiteral("/output.pdf");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "export",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--output-format", "png",
-		"--full-map"
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testSaveAsFormatIdOverridesExtension()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	// Write XML format to a non-native file extension
-	QString output = temp_dir.path() + QStringLiteral("/output.foo");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--output-format", "XML"
-	});
-	QCOMPARE(result, 0);
-	QVERIFY(QFile::exists(output));
-	QVERIFY(QFileInfo(output).size() > 0);
-}
-
-
-void CliTest::testExportRejectsNativeFormatId()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.foo");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "export",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--output-format", "XML"
-	});
-	QCOMPARE(result, 1);
-}
-
-
-void CliTest::testSaveAsRejectsUnknownFormatId()
-{
-	QTemporaryDir temp_dir;
-	QVERIFY(temp_dir.isValid());
-
-	auto input = QString::fromUtf8("testdata:/barrier.omap");
-	QVERIFY(QFileInfo::exists(input));
-
-	QString output = temp_dir.path() + QStringLiteral("/output.omap");
-	auto input_bytes = input.toLocal8Bit();
-	auto output_bytes = output.toLocal8Bit();
-
-	int result = execCliFrom({
-		"mapper", "--cli", "save-as",
-		"-i", input_bytes.constData(),
-		"-o", output_bytes.constData(),
-		"--output-format", "nonexistingformat"
-	});
-	QCOMPARE(result, 1);
-}
-int main(int argc, char** argv)
-{
-#ifdef Q_OS_LINUX
-	// Offscreen avoids failing when no display server is available
-	qputenv("QT_QPA_PLATFORM", "offscreen");
 #endif
-	QApplication app(argc, argv);
-	CliTest tc;
-	return QTest::qExec(&tc, argc, argv);
-}
+
+
+QTEST_APPLESS_MAIN(CliTest)
+#include "cli_t.moc"  // IWYU pragma: keep

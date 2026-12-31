@@ -1,5 +1,6 @@
 /*
  *    Copyright 2026 Michael Behrens
+ *    Copyright 2026 Kai Pastor
  *
  *    This file is part of OpenOrienteering.
  *
@@ -20,17 +21,20 @@
 #include "cli.h"
 
 #include <cstdio>
+#include <memory>
 
+#include <QByteArray>
 #include <QCommandLineParser>
 #include <QFileInfo>
+#include <QGuiApplication>
 #include <QImage>
 #include <QImageWriter>
 #include <QLatin1String>
 #include <QPainter>
 #include <QStringList>
+#include <QVarLengthArray>
 
 #include "core/map.h"
-#include "core/map_printer.h"
 #include "fileformats/file_format.h"
 #include "fileformats/file_format_registry.h"
 #include "fileformats/file_import_export.h"
@@ -39,34 +43,74 @@
 #include <QPageSize>
 #include <QPrinter>
 #include <QPrinterInfo>
+
 #include "core/map_printer.h"
 #endif
 
 
 namespace OpenOrienteering {
 
+namespace cli {
+
 namespace {
 
-
-bool exportViaFileFormat(const QString& output_path, const Map& map, const QString& format_id)
+/**
+ * A convenience wrapper for QCommandLineParser.
+ */
+class MapperCommandLineParser : public QCommandLineParser
 {
-	const FileFormat* format = nullptr;
-	if (!format_id.isEmpty())
-		format = FileFormats.findFormat(format_id.toLatin1().constData());
-	else
-		format = FileFormats.findFormatForFilename(output_path, &FileFormat::supportsWriting);
-
-	if (!format)
+public:
+	template<class T>
+	using not_null = T;
+	
+	QVarLengthArray<not_null<QCommandLineOption const*>, 10> mandatory_options = { {} };
+	
+	QCommandLineOption help_option { QString::fromLatin1("help") }; // placeholder
+	
+	CliError cli_error = NoError;
+	
+	/**
+	 * Parse arguments, and handle errors or help requests in a common way.
+	 * 
+	 * Side effect: The member variable `cli_error` is set to `UnknownOption`
+	 * for errors and to `NoError` otherwise.
+	 * 
+	 * @return false for errors and help requests, and true for regular args.
+	 */
+	bool parseOrReport(const QStringList& args)
 	{
-		return false;
+		cli_error = NoError;
+		if (!parse(args))
+		{
+			cli_error = UnknownOption;
+			fprintf(stderr, "Error: '%s'.", qPrintable(errorText()));
+			fputs("\n\n", stderr);
+		}
+		if (!positionalArguments().isEmpty())
+		{
+			cli_error = UnknownOption;
+			auto unused_args = positionalArguments().join(QLatin1String("', '"));
+			fprintf(stderr, "Error: Unexpected arguments: '%s'.", qPrintable(unused_args));
+			fputs("\n\n", stderr);
+		}
+		for (auto& option : mandatory_options)
+		{
+			if (option && !isSet(*option))
+			{
+				cli_error = MissingOptions;
+				fprintf(stderr, "Error: Missing mandatory option: %s", qPrintable(option->description()));
+				fputs("\n\n", stderr);
+			}
+		}
+		if (cli_error != NoError || isSet(help_option))
+		{
+			fputs(qPrintable(helpText()), stderr);
+			return false;
+		}
+		return true;
 	}
+};
 
-	auto exporter = format->makeExporter(output_path, &map, nullptr);
-	if (!exporter)
-		return false;
-
-	return exporter->doExport();
-}
 
 
 #ifdef QT_PRINTSUPPORT_LIB
@@ -75,32 +119,32 @@ bool exportViaPdf(const QString& output_path, Map& map, const QRectF& print_area
 {
 	if (print_area.isEmpty())
 	{
-		fprintf(stderr, "Error: map has no extent\n");
+		fputs("Error: Map has no extent.\n", stderr);
 		return false;
 	}
 
-	MapPrinter printer(map, nullptr);
-	printer.setTarget(MapPrinter::pdfTarget());
-	printer.setPrintArea(print_area);
-	printer.setCustomPageSize(print_area.size());
-	printer.setResolution(dpi);
+	MapPrinter map_printer(map, nullptr);
+	map_printer.setTarget(MapPrinter::pdfTarget());
+	map_printer.setPrintArea(print_area);
+	map_printer.setCustomPageSize(print_area.size());
+	map_printer.setResolution(dpi);
 
-	auto qprinter = printer.makePrinter();
-	if (!qprinter)
+	auto printer = map_printer.makePrinter();
+	if (!printer)
 	{
-		fprintf(stderr, "Error: failed to create PDF printer.\n");
+		fputs("Error: Failed to create PDF printer.\n", stderr);
 		return false;
 	}
 
-	qprinter->setOutputFileName(output_path);
+	printer->setOutputFileName(output_path);
 
 	// setOutputFileName may reset the page size, re-apply it
-	qprinter->setFullPage(true);
-	qprinter->setPageMargins(QMarginsF(0, 0, 0, 0), QPageLayout::Millimeter);
-	qprinter->setPaperSize(printer.getPrintAreaPaperSize(), QPrinter::Millimeter);
+	printer->setFullPage(true);
+	printer->setPageMargins(QMarginsF(0, 0, 0, 0), QPageLayout::Millimeter);
+	printer->setPaperSize(map_printer.getPrintAreaPaperSize(), QPrinter::Millimeter);
 
-	QPainter painter(qprinter.get());
-	printer.drawPage(&painter, printer.getPrintArea());
+	QPainter painter(printer.get());
+	map_printer.drawPage(&painter, map_printer.getPrintArea());
 	painter.end();
 	return true;
 }
@@ -110,25 +154,25 @@ bool exportViaImage(const QString& output_path, Map& map, const QRectF& print_ar
 {
 	if (print_area.isEmpty())
 	{
-		fprintf(stderr, "Error: map has no extent\n");
+		fputs("Error: Map has no extent.\n", stderr);
 		return false;
 	}
 
-	MapPrinter printer(map, nullptr);
-	printer.setTarget(MapPrinter::imageTarget());
-	printer.setPrintArea(print_area);
-	printer.setResolution(dpi);
+	MapPrinter map_printer(map, nullptr);
+	map_printer.setTarget(MapPrinter::imageTarget());
+	map_printer.setPrintArea(print_area);
+	map_printer.setResolution(dpi);
 
-	auto const& options = printer.getOptions();
-	qreal pixel_per_mm = options.resolution / 25.4;
-	QSizeF mm_size = printer.getPrintAreaPaperSize();
-	int w = qMax(1, qRound(mm_size.width() * pixel_per_mm));
-	int h = qMax(1, qRound(mm_size.height() * pixel_per_mm));
+	auto const& options = map_printer.getOptions();
+	qreal const pixel_per_mm = options.resolution / 25.4;
+	auto const mm_size = map_printer.getPrintAreaPaperSize();
+	int const w = qMax(1, qRound(mm_size.width() * pixel_per_mm));
+	int const h = qMax(1, qRound(mm_size.height() * pixel_per_mm));
 
 	QImage image(w, h, QImage::Format_ARGB32_Premultiplied);
 	if (image.isNull())
 	{
-		fprintf(stderr, "Error: not enough memory for image of size %dx%d\n", w, h);
+		fprintf(stderr, "Error: Not enough memory for an image of size %dx%d.\n", w, h);
 		return false;
 	}
 	image.fill(Qt::white);
@@ -136,116 +180,92 @@ bool exportViaImage(const QString& output_path, Map& map, const QRectF& print_ar
 	image.setDotsPerMeterY(qRound(pixel_per_mm * 1000));
 
 	QPainter p(&image);
-	printer.drawPage(&p, printer.getPrintArea(), &image);
+	map_printer.drawPage(&p, map_printer.getPrintArea(), &image);
 	p.end();
 
 	if (!image.save(output_path, image_format))
 	{
-		fprintf(stderr, "Error: failed to save image to '%s'\n", qPrintable(output_path));
+		fprintf(stderr, "Error: Failed to save image to '%s'.\n", qPrintable(output_path));
 		return false;
 	}
 	return true;
 }
 
-#endif
 
-
-int runExport(const QStringList& sub_args)
+int doExport(MapperCommandLineParser& parser, const QStringList& args)
 {
-	QCommandLineParser parser;
-	parser.setApplicationDescription(QStringLiteral("Export map to printable and GIS formats"));
-
 	QCommandLineOption input_option(
-		QStringList{QStringLiteral("i"), QStringLiteral("input")},
-		QStringLiteral("Input map file."),
-		QStringLiteral("path"));
+		QStringList{QLatin1String("i"), QLatin1String("input")},
+		QLatin1String("Input map file."),
+		QLatin1String("path"));
 	parser.addOption(input_option);
 
 	QCommandLineOption output_option(
-		QStringList{QStringLiteral("o"), QStringLiteral("output")},
-		QStringLiteral("Output file path."),
-		QStringLiteral("path"));
+		QStringList{QLatin1String("o"), QLatin1String("output")},
+		QLatin1String("Output file path."),
+		QLatin1String("path"));
 	parser.addOption(output_option);
 
 	QCommandLineOption format_option(
-		QStringLiteral("output-format"),
-		QStringLiteral("Output format ID (e.g. pdf, png, jpg)."),
-		QStringLiteral("id"));
+		QLatin1String("output-format"),
+		QLatin1String("Output file format (e.g. pdf, png, jpg)."),
+		QLatin1String("id"));
 	parser.addOption(format_option);
 
-	QCommandLineOption full_map_option(QStringLiteral("full-map"), QStringLiteral("Export the full map extent instead of the saved print area."));
+	QCommandLineOption full_map_option(
+	    QLatin1String("full-map"),
+	    QLatin1String("Export the full map extent instead of the saved print area.")
+	);
 	parser.addOption(full_map_option);
 
 	QCommandLineOption dpi_option(
-		QStringLiteral("dpi"),
-		QStringLiteral("Output resolution in DPI (default: 300)."),
-		QStringLiteral("dpi"),
-		QStringLiteral("300"));
+		QLatin1String("dpi"),
+		QLatin1String("Output resolution in DPI (default: 300)."),
+		QLatin1String("dpi"),
+		QLatin1String("300"));
 	parser.addOption(dpi_option);
+	
+	parser.mandatory_options = { &input_option, &output_option };
+	if (!parser.parseOrReport(args))
+		return parser.cli_error;
+	
+	auto const input_path = parser.value(input_option);
+	auto const output_path = parser.value(output_option);
+	auto const format_id = parser.value(format_option);
 
-	parser.addHelpOption();
-
-	// QCommandLineParser requires the program name as first argument
-	QStringList cli_args = {QStringLiteral("mapper")};
-	cli_args.append(sub_args);
-
-	if (!parser.parse(cli_args))
+	int const dpi = parser.value(dpi_option).toInt();
+	if (dpi <= 1)
 	{
-		fprintf(stderr, "Error: %s\n", qPrintable(parser.errorText()));
-		return 1;
+		fputs("Error: dpi must be a positive integer.\n", stderr);
+		return InvalidOption;
 	}
-
-	if (parser.isSet(QStringLiteral("help")))
-	{
-		fprintf(stderr, "%s", qPrintable(parser.helpText()));
-		return 0;
-	}
-
-	if (!parser.isSet(input_option))
-	{
-		fprintf(stderr, "Error: --input / -i is required.\n");
-		return 1;
-	}
-	QString input_path = parser.value(input_option);
-
-	if (!parser.isSet(output_option))
-	{
-		fprintf(stderr, "Error: --output / -o is required.\n");
-		return 1;
-	}
-	QString output_path = parser.value(output_option);
-
-	QString format_id = parser.value(format_option);
-
-	int dpi = parser.value(dpi_option).toInt();
 
 	Map map;
 	if (!map.loadFrom(input_path))
 	{
-		fprintf(stderr, "Error: failed to load map from '%s'\n", qPrintable(input_path));
-		return 1;
+		fprintf(stderr, "Error: Failed to load map from '%s'.\n", qPrintable(input_path));
+		return OtherError;
 	}
 
-	QRectF print_area = parser.isSet(full_map_option)
+	auto const print_area = parser.isSet(full_map_option)
 		? map.calculateExtent()
 		: map.printerConfig().print_area;
 	if (print_area.isEmpty())
 	{
-		fprintf(stderr, "Error: map has no content in the selected print area.\n");
-		return 1;
+		fputs("Error: Map has no content in the selected print area.\n", stderr);
+		return OtherError;
 	}
 
 	// Determine the format key: use format_id if set, otherwise the file extension
-	QString format_key = format_id.isEmpty() ? QFileInfo(output_path).suffix().toLower() : format_id.toLower();
+	auto const format_key = format_id.isEmpty() ? QFileInfo(output_path).suffix().toLower() : format_id.toLower();
 
 	// Try MapPrinter for PDF and image formats (always, regardless of format_id)
-#ifdef QT_PRINTSUPPORT_LIB
-	if (format_key == QStringLiteral("pdf"))
+	if (format_key == QLatin1String("pdf"))
 	{
 		if (exportViaPdf(output_path, map, print_area, dpi))
-			return 0;
-		fprintf(stderr, "Error: PDF export failed.\n");
-		return 1;
+			return NoError;
+		fputs("Error: PDF export failed.\n", stderr);
+		return OtherError;
 	}
 
 	if (QImageWriter::supportedImageFormats().contains(format_key.toLatin1()))
@@ -260,139 +280,207 @@ int runExport(const QStringList& sub_args)
 			img_fmt = format_key_latin.constData();
 		}
 		if (exportViaImage(output_path, map, print_area, dpi, img_fmt))
-			return 0;
-		fprintf(stderr, "Error: image export failed.\n");
-		return 1;
+			return NoError;
+		fputs("Error: Image export failed.\n", stderr);
+		return OtherError;
 	}
-#endif
 
-	fprintf(stderr, "Error: no exporter found for '%s'.\n", qPrintable(output_path));
-	return 1;
+	fprintf(stderr, "Error: No exporter found for '%s'.\n", qPrintable(output_path));
+	return OtherError;
 }
 
-int runSaveAs(const QStringList& sub_args)
-{
-	QCommandLineParser parser;
-	parser.setApplicationDescription(QStringLiteral("Convert between orienteering map formats"));
+#endif
 
+
+std::unique_ptr<Exporter> makeExporter(const QString& output_path, const Map& map, const QString& format_id)
+{
+	std::unique_ptr<Exporter> exporter;
+	const FileFormat* format = format_id.isEmpty() ?
+	                               FileFormats.findFormatForFilename(output_path, &FileFormat::supportsWriting) :
+	                               FileFormats.findFormat(format_id.toLatin1().constData());
+	if (format)
+		exporter = format->makeExporter(output_path, &map, nullptr);
+	return exporter;
+}
+
+
+int doSaveAs(MapperCommandLineParser& parser, const QStringList& args)
+{
 	QCommandLineOption input_option(
-		QStringList{QStringLiteral("i"), QStringLiteral("input")},
-		QStringLiteral("Input map file."),
-		QStringLiteral("path"));
+		QStringList{QLatin1String("i"), QLatin1String("input")},
+		QLatin1String("Input map file."),
+		QLatin1String("path"));
 	parser.addOption(input_option);
 
 	QCommandLineOption output_option(
-		QStringList{QStringLiteral("o"), QStringLiteral("output")},
-		QStringLiteral("Output file path."),
-		QStringLiteral("path"));
+		QStringList{QLatin1String("o"), QLatin1String("output")},
+		QLatin1String("Output file path."),
+		QLatin1String("path"));
 	parser.addOption(output_option);
 
 	QCommandLineOption format_option(
-		QStringLiteral("output-format"),
-		QStringLiteral("Output format ID (e.g. XML, OCD, OCD12)."),
-		QStringLiteral("id"),
+		QLatin1String("output-format"),
+		QLatin1String("Output file format (cf. --list-file-formats)."),
+		QLatin1String("id"),
 		QString{});
 	parser.addOption(format_option);
-
-	parser.addHelpOption();
-
-	QStringList cli_args = {QStringLiteral("mapper")};
-	cli_args.append(sub_args);
-
-	if (!parser.parse(cli_args))
-	{
-		fprintf(stderr, "Error: %s\n", qPrintable(parser.errorText()));
-		return 1;
-	}
-
-	if (parser.isSet(QStringLiteral("help")))
-	{
-		fprintf(stderr, "%s", qPrintable(parser.helpText()));
-		return 0;
-	}
-
-	if (!parser.isSet(input_option))
-	{
-		fprintf(stderr, "Error: --input / -i is required.\n");
-		return 1;
-	}
-	QString input_path = parser.value(input_option);
-
-	if (!parser.isSet(output_option))
-	{
-		fprintf(stderr, "Error: --output / -o is required.\n");
-		return 1;
-	}
-	QString output_path = parser.value(output_option);
-
-	QString format_id = parser.value(format_option);
+	
+	parser.mandatory_options = { &input_option, &output_option };
+	if (!parser.parseOrReport(args))
+		return parser.cli_error;
+	
+	auto const input_path = parser.value(input_option);
+	auto const output_path = parser.value(output_option);
+	auto const format_id = parser.value(format_option);
 
 	Map map;
 	if (!map.loadFrom(input_path))
 	{
-		fprintf(stderr, "Error: failed to load map from '%s'\n", qPrintable(input_path));
-		return 1;
+		fprintf(stderr, "Error: Failed to load map from '%s'.\n", qPrintable(input_path));
+		return OtherError;
 	}
-
-	if (exportViaFileFormat(output_path, map, format_id))
-		return 0;
-
-	fprintf(stderr, "Error: no exporter found for '%s'.\n", qPrintable(output_path));
-	return 1;
+	
+	auto exporter = makeExporter(output_path, map, format_id);
+	if (!exporter)
+	{
+		fprintf(stderr, "Error: Failed to create %s exporter for '%s'.\n", qPrintable(format_id), qPrintable(output_path));
+		return OtherError;
+	}
+	
+	auto success = exporter->doExport();
+	// TODO: Suppress warnings with -q, --quiet, or --no-warnings
+	for (auto const& message : exporter->warnings())
+		fputs(qPrintable(message), stderr);
+	
+	if (!success)
+	{
+		fprintf(stderr, "Error: Failed to save map to '%s'.\n", qPrintable(output_path));
+		return OtherError;
+	}
+	
+	return NoError;
 }
 
-int runListFileFormats(const QStringList& sub_args)
+
+int doListFileFormats(MapperCommandLineParser& parser, const QStringList& args)
 {
-	fprintf(stdout, "The following file formats are available:\n");
-	for (auto format : FileFormats.formats()) {
-		fprintf(stdout, "  '%s'\t(%s)\n", format->id(), format->description().toLocal8Bit().data());
+	if (!parser.parseOrReport(args))
+		return parser.cli_error;
+
+	fputs("The following file formats are available for writing:\n", stdout);
+	fputs("\n1. Map and geospatial vector formats (--cli save-as):\n", stdout);
+	for (auto const* format : FileFormats.formats()) {
+		if (format->supportsWriting())
+			fprintf(stdout, "   %-26s %s\n", format->id(), qPrintable(format->description()));
 	}
-	return 0;
+	fputs("\n2. Document and image formats (--cli export):\n", stdout);
+#ifdef QT_PRINTSUPPORT_LIB
+	fprintf(stdout, "   %-26s %s\n", "pdf", "application/pdf");
+#endif
+	for (auto const& mimetype : QImageWriter::supportedMimeTypes())
+	{
+		auto formats = QImageWriter::imageFormatsForMimeType(mimetype);
+		if (!formats.empty())
+			fprintf(stdout, "   %-26s %s\n", formats[0].constData(), mimetype.constData());
+	}
+	return NoError;
 }
-
-
-}  // namespace
 
 
 struct SubCommand {
 	const char* name;
 	const char* description;
-	int (*handler)(const QStringList&);
+	int (*handler)(MapperCommandLineParser&, const QStringList&);
 };
 
 const SubCommand sub_commands[] = {
-	{ "export",          "Export map to document and image formats",  runExport },
-	{ "save-as",         "Convert between orienteering map formats",  runSaveAs },
-	{ "listFileFormats", "List all available file formats",           runListFileFormats },
+#ifdef QT_PRINTSUPPORT_LIB
+	{ "export",        "Export map to PDF and image formats.",      doExport },
+#endif
+	{ "save-as",       "Save to map or geospatial vector format.",  doSaveAs },
+	{ "list-file-formats", "List all available file formats.",      doListFileFormats },
 };
 
+}  // namespace
 
-int execCli(int argc, char** argv)
+
+
+bool isRequested(int argc, char** argv)
 {
-	if (argc < 3)
+	for (int i = 1; i < argc; ++i)
 	{
-		fprintf(stderr, "Error: no subcommand specified.\n");
-		return 1;
+		// catch variations of --cli and --help, incl. --help-all
+		if (qstrncmp(argv[i], "--cli", 5) == 0 ||
+		    qstrncmp(argv[i], "--help", 6) == 0 ||
+		    qstrcmp(argv[i], "-h") == 0 ||
+		    qstrcmp(argv[i], "-?") == 0)
+			return true;
 	}
-
-	QString subcommand = QString::fromLocal8Bit(argv[2]);
-
-	QStringList sub_args;
-	for (int i = 3; i < argc; ++i)
-		sub_args << QString::fromLocal8Bit(argv[i]);
-
-	for (const auto& cmd : sub_commands)
-	{
-		if (subcommand == QLatin1String(cmd.name))
-			return cmd.handler(sub_args);
-	}
-
-	fprintf(stderr, "Error: unknown subcommand '%s'.\n\n", qPrintable(subcommand));
-	fprintf(stderr, "Available subcommands:\n");
-	for (const auto& cmd : sub_commands)
-		fprintf(stderr, "  %-16s %s\n", cmd.name, cmd.description);
-	return 1;
+	return false;
 }
 
+int main(int argc, char** argv)
+{
+	// A QGuiApplication is needed for QFont, i.e. pdf/image export, and
+	// "WIN32" executables may need to use message boxes instead of stdout.
+	// On Linux, the cli may does not need any GUI display server.
+	// Default to offscreen rendering when no platform is explicitly set.
+#if defined(Q_OS_LINUX)
+	if (qEnvironmentVariableIsEmpty("QT_QPA_PLATFORM"))
+		qputenv("QT_QPA_PLATFORM", "offscreen");
+#endif
+	
+	QGuiApplication cli_app(argc, argv);
+	auto args = QCoreApplication::arguments();  // QGuiApplication args removed
+	
+	QCommandLineOption cli_option { QLatin1String("cli"), {}, QLatin1String("command") };
+	cli_option.setFlags(QCommandLineOption::HiddenFromHelp);
+	
+	MapperCommandLineParser parser;
+	parser.help_option = parser.addHelpOption();
+	parser.addOption(cli_option);
+	parser.parse(args.mid(0, 3));  // <executable> --cli <command>
+	
+	auto const show_help_all_option = QString::fromLatin1("--help-all");
+	auto const show_help_all = args.contains(show_help_all_option);
+	auto const command = show_help_all ? QString{} : parser.value(cli_option);
+	for (const auto& cmd : sub_commands)
+	{
+		if (command == QLatin1String(cmd.name))
+		{
+			// Prepare specific parser and help
+			parser.setApplicationDescription(QString::asprintf("\n--cli %s   %s", cmd.name, cmd.description));
+			return cmd.handler(parser, args);
+		}
+	}
+	
+	// Prepare generic help
+	for (const auto& cmd : sub_commands)
+	{
+		parser.addOption({
+		    QString::asprintf("cli %s", cmd.name),
+			QLatin1String(cmd.description)
+		});
+	}
+	
+	// Reaching the text for --help-all only via QCommandLineParser::parse()
+	if (show_help_all)
+	{
+		parser.process({args[0], show_help_all_option});
+		return NoError;
+	}
+	
+	auto exit_code = NoCommand;
+	if (!command.isEmpty())
+	{
+		fprintf(stderr, "Error: Unknown cli command '%s'\n\n", qPrintable(command));
+		exit_code = InvalidOption;
+	}
+	fputs(qPrintable(parser.helpText()), stderr);
+	return exit_code;
+}
+
+
+}  // namespace cli
 
 }  // namespace OpenOrienteering
