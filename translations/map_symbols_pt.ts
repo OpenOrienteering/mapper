@@ -1816,7 +1816,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 502.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Road with two carriageways</source>
@@ -2708,21 +2708,567 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
         <comment>Color 3</comment>
         <translation>Preto 65%</translation>
     </message>
+    <message>
+        <source>Black 20%</source>
+        <comment>Color 4</comment>
+        <translation>Preto 20%</translation>
+    </message>
+    <message>
+        <source>Blue 50%</source>
+        <comment>Color 9</comment>
+        <translation>Azul 50%</translation>
+    </message>
+    <message>
+        <source>OpenOrienteering Orange</source>
+        <comment>Color 11</comment>
+        <translation>Laranja OpenOrienteering</translation>
+    </message>
+    <message>
+        <source>Black 25% (Grey)</source>
+        <comment>Color 12</comment>
+        <translation>Preto 25% (Cinzento)</translation>
+    </message>
+    <message>
+        <source>Yellow</source>
+        <comment>Color 26</comment>
+        <translation>Amarelo</translation>
+    </message>
+    <message>
+        <source>Yellow 50%</source>
+        <comment>Color 27</comment>
+        <translation>Amarelo 50%</translation>
+    </message>
+    <message>
+        <source>Contour</source>
+        <comment>Name of symbol 101</comment>
+        <translation>Curva de nível</translation>
+    </message>
+    <message>
+        <source>Slope line, contour</source>
+        <comment>Name of symbol 101.1</comment>
+        <translation>Linha de declive, curva de nível</translation>
+    </message>
+    <message>
+        <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
+        <comment>Description of symbol 101.1</comment>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
+    </message>
+    <message>
+        <source>Index contour</source>
+        <comment>Name of symbol 102</comment>
+        <translation>Curva de nível mestra</translation>
+    </message>
+    <message>
+        <source>Contour value</source>
+        <comment>Name of symbol 102.1</comment>
+        <translation>Valor da curva de nível</translation>
+    </message>
+    <message>
+        <source>Form line</source>
+        <comment>Name of symbol 103</comment>
+        <translation>Curva de nível auxiliar</translation>
+    </message>
+    <message>
+        <source>Slope line, formline</source>
+        <comment>Name of symbol 103.1</comment>
+        <translation>Linha de declive, curva de nível auxiliar</translation>
+    </message>
+    <message>
+        <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
+        <comment>Description of symbol 103.1</comment>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
+    </message>
+    <message>
+        <source>Earth bank</source>
+        <comment>Name of symbol 104</comment>
+        <translation>Escarpa de terra</translation>
+    </message>
+    <message>
+        <source>Earth bank, minimum size</source>
+        <comment>Name of symbol 104.1</comment>
+        <translation>Escarpa de terra, tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Earth bank, top line</source>
+        <comment>Name of symbol 104.2</comment>
+        <translation>Escarpa de terra, linha de crista</translation>
+    </message>
+    <message>
+        <source>Earth bank, tag line</source>
+        <comment>Name of symbol 104.3</comment>
+        <translation>Escarpa de terra, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of wide earth banks.</source>
+        <comment>Description of symbol 104.3</comment>
+        <translation>Utilize este símbolo para representar a extensão total de escarpados de terra largos.</translation>
+    </message>
+    <message>
+        <source>Earth bank, minimum size (from ISOM2000)</source>
+        <comment>Name of symbol 104.9</comment>
+        <translation>Escarpa de terra, tamanho mínimo (da ISOM2000)</translation>
+    </message>
+    <message>
+        <source>Earth wall</source>
+        <comment>Name of symbol 105</comment>
+        <translation>Muro de terra</translation>
+    </message>
+    <message>
+        <source>Ruined earth wall</source>
+        <comment>Name of symbol 106</comment>
+        <translation>Muro de terra em ruínas</translation>
+    </message>
+    <message>
+        <source>Erosion gully</source>
+        <comment>Name of symbol 107</comment>
+        <translation>Ravina</translation>
+    </message>
+    <message>
+        <source>Small erosion gully</source>
+        <comment>Name of symbol 108</comment>
+        <translation>Fosso</translation>
+    </message>
+    <message>
+        <source>Small knoll</source>
+        <comment>Name of symbol 109</comment>
+        <translation>Cota</translation>
+    </message>
+    <message>
+        <source>Small elongated knoll</source>
+        <comment>Name of symbol 110</comment>
+        <translation>Cota alongada</translation>
+    </message>
+    <message>
+        <source>Small depression</source>
+        <comment>Name of symbol 111</comment>
+        <translation>Pequena depressão</translation>
+    </message>
+    <message>
+        <source>Pit</source>
+        <comment>Name of symbol 112</comment>
+        <translation>Buraco</translation>
+    </message>
+    <message>
+        <source>Broken ground</source>
+        <comment>Name of symbol 113</comment>
+        <translation>Terreno irregular</translation>
+    </message>
+    <message>
+        <source>Broken ground, individual dot</source>
+        <comment>Name of symbol 113.1</comment>
+        <translation>Terreno irregular, ponto individual</translation>
+    </message>
+    <message>
+        <source>Very broken ground</source>
+        <comment>Name of symbol 114</comment>
+        <translation>Terreno muito irregular</translation>
+    </message>
+    <message>
+        <source>Prominent landform feature</source>
+        <comment>Name of symbol 115</comment>
+        <translation>Objeto especial de relevo</translation>
+    </message>
+    <message>
+        <source>Impassable cliff</source>
+        <comment>Name of symbol 201</comment>
+        <translation>Falésia intransponível</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, minimum size</source>
+        <comment>Name of symbol 201.1</comment>
+        <translation>Falésia intransponível. tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, top line</source>
+        <comment>Name of symbol 201.3</comment>
+        <translation>Falésia intransponível, linha de topo</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, tag line</source>
+        <comment>Name of symbol 201.4</comment>
+        <translation>Falésia intransponível, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of a wide cliff.</source>
+        <comment>Description of symbol 201.4</comment>
+        <translation>Utilize este símbolo para representar a extensão total de uma falésia larga.</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, minimum size (from ISOM2000)</source>
+        <comment>Name of symbol 201.9</comment>
+        <translation>Falésia intransponível, tamanho mínimo (da ISOM2000)</translation>
+    </message>
+    <message>
+        <source>Cliff</source>
+        <comment>Name of symbol 202</comment>
+        <translation>Falésia</translation>
+    </message>
+    <message>
+        <source>Cliff, minimum size</source>
+        <comment>Name of symbol 202.1</comment>
+        <translation>Falésia, tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Cliff, with tags</source>
+        <comment>Name of symbol 202.2</comment>
+        <translation>Falésia, com traços</translation>
+    </message>
+    <message>
+        <source>Cliff, with tags, minimum size</source>
+        <comment>Name of symbol 202.3</comment>
+        <translation>Falésia, com traços, tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Cliff, with tags, minimum size (from ISOM2000)</source>
+        <comment>Name of symbol 202.9</comment>
+        <translation>Falésia, com traços, tamanho mínimo (da ISOM2000)</translation>
+    </message>
+    <message>
+        <source>Rocky pits, holes, caves or mineshafts with a distinct entrance which may constitute a danger to the competitor. Minimum depth: 1 m.
+Location is the centre of gravity of the symbol, and the symbol should point into the cave.
+Rocky pits larger than 5 m in diameter should be exaggerated and represented using cliff symbols (201, 202).</source>
+        <comment>Description of symbol 203.2</comment>
+        <translation>Cavernas rochosas, buracos ou poços de mina com uma entrada bem definida, que possam constituir um perigo para o orientista. Profundidade mínima: 1 m.
+A localização corresponde ao centro de gravidade do símbolo, devendo este estar orientado para o interior da caverna.
+As cavidades rochosas com um diâmetro superior a 5 m devem ser exageradas e representadas utilizando os símbolos de falésia (201, 202).</translation>
+    </message>
+    <message>
+        <source>Rocky pit or cave with distinct entrance (from ISOM2000)</source>
+        <comment>Name of symbol 203.9</comment>
+        <translation>Caverna com entrada distinta (ISOM2000)</translation>
+    </message>
+    <message>
+        <source>Rocky pits, holes, caves or mineshafts with a distinct entrance which may constitute a danger to the competitor. Minimum depth: 1 m.
+Location is the centre of gravity of the symbol, and the symbol should point into the cave.
+Rocky pits larger than 5 m in diameter should be exaggerated and represented using cliff symbols (201, 202).</source>
+        <comment>Description of symbol 203.9</comment>
+        <translation>Cavernas rochosas, buracos ou poços de mina com uma entrada bem definida, que possam constituir um perigo para o orientista. Profundidade mínima: 1 m.
+A localização corresponde ao centro de gravidade do símbolo, devendo este estar orientado para o interior da caverna.
+As cavidades rochosas com um diâmetro superior a 5 m devem ser exageradas e representadas utilizando os símbolos de falésia (201, 202).</translation>
+    </message>
+    <message>
+        <source>Boulder</source>
+        <comment>Name of symbol 204</comment>
+        <translation>Pedra</translation>
+    </message>
+    <message>
+        <source>Boulder or large boulder, different size</source>
+        <comment>Name of symbol 204.5</comment>
+        <translation>Pedra, tamanho maior</translation>
+    </message>
+    <message>
+        <source>A boulder which is larger than neighboring boulders (204), or a large boulder which is smaller than neighboring large boulders (205).
+
+To be able to show the distinction between neighbouring (closer than 30 metres apart) boulders (204) with significant difference in size, it is permitted to use this symbol (0.5 mm) as an enlargement of symbol 204 for some of the boulders.
+
+To be able to show the distinction between neighbouring (closer than 30 metres apart) large boulders (205) with significant difference in size, it is permitted to use this symbol (0.5 mm) as an as a reduction of symbol 205 for some of the boulders.</source>
+        <comment>Description of symbol 204.5</comment>
+        <translation>Uma pedra maior do que as pedras vizinhos (204), ou uma pedra grande menor do que as pedras grandes vizinhas (205).
+
+Para permitir distinguir pedras vizinhas (a menos de 30 metros de distância) (204) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma ampliação do símbolo 204 para algumas pedras.
+
+Para permitir distinguir pedras grandes vizinhas (a menos de 30 metros de distância) (205) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma redução do símbolo 205 para algumas pedras.</translation>
+    </message>
+    <message>
+        <source>Large boulder</source>
+        <comment>Name of symbol 205</comment>
+        <translation>Pedra grande</translation>
+    </message>
+    <message>
+        <source>Gigantic boulder</source>
+        <comment>Name of symbol 206</comment>
+        <translation>Pedra gigante</translation>
+    </message>
+    <message>
+        <source>Boulder cluster</source>
+        <comment>Name of symbol 207</comment>
+        <translation>Monte de pedras</translation>
+    </message>
+    <message>
+        <source>Boulder cluster, large</source>
+        <comment>Name of symbol 207.1</comment>
+        <translation>Monte de pedra, grande</translation>
+    </message>
+    <message>
+        <source>Boulder field</source>
+        <comment>Name of symbol 208</comment>
+        <translation>Área de pedras</translation>
+    </message>
+    <message>
+        <source>Boulder field, single triangle</source>
+        <comment>Name of symbol 208.1</comment>
+        <translation>Área de pedras, triângulo individual</translation>
+    </message>
+    <message>
+        <source>Boulder field, single triangle, enlarged</source>
+        <comment>Name of symbol 208.2</comment>
+        <translation>Área de pedras, triângulo individual, ampliado</translation>
+    </message>
+    <message>
+        <source>Dense boulder field</source>
+        <comment>Name of symbol 209</comment>
+        <translation>Área de pedras densa</translation>
+    </message>
+    <message>
+        <source>Stony ground, slow running</source>
+        <comment>Name of symbol 210</comment>
+        <translation>Terreno pedregoso, corrida lenta</translation>
+    </message>
+    <message>
+        <source>Stony ground, individual dot</source>
+        <comment>Name of symbol 210.1</comment>
+        <translation>Terreno pedregoso, ponto individual</translation>
+    </message>
+    <message>
+        <source>Stony ground, walk</source>
+        <comment>Name of symbol 211</comment>
+        <translation>Terreno pedregoso, possível caminhar</translation>
+    </message>
+    <message>
+        <source>Stony ground, fight</source>
+        <comment>Name of symbol 212</comment>
+        <translation>Terreno pedregoso, difícil de caminhar</translation>
+    </message>
+    <message>
+        <source>Sandy ground</source>
+        <comment>Name of symbol 213</comment>
+        <translation>Terreno arenoso</translation>
+    </message>
+    <message>
+        <source>Bare rock</source>
+        <comment>Name of symbol 214</comment>
+        <translation>Afloramento rochoso</translation>
+    </message>
+    <message>
+        <source>Trench</source>
+        <comment>Name of symbol 215</comment>
+        <translation>Trincheira</translation>
+    </message>
+    <message>
+        <source>Uncrossable body of water, bank line</source>
+        <comment>Name of symbol 301.2</comment>
+        <translation>Lago intransponível, linha da margem</translation>
+    </message>
+    <message>
+        <source>A black bank line indicates that the feature cannot be crossed.</source>
+        <comment>Description of symbol 301.2</comment>
+        <translation>A linha preta da margem enfatiza que a característica é intransponível.</translation>
+    </message>
+    <message>
+        <source>Shallow body of water</source>
+        <comment>Name of symbol 302.1</comment>
+        <translation>Lago raso</translation>
+    </message>
+    <message>
+        <source>Shallow body of water, solid outline</source>
+        <comment>Name of symbol 302.2</comment>
+        <translation>Lago raso, contorno</translation>
+    </message>
+    <message>
+        <source>Shallow body of water, dashed outline</source>
+        <comment>Name of symbol 302.3</comment>
+        <translation>Lago raso, contorno tracejado</translation>
+    </message>
+    <message>
+        <source>Waterhole</source>
+        <comment>Name of symbol 303</comment>
+        <translation>Buraco com água</translation>
+    </message>
+    <message>
+        <source>Crossable watercourse</source>
+        <comment>Name of symbol 304</comment>
+        <translation>Curso de água transponível</translation>
+    </message>
+    <message>
+        <source>Small crossable watercourse</source>
+        <comment>Name of symbol 305</comment>
+        <translation>Pequeno curso de água transponível</translation>
+    </message>
+    <message>
+        <source>Minor/seasonal water channel</source>
+        <comment>Name of symbol 306</comment>
+        <translation>Pequeno canal</translation>
+    </message>
 </context>
 <context>
     <name>ISOM2000</name>
+    <message>
+        <source>Blue 50%</source>
+        <comment>Color 6</comment>
+        <translation>Azul 50%</translation>
+    </message>
+    <message>
+        <source>OpenOrienteering Orange</source>
+        <comment>Color 8</comment>
+        <translation>Laranja OpenOrienteering</translation>
+    </message>
+    <message>
+        <source>Green 60%</source>
+        <comment>Color 15</comment>
+        <translation>Verde 60%</translation>
+    </message>
+    <message>
+        <source>Green 30%</source>
+        <comment>Color 16</comment>
+        <translation>Verde 30%</translation>
+    </message>
+    <message>
+        <source>Yellow</source>
+        <comment>Color 18</comment>
+        <translation>Amarelo</translation>
+    </message>
+    <message>
+        <source>Yellow 50%</source>
+        <comment>Color 19</comment>
+        <translation>Amarelo 50%</translation>
+    </message>
+    <message>
+        <source>Contour</source>
+        <comment>Name of symbol 101</comment>
+        <translation>Curva de nível</translation>
+    </message>
+    <message>
+        <source>Index contour</source>
+        <comment>Name of symbol 102</comment>
+        <translation>Curva de nível mestra</translation>
+    </message>
+    <message>
+        <source>Form line</source>
+        <comment>Name of symbol 103</comment>
+        <translation>Curva de nível auxiliar</translation>
+    </message>
+    <message>
+        <source>Contour value</source>
+        <comment>Name of symbol 105</comment>
+        <translation>Valor da curva de nível</translation>
+    </message>
+    <message>
+        <source>Earth bank</source>
+        <comment>Name of symbol 106</comment>
+        <translation>Escarpa de terra</translation>
+    </message>
+    <message>
+        <source>Earth bank, minimum size</source>
+        <comment>Name of symbol 106.0.1</comment>
+        <translation>Escarpa de terra, tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Earth bank, tag line</source>
+        <comment>Name of symbol 106.2</comment>
+        <translation>Escarpa de terra, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of wide earth banks.</source>
+        <comment>Description of symbol 106.2</comment>
+        <translation>Utilize este símbolo para representar a extensão total de escarpados de terra largos.</translation>
+    </message>
+    <message>
+        <source>Earth wall</source>
+        <comment>Name of symbol 107</comment>
+        <translation>Muro de terra</translation>
+    </message>
+    <message>
+        <source>Erosion gully</source>
+        <comment>Name of symbol 109</comment>
+        <translation>Ravina</translation>
+    </message>
+    <message>
+        <source>Small erosion gully</source>
+        <comment>Name of symbol 110</comment>
+        <translation>Fosso</translation>
+    </message>
+    <message>
+        <source>Small knoll</source>
+        <comment>Name of symbol 112</comment>
+        <translation>Cota</translation>
+    </message>
+    <message>
+        <source>Small depression</source>
+        <comment>Name of symbol 115</comment>
+        <translation>Pequena depressão</translation>
+    </message>
+    <message>
+        <source>Pit</source>
+        <comment>Name of symbol 116</comment>
+        <translation>Buraco</translation>
+    </message>
+    <message>
+        <source>Impassable cliff</source>
+        <comment>Name of symbol 201</comment>
+        <translation>Falésia intransponível</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, minimum size</source>
+        <comment>Name of symbol 201.0.1</comment>
+        <translation>Falésia intransponível. tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, tag line</source>
+        <comment>Name of symbol 201.2</comment>
+        <translation>Falésia intransponível, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of a wide cliff.</source>
+        <comment>Description of symbol 201.2</comment>
+        <translation>Utilize este símbolo para representar a extensão total de uma falésia larga.</translation>
+    </message>
+    <message>
+        <source>Boulder</source>
+        <comment>Name of symbol 206</comment>
+        <translation>Pedra</translation>
+    </message>
+    <message>
+        <source>Large boulder</source>
+        <comment>Name of symbol 207</comment>
+        <translation>Pedra grande</translation>
+    </message>
+    <message>
+        <source>Boulder field</source>
+        <comment>Name of symbol 208</comment>
+        <translation>Área de pedras</translation>
+    </message>
+    <message>
+        <source>Boulder cluster</source>
+        <comment>Name of symbol 209</comment>
+        <translation>Monte de pedras</translation>
+    </message>
+    <message>
+        <source>Boulder cluster, large</source>
+        <comment>Name of symbol 209.1</comment>
+        <translation>Monte de pedra, grande</translation>
+    </message>
+    <message>
+        <source>Bare rock</source>
+        <comment>Name of symbol 212</comment>
+        <translation>Afloramento rochoso</translation>
+    </message>
+    <message>
+        <source>A black bank line indicates that the feature cannot be crossed.</source>
+        <comment>Description of symbol 301.1</comment>
+        <translation>A linha preta da margem enfatiza que a característica é intransponível.</translation>
+    </message>
+    <message>
+        <source>Waterhole</source>
+        <comment>Name of symbol 303</comment>
+        <translation>Buraco com água</translation>
+    </message>
+    <message>
+        <source>Crossable watercourse</source>
+        <comment>Name of symbol 305</comment>
+        <translation>Curso de água transponível</translation>
+    </message>
 </context>
 <context>
     <name>ISSprOM 2019</name>
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished"></translation>
+        <translation>Magenta para sobreimpressão do percurso</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco para sobreimpressão do percurso</translation>
     </message>
     <message>
         <source>Black 100%</source>
@@ -2772,7 +3318,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Black 20%</source>
         <comment>Color 11</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 20%</translation>
     </message>
     <message>
         <source>White over light brown</source>
@@ -2782,7 +3328,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Lower brown 50%</source>
         <comment>Color 13</comment>
-        <translation type="unfinished"></translation>
+        <translation>Castanho 50% inferior</translation>
     </message>
     <message>
         <source>Lower brown 30%</source>
@@ -2802,7 +3348,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Blue 70%</source>
         <comment>Color 17</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 70%</translation>
     </message>
     <message>
         <source>Blue 30%</source>
@@ -2817,12 +3363,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 20</comment>
-        <translation type="unfinished"></translation>
+        <translation>Laranja OpenOrienteering</translation>
     </message>
     <message>
         <source>White over green</source>
         <comment>Color 21</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco sobre verde</translation>
     </message>
     <message>
         <source>Green 50%/Yellow 100%</source>
@@ -2837,32 +3383,32 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Green 100% for area features</source>
         <comment>Color 24</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% para objetos de área</translation>
     </message>
     <message>
         <source>Green 60%</source>
         <comment>Color 25</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 60%</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 26</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 30%</translation>
     </message>
     <message>
         <source>Green 100% for undergrowth</source>
         <comment>Color 27</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% para vegetação rasteira</translation>
     </message>
     <message>
         <source>White over yellow</source>
         <comment>Color 28</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco sobre amarelo</translation>
     </message>
     <message>
         <source>Black for open land</source>
         <comment>Color 29</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto para terreno aberto</translation>
     </message>
     <message>
         <source>Yellow 100%</source>
@@ -2872,12 +3418,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Yellow 50%</source>
         <comment>Color 31</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível</translation>
     </message>
     <message>
         <source>A line joining points of equal height.
@@ -2890,17 +3436,17 @@ However, contour lines shall be cut out for better legibility, if they touch the
     <message>
         <source>Slope line, contour</source>
         <comment>Name of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Linha de declive, curva de nível</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
     </message>
     <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível mestra</translation>
     </message>
     <message>
         <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface. Where an index contour coincides with an area of much detail, it may be shown with symbol Contour (101).</source>
@@ -2915,12 +3461,12 @@ However, contour lines shall be cut out for better legibility, if they touch the
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Valor da curva de nível</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. The labels shall be orientated so that the top of the label is on the higher side of the contour. They are inserted in the index contours in positions where other detail is not obscured.</source>
@@ -2930,7 +3476,7 @@ However, contour lines shall be cut out for better legibility, if they touch the
     <message>
         <source>Form line</source>
         <comment>Name of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível auxiliar</translation>
     </message>
     <message>
         <source>An intermediate contour line. Form lines are used where more information can be given about the shape of the ground. They are used only where representation is not possible with ordinary contours. Only one form line may be used between neighbouring contours.</source>
@@ -2945,12 +3491,12 @@ However, contour lines shall be cut out for better legibility, if they touch the
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
     </message>
     <message>
         <source>Earth bank</source>
         <comment>Name of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra</translation>
     </message>
     <message>
         <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, roads and railway cuttings or embankments.
@@ -2972,7 +3518,7 @@ The tags should show the full extent of the slope, but may be omitted if two ban
     <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, traço</translation>
     </message>
     <message>
         <source>The tags should show the full extent of the slope, but may be omitted if two banks are close together.</source>
@@ -3007,7 +3553,7 @@ Minimum length: 2.0 mm (footprint 8 m).</source>
     <message>
         <source>Small erosion gully</source>
         <comment>Name of symbol 108</comment>
-        <translation type="unfinished"></translation>
+        <translation>Fosso</translation>
     </message>
     <message>
         <source>A small erosion gully or trench.
@@ -3020,7 +3566,7 @@ Minimum length (isolated): three dots (1.6 mm - footprint 6.4 m).</source>
     <message>
         <source>Small knoll</source>
         <comment>Name of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cota</translation>
     </message>
     <message>
         <source>A small obvious mound or rocky knoll which cannot be drawn to scale with a Contour (101), Index contour (102) or Form line (103). The symbol shall not touch or overlap contours.
@@ -3032,7 +3578,7 @@ Footprint: 3 m in diameter.</source>
     <message>
         <source>Small elongated knoll</source>
         <comment>Name of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cota alongada</translation>
     </message>
     <message>
         <source>A small obvious elongated knoll which cannot be drawn to scale with a Contour (101), Index contour (102) or Form line (103). The maximum length should be 6 m and the maximum width 2 m. Knolls larger than this shall be shown by contours. The symbol shall not be drawn in free form or such that two elongated knoll symbols touch or overlap. The symbol shall not touch or overlap contours.
@@ -3044,7 +3590,7 @@ Footprint: 4.8 m x 2.4 m.</source>
     <message>
         <source>Small depression</source>
         <comment>Name of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequena depressão</translation>
     </message>
     <message>
         <source>A small shallow natural depression or hollow which cannot be represented by the symbol Contour (101) or Form line (103) is represented by a semicircle. The symbol shall not touch or overlap other brown symbols.
@@ -3070,7 +3616,7 @@ Footprint: 4.4 m x 5.0 m.</source>
     <message>
         <source>Broken ground</source>
         <comment>Name of symbol 113</comment>
-        <translation type="unfinished"></translation>
+        <translation>Terreno irregular</translation>
     </message>
     <message>
         <source>An area of pits or knolls, which is too complex to be represented in detail.
@@ -3118,7 +3664,7 @@ The minimum number of dots is three.</source>
     <message>
         <source>Prominent landform feature</source>
         <comment>Name of symbol 115</comment>
-        <translation type="unfinished"></translation>
+        <translation>Objeto especial de relevo</translation>
     </message>
     <message>
         <source>A small landform feature which is significant or prominent.
@@ -3131,7 +3677,7 @@ Footprint: 5.4 m x 4.6 m.</source>
     <message>
         <source>Impassable cliff</source>
         <comment>Name of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível</translation>
     </message>
     <message>
         <source>An impassable cliff, quarry or earth bank (see symbol Earth bank 104).
@@ -3144,7 +3690,7 @@ Minimum length: 0.9 mm (footprint 3.6 m).</source>
     <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível. tamanho mínimo</translation>
     </message>
     <message>
         <source>An impassable cliff, quarry or earth bank (see symbol Earth bank 104).
@@ -3157,7 +3703,7 @@ Minimum length: 0.9 mm (footprint 3.6 m).</source>
     <message>
         <source>Impassable cliff, top line</source>
         <comment>Name of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, linha de topo</translation>
     </message>
     <message>
         <source>An impassable cliff, quarry or earth bank (see symbol Earth bank 104).
@@ -3170,7 +3716,7 @@ Minimum length: 0.9 mm (footprint 3.6 m).</source>
     <message>
         <source>Impassable cliff, tag line</source>
         <comment>Name of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, traço</translation>
     </message>
     <message>
         <source>Tags are drawn downwards, showing a cliff&apos;s full extent from the top line to the foot. The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line.</source>
@@ -3289,7 +3835,7 @@ Minimum length: 0.9 mm (footprint 3.6 m).</source>
     <message>
         <source>Rocky pit or cave (without a distinct entrance)</source>
         <comment>Name of symbol 203</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco rochoso ou caverna (sem uma entrada distinta)</translation>
     </message>
     <message>
         <source>A rocky pit, hole, cave (without a distinct entrance) or mineshaft which may constitute a danger to the competitor.
@@ -3328,7 +3874,7 @@ Footprint: 4.4 m x 5.0 m.</source>
     <message>
         <source>Boulder</source>
         <comment>Name of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra</translation>
     </message>
     <message>
         <source>A small distinct boulder.
@@ -3340,7 +3886,7 @@ Footprint: 2.4 m in diameter.</source>
     <message>
         <source>Large boulder</source>
         <comment>Name of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra grande</translation>
     </message>
     <message>
         <source>A particularly large and distinct boulder.
@@ -3364,7 +3910,7 @@ Minimum area: 0.75 mm2 (footprint 12 m²)</source>
     <message>
         <source>Boulder cluster</source>
         <comment>Name of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation>Monte de pedras</translation>
     </message>
     <message>
         <source>A distinct group of boulders so closely clustered together that they cannot be marked individually.
@@ -3376,7 +3922,7 @@ Footprint: 4.8 m x 4.0 m</source>
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Monte de pedra, grande</translation>
     </message>
     <message>
         <source>A distinct group of boulders so closely clustered together that they cannot be marked individually.
@@ -3388,7 +3934,7 @@ Footprint: 4.8 m x 4.0 m</source>
     <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually is represented with randomly placed and orientated solid triangles. The runnability is reduced and is indicated by the density of the triangles.
@@ -3400,7 +3946,7 @@ To be able to show obvious height differences within a boulder field, it is perm
     <message>
         <source>Boulder field, single triangle</source>
         <comment>Name of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras, triângulo individual</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually is represented with randomly placed and orientated solid triangles. The runnability is reduced and is indicated by the density of the triangles.
@@ -3412,7 +3958,7 @@ To be able to show obvious height differences within a boulder field, it is perm
     <message>
         <source>Boulder field, single triangle, enlarged</source>
         <comment>Name of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras, triângulo individual, ampliado</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually is represented with randomly placed and orientated solid triangles. The runnability is reduced and is indicated by the density of the triangles.
@@ -3424,7 +3970,7 @@ To be able to show obvious height differences within a boulder field, it is perm
     <message>
         <source>Dense boulder field</source>
         <comment>Name of symbol 208.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras densa</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually is represented with randomly placed and orientated solid triangles. The runnability is reduced and is indicated by the density of the triangles.
@@ -3498,7 +4044,7 @@ Minimum area: 1 mm² (footprint 16 m²).</source>
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 214</comment>
-        <translation type="unfinished"></translation>
+        <translation>Afloramento rochoso</translation>
     </message>
     <message>
         <source>An area of runnable rock without earth or vegetation.
@@ -3511,7 +4057,7 @@ Minimum area: 1 mm² (footprint 16 m²).</source>
     <message>
         <source>Uncrossable body of water (full colour)</source>
         <comment>Name of symbol 301</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível (cor plena)</translation>
     </message>
     <message>
         <source>An area of deep water such as a lake, pond, river or fountain. The dark blue colour and the bordering black line indicate that the feature shall not be crossed.
@@ -3537,7 +4083,7 @@ Minimum area (inside): 0.5 mm² (footprint 8 m²)</source>
     <message>
         <source>Uncrossable body of water (dominant)</source>
         <comment>Name of symbol 301.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível (cor dominante)</translation>
     </message>
     <message>
         <source>An area of deep water such as a lake, pond, river or fountain. The dark blue colour and the bordering black line indicate that the feature shall not be crossed.
@@ -3563,7 +4109,7 @@ Minimum area (inside): 0.5 mm² (footprint 8 m²)</source>
     <message>
         <source>Uncrossable body of water, bank line</source>
         <comment>Name of symbol 301.6</comment>
-        <translation type="unfinished"></translation>
+        <translation>Lago intransponível, linha da margem</translation>
     </message>
     <message>
         <source>The bordering black line indicates that the feature shall not be crossed.</source>
@@ -3609,7 +4155,7 @@ Minimum area (inside): 0.5 mm² (footprint 8 m²)</source>
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco com água</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale.
@@ -5069,6 +5615,136 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
 </context>
 <context>
     <name>ISSOM</name>
+    <message>
+        <source>Black 20%</source>
+        <comment>Color 8</comment>
+        <translation>Preto 20%</translation>
+    </message>
+    <message>
+        <source>OpenOrienteering Orange</source>
+        <comment>Color 22</comment>
+        <translation>Laranja OpenOrienteering</translation>
+    </message>
+    <message>
+        <source>Green 60%</source>
+        <comment>Color 29</comment>
+        <translation>Verde 60%</translation>
+    </message>
+    <message>
+        <source>Green 30%</source>
+        <comment>Color 30</comment>
+        <translation>Verde 30%</translation>
+    </message>
+    <message>
+        <source>Yellow</source>
+        <comment>Color 32</comment>
+        <translation>Amarelo</translation>
+    </message>
+    <message>
+        <source>Yellow 50%</source>
+        <comment>Color 33</comment>
+        <translation>Amarelo 50%</translation>
+    </message>
+    <message>
+        <source>Contour</source>
+        <comment>Name of symbol 101</comment>
+        <translation>Curva de nível</translation>
+    </message>
+    <message>
+        <source>Index contour</source>
+        <comment>Name of symbol 102</comment>
+        <translation>Curva de nível mestra</translation>
+    </message>
+    <message>
+        <source>Form line</source>
+        <comment>Name of symbol 103</comment>
+        <translation>Curva de nível auxiliar</translation>
+    </message>
+    <message>
+        <source>Contour value</source>
+        <comment>Name of symbol 105</comment>
+        <translation>Valor da curva de nível</translation>
+    </message>
+    <message>
+        <source>Earth bank</source>
+        <comment>Name of symbol 106.0</comment>
+        <translation>Escarpa de terra</translation>
+    </message>
+    <message>
+        <source>Earth bank, tag line</source>
+        <comment>Name of symbol 106.2</comment>
+        <translation>Escarpa de terra, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of wide earth banks.</source>
+        <comment>Description of symbol 106.2</comment>
+        <translation>Utilize este símbolo para representar a extensão total de escarpados de terra largos.</translation>
+    </message>
+    <message>
+        <source>Small erosion gully</source>
+        <comment>Name of symbol 110</comment>
+        <translation>Fosso</translation>
+    </message>
+    <message>
+        <source>Small knoll</source>
+        <comment>Name of symbol 112</comment>
+        <translation>Cota</translation>
+    </message>
+    <message>
+        <source>Small depression</source>
+        <comment>Name of symbol 115</comment>
+        <translation>Pequena depressão</translation>
+    </message>
+    <message>
+        <source>Pit</source>
+        <comment>Name of symbol 116</comment>
+        <translation>Buraco</translation>
+    </message>
+    <message>
+        <source>Broken ground</source>
+        <comment>Name of symbol 117.2</comment>
+        <translation>Terreno irregular</translation>
+    </message>
+    <message>
+        <source>Prominent landform feature</source>
+        <comment>Name of symbol 118</comment>
+        <translation>Objeto especial de relevo</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, tag line</source>
+        <comment>Name of symbol 201.2</comment>
+        <translation>Falésia intransponível, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of a wide cliff.</source>
+        <comment>Description of symbol 201.2</comment>
+        <translation>Utilize este símbolo para representar a extensão total de uma falésia larga.</translation>
+    </message>
+    <message>
+        <source>Boulder</source>
+        <comment>Name of symbol 206</comment>
+        <translation>Pedra</translation>
+    </message>
+    <message>
+        <source>Large boulder</source>
+        <comment>Name of symbol 207</comment>
+        <translation>Pedra grande</translation>
+    </message>
+    <message>
+        <source>Boulder field</source>
+        <comment>Name of symbol 208</comment>
+        <translation>Área de pedras</translation>
+    </message>
+    <message>
+        <source>Bare rock</source>
+        <comment>Name of symbol 212</comment>
+        <translation>Afloramento rochoso</translation>
+    </message>
+    <message>
+        <source>Waterhole</source>
+        <comment>Name of symbol 303</comment>
+        <translation>Buraco com água</translation>
+    </message>
 </context>
 <context>
     <name>ISMTBOM</name>
@@ -5110,7 +5786,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 7</comment>
-        <translation type="unfinished"></translation>
+        <translation>Laranja OpenOrienteering</translation>
     </message>
     <message>
         <source>Opaque Blue</source>
@@ -5125,7 +5801,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Blue 50%</source>
         <comment>Color 10</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 50%</translation>
     </message>
     <message>
         <source>Black 30%</source>
@@ -5165,12 +5841,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Green 60%</source>
         <comment>Color 18</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 60%</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 19</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 30%</translation>
     </message>
     <message>
         <source>Green below light greens</source>
@@ -5180,12 +5856,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Yellow</source>
         <comment>Color 21</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 22</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 50%</translation>
     </message>
     <message>
         <source>White over Yellow 70%</source>
@@ -5200,7 +5876,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 metres. The smallest bend in a contour is 0.25 mm from centre to centre of the lines.</source>
@@ -5210,7 +5886,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível mestra</translation>
     </message>
     <message>
         <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface. Where an index contour coincides with an area of much detail, it may be shown with a normal contour line.</source>
@@ -5230,7 +5906,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation>Valor da curva de nível</translation>
     </message>
     <message>
         <source>Contour values may be included to aid assessment of large height differences. They are inserted in the index contours in positions where other detail is not obscured. The figures should be orientated so that the top of the figure is on the higher side of the contour.</source>
@@ -5240,7 +5916,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Earth bank</source>
         <comment>Name of symbol 106</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra</translation>
     </message>
     <message>
         <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
@@ -5250,7 +5926,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 106.0.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, tamanho mínimo</translation>
     </message>
     <message>
         <source>A steep earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments. The tags should show the full extent of the slope, but may be omitted if two banks are close together. Impassable banks should be drawn with symbol 201 (impassable cliff). The line width of very high earth banks may be 0.25 mm.</source>
@@ -5280,17 +5956,17 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 106.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 106.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar a extensão total de escarpados de terra largos.</translation>
     </message>
     <message>
         <source>Earth wall</source>
         <comment>Name of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation>Muro de terra</translation>
     </message>
     <message>
         <source>Distinct earth wall. Minimum height is 1 m.</source>
@@ -5300,7 +5976,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Erosion gully</source>
         <comment>Name of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ravina</translation>
     </message>
     <message>
         <source>An erosion gully or trench which is too small to be shown by symbol 106 is shown by a single line. The line width reflects the size of the gully. Minimum depth 1 m. The end of the line is pointed.</source>
@@ -5310,7 +5986,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Impassable cliff</source>
         <comment>Name of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível</translation>
     </message>
     <message>
         <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
@@ -5320,7 +5996,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.0.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível. tamanho mínimo</translation>
     </message>
     <message>
         <source>An impassable cliff, quarry or earth bank (see 106) is shown with a 0.35 mm line and downward tags showing its full extent from the top line to the foot. For vertical rock faces the tags may be omitted if space is short, e.g. narrow passages between cliffs (the passage should be drawn with a width of at least 0.3 mm). The tags may extend over an area symbol representing detail immediately below the rock face. When a rock face drops straight into water making it impossible to pass under the cliff along the water&apos;s edge, the bank line is omitted or the tags should clearly extend over the bank line.</source>
@@ -5340,12 +6016,12 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Impassable cliff, tag line</source>
         <comment>Name of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of a wide cliff.</source>
         <comment>Description of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar a extensão total de uma falésia larga.</translation>
     </message>
     <message>
         <source>Rock pillars/cliffs</source>
@@ -5360,7 +6036,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Boulder</source>
         <comment>Name of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra</translation>
     </message>
     <message>
         <source>A small distinct boulder (minimum height 1 m). Every boulder marked on the map should be immediately identifiable on the ground. To be able to show the distinction between boulders with significant difference in size it is permitted to enlarge this symbol by 20% (diameter 0.5 mm).</source>
@@ -5410,7 +6086,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Bare rock</source>
         <comment>Name of symbol 212</comment>
-        <translation type="unfinished"></translation>
+        <translation>Afloramento rochoso</translation>
     </message>
     <message>
         <source>A runnable area of rock without earth or vegetation is shown as bare rock. An area of rock covered with grass, moss or other low vegetation is shown as open land (401/402).</source>
@@ -5437,7 +6113,7 @@ Small areas of water should be shown with full colour. Use symbol 302 (&quot;Pon
     <message>
         <source>A black bank line indicates that the feature cannot be crossed.</source>
         <comment>Description of symbol 301.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>A linha preta da margem enfatiza que a característica é intransponível.</translation>
     </message>
     <message>
         <source>Lake, with bank line</source>
@@ -5459,7 +6135,7 @@ This is symbol &quot;302 Pond&quot; in ISOM, but is a variation of &quot;301 Lak
     <message>
         <source>Crossable watercourse</source>
         <comment>Name of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curso de água transponível</translation>
     </message>
     <message>
         <source>A crossable watercourse, minimum 2 m wide. The width of watercourses over 5 m wide should be shown to scale.</source>
@@ -6191,7 +6867,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Form line</source>
         <comment>Name of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível auxiliar</translation>
     </message>
     <message>
         <source>An intermediate contour line. Form lines are used where more information can be given about the shape of the ground. They are used only where representation is not possible with ordinary contours. Only one form line may be used between neighbouring contours.</source>
@@ -6211,7 +6887,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Small erosion gully</source>
         <comment>Name of symbol 110</comment>
-        <translation type="unfinished"></translation>
+        <translation>Fosso</translation>
     </message>
     <message>
         <source>A small erosion gully or trench. Minimum depth 0.5 m.</source>
@@ -6221,7 +6897,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Small knoll</source>
         <comment>Name of symbol 112</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cota</translation>
     </message>
     <message>
         <source>A small obvious mound or rocky knoll which cannot be drawn to scale with a contour (diameter of mound less than ca. 5 m). The height of the knoll should be a minimum of 1 m from the surrounding ground. The symbol may not touch a contour line.</source>
@@ -6241,7 +6917,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Small depression</source>
         <comment>Name of symbol 115</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequena depressão</translation>
     </message>
     <message>
         <source>Small shallow natural depressions and hollows (minimum diameter 2 m) which cannot be shown to scale by contours are represented by a semicircle. Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol, which is orientated to north. Symbol 116 is used for man-made pits.</source>
@@ -6251,7 +6927,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Pit</source>
         <comment>Name of symbol 116</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco</translation>
     </message>
     <message>
         <source>Pits and holes with distinct steep sides which cannot be shown to scale by symbol 106 (minimum diameter 2 m). Minimum depth from the surrounding ground should be 1 m. Location is the centre of gravity of the symbol which is orientated to north.</source>
@@ -6371,7 +7047,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Large boulder</source>
         <comment>Name of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra grande</translation>
     </message>
     <message>
         <source>A particularly large and distinct boulder. For gigantic boulders symbol 202 should be used.</source>
@@ -6381,7 +7057,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras</translation>
     </message>
     <message>
         <source>An area which is covered with so many blocks of stone that they cannot be marked individually is shown with randomly orientated solid triangles with sides of ratio 8:6:5. A minimum of two triangles should be used. The going is indicated by the density of the triangles. To be able to show the distinction between boulder fields with a significant difference in boulder size it is permitted to enlarge the triangles by 20%.</source>
@@ -6401,7 +7077,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Boulder cluster</source>
         <comment>Name of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation>Monte de pedras</translation>
     </message>
     <message>
         <source>A small distinct group of boulders so closely clustered together that they cannot be marked individually. The symbol is an equilateral triangle orientated to the north. To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
@@ -6411,7 +7087,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 209.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Monte de pedra, grande</translation>
     </message>
     <message>
         <source>To be able to show the distinction between boulder clusters with significant difference in size it is permitted to enlarge this symbol by 25% (1.0 mm).</source>
@@ -6421,7 +7097,7 @@ The purple line will extend a bit into the finish symbol. This is a shortcoming 
     <message>
         <source>Waterhole</source>
         <comment>Name of symbol 303</comment>
-        <translation type="unfinished"></translation>
+        <translation>Buraco com água</translation>
     </message>
     <message>
         <source>A water-filled pit or an area of water which is too small to be shown to scale. Location is the centre of gravity of the symbol, which is orientated to north.</source>
@@ -6852,18 +7528,183 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
 </context>
 <context>
     <name>ISSkiOM</name>
+    <message>
+        <source>OpenOrienteering Orange</source>
+        <comment>Color 7</comment>
+        <translation>Laranja OpenOrienteering</translation>
+    </message>
+    <message>
+        <source>Blue 50%</source>
+        <comment>Color 10</comment>
+        <translation>Azul 50%</translation>
+    </message>
+    <message>
+        <source>Green 60%</source>
+        <comment>Color 17</comment>
+        <translation>Verde 60%</translation>
+    </message>
+    <message>
+        <source>Green 30%</source>
+        <comment>Color 18</comment>
+        <translation>Verde 30%</translation>
+    </message>
+    <message>
+        <source>Yellow</source>
+        <comment>Color 20</comment>
+        <translation>Amarelo</translation>
+    </message>
+    <message>
+        <source>Yellow 50%</source>
+        <comment>Color 21</comment>
+        <translation>Amarelo 50%</translation>
+    </message>
+    <message>
+        <source>Contour</source>
+        <comment>Name of symbol 101</comment>
+        <translation>Curva de nível</translation>
+    </message>
+    <message>
+        <source>Index contour</source>
+        <comment>Name of symbol 102</comment>
+        <translation>Curva de nível mestra</translation>
+    </message>
+    <message>
+        <source>Form line</source>
+        <comment>Name of symbol 103</comment>
+        <translation>Curva de nível auxiliar</translation>
+    </message>
+    <message>
+        <source>Contour value</source>
+        <comment>Name of symbol 105</comment>
+        <translation>Valor da curva de nível</translation>
+    </message>
+    <message>
+        <source>Earth bank</source>
+        <comment>Name of symbol 106</comment>
+        <translation>Escarpa de terra</translation>
+    </message>
+    <message>
+        <source>Earth bank, minimum size</source>
+        <comment>Name of symbol 106.0.1</comment>
+        <translation>Escarpa de terra, tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Earth bank, tag line</source>
+        <comment>Name of symbol 106.2</comment>
+        <translation>Escarpa de terra, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of wide earth banks.</source>
+        <comment>Description of symbol 106.2</comment>
+        <translation>Utilize este símbolo para representar a extensão total de escarpados de terra largos.</translation>
+    </message>
+    <message>
+        <source>Earth wall</source>
+        <comment>Name of symbol 107</comment>
+        <translation>Muro de terra</translation>
+    </message>
+    <message>
+        <source>Erosion gully</source>
+        <comment>Name of symbol 109</comment>
+        <translation>Ravina</translation>
+    </message>
+    <message>
+        <source>Impassable cliff</source>
+        <comment>Name of symbol 201</comment>
+        <translation>Falésia intransponível</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, minimum size</source>
+        <comment>Name of symbol 201.0.1</comment>
+        <translation>Falésia intransponível. tamanho mínimo</translation>
+    </message>
+    <message>
+        <source>Impassable cliff, tag line</source>
+        <comment>Name of symbol 201.2</comment>
+        <translation>Falésia intransponível, traço</translation>
+    </message>
+    <message>
+        <source>Use this symbol to display the full extent of a wide cliff.</source>
+        <comment>Description of symbol 201.2</comment>
+        <translation>Utilize este símbolo para representar a extensão total de uma falésia larga.</translation>
+    </message>
+    <message>
+        <source>Boulder</source>
+        <comment>Name of symbol 206</comment>
+        <translation>Pedra</translation>
+    </message>
+    <message>
+        <source>Large boulder</source>
+        <comment>Name of symbol 207</comment>
+        <translation>Pedra grande</translation>
+    </message>
+    <message>
+        <source>Boulder field</source>
+        <comment>Name of symbol 208</comment>
+        <translation>Área de pedras</translation>
+    </message>
+    <message>
+        <source>Boulder cluster</source>
+        <comment>Name of symbol 209</comment>
+        <translation>Monte de pedras</translation>
+    </message>
+    <message>
+        <source>Boulder cluster, large</source>
+        <comment>Name of symbol 209.1</comment>
+        <translation>Monte de pedra, grande</translation>
+    </message>
+    <message>
+        <source>A black bank line indicates that the feature cannot be crossed.</source>
+        <comment>Description of symbol 301.1</comment>
+        <translation>A linha preta da margem enfatiza que a característica é intransponível.</translation>
+    </message>
+    <message>
+        <source>Crossable watercourse</source>
+        <comment>Name of symbol 305</comment>
+        <translation>Curso de água transponível</translation>
+    </message>
+    <message>
+        <source>Small erosion gully</source>
+        <comment>Name of symbol 110</comment>
+        <translation>Fosso</translation>
+    </message>
+    <message>
+        <source>Small knoll</source>
+        <comment>Name of symbol 112</comment>
+        <translation>Cota</translation>
+    </message>
+    <message>
+        <source>Small depression</source>
+        <comment>Name of symbol 115</comment>
+        <translation>Pequena depressão</translation>
+    </message>
+    <message>
+        <source>Pit</source>
+        <comment>Name of symbol 116</comment>
+        <translation>Buraco</translation>
+    </message>
+    <message>
+        <source>Bare rock</source>
+        <comment>Name of symbol 212</comment>
+        <translation>Afloramento rochoso</translation>
+    </message>
+    <message>
+        <source>Waterhole</source>
+        <comment>Name of symbol 303</comment>
+        <translation>Buraco com água</translation>
+    </message>
 </context>
 <context>
     <name>ISSkiOM 2019</name>
     <message>
         <source>Purple for course overprint</source>
         <comment>Color 0</comment>
-        <translation type="unfinished"></translation>
+        <translation>Magenta para sobreimpressão do percurso</translation>
     </message>
     <message>
         <source>White for course overprint</source>
         <comment>Color 1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco para sobreimpressão do percurso</translation>
     </message>
     <message>
         <source>Green for SkiO</source>
@@ -6913,27 +7754,27 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Black 20%</source>
         <comment>Color 11</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 20%</translation>
     </message>
     <message>
         <source>Upper brown 50%</source>
         <comment>Color 12</comment>
-        <translation type="unfinished"></translation>
+        <translation>Castanho 50% superior</translation>
     </message>
     <message>
         <source>Black below upper brown 50%</source>
         <comment>Color 13</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de castanho 50%</translation>
     </message>
     <message>
         <source>Lower brown 50%</source>
         <comment>Color 14</comment>
-        <translation type="unfinished"></translation>
+        <translation>Castanho 50% inferior</translation>
     </message>
     <message>
         <source>Black below lower brown 50%</source>
         <comment>Color 15</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto abaixo de castanho 50%</translation>
     </message>
     <message>
         <source>Blue 100% for area features</source>
@@ -6943,102 +7784,102 @@ Note: if the stream is wider than 0.25mm, adjust this symbol so it extends 0.5mm
     <message>
         <source>Blue 70%</source>
         <comment>Color 17</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 70%</translation>
     </message>
     <message>
         <source>Blue 50%</source>
         <comment>Color 18</comment>
-        <translation type="unfinished"></translation>
+        <translation>Azul 50%</translation>
     </message>
     <message>
         <source>OpenOrienteering Orange</source>
         <comment>Color 19</comment>
-        <translation type="unfinished"></translation>
+        <translation>Laranja OpenOrienteering</translation>
     </message>
     <message>
         <source>Yellow 100% for narrow ride</source>
         <comment>Color 20</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 100% para aceiro</translation>
     </message>
     <message>
         <source>Green 60% for narrow ride</source>
         <comment>Color 21</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 60% para aceiro</translation>
     </message>
     <message>
         <source>Green 30% for narrow ride</source>
         <comment>Color 22</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 30% para aceiro</translation>
     </message>
     <message>
         <source>White over green</source>
         <comment>Color 23</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco sobre verde</translation>
     </message>
     <message>
         <source>Yellow 100%/Green 50%</source>
         <comment>Color 24</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 100% / Verde 50%</translation>
     </message>
     <message>
         <source>Black 25% (Grey)</source>
         <comment>Color 25</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto 25% (Cinzento)</translation>
     </message>
     <message>
         <source>Green 100%/Black 50%</source>
         <comment>Color 26</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% / Preto 50%</translation>
     </message>
     <message>
         <source>Green 100% for area features</source>
         <comment>Color 27</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% para objetos de área</translation>
     </message>
     <message>
         <source>Green 60%</source>
         <comment>Color 28</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 60%</translation>
     </message>
     <message>
         <source>Green 30%</source>
         <comment>Color 29</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 30%</translation>
     </message>
     <message>
         <source>Green 100% for undergrowth</source>
         <comment>Color 30</comment>
-        <translation type="unfinished"></translation>
+        <translation>Verde 100% para vegetação rasteira</translation>
     </message>
     <message>
         <source>White over yellow</source>
         <comment>Color 31</comment>
-        <translation type="unfinished"></translation>
+        <translation>Branco sobre amarelo</translation>
     </message>
     <message>
         <source>Black for open land</source>
         <comment>Color 32</comment>
-        <translation type="unfinished"></translation>
+        <translation>Preto para terreno aberto</translation>
     </message>
     <message>
         <source>Yellow</source>
         <comment>Color 33</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo</translation>
     </message>
     <message>
         <source>Yellow 100% for area features</source>
         <comment>Color 34</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 100% para objetos de área</translation>
     </message>
     <message>
         <source>Yellow 50%</source>
         <comment>Color 35</comment>
-        <translation type="unfinished"></translation>
+        <translation>Amarelo 50%</translation>
     </message>
     <message>
         <source>Contour</source>
         <comment>Name of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível</translation>
     </message>
     <message>
         <source>A line joining points of equal height. The standard vertical interval between contours is 5 m. A contour interval of 2.5 m may be used for flat terrains.
@@ -7052,67 +7893,81 @@ The minimum length of a contour knoll is 0.9 mm (footprint 13.5 m) and the minim
 A depression must accommodate a slope line, so the minimum length is 1.1 mm (footprint 16.5 m) and the minimum width is 0.7 mm (footprint 10.5 m) outside measure. Smaller, prominent depressions can be represented using symbol Small depression (111) or they can be exaggerated to satisfy the minimum dimension.
 Contours should be adapted (not broken) in order not to touch symbol Small knoll (109) or Small elongated knoll (110).</source>
         <comment>Description of symbol 101</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma linha que une pontos com a mesma cota. O intervalo vertical padrão entre curvas de nível é de 5 m. Em terrenos planos, pode ser utilizado um intervalo de 2,5 m.
+Podem ser desenhados traços de declive no lado inferior de uma curva de nível para indicar a direção da inclinação. Quando utilizados, devem ser colocados em reentrâncias.
+Uma curva de nível fechada representa uma elevação ou uma depressão. Uma depressão tem de conter, pelo menos, um traço de declive. A altura ou profundidade mínima deve ser de 1 m.
+As relações entre curvas de nível adjacentes são importantes. As curvas de nível adjacentes revelam a forma e a estrutura do terreno. Devem evitar-se pequenos detalhes nas curvas de nível, uma vez que tendem a ocultar as características principais do terreno.
+Elementos proeminentes, tais como depressões, reentrâncias, esporões, escarpas e muros de terra, poderão ter de ser exagerados.
+A precisão da cota absoluta tem pouca importância; contudo, a diferença de cota relativa entre elementos vizinhos deve ser representada no mapa com a maior precisão possível. É admissível alterar ligeiramente a cota de uma curva de nível, caso isso melhore a representação de um elemento. Este desvio não deve exceder 25% do intervalo entre curvas de nível, devendo ter-se em conta os elementos vizinhos.
+A curvatura mais pequena numa curva de nível é de 0,25 mm, medida de centro a centro da linha (correspondendo a 4 m no terreno). A abertura de uma reentrância ou de um esporão deve ser superior a 0,5 mm, medida de centro a centro da linha (dimensão real 8 m).
+O comprimento mínimo de uma elevação representada por curvas de nível é de 0,9 mm (dimensão real 13,5 m) e a largura mínima é de 0,6 mm (dimensão real 9 m), medidas pelo exterior. Elevações proeminentes de menor dimensão podem ser representadas utilizando o símbolo &quot;Cota&quot; (109) ou &quot;Cota alongada&quot; (110), ou podem ser exageradas no mapa de modo a cumprir as dimensões mínimas.
+Uma depressão tem de comportar um traço de declive; por conseguinte, o comprimento mínimo é de 1,1 mm (dimensão real 16,5 m) e a largura mínima é de 0,7 mm (dimensão real 10,5 m), medidas pelo exterior. Depressões mais pequenas e bem definidas podem ser representadas utilizando o símbolo Depressão pequena (111), ou podem ser exageradas de modo a cumprir a dimensão mínima.
+As curvas de nível devem ser adaptadas (sem interrupções) para não tocarem no símbolo Cota (109) ou Cota alongada (110).</translation>
     </message>
     <message>
         <source>Slope line, contour</source>
         <comment>Name of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Linha de declive, curva de nível</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.
 A depression has to have at least one slope line.</source>
         <comment>Description of symbol 101.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser desenhados traços de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizados, devem ser colocados em reentrâncias.
+Uma depressão tem de apresentar, pelo menos, um traço de declive.</translation>
     </message>
     <message>
         <source>Index contour</source>
         <comment>Name of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível mestra</translation>
     </message>
     <message>
         <source>Every fifth contour shall be drawn with a thicker line. This is an aid to the quick assessment of height difference and the overall shape of the terrain surface.
 An index contour may be represented as an ordinary contour line in an area with much detail. Small contour knolls and depressions are normally not represented using index contours.
 The index contour level must be carefully selected in flat terrain. The ideal level for the index contour is the central contour in the most prominent slopes.</source>
         <comment>Description of symbol 102</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cada quinta curva de nível deve ser desenhada com uma linha mais espessa. Isto constitui um auxílio para a avaliação rápida da diferença de altura e da forma geral da superfície do terreno.
+Numa zona com muito detalhe, uma curva de nível mestra pode ser representada como uma curva de nível comum. Pequenas elevações e depressões, representadas por curvas de nível, não são, habitualmente, assinaladas através de curvas de nível mestras.
+Em terrenos planos, o nível da curva de nível mestra deve ser selecionado com cuidado. O nível ideal para a curva de nível mestra é a curva de nível central nas vertentes mais acentuadas.</translation>
     </message>
     <message>
         <source>Contour value</source>
         <comment>Name of symbol 102.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Valor da curva de nível</translation>
     </message>
     <message>
         <source>An index contour may have a height value assigned. A height value should only be inserted in an index contour in places where other detail is not obscured. It shall be orientated so that the top of the label is on the higher side of the contour. The index value (label) shall be 1.5 mm high and represented in a sans-serif font.</source>
         <comment>Description of symbol 102.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>A uma curva de nível mestra pode ser atribuído um valor de cota. Este valor deve ser inserido na curva de nível mestra apenas em locais onde não oculte outros elementos. Deve ser orientado de modo a que o topo da indicação fique voltado para o lado mais elevado da curva de nível. O valor (indicação) deve ter uma altura de 1,5 mm e ser representado num tipo de letra sem serifas.</translation>
     </message>
     <message>
         <source>Form line</source>
         <comment>Name of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curva de nível auxiliar</translation>
     </message>
     <message>
         <source>Form lines are used where more information must be given about the shape of the ground. Form lines are added only where representation would be incomplete with ordinary contours. They shall not be used as intermediate contours. Only one form line should be used between neighbouring contours. It is very important that a form line fits logically into the contour system, so the start and end of a form line should be parallel to the neighbouring contours. The gaps between the form line dashes must be placed on reasonably straight sections of the form line. Form lines can be used to differentiate flat knolls and depressions from more distinct ones (minimum height / depth should be 1 m). Excessive use of form lines must be avoided as this disturbs the three-dimensional picture of the ground shape and will complicate map reading.
 Minimum length (non-closed): two dashes.
 Minimum length of a form line, knoll or depression: 1.1 mm (footprint 16.5 m)</source>
         <comment>Description of symbol 103</comment>
-        <translation type="unfinished"></translation>
+        <translation>As curvas auxiliares são utilizadas quando é necessário fornecer mais informações sobre a forma do terreno. Estas curvas são acrescentadas apenas nos locais onde a representação seria incompleta com as curvas de nível normais. Não devem ser utilizadas como curvas de nível intermédias. Deve utilizar-se apenas uma curva auxiliar entre curvas de nível adjacentes. É muito importante que a curva auxiliar se integre logicamente no sistema de curvas de nível; por isso, o início e o fim da curva auxiliar devem ser paralelos às curvas de nível vizinhas. Os intervalos entre os traços da curva auxiliar devem situar-se em secções razoavelmente retilíneas da mesma. As curvas auxiliares podem ser usadas para distinguir elevações e depressões pouco acentuadas de outras mais pronunciadas (a altura ou profundidade mínima deve ser de 1 m). Deve evitar-se o uso excessivo de curvas auxiliares, uma vez que tal perturba a perceção tridimensional da forma do terreno e complica a leitura do mapa.
+Comprimento mínimo (aberta): dois traços.
+Comprimento mínimo de uma curva auxiliar, elevação ou depressão: 1,1 mm (correspondente a 16,5 m no terreno)</translation>
     </message>
     <message>
         <source>Slope line, formline</source>
         <comment>Name of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Linha de declive, curva de nível auxiliar</translation>
     </message>
     <message>
         <source>Slope lines may be drawn on the lower side of a contour line to clarify the direction of slope. When used, they should be placed in re-entrants.</source>
         <comment>Description of symbol 103.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Podem ser desenhadas linhas de declive no lado inferior de uma curva de nível, para clarificar a direção do declive. Quando utilizadas, devem ser colocadas em reentrâncias.</translation>
     </message>
     <message>
         <source>Earth bank</source>
         <comment>Name of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -7120,12 +7975,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma escarpa de terra é uma alteração abrupta no nível do terreno, claramente distinguível do meio envolvente; por exemplo, escavações de gravilha ou areia, cortes ou aterros de estradas e linhas férreas.
+Altura mínima: 1 m. Um escarpado pode afetar a corrida. Os traços representam a extensão total do muro de terra.
+No caso de escarpados longos, é permitido utilizar traços com comprimento inferior ao mínimo nas extremidades. Se dois escarpados estiverem muito próximos, os traços podem ser omitidos. Escarpados intransponíveis devem ser representados utilizando o símbolo de escarpa intransponível (201).
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, minimum size</source>
         <comment>Name of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, tamanho mínimo</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -7133,12 +7991,15 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma escarpa de terra é uma alteração abrupta no nível do terreno, claramente distinguível do meio envolvente; por exemplo, escavações de gravilha ou areia, cortes ou aterros de estradas e linhas férreas.
+Altura mínima: 1 m. Um escarpado pode afetar a corrida. Os traços representam a extensão total do muro de terra.
+No caso de escarpados longos, é permitido utilizar traços com comprimento inferior ao mínimo nas extremidades. Se dois escarpados estiverem muito próximos, os traços podem ser omitidos. Escarpados intransponíveis devem ser representados utilizando o símbolo de escarpa intransponível (201).
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, top line</source>
         <comment>Name of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, linha de crista</translation>
     </message>
     <message>
         <source>An earth bank is an abrupt change in ground level which can be clearly distinguished from its surroundings, e.g. gravel or sand pits, road and railway cuttings or embankments.
@@ -7146,55 +8007,61 @@ Minimum height: 1 m. An earth bank may impact runnability. The tags represent th
 For long earth banks it is allowed to use tags shorter than the minimum length at the ends. If two earth banks are close together, tags may be omitted. Impassable earth banks shall be represented using symbol impassable cliff (201).
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 104.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma escarpa de terra é uma alteração abrupta no nível do terreno, claramente distinguível do meio envolvente; por exemplo, escavações de gravilha ou areia, cortes ou aterros de estradas e linhas férreas.
+Altura mínima: 1 m. Um escarpado pode afetar a corrida. Os traços representam a extensão total do muro de terra.
+No caso de escarpados longos, é permitido utilizar traços com comprimento inferior ao mínimo nas extremidades. Se dois escarpados estiverem muito próximos, os traços podem ser omitidos. Escarpados intransponíveis devem ser representados utilizando o símbolo de escarpa intransponível (201).
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Earth bank, tag line</source>
         <comment>Name of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of wide earth banks.</source>
         <comment>Description of symbol 104.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar a extensão total de escarpados de terra largos.</translation>
     </message>
     <message>
         <source>Earth bank, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 104.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escarpa de terra, tamanho mínimo (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 104.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Earth wall</source>
         <comment>Name of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation>Muro de terra</translation>
     </message>
     <message>
         <source>Distinct earth wall. Minimum height: 1 m.
 Minimum length: 1.4 mm (footprint 21 m).</source>
         <comment>Description of symbol 105</comment>
-        <translation type="unfinished"></translation>
+        <translation>Muro de terra bem definido. Altura mínima: 1 m.
+Comprimento mínimo: 1,4 m (dimensão real 21m).</translation>
     </message>
     <message>
         <source>Erosion gully</source>
         <comment>Name of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ravina</translation>
     </message>
     <message>
         <source>An erosion gully which is too small to be shown using symbol Earth bank (104) is shown by a single line. Minimum depth: 1 m.
 Minimum length: 1.15 mm (footprint 17 m).
 Contour lines should not be broken around this symbol.</source>
         <comment>Description of symbol 107</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma erosão (ravina) que é muito estreita para ser mostrada usando Barranco de terra (104) é desenhada por uma única linha. Profundidade mínima: 1m.
+Comprimento mínimo: 1,15 mm (dimensão real 17,25 m).
+As curvas de nível podem ser interrompidas ao redor desse símbolo para melhor legibilidade.</translation>
     </message>
     <message>
         <source>Small knoll</source>
         <comment>Name of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cota</translation>
     </message>
     <message>
         <source>An obvious mound or knoll which cannot be drawn to scale with a contour.
@@ -7202,12 +8069,15 @@ Minimum height: 1 m.
 The symbol shall not touch or overlap contours.
 Footprint: 7.5 m x 7.5 m.</source>
         <comment>Description of symbol 109</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um pequeno monte ou elevação bem visível que não pode ser representado à escala através de uma curva de nível.
+Altura mínima: 1 m.
+O símbolo não deve tocar nem sobrepor-se às curvas de nível.
+Dimensão real : 7,5 m x 7,5 m.</translation>
     </message>
     <message>
         <source>Small depression</source>
         <comment>Name of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequena depressão</translation>
     </message>
     <message>
         <source>A small depression or hollow without steep sides that is too small to be shown by contours.
@@ -7216,12 +8086,16 @@ Small depressions with steep sides are represented with symbol Pit (112).
 The symbol shall not touch or overlap other brown symbols. Location is the centre of gravity of the symbol, and the symbol is orientated to north.
 Footprint: 12 m x 6 m.</source>
         <comment>Description of symbol 111</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma depressão pequena ou buraco sem lados íngremes que é muito pequeno para ser mostrado por curva de nível.
+Profundidade mínima: 1m. Largura mínima: 2m.
+Pequenas depressões com lados íngremes deverão ser representadas com Buraco (112).
+O símbolo não deve tocar ou sobrepor outros símbolos marrons. A localização é o centro de gravidade do símbolo e o mesmo deve ser orientado para o norte.
+Dimensão real: 12m x 6m.</translation>
     </message>
     <message>
         <source>Impassable cliff</source>
         <comment>Name of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -7230,12 +8104,16 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia, pedreira ou barranco de terra que é tão alto e íngreme que é impossível transpor ou é perigoso.
+Para paredes rochosas verticais, os traços podem ser omitidos se o espaço for pequeno. As extremidades da linha superior podem ser arredondadas ou quadradas. Podem ser usados traços mais curtos nas extremidades. 
+A distância entre duas falésias intransponíveis ou entre falésia intransponível e outros símbolos intransponíveis deve ser maior que 0,25 mm no mapa.
+Quando uma falésia intransponível cai diretamente sobre a água, tornando impossível passar sob a falésia ao longo da borda da água, a linha de borda é omitida ou os traços devem claramente estender sobre a linha da borda. A falésia intransponível deve interagir com as curvas de nível.
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size</source>
         <comment>Name of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível. tamanho mínimo</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -7244,22 +8122,26 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia, pedreira ou barranco de terra que é tão alto e íngreme que é impossível transpor ou é perigoso.
+Para paredes rochosas verticais, os traços podem ser omitidos se o espaço for pequeno. As extremidades da linha superior podem ser arredondadas ou quadradas. Podem ser usados traços mais curtos nas extremidades. 
+A distância entre duas falésias intransponíveis ou entre falésia intransponível e outros símbolos intransponíveis deve ser maior que 0,25 mm no mapa.
+Quando uma falésia intransponível cai diretamente sobre a água, tornando impossível passar sob a falésia ao longo da borda da água, a linha de borda é omitida ou os traços devem claramente estender sobre a linha da borda. A falésia intransponível deve interagir com as curvas de nível.
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Impassable cliff, plan shape representation (from ISOM2000)</source>
         <comment>Name of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, representação em escala (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 201.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Impassable cliff, top line</source>
         <comment>Name of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, linha de topo</translation>
     </message>
     <message>
         <source>A cliff, quarry or earth bank that is so high and steep that it is impossible to pass/climb or is dangerous.
@@ -7268,32 +8150,36 @@ The gap between two impassable cliffs or between impassable cliffs and other imp
 When an impassable cliff drops straight into water, making it impossible to pass under the cliff along the water’s edge, the bank line is omitted or the tags shall clearly extend over the bank line. An impassable cliff should interplay with the contour lines.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 201.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia, pedreira ou barranco de terra que é tão alto e íngreme que é impossível transpor ou é perigoso.
+Para paredes rochosas verticais, os traços podem ser omitidos se o espaço for pequeno. As extremidades da linha superior podem ser arredondadas ou quadradas. Podem ser usados traços mais curtos nas extremidades. 
+A distância entre duas falésias intransponíveis ou entre falésia intransponível e outros símbolos intransponíveis deve ser maior que 0,25 mm no mapa.
+Quando uma falésia intransponível cai diretamente sobre a água, tornando impossível passar sob a falésia ao longo da borda da água, a linha de borda é omitida ou os traços devem claramente estender sobre a linha da borda. A falésia intransponível deve interagir com as curvas de nível.
+Comprimento mínimo: 0,6mm (dimensão real 9m).</translation>
     </message>
     <message>
         <source>Impassable cliff, tag line</source>
         <comment>Name of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, traço</translation>
     </message>
     <message>
         <source>Use this symbol to display the full extent of a wide cliff.</source>
         <comment>Description of symbol 201.4</comment>
-        <translation type="unfinished"></translation>
+        <translation>Utilize este símbolo para representar a extensão total de uma falésia larga.</translation>
     </message>
     <message>
         <source>Impassable cliff, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 201.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia intransponível, tamanho mínimo (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 201.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Cliff</source>
         <comment>Name of symbol 202</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7302,12 +8188,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia ou pedreira transponível. Se a direção da descida da falésia não for evidente a partir das curvas de nível, ou para melhorar a legibilidade, podem ser desenhados pequenos traços na direção da descida.
+No caso de falésias não verticais, os traços devem ser desenhados de forma a indicar a sua extensão horizontal total. As extremidades da linha de crista devem ser arredondadas caso não existam traços. A passagem entre duas falésias deve ter, pelo menos, 0,2 mm. Uma falésia deve articular-se com as curvas de nível.
+A transposição de uma falésia reduz, habitualmente, a velocidade de progressão.
+Altura mínima: 1 m.
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Cliff, minimum size</source>
         <comment>Name of symbol 202.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia, tamanho mínimo</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7316,12 +8206,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia ou pedreira transponível. Se a direção da descida da falésia não for evidente a partir das curvas de nível, ou para melhorar a legibilidade, podem ser desenhados pequenos traços na direção da descida.
+No caso de falésias não verticais, os traços devem ser desenhados de forma a indicar a sua extensão horizontal total. As extremidades da linha de crista devem ser arredondadas caso não existam traços. A passagem entre duas falésias deve ter, pelo menos, 0,2 mm. Uma falésia deve articular-se com as curvas de nível.
+A transposição de uma falésia reduz, habitualmente, a velocidade de progressão.
+Altura mínima: 1 m.
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags</source>
         <comment>Name of symbol 202.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia, com traços</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7330,12 +8224,16 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia ou pedreira transponível. Se a direção da descida da falésia não for evidente a partir das curvas de nível, ou para melhorar a legibilidade, podem ser desenhados pequenos traços na direção da descida.
+No caso de falésias não verticais, os traços devem ser desenhados de forma a indicar a sua extensão horizontal total. As extremidades da linha de crista devem ser arredondadas caso não existam traços. A passagem entre duas falésias deve ter, pelo menos, 0,2 mm. Uma falésia deve articular-se com as curvas de nível.
+A transposição de uma falésia reduz, habitualmente, a velocidade de progressão.
+Altura mínima: 1 m.
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size</source>
         <comment>Name of symbol 202.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia, com traços, tamanho mínimo</translation>
     </message>
     <message>
         <source>A passable cliff or quarry. If the direction of fall of the cliff is not apparent from the contours, or to improve legibility, short tags may be drawn in the direction of the downslope.
@@ -7344,34 +8242,40 @@ Crossing a cliff will normally slow progress.
 Minimum height: 1 m.
 Minimum length: 0.6 mm (footprint 9 m).</source>
         <comment>Description of symbol 202.3</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma falésia ou pedreira transponível. Se a direção da descida da falésia não for evidente a partir das curvas de nível, ou para melhorar a legibilidade, podem ser desenhados pequenos traços na direção da descida.
+No caso de falésias não verticais, os traços devem ser desenhados de forma a indicar a sua extensão horizontal total. As extremidades da linha de crista devem ser arredondadas caso não existam traços. A passagem entre duas falésias deve ter, pelo menos, 0,2 mm. Uma falésia deve articular-se com as curvas de nível.
+A transposição de uma falésia reduz, habitualmente, a velocidade de progressão.
+Altura mínima: 1 m.
+Comprimento mínimo: 0,6 mm (dimensão real 9 m).</translation>
     </message>
     <message>
         <source>Cliff, with tags, minimum size (from ISOM2000)</source>
         <comment>Name of symbol 202.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Falésia, com traços, tamanho mínimo (da ISOM2000)</translation>
     </message>
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 202.9</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Boulder</source>
         <comment>Name of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra</translation>
     </message>
     <message>
         <source>A distinct boulder (should be higher than 1 m), which is immediately identifiable on the ground. Groups of boulders are represented using symbol Boulder cluster (207) or a boulder field symbol (208, 209).
 To be able to show the distinction between neighbouring (closer than 30 m apart) boulders with significant difference in size, it is permitted to enlarge the symbol to 0.5 mm for some of the boulders.
 Footprint: 6 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 204</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra distinta (deve ser maior que 1m), que é perfeitamente identificável no terreno. Grupos de pedras são representados usando Monte de pedras (207) ou um símbolo de área com pedras (208, 209).
+Para poder mostrar a distinção entre pedras vizinhas (a menos de 30 metros) com diferenças significativas de tamanho, é permitido ampliar o símbolo para 0,5mm para algumas das pedras.
+Dimensão real: 6m de diâmetro (7,5m de diâmetro).</translation>
     </message>
     <message>
         <source>Boulder or large boulder, different size</source>
         <comment>Name of symbol 204.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra, tamanho maior</translation>
     </message>
     <message>
         <source>A boulder which is larger than neighboring boulders (204), or a large boulder which is smaller than neighboring large boulders (205).
@@ -7380,24 +8284,30 @@ To be able to show the distinction between neighbouring (closer than 30 metres a
 
 To be able to show the distinction between neighbouring (closer than 30 metres apart) large boulders (205) with significant difference in size, it is permitted to use this symbol (0.5 mm) as an as a reduction of symbol 205 for some of the boulders.</source>
         <comment>Description of symbol 204.5</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra maior do que as pedras vizinhos (204), ou uma pedra grande menor do que as pedras grandes vizinhas (205).
+
+Para permitir distinguir pedras vizinhas (a menos de 30 metros de distância) (204) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma ampliação do símbolo 204 para algumas pedras.
+
+Para permitir distinguir pedras grandes vizinhas (a menos de 30 metros de distância) (205) com uma diferença de tamanho significativa, é permitido utilizar este símbolo (0,5 mm) como uma redução do símbolo 205 para algumas pedras.</translation>
     </message>
     <message>
         <source>Large boulder</source>
         <comment>Name of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra grande</translation>
     </message>
     <message>
         <source>A particularly large and distinct boulder. A large boulder should be more than 2 m high.
 To be able to show the distinction between neighbouring (closer than 30 m apart) large boulders with significant difference in size, it is permitted to reduce the size of the symbol to 0.5 mm for some of the boulders.
 Footprint: 9 m diameter (7.5 m diameter).</source>
         <comment>Description of symbol 205</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra particularmente grande e distinta. Deve ter mais de 2m de altura.
+Para poder mostrar a distinção entre pedras grandes vizinhas (a menos de 30 metros) com diferenças significativas de tamanho, é permitido reduzir o tamanho do símbolo para 0,5 mm para algumas pedras.
+Dimensão real: 9m de diâmetro (7,5m de diâmetro).</translation>
     </message>
     <message>
         <source>Gigantic boulder</source>
         <comment>Name of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pedra gigante</translation>
     </message>
     <message>
         <source>A gigantic boulder, rock pillar or massive cliff shall be represented in plan shape. The objects can vary in shape and width.
@@ -7405,12 +8315,15 @@ The gap between gigantic boulders or between gigantic boulders and other impassa
 Minimum width: 0.25 mm (footprint 3.75 m).
 Minimum area: 0.3 mm² (footprint 67 m²).</source>
         <comment>Description of symbol 206</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma pedra gigante, pilar de rocha ou penhasco maciço deve ser representado conforme sua forma plana, sem traços. 
+O intervalo mínimo entre pedras gigantes ou entre pedras gigantes e outros símbolos de objetos intransponíveis deve ser maior que 0,15 mm no mapa.
+Largura mínima: 0,25mm (dimensão real 3,75m).
+Área mínima: 0,3mm (dimensão real 67m).</translation>
     </message>
     <message>
         <source>Boulder cluster</source>
         <comment>Name of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation>Monte de pedras</translation>
     </message>
     <message>
         <source>A distinct group of boulders so closely clustered together that they cannot be marked individually. The boulders in the cluster should be higher than 1 m.
@@ -7419,22 +8332,26 @@ To be able to show the distinction between neighbouring (maximum 30 m apart) bou
 The symbol is orientated to north.
 Footprint: 12 m x 10 m.</source>
         <comment>Description of symbol 207</comment>
-        <translation type="unfinished"></translation>
+        <translation>Um conjunto de pedras tão próximas umas das outras que não podem ser representadas individualmente. Os montes de pedra que compõem o conjunto devem ter uma altura superior a 1 m.
+Um monte de pedra deve ser facilmente identificável como tal.
+Para permitir distinguir montes de pedra vizinhos (a uma distância máxima de 30 m) que apresentem uma diferença significativa na dimensão dos montes, é permitido ampliar este símbolo para 120% (comprimento do lado de 0,96 mm).
+O símbolo é orientado para o norte.
+Dimensão real: 12 m x 10 m.</translation>
     </message>
     <message>
         <source>Boulder cluster, large</source>
         <comment>Name of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Monte de pedra, grande</translation>
     </message>
     <message>
         <source>To be able to show the distinction between neighbouring (maximum 30 m apart) boulder clusters with significant difference in boulder size, it is permitted to use this symbol instead of regular Boulder cluster (207) for some of the boulder clusters.</source>
         <comment>Description of symbol 207.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Para permitir evidenciar a distinção entre montes de pedra vizinhos (a uma distância máxima de 30 m) que apresentem uma diferença significativa na dimensão dos montes, é permitido utilizar este símbolo, em vez do símbolo normal de monte de pedras (207), em alguns desses montes.</translation>
     </message>
     <message>
         <source>Boulder field</source>
         <comment>Name of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually, is shown with randomly placed and orientated solid triangles. A boulder field will generally not impact runnability. If the runnability of the boulder field is reduced, symbol 209 (dense boulder field) should be used or the symbol should be combined with a stony ground symbol.
@@ -7443,12 +8360,16 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área que é coberta com tantas pedras espalhadas, que não podem ser marcadas individualmente, é mostrada com triângulos sólidos colocados aleatoriamente e orientados com lados de proporção 8:6:5 (ângulos internos: 92.9, 48.5, 38.6). Uma área com pedras geralmente não afeta a capacidade de corrida. Se a velocidade for reduzida, deve-se usar Área de pedras densas (209) ou o símbolo deve ser combinado com um dos símbolos de terreno pedregoso. 
+O mínimo de dois triângulos deve ser usado. Um triângulo pode ser usado se for combinado com outros símbolos de rocha, por exemplo, diretamente abaixo dos símbolos de penhasco (201 e 202), adjacentes aos símbolos de pedras (204 a 206) ou combinados com um dos símbolos de terreno pedregoso (210 a 212).
+A distância máxima centro a centro entre os triângulos vizinhos deve ser de 1,2mm. A distância mínima entre os triângulos vizinhos é de 0,75mm.
+Densidade: 0, 8-1 símbolo/mm2. Para mostrar diferenças de altura óbvias dentro de uma área de pedras, é permitido ampliar alguns dos triângulos para 120%.
+Dimensão real do triângulo individual: 12m x 6m.</translation>
     </message>
     <message>
         <source>Boulder field, single triangle</source>
         <comment>Name of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras, triângulo individual</translation>
     </message>
     <message>
         <source>An area which is covered with so many scattered blocks of stone that they cannot be marked individually, is shown with randomly placed and orientated solid triangles. A boulder field will generally not impact runnability. If the runnability of the boulder field is reduced, symbol 209 (dense boulder field) should be used or the symbol should be combined with a stony ground symbol.
@@ -7457,22 +8378,26 @@ The maximum centre to centre distance between neighbouring triangles is 1.2 mm. 
 Density: 0.8-1 symbol / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 208.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área que é coberta com tantas pedras espalhadas, que não podem ser marcadas individualmente, é mostrada com triângulos sólidos colocados aleatoriamente e orientados com lados de proporção 8:6:5 (ângulos internos: 92.9, 48.5, 38.6). Uma área com pedras geralmente não afeta a capacidade de corrida. Se a velocidade for reduzida, deve-se usar Área de pedras densas (209) ou o símbolo deve ser combinado com um dos símbolos de terreno pedregoso. 
+O mínimo de dois triângulos deve ser usado. Um triângulo pode ser usado se for combinado com outros símbolos de rocha, por exemplo, diretamente abaixo dos símbolos de penhasco (201 e 202), adjacentes aos símbolos de pedras (204 a 206) ou combinados com um dos símbolos de terreno pedregoso (210 a 212).
+A distância máxima centro a centro entre os triângulos vizinhos deve ser de 1,2mm. A distância mínima entre os triângulos vizinhos é de 0,75mm.
+Densidade: 0, 8-1 símbolo/mm2. Para mostrar diferenças de altura óbvias dentro de uma área de pedras, é permitido ampliar alguns dos triângulos para 120%.
+Dimensão real do triângulo individual: 12m x 6m.</translation>
     </message>
     <message>
         <source>Boulder field, single triangle, enlarged</source>
         <comment>Name of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras, triângulo individual, ampliado</translation>
     </message>
     <message>
         <source>To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.</source>
         <comment>Description of symbol 208.2</comment>
-        <translation type="unfinished"></translation>
+        <translation>Para permitir evidenciar diferenças de altura notórias numa área de pedras, é permitido ampliar alguns dos triângulos para 120%.</translation>
     </message>
     <message>
         <source>Dense boulder field</source>
         <comment>Name of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation>Área de pedras densa</translation>
     </message>
     <message>
         <source>An area which is covered with so many blocks of stone that they cannot be marked individually and the runnability is affected, is shown with randomly placed and orientated solid triangles. A minimum of two triangles must be used.
@@ -7480,7 +8405,10 @@ The maximum centre to centre distance between neighbouring triangles is 0.6 mm.
 Density: 2-3 symbols / mm². To be able to show obvious height differences within a boulder field, it is permitted to enlarge some of the triangles to 120%.
 Footprint of individual triangle: 12 m x 6 m.</source>
         <comment>Description of symbol 209</comment>
-        <translation type="unfinished"></translation>
+        <translation>Uma área que é coberta com tantas pedras que não podem ser marcadas individualmente e a capacidade de corrida é afetada, é mostrada com triângulos sólidos colocados aleatoriamente e orientados com lados de razão 8:6:5 (ângulos internos: 92.9, 48.5, 38.6 ). Mínimo de dois triângulos.
+A distância máxima centro a centro entre os triângulos vizinhos deve ser 0,6mm.
+Densidade: 2-3 símbolos/mm2. Para mostrar diferenças de altura óbvias dentro de uma área de pedras, é permitido ampliar alguns dos triângulos para 120%.
+Dimensão real do triângulo individual: 12m x 6m.</translation>
     </message>
     <message>
         <source>Body of water that shall not be crossed, with bank line</source>
@@ -7545,23 +8473,24 @@ Footprint of individual triangle: 12 m x 6 m.</source>
     <message>
         <source>Crossable watercourse</source>
         <comment>Name of symbol 304</comment>
-        <translation type="unfinished"></translation>
+        <translation>Curso de água transponível</translation>
     </message>
     <message>
         <source>Should be at least 2 m wide.
 Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 304</comment>
-        <translation type="unfinished"></translation>
+        <translation>Deve ter pelo menos 2 m de largura.
+Comprimento mínimo (isolado): 1mm (dimensão real 15m).</translation>
     </message>
     <message>
         <source>Small crossable watercourse</source>
         <comment>Name of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation>Pequeno curso de água transponível</translation>
     </message>
     <message>
         <source>Minimum length (isolated): 1 mm (footprint 15 m).</source>
         <comment>Description of symbol 305</comment>
-        <translation type="unfinished"></translation>
+        <translation>Comprimento mínimo (isolado): 1mm (dimensão real 15m).</translation>
     </message>
     <message>
         <source>Marsh (in ski orienteering map)</source>
@@ -7815,7 +8744,7 @@ A road with two carriageways can be represented using two wide road symbols side
     <message>
         <source>Provided for migration from ISOM2000. Use of this symbol variant is discouraged for new maps.</source>
         <comment>Description of symbol 502.1</comment>
-        <translation type="unfinished"></translation>
+        <translation>Disponibilizado para a migração a partir do ISOM2000. A utilização desta variante de símbolo é desaconselhada em novos mapas.</translation>
     </message>
     <message>
         <source>Road with two carriageways</source>
