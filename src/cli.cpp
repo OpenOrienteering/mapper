@@ -150,7 +150,13 @@ bool exportViaPdf(const QString& output_path, Map& map, const QRectF& print_area
 }
 
 
-bool exportViaImage(const QString& output_path, Map& map, const QRectF& print_area, int dpi = 300, const char* image_format = nullptr)
+bool exportViaImage(
+    const QString& output_path,
+    Map& map,
+    const QRectF& print_area,
+    int dpi,
+    bool transparent_background,
+    const char* image_format)
 {
 	if (print_area.isEmpty())
 	{
@@ -175,7 +181,7 @@ bool exportViaImage(const QString& output_path, Map& map, const QRectF& print_ar
 		fprintf(stderr, "Error: Not enough memory for an image of size %dx%d.\n", w, h);
 		return false;
 	}
-	image.fill(Qt::white);
+	image.fill(transparent_background ? Qt::transparent : Qt::white);
 	image.setDotsPerMeterX(qRound(pixel_per_mm * 1000));
 	image.setDotsPerMeterY(qRound(pixel_per_mm * 1000));
 
@@ -225,6 +231,11 @@ int doExport(MapperCommandLineParser& parser, const QStringList& args)
 		QLatin1String("300"));
 	parser.addOption(dpi_option);
 	
+	QCommandLineOption transparent_option(
+	    QLatin1String("transparent-background"),
+	    QLatin1String("Use transparent background instead of white."));
+	parser.addOption(transparent_option);
+	
 	parser.mandatory_options = { &input_option, &output_option };
 	if (!parser.parseOrReport(args))
 		return parser.cli_error;
@@ -232,6 +243,7 @@ int doExport(MapperCommandLineParser& parser, const QStringList& args)
 	auto const input_path = parser.value(input_option);
 	auto const output_path = parser.value(output_option);
 	auto const format_id = parser.value(format_option);
+	auto const transparent_background = parser.isSet(transparent_option);
 
 	int const dpi = parser.value(dpi_option).toInt();
 	if (dpi <= 1)
@@ -279,7 +291,7 @@ int doExport(MapperCommandLineParser& parser, const QStringList& args)
 			format_key_latin = format_key.toLatin1();
 			img_fmt = format_key_latin.constData();
 		}
-		if (exportViaImage(output_path, map, print_area, dpi, img_fmt))
+		if (exportViaImage(output_path, map, print_area, dpi, transparent_background, img_fmt))
 			return NoError;
 		fputs("Error: Image export failed.\n", stderr);
 		return OtherError;
