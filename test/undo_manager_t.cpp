@@ -1,5 +1,5 @@
 /*
- *    Copyright 2014 Kai Pastor
+ *    Copyright 2014, 2027 Kai Pastor
  *    Copyright 2026 Matthias Kühlewein
  *
  *    This file is part of OpenOrienteering.
@@ -24,9 +24,14 @@
 #include <initializer_list>
 #include <memory>
 
+#include <QtGlobal>
 #include <QtTest>
+#include <QApplication>
 #include <QBuffer>
+#include <QEvent>
+#include <QDialog>
 #include <QIODevice>
+#include <QTimer>
 
 #include "core/map.h"
 #include "core/objects/object.h"
@@ -44,6 +49,24 @@ using namespace OpenOrienteering;
 
 namespace
 {
+	/**
+	 * Automatically "accept" dialogs as soon as they are shown.
+	 */
+	class DialogAcceptHelper : public QObject
+	{
+	public:
+		bool eventFilter(QObject* object, QEvent* event) override
+		{
+		    if (event->type() == QEvent::Show && object->isWidgetType())
+			{
+				auto* dialog = qobject_cast<QDialog*>(object);
+				if (dialog)
+					QTimer::singleShot(0, dialog, &QDialog::accept);
+			}
+			return QObject::eventFilter(object, event);
+		}
+	};
+	
 	bool saveAndLoadMap(const Map& input, Map& out)
 	{
 		XMLFileFormat format;
@@ -286,8 +309,11 @@ void UndoManagerTest::canRedoChanged(bool can_redo)
 // test
 void UndoManagerTest::testSaveAndLoad()
 {
+	DialogAcceptHelper closeUndoMessageBoxes;
+	qApp->installEventFilter(&closeUndoMessageBoxes);
+	
 	Map map;
-	map.undoManager().max_undo_steps = 3;
+	map.undoManager().setUndoRedoLimit(3);
 	
 	auto point_symbol = new PointSymbol();
 	point_symbol->setRotatable(true);
@@ -354,11 +380,11 @@ void UndoManagerTest::testSaveAndLoad()
 	
 	// Normal save and load cycle with 3 undo steps and 0 redo steps
 	Map reloaded_map;
-	reloaded_map.undoManager().max_undo_steps = 3;
+	reloaded_map.undoManager().setUndoRedoLimit(3);
+	
 	QVERIFY(saveAndLoadMap(map, reloaded_map));
 	QCOMPARE(reloaded_map.getNumObjects(), 4);
 	QVERIFY(existsAllObjects(&reloaded_map, {1.0, 2.0, 3.0, 4.0}));
-	reloaded_map.undoManager().loaded_state_index = 0;	// avoid message box "Undoing this step will go beyond the point..."
 	QVERIFY(reloaded_map.undoManager().canUndo());
 	QVERIFY(!reloaded_map.undoManager().canRedo());
 	QCOMPARE(reloaded_map.undoManager().undoStepCount(), 3);
@@ -374,11 +400,10 @@ void UndoManagerTest::testSaveAndLoad()
 	// where number of undo steps in loaded map is larger than max. undo/redo steps,
 	// thus reducing the number of stored undo steps
 	Map reloaded_map2;
-	reloaded_map2.undoManager().max_undo_steps = 2;
+	reloaded_map2.undoManager().setUndoRedoLimit(2);
 	QVERIFY(saveAndLoadMap(map, reloaded_map2));
 	QCOMPARE(reloaded_map2.getNumObjects(), 4);
 	QVERIFY(existsAllObjects(&reloaded_map2, {1.0, 2.0, 3.0, 4.0}));
-	reloaded_map2.undoManager().loaded_state_index = 0;	// avoid message box "Undoing this step will go beyond the point..."
 	QVERIFY(reloaded_map2.undoManager().canUndo());
 	QVERIFY(!reloaded_map2.undoManager().canRedo());
 	QCOMPARE(reloaded_map2.undoManager().undoStepCount(), 2);
@@ -398,7 +423,7 @@ void UndoManagerTest::testSaveAndLoad()
 	
 	// Normal save and load cycle with 0 undo steps and 3 redo steps
 	Map reloaded_map3;
-	reloaded_map3.undoManager().max_undo_steps = 3;
+	reloaded_map3.undoManager().setUndoRedoLimit(3);
 	QVERIFY(saveAndLoadMap(map, reloaded_map3));
 	QCOMPARE(reloaded_map3.getNumObjects(), 1);
 	QVERIFY(existsAllObjects(&reloaded_map3, {1.0}));
@@ -416,7 +441,7 @@ void UndoManagerTest::testSaveAndLoad()
 	// where number of redo steps in loaded map is larger than max. undo/redo steps,
 	// thus reducing the number of stored redo steps
 	Map reloaded_map4;
-	reloaded_map4.undoManager().max_undo_steps = 2;
+	reloaded_map4.undoManager().setUndoRedoLimit(2);
 	QVERIFY(saveAndLoadMap(map, reloaded_map4));
 	QCOMPARE(reloaded_map4.getNumObjects(), 1);
 	QVERIFY(existsAllObjects(&reloaded_map4, {1.0}));

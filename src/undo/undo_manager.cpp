@@ -1,6 +1,6 @@
 /*
  *    Copyright 2012, 2013 Thomas Schöps
- *    Copyright 2014-2019, 2026 Kai Pastor
+ *    Copyright 2014-2019, 2027 Kai Pastor
  *
  *    This file is part of OpenOrienteering.
  *
@@ -81,6 +81,19 @@ UndoManager::UndoManager(Map* map)
 UndoManager::~UndoManager()
 {
 	clear();
+}
+
+
+
+void UndoManager::setUndoRedoLimit(std::size_t limit)
+{
+	if (!undo_steps.empty())
+	{
+		qDebug("Cannot change limit of non-empty UndoManager.");
+		return;
+	}
+	
+	max_undo_steps = limit;
 }
 
 

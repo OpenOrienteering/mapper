@@ -1,6 +1,6 @@
 /*
  *    Copyright 2012, 2013 Thomas Schöps
- *    Copyright 2014, 2017-2019, 2026 Kai Pastor
+ *    Copyright 2014, 2017-2019, 2027 Kai Pastor
  *
  *    This file is part of OpenOrienteering.
  *
@@ -36,8 +36,6 @@ class QWidget;
 class QXmlStreamReader;
 class QXmlStreamWriter;
 
-class UndoManagerTest;
-
 namespace OpenOrienteering {
 
 class Map;
@@ -51,7 +49,6 @@ class UndoStep;
  */
 class UndoManager : public QObject
 {
-friend class ::UndoManagerTest;
 Q_OBJECT
 public:
 	/**
@@ -63,6 +60,20 @@ public:
 	 * Destroys the undo manager, deleting all managed steps.
 	 */
 	~UndoManager() override;
+	
+	
+	/**
+	 * Set the maximum number of steps (undo+redo).
+	 * 
+	 * This number can only be changed when the object does not hold any steps.
+	 * Otherwise there is no effect.
+	 */
+	void setUndoRedoLimit(std::size_t limit);
+	
+	/**
+	 * Returns the maximum number of steps which can be held by this object,
+	 */
+	std::size_t undoRedoLimit() const { return max_undo_steps; };
 	
 	
 	/** 
