@@ -9,10 +9,10 @@ on:
         description: 'Upload packages to release'
         type: boolean
         default: false
-      target_pattern:
-        description: 'Build jobs matching this pattern'
+      target_list:
+        description: 'Build only targets from this list (JSON)'
         type: string
-        default: "^"
+        default: ""
       restore_export:
         description: 'Restore vcpkg export from cache'
         type: boolean
@@ -22,10 +22,10 @@ on:
       cmake_args:
         type: string
         default: ""
-      target_pattern:
-        description: 'Build jobs matching this pattern'
+      target_list:
+        description: 'Build only targets from this list (JSON)'
         type: string
-        default: "^"
+        default: ""
     outputs:
       arm64-android:
         description: 'arm64-android package key'
@@ -51,7 +51,7 @@ permissions: {}
 
 jobs:
   arm64-android:
-    if: ${{ contains('^arm64-android$', inputs.target_pattern) }}
+    if: ${{ contains(fromJSON(inputs.target_list || vars.ci_target_list || '["arm64-android"]'), 'arm64-android') }}
     runs-on: ubuntu-24.04
     outputs:
       package: ${{ steps.build.outputs.package }}
@@ -81,7 +81,7 @@ jobs:
           ${{ inputs.cmake_args }}
 
   arm64-macos:
-    if: ${{ contains('^arm64-macos$', inputs.target_pattern) }}
+    if: ${{ contains(fromJSON(inputs.target_list || vars.ci_target_list || '["arm64-macos"]'), 'arm64-macos') }}
     runs-on: macos-15
     outputs:
       package: ${{ steps.build.outputs.package }}
@@ -102,7 +102,7 @@ jobs:
           ${{ inputs.cmake_args }}
 
   x64-android:
-    if: ${{ contains('^x64-android$', inputs.target_pattern) }}
+    if: ${{ contains(fromJSON(inputs.target_list || vars.ci_target_list || '["x64-android"]'), 'x64-android') }}
     runs-on: ubuntu-24.04
     outputs:
       package: ${{ steps.build.outputs.package }}
@@ -132,7 +132,7 @@ jobs:
           ${{ inputs.cmake_args }}
 
   x64-linux-debug:
-    if: ${{ contains('^x64-linux-debug$', inputs.target_pattern) }}
+    if: ${{ contains(fromJSON(inputs.target_list || vars.ci_target_list || '["x64-linux-debug"]'), 'x64-linux-debug') }}
     runs-on: ubuntu-24.04
     outputs:
       package: ${{ steps.build.outputs.package }}
@@ -153,7 +153,7 @@ jobs:
           ${{ inputs.cmake_args }}
 
   x64-macos:
-    if: ${{ contains('^x64-macos$', inputs.target_pattern) }}
+    if: ${{ contains(fromJSON(inputs.target_list || vars.ci_target_list || '["x64-macos"]'), 'x64-macos') }}
     runs-on: macos-15-intel
     outputs:
       package: ${{ steps.build.outputs.package }}
@@ -174,7 +174,7 @@ jobs:
           ${{ inputs.cmake_args }}
 
   x64-windows:
-    if: ${{ contains('^x64-windows$', inputs.target_pattern) }}
+    if: ${{ contains(fromJSON(inputs.target_list || vars.ci_target_list || '["x64-windows"]'), 'x64-windows') }}
     runs-on: windows-2025-vs2026
     outputs:
       package: ${{ steps.build.outputs.package }}
