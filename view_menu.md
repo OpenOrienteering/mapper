@@ -8,11 +8,11 @@ keywords: Menus
 parent: Menus
 grand_parent: Reference
 nav_order: 0.3
-last_modified_date: 11 June 2025
+last_modified_date: 19 December 2026
 ---
 
 #### ![ ](../mapper-images/move.png) Pan
-**(F6)**
+**F6**
 
 Activates the [pan tool](toolbars.md#pan_map) which can be used to move the map. Note that key F6 starts panning immediately.
 
@@ -95,7 +95,7 @@ This toggle switches the display to full screen mode and back.
 
 ---
 
-#### ![ ](../mapper-images/window-new.png) Tag editor
+#### ![ ](../mapper-images/tag-editor.png) Tag editor
 **Ctrl+Shift+6**
 
 This toggle shows or hides the [tag editor](object_tags.md#the-tag-editor).
