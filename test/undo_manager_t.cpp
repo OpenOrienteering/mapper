@@ -36,8 +36,6 @@
 #include "core/map.h"
 #include "core/objects/object.h"
 #include "core/symbols/point_symbol.h"
-#include "core/symbols/symbol.h"
-#include "fileformats/file_format.h"
 #include "fileformats/file_import_export.h"
 #include "fileformats/xml_file_format.h"
 #include "undo/object_undo.h"
