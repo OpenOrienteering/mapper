@@ -637,8 +637,9 @@ Template::LookupResult Template::tryToFindTemplateFile(const QString& map_path)
 	// 4. Search subdirectories of the map directory for the filename
 	if (!filename.isEmpty() && !map_path.isEmpty())
 	{
+		auto remaining_attempts = 1000;
 		QDirIterator it(dir(map_path).absolutePath(), QDir::Dirs | QDir::NoDotAndDotDot, QDirIterator::Subdirectories);
-		while (it.hasNext())
+		while (it.hasNext() && remaining_attempts--)
 		{
 			auto const sub_path_info = QFileInfo(QDir(it.next()).absoluteFilePath(filename));
 			if (sub_path_info.isFile())
