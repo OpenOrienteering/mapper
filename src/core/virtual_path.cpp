@@ -637,6 +637,10 @@ void VirtualPath::copy(
 	auto first_flags = out_coords.back().flags() & MapCoord::MaskCopiedFlagsAtStart;
 	if (first.param == 0.0f)
 		first_flags |= flags[first.index].flags() & MapCoord::MaskCopiedFlagsAtStart;
+	// Gap flags belong to the segment, so they are kept even when the copy
+	// starts in the middle of the segment.
+	if (first.index < last_index)
+		first_flags |= flags[first.index].flags() & MapCoord::MaskGapFlags;
 	out_coords.back().setFlags(first_flags);
 	
 	if (first.index == last.index)

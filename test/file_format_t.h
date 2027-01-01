@@ -151,6 +151,12 @@ private slots:
 	 */
 	void shpExportTest_data();
 	void shpExportTest();
+	
+	/**
+	 * Test export of virtual gaps to OCD, and importing them again.
+	 */
+	void ocdPathGapExportTest();
+
 };
 
 #endif // OPENORIENTEERING_FILE_FORMAT_T_H

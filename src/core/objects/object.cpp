@@ -852,6 +852,19 @@ void PathPart::reverse()
 	if (set_last_hole_point)
 		coords[last_index].setHolePoint(true);
 	
+	// Gap flags belong to the segment starting at a point. After mirroring
+	// the points, each segment's flags are found at the segment's end.
+	// They need to be moved to the start, with left and right exchanged.
+	for (auto c = first_index; c < last_index; )
+	{
+		auto next = c + (coords[c].isCurveStart() ? 3 : 1);
+		if (next > last_index)
+			next = last_index;
+		coords[c].setGapFlags(MapCoord::reversedGapFlags(coords[next].gapFlags()));
+		c = next;
+	}
+	coords[last_index].setGapFlags({});
+	
 	path->setOutputDirty();
 }
 
@@ -1003,10 +1016,17 @@ void PathObject::normalize()
 			
 			coords[i + 1].setCurveStart(false);
 			coords[i + 1].setDashPoint(false);
+			coords[i + 1].setGapFlags({});
 			coords[i + 2].setCurveStart(false);
 			coords[i + 2].setDashPoint(false);
+			coords[i + 2].setGapFlags({});
 			i += 2;
 		}
+		
+		// Gap flags apply to the segment starting at a point.
+		// There is no such segment at the end of a path part.
+		if (coords[i].isHolePoint() || i + 1 == coords.size())
+			coords[i].setGapFlags({});
 		
 		if (i > 0 && coords[i].isHolePoint())
 		{
@@ -1266,13 +1286,16 @@ MapCoordVector::size_type PathObject::subdivide(MapCoordVector::size_type index,
 		addCoordinate(index + 2, MapCoord(o3));
 		MapCoord middle_coord = MapCoord(o2);
 		middle_coord.setCurveStart(true);
+		middle_coord.setGapFlags(coords[index].gapFlags());
 		addCoordinate(index + 2, middle_coord);
 		addCoordinate(index + 2, MapCoord(o1));
 		Q_ASSERT(isOutputDirty());
 		return index + 3;
 	}
 	
-	addCoordinate(index + 1, MapCoord(MapCoordF(coords[index]) + (MapCoordF(coords[index+1]) - MapCoordF(coords[index])) * param));
+	auto middle_coord = MapCoord(MapCoordF(coords[index]) + (MapCoordF(coords[index+1]) - MapCoordF(coords[index])) * param);
+	middle_coord.setGapFlags(coords[index].gapFlags());
+	addCoordinate(index + 1, middle_coord);
 	Q_ASSERT(isOutputDirty());
 	return index + 1;
 }
@@ -1559,6 +1582,7 @@ void PathObject::changePathBounds(
 	
 	out_coords.back().setHolePoint(true);
 	out_coords.back().setClosePoint(false);
+	out_coords.back().setGapFlags({});
 	
 	const auto copy_size  = std::min(static_cast<decltype(part_size)>(out_coords.size()), part_size);
 	const auto part_start = begin(coords) + part.first_index;
@@ -2281,6 +2305,13 @@ bool PathObject::simplify(PathObject** undo_duplicate, double threshold)
 				while (index < part->last_index)
 				{
 					auto extract_end = part->nextCoordIndex(index);
+					if (costs[index] == undetermined_cost
+					    && coords[index].gapFlags() != coords[extract_start].gapFlags())
+					{
+						// A user-defined gap starts, ends or changes here.
+						// This node must be kept.
+						costs[index] = threshold * 2;
+					}
 					if (costs[index] == undetermined_cost)
 					{
 						temp.assignCoordinates(*this, extract_start, extract_end);
@@ -2300,7 +2331,13 @@ bool PathObject::simplify(PathObject** undo_duplicate, double threshold)
 				
 				if (costs[part->first_index] == undetermined_cost && extract_start < part->last_index)
 				{
-					if (part->isClosed())
+					if (part->isClosed()
+					    && coords[part->first_index].gapFlags() != coords[extract_start].gapFlags())
+					{
+						// A user-defined gap starts, ends or changes here.
+						costs[part->first_index] = threshold * 2;
+					}
+					else if (part->isClosed())
 					{
 						auto extract_end = part->nextCoordIndex(part->first_index);
 						temp.assignCoordinates(*this, extract_start, extract_end);
@@ -2958,6 +2995,7 @@ void PathObject::deleteCoordinate(MapCoordVector::size_type pos, bool adjust_oth
 			coords.erase(coords_begin + part->last_index - 1, coords_begin + part->last_index+1);
 			partSizeChanged(part, -2);
 			coords[part->last_index].setHolePoint(true);
+			coords[part->last_index].setGapFlags({});
 			return;
 		}
 	}
@@ -2991,6 +3029,7 @@ void PathObject::deleteCoordinate(MapCoordVector::size_type pos, bool adjust_oth
 			partSizeChanged(part, start - end);
 			coords[part->last_index].setHolePoint(true);
 			coords[part->last_index].setCurveStart(false);
+			coords[part->last_index].setGapFlags({});
 			return;
 		}
 	}
@@ -3161,6 +3200,7 @@ void PathObject::setClosingPoint(MapCoordVector::size_type index, const MapCoord
 	auto& out_coord = coords[index];
 	out_coord = coord;
 	out_coord.setCurveStart(false);
+	out_coord.setGapFlags({});
 	out_coord.setHolePoint(true);
 	out_coord.setClosePoint(true);
 }

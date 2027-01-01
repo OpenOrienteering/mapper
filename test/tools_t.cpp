@@ -39,8 +39,11 @@
 #include "core/map.h"
 #include "core/map_color.h"
 #include "core/map_coord.h"
+#include "core/map_part.h"
 #include "core/objects/object.h"
 #include "core/objects/object_query.h"
+#include "core/symbols/area_symbol.h"
+#include "core/symbols/combined_symbol.h"
 #include "core/symbols/line_symbol.h"
 #include "core/symbols/point_symbol.h"
 #include "global.h"
@@ -49,8 +52,10 @@
 #include "gui/map/map_find_feature.h"
 #include "gui/map/map_widget.h"
 #include "templates/paint_on_template_feature.h"
+#include "tools/edit_line_tool.h"
 #include "tools/edit_point_tool.h"
 #include "tools/edit_tool.h"
+#include "undo/undo_manager.h"
 
 using namespace OpenOrienteering;
 
@@ -244,6 +249,174 @@ void ToolsTest::editTool()
 	QPointF difference = map_widget->mapToViewport(object->getCoordinate(0)) - drag_end_pos;
 	QCOMPARE(qMax(qAbs(difference.x()), 0.1), 0.1);
 	QCOMPARE(qMax(qAbs(difference.y()), 0.1), 0.1);
+	
+	// Cleanup
+	editor.editor->setTool(nullptr);
+}
+
+
+
+void ToolsTest::pathGaps_data()
+{
+	QTest::addColumn<bool>("use_line_tool");
+	QTest::newRow("EditPointTool") << false;
+	QTest::newRow("EditLineTool")  << true;
+}
+
+void ToolsTest::pathGaps()
+{
+	QFETCH(bool, use_line_tool);
+	
+	// Initialization
+	TestMap map;
+	TestMapEditor editor(map.map);
+	if (use_line_tool)
+		editor.editor->setTool(new EditLineTool(editor.editor, nullptr));
+	else
+		editor.editor->setTool(new EditPointTool(editor.editor, nullptr));
+	
+	const MapWidget* map_widget = editor.map_widget;
+	// Undo and redo replace the object in the map.
+	auto const current_object = [&map]() -> const PathObject* {
+		return map.map->getCurrentPart()->getObject(0)->asPath();
+	};
+	auto const gap_flags_at = [current_object](MapCoordVector::size_type index) {
+		return int(current_object()->getCoordinate(index).gapFlags());
+	};
+	auto const viewport_pos = [map_widget](double x, double y) {
+		return map_widget->mapToViewport(MapCoord(x, y)).toPoint();
+	};
+	// Moves the cursor to the position, then clicks.
+	auto const click = [&editor](const QPoint& pos, Qt::KeyboardModifiers modifiers = {}) {
+		QTest::mouseMove(editor.map_widget, pos);
+		QMouseEvent event(QEvent::MouseMove, pos, editor.map_widget->mapToGlobal(pos), Qt::NoButton, Qt::NoButton, modifiers);
+		QApplication::sendEvent(editor.map_widget, &event);
+		QTest::mouseClick(editor.map_widget, Qt::LeftButton, modifiers, pos);
+	};
+	auto const full_gap = int(MapCoord::MaskGapFlags);
+	
+	// The path has a straight segment from (10,10) to (20,10),
+	// followed by a curve which passes through (25,17.5).
+	auto const on_straight = viewport_pos(15, 10);
+	auto const on_curve    = viewport_pos(25, 17.5);
+	QCOMPARE(current_object()->getCoordinateCount(), MapCoordVector::size_type(5));
+	QVERIFY(current_object()->getCoordinate(1).isCurveStart());
+	
+	// Click to select the object
+	click(on_straight);
+	QCOMPARE(map.map->getFirstSelectedObject(), map.line_object);
+	QCOMPARE(gap_flags_at(0), 0);
+	
+	// With the space key pressed, a click on a segment hides it.
+	QTest::keyPress(editor.map_widget, Qt::Key_Space);
+	click(on_straight);
+	QCOMPARE(current_object()->getCoordinateCount(), MapCoordVector::size_type(5));
+	QCOMPARE(gap_flags_at(0), full_gap);
+	QCOMPARE(gap_flags_at(1), 0);
+	
+	// Undo and redo
+	QVERIFY(map.map->undoManager().undo());
+	QCOMPARE(gap_flags_at(0), 0);
+	QVERIFY(map.map->undoManager().redo());
+	QCOMPARE(gap_flags_at(0), full_gap);
+	
+	// Another click on the segment shows it again.
+	click(on_straight);
+	QCOMPARE(gap_flags_at(0), 0);
+	
+	// A click on a curve changes the start of the curve, not its control points.
+	click(on_curve);
+	QCOMPARE(gap_flags_at(0), 0);
+	QCOMPARE(gap_flags_at(1), full_gap);
+	QCOMPARE(gap_flags_at(2), 0);
+	QCOMPARE(gap_flags_at(3), 0);
+	QCOMPARE(gap_flags_at(4), 0);
+	click(on_curve);
+	QCOMPARE(gap_flags_at(1), 0);
+	
+	// Click with Shift, the cursor being on the left side in direction of the
+	// path: changes only the left border. However, for a symbol which has no
+	// such border, this would have no visible effect, so the line is hidden.
+	auto const left_pos  = on_straight + QPoint(0, -2);
+	auto const right_pos = on_straight + QPoint(0, 2);
+	click(left_pos, Qt::ShiftModifier);
+	QCOMPARE(gap_flags_at(0), full_gap);
+	QVERIFY(map.map->undoManager().undo());
+	QCOMPARE(gap_flags_at(0), 0);
+	
+	map.line_symbol->setHasBorder(true);
+	map.line_symbol->getBorder().color = map.line_symbol->getColor();
+	map.line_symbol->getBorder().width = 100;
+	map.line_symbol->getRightBorder() = map.line_symbol->getBorder();
+	click(left_pos, Qt::ShiftModifier);
+	QCOMPARE(gap_flags_at(0), int(MapCoord::NoLeftBorder));
+	click(right_pos, Qt::ShiftModifier);
+	QCOMPARE(gap_flags_at(0), int(MapCoord::NoLeftBorder | MapCoord::NoRightBorder));
+	click(left_pos, Qt::ShiftModifier);
+	QCOMPARE(gap_flags_at(0), int(MapCoord::NoRightBorder));
+	QCOMPARE(gap_flags_at(1), 0);
+	
+	// A click without Shift on a segment with any gap shows it as a whole.
+	click(on_straight);
+	QCOMPARE(gap_flags_at(0), 0);
+	
+	// The line is never hidden while a border remains visible: A click with
+	// Shift on a hidden segment shows the line and the border on this side.
+	click(on_straight);
+	QCOMPARE(gap_flags_at(0), full_gap);
+	click(left_pos, Qt::ShiftModifier);
+	QCOMPARE(gap_flags_at(0), int(MapCoord::NoRightBorder));
+	click(on_straight);
+	QCOMPARE(gap_flags_at(0), 0);
+	
+	// In a combined symbol, the borders of a dashed line next to another line
+	// (cf. "all dashed" double lines in OCD files) are not hidden separately.
+	{
+		auto* center_line = new LineSymbol();
+		center_line->setLineWidth(0.2);
+		center_line->setColor(map.line_symbol->getColor());
+		auto* combined_symbol = new CombinedSymbol();
+		combined_symbol->setNumParts(2);
+		combined_symbol->setPart(0, map.line_symbol, false);
+		combined_symbol->setPart(1, center_line, true);
+		map.map->addSymbol(combined_symbol, 1);
+		map.map->getCurrentPart()->getObject(0)->setSymbol(combined_symbol, true);
+		click(left_pos, Qt::ShiftModifier);
+		QCOMPARE(gap_flags_at(0), int(MapCoord::NoLeftBorder));
+		click(left_pos, Qt::ShiftModifier);
+		QCOMPARE(gap_flags_at(0), 0);
+		map.line_symbol->setDashed(true);
+		click(left_pos, Qt::ShiftModifier);
+		QCOMPARE(gap_flags_at(0), full_gap);
+		click(left_pos, Qt::ShiftModifier);
+		QCOMPARE(gap_flags_at(0), 0);
+		map.line_symbol->setDashed(false);
+		map.map->getCurrentPart()->getObject(0)->setSymbol(map.line_symbol, true);
+	}
+	
+	// Objects without a line do not get gaps.
+	{
+		auto* area_symbol = new AreaSymbol();
+		area_symbol->setColor(map.line_symbol->getColor());
+		map.map->addSymbol(area_symbol, 1);
+		auto const undo_steps = map.map->undoManager().undoStepCount();
+		map.map->getCurrentPart()->getObject(0)->setSymbol(area_symbol, true);
+		click(on_straight);
+		QCOMPARE(gap_flags_at(0), 0);
+		click(left_pos, Qt::ShiftModifier);
+		QCOMPARE(gap_flags_at(0), 0);
+		QCOMPARE(map.map->undoManager().undoStepCount(), undo_steps);
+		map.map->getCurrentPart()->getObject(0)->setSymbol(map.line_symbol, true);
+	}
+	
+	// Without the space key, a click does not change gaps.
+	click(on_straight);
+	QCOMPARE(gap_flags_at(0), full_gap);
+	QTest::keyRelease(editor.map_widget, Qt::Key_Space);
+	click(on_straight);
+	QCOMPARE(gap_flags_at(0), full_gap);
+	QCOMPARE(current_object()->getCoordinateCount(), MapCoordVector::size_type(5));
+	QCOMPARE(map.map->getFirstSelectedObject(), current_object());
 	
 	// Cleanup
 	editor.editor->setTool(nullptr);

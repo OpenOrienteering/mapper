@@ -128,7 +128,19 @@ void EditLineTool::mouseMove()
 
 void EditLineTool::clickPress()
 {
-	if (hover_state == OverPathEdge &&
+	if (hover_state == OverPathEdge && space_pressed)
+	{
+		Q_ASSERT(hover_object);
+		
+		// Hide or show the segment
+		togglePathGap(hover_object, hover_line, cur_pos_map, active_modifiers & Qt::ShiftModifier);
+		
+		// Make sure that the highlight object is recreated
+		deleteHighlightObject();
+		updateHoverState(cur_pos_map);
+		waiting_for_mouse_release = true;
+	}
+	else if (hover_state == OverPathEdge &&
 		active_modifiers & Qt::ControlModifier)
 	{
 		Q_ASSERT(hover_object);
@@ -356,6 +368,11 @@ bool EditLineTool::keyPress(QKeyEvent* event)
 		updateStatusText();
 		return true;
 		
+	case Qt::Key_Space:
+		space_pressed = true;
+		updateStatusText();
+		return true;
+		
 	case Qt::Key_Control:
 		if (editingInProgress())
 			// This tool uses inverted logic.
@@ -389,6 +406,14 @@ bool EditLineTool::keyRelease(QKeyEvent* event)
 			activateSnapHelperWhileEditing(false);
 		updateStatusText();
 		return false; // not consuming Shift
+		
+	case Qt::Key_Space:
+		if (!event->isAutoRepeat())
+		{
+			space_pressed = false;
+			updateStatusText();
+		}
+		return true;
 		
 	}
 	return false;
@@ -535,10 +560,12 @@ void EditLineTool::updateStatusText()
 			
 			if (map()->selectedObjects().size() <= max_objects_for_handle_display)
 			{
-				if (active_modifiers & Qt::ControlModifier)
+				if (space_pressed && selectionHasLines())
+					text = ::OpenOrienteering::EditTool::tr("<b>%1+Click</b> on segment: Hide or show it; with <b>%2</b>: only the border line on the side of the cursor. ").arg(ModifierKey::space(), ModifierKey::shift());
+				else if (active_modifiers & Qt::ControlModifier)
 					text = tr("<b>%1+Click</b> on segment: Toggle between straight and curved. ").arg(ModifierKey::control());
 				else
-					text += ::OpenOrienteering::MapEditorTool::tr("More: %1").arg(ModifierKey::control());
+					text += ::OpenOrienteering::MapEditorTool::tr("More: %1, %2").arg(ModifierKey::control(), ModifierKey::space());
 			}
 		}
 	}

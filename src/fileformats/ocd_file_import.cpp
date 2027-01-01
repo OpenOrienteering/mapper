@@ -2144,11 +2144,25 @@ void OcdFileImport::setPathHolePoint(OcdImportedPathObject *object, quint32 pos)
 
 void OcdFileImport::setPointFlags(OcdImportedPathObject* object, quint32 pos, bool is_area, const Ocd::OcdPoint32& ocd_point)
 {
-	// We can support CurveStart, HolePoint, DashPoint.
+	// We can support CurveStart, HolePoint, DashPoint, and virtual gaps.
 	// CurveStart needs to be applied to the main point though, not the control point, and
 	// hole points need to bet set as the last point of a part of an area object instead of the first point of the next part
 	if (ocd_point.x & Ocd::OcdPoint32::FlagCtl1 && pos > 0)
 		object->coords[pos-1].setCurveStart(true);
+	// Virtual gaps apply to the segment from this point to the next one.
+	// OCD files repeat the gap flags on the control points of a curve,
+	// but we keep them only on the point where the segment starts.
+	if (!(ocd_point.x & (Ocd::OcdPoint32::FlagCtl1 | Ocd::OcdPoint32::FlagCtl2)))
+	{
+		auto gap_flags = MapCoord::Flags{};
+		if (ocd_point.x & Ocd::OcdPoint32::FlagGap)
+			gap_flags |= MapCoord::NoMainLine;
+		if (ocd_point.x & Ocd::OcdPoint32::FlagLeft)
+			gap_flags |= MapCoord::NoLeftBorder;
+		if (ocd_point.y & Ocd::OcdPoint32::FlagRight)
+			gap_flags |= MapCoord::NoRightBorder;
+		object->coords[pos].setGapFlags(gap_flags);
+	}
 	if ((ocd_point.y & Ocd::OcdPoint32::FlagDash) || (ocd_point.y & Ocd::OcdPoint32::FlagCorner))
 		object->coords[pos].setDashPoint(true);
 	if (ocd_point.y & Ocd::OcdPoint32::FlagHole && pos > 1 && is_area)
@@ -2179,6 +2193,7 @@ void OcdFileImport::fillPathCoords(OcdImportedPathObject *object, bool is_area, 
 			coord.setHolePoint(object->coords[i].isHolePoint());
 			coord.setClosePoint(true);
 			coord.setCurveStart(false);
+			coord.setGapFlags({});
 			if (object->coords[i].isPositionEqualTo(coord))
 			{
 				// This segment has the canonical closed form: The coordinates

@@ -42,6 +42,9 @@ private slots:
 	
 	void editTool();
 	
+	void pathGaps_data();
+	void pathGaps();
+	
 	void paintOnTemplateFeature();
 	
 	void testFindObjects();

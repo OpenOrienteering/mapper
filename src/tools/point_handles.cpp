@@ -27,7 +27,9 @@
 #include <Qt>
 #include <QtGlobal>
 #include <QBrush>
+#include <QColor>
 #include <QPainter>
+#include <QPainterPath>
 #include <QPen>
 #include <QPoint>
 #include <QString>
@@ -107,7 +109,34 @@ void PointHandles::draw(
 		for (const auto& part : object->asPath()->parts())
 		{
 			const auto* path = part.path;
-
+			
+			// Mark the user-defined gaps. They may be invisible otherwise.
+			for (auto i = part.first_index; i < part.last_index; )
+			{
+				const MapCoord coord = path->getCoordinate(i);
+				const auto next = i + (coord.isCurveStart() ? 3 : 1);
+				if (const auto gap_flags = coord.gapFlags())
+				{
+					QPainterPath gap_path;
+					gap_path.moveTo(widget->mapToViewport(coord));
+					if (coord.isCurveStart())
+					{
+						gap_path.cubicTo(widget->mapToViewport(path->getCoordinate(i+1)),
+						                 widget->mapToViewport(path->getCoordinate(i+2)),
+						                 widget->mapToViewport(path->getCoordinate(i+3)));
+					}
+					else
+					{
+						gap_path.lineTo(widget->mapToViewport(path->getCoordinate(next)));
+					}
+					// Dashed where the whole line is hidden, dotted for a single border
+					painter->setPen(QPen(QBrush(QColor(stateColor(base_state))), qreal(scale_factor),
+					                     gap_flags.testFlag(MapCoord::NoMainLine) ? Qt::DashLine : Qt::DotLine));
+					painter->drawPath(gap_path);
+				}
+				i = next;
+			}
+			
 			bool have_curve = part.isClosed() && part.size() > 3 && path->getCoordinate(part.last_index - 3).isCurveStart();
 			PointHandleType handle_type = NormalHandle;
 			

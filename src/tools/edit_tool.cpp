@@ -36,9 +36,13 @@
 #include <QString>
 
 #include "core/map.h"
+#include "core/path_coord.h"
 #include "core/virtual_path.h"
 #include "core/objects/object.h"
 #include "core/objects/text_object.h"
+#include "core/symbols/combined_symbol.h"
+#include "core/symbols/line_symbol.h"
+#include "core/symbols/symbol.h"
 #include "gui/map/map_editor.h"
 #include "gui/map/map_widget.h"
 #include "tools/object_selector.h"
@@ -48,6 +52,59 @@
 
 
 namespace OpenOrienteering {
+
+namespace {
+
+/**
+ * Returns true if the symbol draws a border line on the given side
+ * which may be hidden separately.
+ * 
+ * In a combined symbol with several lines, a dashed line with borders is
+ * a dashed double line next to another main line. (In OCD files, this is the
+ * double line mode "all dashed".) Its borders belong to the dashes of the
+ * filling, and OCAD does not offer hiding them separately, so this function
+ * returns false for them.
+ */
+bool hasBorderLine(const Symbol* symbol, bool left, bool with_other_lines = false)
+{
+	if (!symbol)
+		return false;
+	
+	switch (symbol->getType())
+	{
+	case Symbol::Line:
+		{
+			auto const* line = symbol->asLine();
+			if (with_other_lines && line->isDashed() && line->getColor() && line->getLineWidth() > 0)
+				return false;
+			return line->hasBorder()
+			       && (left ? line->getBorder().isVisible() : line->getRightBorder().isVisible());
+		}
+	case Symbol::Combined:
+		{
+			auto const* combined = symbol->asCombined();
+			auto num_lines = 0;
+			for (int i = 0; i < combined->getNumParts(); ++i)
+			{
+				auto const* part = combined->getPart(i);
+				if (part && part->getContainedTypes() & Symbol::Line)
+					++num_lines;
+			}
+			for (int i = 0; i < combined->getNumParts(); ++i)
+			{
+				if (hasBorderLine(combined->getPart(i), left, with_other_lines || num_lines > 1))
+					return true;
+			}
+			return false;
+		}
+	default:
+		return false;
+	}
+}
+
+}  // namespace
+
+
 
 EditTool::EditTool(MapEditorController* editor, MapEditorTool::Type type, QAction* tool_action)
  : MapEditorToolBase { QCursor(QPixmap(QString::fromLatin1(":/images/cursor-hollow.png")), 1, 1), type, editor, tool_action }
@@ -79,6 +136,62 @@ void EditTool::createReplaceUndoStep(Object* object)
 	map()->push(undo_step);
 	
 	map()->setObjectsDirty();
+}
+
+
+bool EditTool::selectionHasLines() const
+{
+	auto const& selection = map()->selectedObjects();
+	return std::any_of(begin(selection), end(selection), [](const Object* object) {
+		return object->getType() == Object::Path
+		       && object->getSymbol()->getContainedTypes() & Symbol::Line;
+	});
+}
+
+
+bool EditTool::togglePathGap(PathObject* path, MapCoordVector::size_type segment_start, const MapCoordF& cursor_pos, bool single_border)
+{
+	// Objects without a line, such as areas without a boundary line,
+	// would not show a gap.
+	if (!(path->getSymbol()->getContainedTypes() & Symbol::Line))
+		return false;
+	
+	auto flags = MapCoord::Flags(MapCoord::MaskGapFlags);
+	if (single_border)
+	{
+		// The side of the cursor, in relation to the direction of the path
+		auto const closest = path->findClosestPointTo(cursor_pos);
+		auto const part = path->findPartForIndex(closest.path_coord.index);
+		auto const tangent = SplitPathCoord::at(part->path_coords, closest.path_coord.clen).tangentVector();
+		auto const to_cursor = cursor_pos - closest.path_coord.pos;
+		auto const left = tangent.x() * to_cursor.y() - tangent.y() * to_cursor.x() < 0;
+		if (hasBorderLine(path->getSymbol(), left))
+			flags = left ? MapCoord::NoLeftBorder : MapCoord::NoRightBorder;
+	}
+	
+	createReplaceUndoStep(path);
+	
+	// The main line is hidden only together with both borders, as in OCAD.
+	auto& coord = path->getCoordinateRef(segment_start);
+	auto const old_flags = coord.gapFlags();
+	if (flags == MapCoord::MaskGapFlags)
+	{
+		// Hide the whole segment, or show all of it.
+		coord.setGapFlags(old_flags ? MapCoord::Flags{} : flags);
+	}
+	else if (old_flags.testFlag(MapCoord::NoMainLine))
+	{
+		// Show the segment again, except for the border on the other side.
+		coord.setGapFlags(old_flags & ~flags & ~MapCoord::Flags(MapCoord::NoMainLine));
+	}
+	else
+	{
+		coord.setGapFlags(old_flags ^ flags);
+	}
+	path->update();
+	map()->emitSelectionEdited();
+	updateDirtyRect();
+	return true;
 }
 
 

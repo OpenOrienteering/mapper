@@ -1268,6 +1268,403 @@ void PathObjectTest::lineSymbolWithMidSymbolsTest()
 	QCOMPARE(obj.getExtent().width(), symbol_width);
 }
 
+namespace {
+
+const auto gap_full  = MapCoord::Flags(MapCoord::MaskGapFlags);
+const auto gap_left  = MapCoord::Flags(MapCoord::NoLeftBorder);
+const auto gap_right = MapCoord::Flags(MapCoord::NoRightBorder);
+
+/// Returns the flags of all coordinates, for comparing with QCOMPARE.
+std::vector<int> flagsOf(const PathObject& path)
+{
+	std::vector<int> flags;
+	for (const auto& coord : path.getRawCoordinateVector())
+		flags.push_back(int(coord.flags()));
+	return flags;
+}
+
+}  // namespace
+
+
+void PathObjectTest::gapFlagsStorageTest()
+{
+	auto coord = MapCoord{1.0, 2.0, MapCoord::DashPoint | MapCoord::CurveStart};
+	QVERIFY(!coord.gapFlags());
+	
+	coord.setGapFlags(gap_left | MapCoord::HolePoint);  // HolePoint to be ignored
+	QCOMPARE(int(coord.gapFlags()), int(MapCoord::NoLeftBorder));
+	QCOMPARE(int(coord.flags()), int(MapCoord::DashPoint | MapCoord::CurveStart | MapCoord::NoLeftBorder));
+	
+	coord.setGapFlags(gap_full);
+	QCOMPARE(int(coord.gapFlags()), int(MapCoord::MaskGapFlags));
+	QVERIFY(coord.isDashPoint());
+	QVERIFY(coord.isCurveStart());
+	
+	QCOMPARE(int(MapCoord::reversedGapFlags(gap_left)), int(gap_right));
+	QCOMPARE(int(MapCoord::reversedGapFlags(gap_right)), int(gap_left));
+	QCOMPARE(int(MapCoord::reversedGapFlags(gap_full)), int(gap_full));
+	QCOMPARE(int(MapCoord::reversedGapFlags(MapCoord::NoMainLine)), int(MapCoord::NoMainLine));
+	
+	// Text format, as used in .omap files
+	{
+		auto const text = coord.toString();
+		auto ref = QStringRef{&text};
+		auto const loaded = MapCoord{ref};
+		QCOMPARE(loaded, coord);
+		QCOMPARE(int(loaded.flags()), int(coord.flags()));
+	}
+	
+	// XML element format
+	{
+		QBuffer buffer;
+		buffer.open(QIODevice::ReadWrite);
+		QXmlStreamWriter writer{&buffer};
+		writer.writeStartDocument();
+		coord.save(writer);
+		writer.writeEndDocument();
+		buffer.seek(0);
+		QXmlStreamReader reader{&buffer};
+		QVERIFY(reader.readNextStartElement());
+		auto const loaded = MapCoord::load(reader);
+		QCOMPARE(loaded, coord);
+		QCOMPARE(int(loaded.flags()), int(coord.flags()));
+	}
+	
+	coord.setGapFlags({});
+	QCOMPARE(int(coord.flags()), int(MapCoord::DashPoint | MapCoord::CurveStart));
+}
+
+
+void PathObjectTest::gapFlagsNormalizeTest()
+{
+	// Gap flags are valid on regular nodes which start a segment.
+	// They are invalid on curve control points and at the end of a part.
+	PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+	    {0.0, 0.0, MapCoord::CurveStart | gap_left},
+	    {1.0, 1.0, gap_full},
+	    {2.0, 1.0, gap_right},
+	    {3.0, 0.0, gap_full},
+	    {4.0, 0.0, MapCoord::HolePoint | gap_full},
+	    {0.0, 5.0, gap_right},
+	    {4.0, 5.0, gap_left},
+	}};
+	path.normalize();
+	
+	auto const expected = std::vector<int> {
+	    int(MapCoord::CurveStart | gap_left),
+	    0,
+	    0,
+	    int(gap_full),
+	    int(MapCoord::HolePoint),
+	    int(gap_right),
+	    0,
+	};
+	QCOMPARE(flagsOf(path), expected);
+}
+
+
+void PathObjectTest::gapFlagsReverseTest()
+{
+	// Open path, straight segments
+	{
+		PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+		    {0.0, 0.0, gap_left},
+		    {1.0, 0.0, gap_full},
+		    {2.0, 0.0},
+		    {3.0, 0.0, MapCoord::HolePoint},
+		}};
+		auto const original = flagsOf(path);
+		
+		path.reverse();
+		QCOMPARE(path.getCoordinate(0), MapCoord(3.0, 0.0));
+		QCOMPARE(path.getCoordinate(3), MapCoord(0.0, 0.0, MapCoord::HolePoint));
+		auto const expected = std::vector<int> {
+		    0,
+		    int(gap_full),
+		    int(gap_right),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+		
+		path.reverse();
+		QCOMPARE(flagsOf(path), original);
+	}
+	
+	// Open path, curves
+	{
+		PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+		    {0.0, 0.0, MapCoord::CurveStart | gap_left},
+		    {1.0, 1.0},
+		    {2.0, 1.0},
+		    {3.0, 0.0, MapCoord::CurveStart | gap_full},
+		    {4.0, -1.0},
+		    {5.0, -1.0},
+		    {6.0, 0.0, MapCoord::HolePoint},
+		}};
+		auto const original = flagsOf(path);
+		
+		path.reverse();
+		QCOMPARE(path.getCoordinate(0), MapCoord(6.0, 0.0, MapCoord::CurveStart | gap_full));
+		auto const expected = std::vector<int> {
+		    int(MapCoord::CurveStart | gap_full),
+		    0,
+		    0,
+		    int(MapCoord::CurveStart | gap_right),
+		    0,
+		    0,
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+		
+		path.reverse();
+		QCOMPARE(flagsOf(path), original);
+	}
+	
+	// Closed path
+	{
+		PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+		    {0.0, 0.0, gap_left},
+		    {2.0, 0.0},
+		    {2.0, 2.0, gap_full},
+		    {0.0, 2.0},
+		    {0.0, 0.0, MapCoord::HolePoint | MapCoord::ClosePoint},
+		}};
+		QVERIFY(path.parts().front().isClosed());
+		auto const original = flagsOf(path);
+		
+		path.reverse();
+		QCOMPARE(path.getCoordinate(1), MapCoord(0.0, 2.0, gap_full));
+		auto const expected = std::vector<int> {
+		    0,
+		    int(gap_full),
+		    0,
+		    int(gap_right),
+		    int(MapCoord::HolePoint | MapCoord::ClosePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+		
+		path.reverse();
+		QCOMPARE(flagsOf(path), original);
+	}
+}
+
+
+void PathObjectTest::gapFlagsSubdivideTest()
+{
+	// Straight segment
+	{
+		PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+		    {0.0, 0.0, gap_left},
+		    {2.0, 0.0, gap_full},
+		    {4.0, 0.0, MapCoord::HolePoint},
+		}};
+		auto const index = path.subdivide(1, 0.5f);
+		QCOMPARE(index, MapCoordVector::size_type(2));
+		QCOMPARE(path.getCoordinate(2), MapCoord(3.0, 0.0, gap_full));
+		auto const expected = std::vector<int> {
+		    int(gap_left),
+		    int(gap_full),
+		    int(gap_full),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+	}
+	
+	// Curve
+	{
+		PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+		    {0.0, 0.0, MapCoord::CurveStart | gap_right},
+		    {1.0, 1.0},
+		    {2.0, 1.0},
+		    {3.0, 0.0, MapCoord::HolePoint},
+		}};
+		auto const index = path.subdivide(0, 0.5f);
+		QCOMPARE(index, MapCoordVector::size_type(3));
+		auto const expected = std::vector<int> {
+		    int(MapCoord::CurveStart | gap_right),
+		    0,
+		    0,
+		    int(MapCoord::CurveStart | gap_right),
+		    0,
+		    0,
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+	}
+}
+
+
+void PathObjectTest::gapFlagsSplitTest()
+{
+	// Splitting an open path in the middle of a segment with a gap
+	{
+		PathObject proto{Map::getCoveringRedLine()};
+		proto.addCoordinate({0.0, 0.0, gap_left});
+		proto.addCoordinate({2.0, 0.0, gap_full});
+		proto.addCoordinate({4.0, 0.0, gap_right});
+		proto.addCoordinate({6.0, 0.0, MapCoord::HolePoint});
+		
+		auto object_path_coord = ObjectPathCoord { &proto };
+		auto const distance_sq = object_path_coord.findClosestPointTo({3.0, 0.0});
+		QVERIFY(qIsNull(distance_sq));
+		
+		auto const split_paths = proto.splitLineAt(object_path_coord);
+		QCOMPARE(split_paths.size(), std::size_t(2));
+		
+		auto const expected_0 = std::vector<int> {
+		    int(gap_left),
+		    int(gap_full),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(split_paths[0]->getCoordinate(2), MapCoord(3.0, 0.0, MapCoord::HolePoint));
+		QCOMPARE(flagsOf(*split_paths[0]), expected_0);
+		
+		auto const expected_1 = std::vector<int> {
+		    int(gap_full),
+		    int(gap_right),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(split_paths[1]->getCoordinate(0), MapCoord(3.0, 0.0, gap_full));
+		QCOMPARE(flagsOf(*split_paths[1]), expected_1);
+		
+		qDeleteAll(split_paths);
+	}
+	
+	// Splitting an open path at a node where a gap ends
+	{
+		PathObject proto{Map::getCoveringRedLine()};
+		proto.addCoordinate({0.0, 0.0, gap_full});
+		proto.addCoordinate({2.0, 0.0});
+		proto.addCoordinate({4.0, 0.0, MapCoord::HolePoint});
+		
+		auto object_path_coord = ObjectPathCoord { &proto };
+		auto const distance_sq = object_path_coord.findClosestPointTo({2.0, 0.0});
+		QVERIFY(qIsNull(distance_sq));
+		
+		auto const split_paths = proto.splitLineAt(object_path_coord);
+		QCOMPARE(split_paths.size(), std::size_t(2));
+		
+		auto const expected_0 = std::vector<int> { int(gap_full), int(MapCoord::HolePoint) };
+		QCOMPARE(flagsOf(*split_paths[0]), expected_0);
+		auto const expected_1 = std::vector<int> { 0, int(MapCoord::HolePoint) };
+		QCOMPARE(flagsOf(*split_paths[1]), expected_1);
+		
+		qDeleteAll(split_paths);
+	}
+	
+	// Cutting a closed path, with the result running across the closing point
+	{
+		PathObject path{Map::getCoveringRedLine(), MapCoordVector{
+		    {0.0, 0.0, gap_left},
+		    {2.0, 0.0},
+		    {2.0, 2.0},
+		    {0.0, 2.0, gap_full},
+		    {0.0, 0.0, MapCoord::HolePoint | MapCoord::ClosePoint},
+		}};
+		QVERIFY(path.parts().front().isClosed());
+		
+		// From the middle of the last segment to the middle of the first one.
+		path.changePathBounds(0, 7.0, 1.0);
+		QCOMPARE(path.getCoordinateCount(), std::size_t(3));
+		QCOMPARE(path.getCoordinate(0), MapCoord(0.0, 1.0, gap_full));
+		QCOMPARE(path.getCoordinate(1), MapCoord(0.0, 0.0, gap_left));
+		QCOMPARE(path.getCoordinate(2), MapCoord(1.0, 0.0, MapCoord::HolePoint));
+		auto const expected = std::vector<int> {
+		    int(gap_full),
+		    int(gap_left),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+	}
+}
+
+
+void PathObjectTest::gapFlagsDeleteTest()
+{
+	auto const coords = MapCoordVector {
+	    {0.0, 0.0, gap_left},
+	    {2.0, 0.0, gap_full},
+	    {4.0, 1.0, gap_right},
+	    {6.0, 0.0, MapCoord::HolePoint},
+	};
+	
+	// Deleting the last node: there is no segment starting at the new end.
+	{
+		PathObject path{Map::getCoveringRedLine(), coords};
+		path.deleteCoordinate(3, false);
+		auto const expected = std::vector<int> {
+		    int(gap_left),
+		    int(gap_full),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+	}
+	
+	// Deleting the first node removes the first segment and its flags.
+	{
+		PathObject path{Map::getCoveringRedLine(), coords};
+		path.deleteCoordinate(0, false);
+		auto const expected = std::vector<int> {
+		    int(gap_full),
+		    int(gap_right),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+	}
+	
+	// Deleting an inner node: the merged segment keeps the flags
+	// of the segment before the deleted node.
+	{
+		PathObject path{Map::getCoveringRedLine(), coords};
+		path.deleteCoordinate(1, false);
+		auto const expected = std::vector<int> {
+		    int(gap_left),
+		    int(gap_right),
+		    int(MapCoord::HolePoint),
+		};
+		QCOMPARE(flagsOf(path), expected);
+	}
+}
+
+
+void PathObjectTest::gapFlagsSimplifyTest()
+{
+	auto const coords = MapCoordVector {
+	    {0.0, 0.0},
+	    {1.0, 0.0},
+	    {2.0, 0.0},
+	    {3.0, 0.0},
+	    {4.0, 0.0},
+	    {5.0, 0.0},
+	    {6.0, 3.0, MapCoord::HolePoint},
+	};
+	
+	// Without gaps, all nodes on the straight line are redundant.
+	{
+		PathObject path{Map::getCoveringRedLine(), coords};
+		path.update();
+		QVERIFY(path.simplify(nullptr, 0.1));
+		QCOMPARE(path.getCoordinateCount(), std::size_t(3));
+	}
+	
+	// The nodes where a gap starts and ends must be kept.
+	{
+		PathObject path{Map::getCoveringRedLine(), coords};
+		path.getCoordinateRef(2).setGapFlags(gap_full);
+		path.getCoordinateRef(3).setGapFlags(gap_full);
+		path.update();
+		QVERIFY(path.simplify(nullptr, 0.1));
+		QCOMPARE(path.getCoordinateCount(), std::size_t(5));
+		QCOMPARE(path.getCoordinate(0), MapCoord(0.0, 0.0));
+		QCOMPARE(path.getCoordinate(1), MapCoord(2.0, 0.0, gap_full));
+		QCOMPARE(path.getCoordinate(2), MapCoord(4.0, 0.0));
+		QCOMPARE(path.getCoordinate(3), MapCoord(5.0, 0.0));
+		QCOMPARE(path.getCoordinate(4), MapCoord(6.0, 3.0, MapCoord::HolePoint));
+	}
+}
+
+
+
 /*
  * We don't need a real GUI window.
  */

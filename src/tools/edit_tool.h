@@ -49,6 +49,7 @@ class MapEditorController;
 class MapWidget;
 class Object;
 class ObjectSelector;
+class PathObject;
 
 using SelectionInfoVector = std::vector<std::pair<int, Object*>>;
 
@@ -113,6 +114,34 @@ protected:
 	 * Creates a replace object undo step for the given object.
 	 */
 	void createReplaceUndoStep(Object* object);
+	
+	/**
+	 * Returns true if there is a selected path object with a line symbol.
+	 */
+	bool selectionHasLines() const;
+	
+	/**
+	 * Hides or shows a segment of a path, creating an undo step.
+	 * 
+	 * The segment starts at the coordinate with the given index. If the
+	 * segment is drawn completely, it becomes a user-defined gap. Otherwise
+	 * it is shown again.
+	 * 
+	 * With single_border being true, only the border line on the side of the
+	 * cursor is changed. However, symbols without a border line on this side
+	 * would not show such a gap, so the line is changed as a whole. For a
+	 * segment which is hidden as a whole, the line and the border on the side
+	 * of the cursor are shown again.
+	 * 
+	 * The main line is never hidden while a border remains visible. OCAD
+	 * does not support this either.
+	 * 
+	 * Returns false, and changes nothing, if the symbol of the object does
+	 * not contain a line.
+	 * 
+	 * \see MapCoord::gapFlags()
+	 */
+	bool togglePathGap(PathObject* path, MapCoordVector::size_type segment_start, const MapCoordF& cursor_pos, bool single_border);
 	
 	/**
 	 * Returns if the point is inside the click_tolerance from the rect's border.

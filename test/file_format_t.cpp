@@ -1227,6 +1227,7 @@ struct TestOcdFileExport : public OcdFileExport
 	{}
 
 	using OcdFileExport::exportTextData;
+	using OcdFileExport::exportCoordinates;
 };
 
 void FileFormatTest::ocdTextExportTest_data()
@@ -1402,7 +1403,6 @@ Q_DECLARE_METATYPE(OcdPathPersonality)
 void FileFormatTest::ocdPathImportTest_data()
 {
 	#define C(x) ((int)((unsigned int)(x)<<8))  // FIXME: Not the same as in export
-	constexpr auto ocd_flag_gap = 8;  // TODO: implement as Ocd::OcdPoint32::FlagGap
 	
 	QTest::addColumn<OcdPointsView>("points");
 	QTest::addColumn<OcdPathPersonality>("personality");
@@ -1448,19 +1448,72 @@ void FileFormatTest::ocdPathImportTest_data()
 		// straight segments, virtual gap
 		static Ocd::OcdPoint32 ocd_points[] = {
 		    { C(-972), C(-264) },
-		    { C(-836) | Ocd::OcdPoint32::FlagLeft | ocd_flag_gap, C(-151) | Ocd::OcdPoint32::FlagRight },
+		    { C(-836) | Ocd::OcdPoint32::FlagLeft | Ocd::OcdPoint32::FlagGap, C(-151) | Ocd::OcdPoint32::FlagRight },
 		    { C(-677), C(-19) },
 		    { C(-518), C(112) }  // different from first point
 		};
 		static int expected_flags[] = {
 		    0,
-		    0,
+		    MapCoord::MaskGapFlags,
 		    0,
 		    0,
 		    MapCoord::ClosePoint  // injected by Mapper
 		};
 		QTest::newRow("virtual gap, area") << OcdPointsView(ocd_points) << Area << FlagsView(expected_flags);
 		QTest::newRow("virtual gap, line") << OcdPointsView(ocd_points) << Line << FlagsView(expected_flags, 4);
+	}
+	
+	{
+		// bezier curves, gaps on one side of a double line, as written by OCAD:
+		// the flags are repeated on the control points
+		static Ocd::OcdPoint32 ocd_points[] = {
+		    { C(-79), C(144) },
+		    { C(-117) | Ocd::OcdPoint32::FlagCtl1, C(85) },
+		    { C(-137) | Ocd::OcdPoint32::FlagCtl2, C(13) },
+		    { C(-156), C(-55) | Ocd::OcdPoint32::FlagRight },
+		    { C(-164) | Ocd::OcdPoint32::FlagCtl1, C(-83) | Ocd::OcdPoint32::FlagRight },
+		    { C(-171) | Ocd::OcdPoint32::FlagCtl2, C(-110) | Ocd::OcdPoint32::FlagRight },
+		    { C(-179), C(-135) },
+		    { C(-190) | Ocd::OcdPoint32::FlagCtl1, C(-171) },
+		    { C(-203) | Ocd::OcdPoint32::FlagCtl2, C(-204) },
+		    { C(-220) | Ocd::OcdPoint32::FlagLeft, C(-230) },
+		    { C(-227) | Ocd::OcdPoint32::FlagCtl1 | Ocd::OcdPoint32::FlagLeft, C(-241) },
+		    { C(-234) | Ocd::OcdPoint32::FlagCtl2 | Ocd::OcdPoint32::FlagLeft, C(-251) },
+		    { C(-243), C(-259) }
+		};
+		static int expected_flags[] = {
+		    MapCoord::CurveStart,
+		    0,
+		    0,
+		    MapCoord::CurveStart | MapCoord::NoRightBorder,
+		    0,
+		    0,
+		    MapCoord::CurveStart,
+		    0,
+		    0,
+		    MapCoord::CurveStart | MapCoord::NoLeftBorder,
+		    0,
+		    0,
+		    0
+		};
+		QTest::newRow("one-sided gaps, line") << OcdPointsView(ocd_points) << Line << FlagsView(expected_flags);
+	}
+	
+	{
+		// gap in the last segment of an area's border, which Mapper closes
+		static Ocd::OcdPoint32 ocd_points[] = {
+		    { C(16) | Ocd::OcdPoint32::FlagLeft, C(-54) },
+		    { C(46), C(-251) },
+		    { C(272) | Ocd::OcdPoint32::FlagLeft | Ocd::OcdPoint32::FlagGap, C(-216) | Ocd::OcdPoint32::FlagRight },
+		    { C(16), C(-54) }  // same as first point
+		};
+		static int expected_flags[] = {
+		    MapCoord::NoLeftBorder,
+		    0,
+		    MapCoord::MaskGapFlags,
+		    MapCoord::ClosePoint  // no gap flags copied from first point
+		};
+		QTest::newRow("gap before close point, area") << OcdPointsView(ocd_points) << Area << FlagsView(expected_flags);
 	}
 	
 	{
@@ -2046,6 +2099,58 @@ void FileFormatTest::shpExportTest()
 	}
 #endif  // MAPPER_USE_GDAL
 }
+
+
+void FileFormatTest::ocdPathGapExportTest()
+{
+	auto const gap_full = MapCoord::Flags(MapCoord::MaskGapFlags);
+	auto const coords = MapCoordVector {
+	    { 0.0, 0.0, MapCoord::NoLeftBorder },
+	    { 1.0, 0.0, MapCoord::CurveStart | gap_full },
+	    { 2.0, 1.0 },
+	    { 3.0, 1.0 },
+	    { 4.0, 0.0, MapCoord::DashPoint | MapCoord::NoRightBorder },
+	    { 5.0, 0.0 },
+	    { 6.0, 0.0 },
+	};
+	
+	TestOcdFileExport ocd_export{{}};
+	QByteArray data;
+	auto const num_points = ocd_export.exportCoordinates(coords, nullptr, data);
+	QCOMPARE(int(num_points), int(coords.size()));
+	QCOMPARE(data.size(), int(coords.size() * sizeof(Ocd::OcdPoint32)));
+	
+	// As in files from OCAD, the flags are set on the first point of
+	// the segment, and repeated on the control points of a curve.
+	using P = Ocd::OcdPoint32;
+	struct { int x; int y; } const expected_ocd_flags[] = {
+	    { P::FlagLeft, 0 },
+	    { P::FlagLeft | P::FlagGap, P::FlagRight },
+	    { P::FlagLeft | P::FlagGap | P::FlagCtl1, P::FlagRight },
+	    { P::FlagLeft | P::FlagGap | P::FlagCtl2, P::FlagRight },
+	    { 0, P::FlagRight | P::FlagCorner },
+	    { 0, 0 },
+	    { 0, 0 },
+	};
+	auto const* ocd_points = reinterpret_cast<const Ocd::OcdPoint32*>(data.constData());
+	for (auto i = 0u; i < coords.size(); ++i)
+	{
+		auto const index = QByteArray::number(i);
+		QVERIFY2((ocd_points[i].x & 0xff) == expected_ocd_flags[i].x, index);
+		QVERIFY2((ocd_points[i].y & 0xff) == expected_ocd_flags[i].y, index);
+	}
+	
+	// Importing the exported data must give the original flags.
+	TestOcdFileImport ocd_import{12};
+	TestOcdFileImport::OcdImportedPathObject path_object;
+	ocd_import.fillPathCoords(&path_object, false, num_points, ocd_points);
+	QCOMPARE(path_object.getRawCoordinateVector().size(), coords.size());
+	for (auto i = 0u; i < coords.size(); ++i)
+	{
+		QVERIFY2(path_object.getCoordinate(i).flags() == coords[i].flags(), QByteArray::number(i));
+	}
+}
+
 
 /*
  * We don't need a real GUI window.

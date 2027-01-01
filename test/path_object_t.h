@@ -82,6 +82,27 @@ private slots:
 	/** Tests expected behavior for mid symbols configurations (GH-2561). */
 	void lineSymbolWithMidSymbolsTest();
 	void lineSymbolWithMidSymbolsTest_data();
+	
+	/** Tests storing and loading user-defined gap flags of MapCoord. */
+	void gapFlagsStorageTest();
+	
+	/** Tests PathObject::normalize() with respect to gap flags. */
+	void gapFlagsNormalizeTest();
+	
+	/** Tests that reversing a path moves and mirrors gap flags. */
+	void gapFlagsReverseTest();
+	
+	/** Tests that new nodes in a segment inherit the segment's gap flags. */
+	void gapFlagsSubdivideTest();
+	
+	/** Tests that gap flags are preserved when splitting and cutting. */
+	void gapFlagsSplitTest();
+	
+	/** Tests gap flags when deleting nodes. */
+	void gapFlagsDeleteTest();
+	
+	/** Tests that simplifying a path keeps the ends of gaps. */
+	void gapFlagsSimplifyTest();
 };
 
 #endif

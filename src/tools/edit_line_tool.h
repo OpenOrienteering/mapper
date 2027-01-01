@@ -118,6 +118,12 @@ private:
 	MapCoordVector::size_type hover_line;
 	
 	/**
+	 * True while the space key is pressed.
+	 * Then a click on a segment hides it or shows it again.
+	 */
+	bool space_pressed = false;
+	
+	/**
 	 * An object created for the current hover_line.
 	 */
 	PathObject* highlight_object = nullptr;

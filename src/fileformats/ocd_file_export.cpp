@@ -2950,6 +2950,7 @@ quint16 OcdFileExport::exportCoordinates(const MapCoordVector& coords, const Sym
 	bool curve_start = false;
 	bool hole_point = false;
 	bool curve_continue = false;
+	auto gap_flags = MapCoord::Flags{};
 	for (const auto& point : coords)
 	{
 		if (point.nativeX() < bottom_left.nativeX())
@@ -2981,6 +2982,17 @@ quint16 OcdFileExport::exportCoordinates(const MapCoordVector& coords, const Sym
 			p.y |= Ocd::OcdPoint32::FlagHole;
 		if (curve_continue)
 			p.x |= Ocd::OcdPoint32::FlagCtl2;
+		
+		// Virtual gaps apply to the segment from a regular point to the next
+		// one. In OCD files, the flags are repeated on the control points.
+		if (!curve_start && !curve_continue)
+			gap_flags = point.gapFlags();
+		if (gap_flags.testFlag(MapCoord::NoMainLine))
+			p.x |= Ocd::OcdPoint32::FlagGap;
+		if (gap_flags.testFlag(MapCoord::NoLeftBorder))
+			p.x |= Ocd::OcdPoint32::FlagLeft;
+		if (gap_flags.testFlag(MapCoord::NoRightBorder))
+			p.y |= Ocd::OcdPoint32::FlagRight;
 		
 		curve_continue = curve_start;
 		curve_start = point.isCurveStart();

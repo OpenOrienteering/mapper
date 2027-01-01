@@ -192,6 +192,21 @@ void EditPointTool::clickPress()
 			updatePreviewObjects();
 		}
 	}
+	else if (hover_state.testFlag(OverPathEdge) &&
+	         switch_dash_points)
+	{
+		Q_ASSERT(hover_object);
+		PathObject* path = hover_object->asPath();
+		
+		// Hide or show the segment
+		auto segment_start = hover_point;
+		const auto part = path->findPartForIndex(segment_start);
+		if (segment_start == part->last_index)
+			segment_start = part->prevCoordIndex(segment_start);
+		togglePathGap(path, segment_start, cur_pos_map, active_modifiers & Qt::ShiftModifier);
+		updateHoverState(cur_pos_map);
+		waiting_for_mouse_release = true;
+	}
     else if (hover_state.testFlag(OverObjectNode) &&
 	         hover_object->getType() == Object::Path)
 	{
@@ -757,7 +772,11 @@ void EditPointTool::updateStatusText()
 						       arg(ModifierKey::control(), ModifierKey::space());
 				}
 				else if (switch_dash_points)
+				{
 					text = tr("<b>%1+Click</b> on point to switch between dash and normal point. ").arg(ModifierKey::space());
+					if (selectionHasLines())
+						text += ::OpenOrienteering::EditTool::tr("<b>%1+Click</b> on segment: Hide or show it; with <b>%2</b>: only the border line on the side of the cursor. ").arg(ModifierKey::space(), ModifierKey::shift());
+				}
 				else
 					text += QLatin1String("| ") + ::OpenOrienteering::MapEditorTool::tr("More: %1, %2").arg(ModifierKey::control(), ModifierKey::space());
 			}
