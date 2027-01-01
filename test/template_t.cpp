@@ -400,7 +400,8 @@ private slots:
 		auto projected = georef.toProjectedCoords(LatLon(54.558203, -3.393209), &ok);
 		QVERIFY(ok);
 		auto expected = QPointF{310000, 519000};
-		if (QLineF(projected, expected).length() > 0.5)
+		// The result depends on whether PROJ finds the OSTN15 grid (0.89 m offset).
+		if (QLineF(projected, expected).length() > 2.0)
 			QCOMPARE(projected, expected);
 		else
 			QVERIFY2(true, "SRS from GeoTIFF is okay");
