@@ -8,7 +8,7 @@ keywords: Menus
 parent: Menus
 grand_parent: Reference
 nav_order: 0.2
-last_modified_date: 21 January 2018
+last_modified_date: 19 December 2026
 ---
 
 #### ![ ](../mapper-images/undo.png) Undo
@@ -20,7 +20,7 @@ This most important function reverses the last change made to the map. Repeating
 #### ![ ](../mapper-images/redo.png) Redo
 **Ctrl+Y, Ctrl+Shift+Z**
 
-When you have taken Undo too far this will reverse the process &#8212; again one step at a time.
+When you have taken Undo too far this will reverse the process, again one step at a time.
 
 
 ---
@@ -41,6 +41,11 @@ This copies the selected object(s) to the clipboard.
 **Ctrl+V**
 
 This inserts the map object(s) on the clipboard into the map. They will be centered at the view midpoint. **Note:** When copying objects between different maps, their symbols and colors may be copied too in order to be able to display the objects in the new map in the same way as in the source map.
+
+
+#### ![ ](../mapper-images/paste-at-location.png) Paste at original location
+
+This inserts the map object(s) on the clipboard into the map at the exact location from which they were copied or cut.
 
 
 #### ![ ](../mapper-images/delete.png) Delete
