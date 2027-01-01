@@ -7,11 +7,17 @@ on:
         description: 'Restore vcpkg export from cache'
         type: boolean
         default: true
+      target_list:
+        description: 'Build only targets from this list (JSON)'
+        type: string
+        default: ""
 
 jobs:
   build:
     permissions: {}
     uses: $/.github/workflows/ci.yml
+    with:
+      target_list: ${{ inputs.target_list || vars.release_target_list || '["arm64-android","arm64-macos","x64-android","x64-macos","x64-windows"]' }}
 
   upload-packages:
     name: Upload Mapper packages
