@@ -218,7 +218,6 @@ if(NOT CMAKE_CROSSCOMPILING)
         test/tools_t.cpp
         test/transform_t.cpp
         test/tst_qglobal.cpp
-        test/undo_manager_t.cpp
         test/util_t.cpp
         DIRECTORY test
         PROPERTIES SKIP_LINTING 1
