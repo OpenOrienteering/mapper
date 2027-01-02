@@ -309,6 +309,9 @@ void UndoManagerTest::testSaveAndLoad()
 {
 	DialogAcceptHelper closeUndoMessageBoxes;
 	qApp->installEventFilter(&closeUndoMessageBoxes);
+	connect(&closeUndoMessageBoxes, &QObject::destroyed, [&closeUndoMessageBoxes]() {
+		qApp->removeEventFilter(&closeUndoMessageBoxes);
+	});
 	
 	Map map;
 	map.undoManager().setUndoRedoLimit(3);
